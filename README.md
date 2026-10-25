@@ -28,8 +28,8 @@ If you want to use a custom domain:
 
 - `index.html` - Homepage with game portfolio and inline responsive styles
 - `policy.html` - Privacy policy
-- `tos.html` - Terms of Use and Software License
-- `eula.html` - Compatibility redirect to `tos.html` for existing links
+- `tou.html` - Terms of Use and Software License
+- `eula.html` - Compatibility redirect to `tou.html` for existing links
 - `accounts.html` - Account deletion request form
 - `css/` - Stylesheets
 - `img/` - Images and game screenshots
@@ -102,7 +102,7 @@ GitHub Pages excludes `README.md` and the `scripts/` directory from deployment t
 
 ## Legal pages
 
-`policy.html` and `tos.html` are based on the Privacy Policy and Terms of Use review documents dated 23 October 2026 in the supplied `PotatoJam-docs/Privacy` folder. The web editions are dated 25 October 2026. They preserve all 17 sections of each document, turn contact and provider references into links, and use shared responsive and print styles in `css/legal.css`. `eula.html` contains only an immediate redirect and fallback link to the terms; it no longer contains a separate agreement.
+`policy.html` and `tou.html` are based on the Privacy Policy and Terms of Use review documents dated 23 October 2026 in the supplied `PotatoJam-docs/Privacy` folder. The web editions are dated 25 October 2026. They preserve all 17 sections of each document, turn contact and provider references into links, and use shared responsive and print styles in `css/legal.css`. `eula.html` contains only an immediate redirect and fallback link to the terms; it no longer contains a separate agreement.
 
 The owner confirmed on 25 October 2026 that 14-month Analytics retention is enabled for every game property. The privacy notice retains that period and the distinction between property retention controls, aggregate reports and the reset-on-new-activity setting. The website section reflects the inspected page code: the old Universal Analytics snippets have been removed, the pages do not set cookies or embed analytics/advertising trackers, and the deletion form opens an email client. GitHub Pages still [logs visitor IP addresses for security](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection), as disclosed in the policy.
 
