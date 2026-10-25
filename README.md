@@ -28,7 +28,8 @@ If you want to use a custom domain:
 
 - `index.html` - Homepage with game portfolio and inline responsive styles
 - `policy.html` - Privacy policy
-- `eula.html` - End User License Agreement  
+- `tos.html` - Terms of Use and Software License
+- `eula.html` - Compatibility redirect to `tos.html` for existing links
 - `accounts.html` - Account deletion request form
 - `css/` - Stylesheets
 - `img/` - Images and game screenshots
@@ -43,7 +44,7 @@ If you want to use a custom domain:
 - Game portfolio with links to app stores and web versions
 - Static contact forms using mailto links
 - SEO optimized with meta tags
-- Google Analytics integration
+- Legal pages with section navigation, responsive tables and print styles
 
 ## Technical Notes
 
@@ -98,6 +99,20 @@ GitHub Pages currently serves static assets with a 10-minute cache lifetime. Bro
 Temporary mockups, generated working images, and preview screenshots belong in the ignored `output/` directory; only the final assets used by the site are committed.
 
 GitHub Pages excludes `README.md` and the `scripts/` directory from deployment through `_config.yml`, keeping these maintenance files off the public website and out of search results. The local Python preview serves the repository directly and does not apply these publishing exclusions. `accounts.html` remains available at its direct URL, without a link on the homepage.
+
+## Legal pages
+
+`policy.html` and `tos.html` are based on the Privacy Policy and Terms of Use review documents dated 23 October 2026 in the supplied `PotatoJam-docs/Privacy` folder. The web editions are dated 25 October 2026. They preserve all 17 sections of each document, turn contact and provider references into links, and use shared responsive and print styles in `css/legal.css`. `eula.html` contains only an immediate redirect and fallback link to the terms; it no longer contains a separate agreement.
+
+The owner confirmed on 25 October 2026 that 14-month Analytics retention is enabled for every game property. The privacy notice retains that period and the distinction between property retention controls, aggregate reports and the reset-on-new-activity setting. The website section reflects the inspected page code: the old Universal Analytics snippets have been removed, the pages do not set cookies or embed analytics/advertising trackers, and the deletion form opens an email client. GitHub Pages still [logs visitor IP addresses for security](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection), as disclosed in the policy.
+
+The supplied prepublication notes still call for the following checks before publication or store-listing updates; this website edit does not verify the mobile applications or constitute legal sign-off:
+
+- Confirm the full registered business name and address against CEIDG, and record each property's reset-on-new-activity setting.
+- Verify UMP and Analytics consent integration, reject/accept/withdrawal behavior, privacy-options re-entry, regional behavior, ATT where used, and advertising-provider disclosures.
+- Confirm Crashlytics custom data and collection settings, Remote Config audiences/experiments/personalization, guest-installation deletion, provider/support retention, transfers and lawful bases.
+- Check each game's store privacy labels, audience settings, in-game legal links, rewarded-ad disclosures, purchase/refund flows and any app-specific differences.
+- Obtain the Polish consumer/privacy review identified in the notes, including language and electronic-service requirements. The terms retain the supplied assumption that Apple's standard app-store license applies unless a custom license is submitted.
 
 ## Contact
 
