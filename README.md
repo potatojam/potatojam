@@ -61,9 +61,11 @@ Travel Merge uses a landscape promotional composition in `img/TravelMerge_Splash
 
 Color Merge Lines uses the supplied `MergeLines/Icons/icon1_628.png` and `MergeLines/Export/splash.png`, stored as `img/ColorMergeLines.jpg` and `img/ColorMergeLines_Logo.png`. Its desktop cover pairs the original artwork and logo; compact mobile cards use the numbered-dot artwork alone.
 
+The Numbers cover uses the studio’s Google Play feature graphic from `Nextcloud/PotatoJam/Numbers/docs/numbers-feature-1024x500.png`, stored as `img/numbers-feature.png`.
+
 At viewport widths up to 600 px, every game card uses a square icon through a responsive `<picture>` source. The 384 × 384 px originals in `img/icons/` produce 128, 240, and 384 px delivery variants; larger viewports use landscape covers at 320, 480, 800, or 1200 px. Bring Me Cakes also uses the compact mobile layout, and store badges keep their full size.
 
-Icon sources below are relative to the supplied `Nextcloud/PotatoJam` artwork folder, except the published 1010 Color Match icon, which was not found there:
+Icon paths are relative to the supplied `Nextcloud/PotatoJam` artwork folder unless another source is specified.
 
 | Icon | Source |
 | --- | --- |
@@ -77,6 +79,7 @@ Icon sources below are relative to the supplied `Nextcloud/PotatoJam` artwork fo
 | Domino Merge! | `DominoMerge/Icons/iсon1_628.png` |
 | Classic Solitaire Klondike | `Cards/UPDATE/icons/icon1.png` |
 | Color Merge Lines | `MergeLines/Icons/icon1_628.png` |
+| Numbers | `bundle/android/res/drawable-nodpi/numbers_icon_artwork.png` in the Numbers game repository |
 | Onet Paradise | `OnetParadise/Paradise_Icon_6_new.png` |
 | Monster Duo | `Onet_Collectable/Icon/icon_5_628.png` |
 

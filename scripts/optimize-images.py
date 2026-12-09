@@ -19,6 +19,7 @@ COVERS = {
     "1010-color-match": "1010_Splash.jpg",
     "domino-merge": "Dice_Splash.jpg",
     "solitaire-klondike": "csk.jpg",
+    "numbers": "numbers-feature.png",
     "onet-paradise": "onetp.jpg",
     "monster-duo": "onetm.jpg",
 }
