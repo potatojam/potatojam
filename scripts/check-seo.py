@@ -7,6 +7,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 import re
 import sys
+from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
 
@@ -51,6 +52,7 @@ class Page(HTMLParser):
         self.lang = ""
         self.alternates = []
         self.switches = []
+        self.external_loads = []
         self.social_urls = []
         self.descriptions = []
         self.headings = []
@@ -70,6 +72,15 @@ class Page(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         classes = (attrs.get("class") or "").split()
+        # A link to the video is fine. No player, poster or script should
+        # make contact with another origin before the visitor opens it.
+        resources = [attrs.get("src"), attrs.get("poster")]
+        if tag == "link" and set((attrs.get("rel") or "").lower().split()) & {
+                "preload", "preconnect", "prefetch", "dns-prefetch", "stylesheet"}:
+            resources.append(attrs.get("href"))
+        for resource in resources:
+            if resource and urlsplit(resource).netloc not in ("", "potatojam.com"):
+                self.external_loads.append(resource)
         if tag == "html":
             self.lang = attrs.get("lang", "")
         elif tag in ("title", "h1"):
@@ -208,6 +219,8 @@ def check_languages(root, pages, guides, paths):
             paths.add(path)
             file = root / path.lstrip("/")
             page = pages[base] if lang == "en" else Page(file / "index.html" if path.endswith("/") else file)
+            if page.external_loads:
+                yield f"{path} loads external resources before interaction: {page.external_loads}"
             if page.lang != lang or page.canonicals != [SITE + path] or page.social_urls != [SITE + path] or page.noindex:
                 yield f"{path} incorrect language, canonical, sharing URL or indexing policy"
             if len(prefixes) > 1:

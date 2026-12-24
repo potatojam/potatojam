@@ -76,6 +76,28 @@ class CheckSEOTests(unittest.TestCase):
         )
         self.check_site("canonical sitemap")
 
+    def test_wrong_alternate_on_translated_guide(self):
+        self.replace("uk/games/numbers/index.html",
+                     'hreflang="sv" href="https://potatojam.com/sv/games/numbers/"',
+                     'hreflang="sv" href="https://potatojam.com/sv/"')
+        self.check_site("incorrect hreflang alternates")
+
+    def test_language_link_must_preserve_game(self):
+        self.replace("sv/onet-master.html", 'href="/pt-br/onet-master.html" lang="pt-BR"',
+                     'href="/pt-br/" lang="pt-BR"')
+        self.check_site("language menu must link to every equivalent page")
+
+    def test_video_players_must_wait_for_interaction(self):
+        self.replace("ja/games/bring-me-cakes/index.html", '<section class="videos"',
+                     '<iframe src="https://www.youtube-nocookie.com/embed/KaEW52ApZgs"></iframe>'
+                     '<section class="videos"')
+        self.check_site("loads external resources before interaction")
+
+    def test_translations_must_be_self_canonical(self):
+        self.replace("be/index.html", 'rel="canonical" href="https://potatojam.com/be/"',
+                     'rel="canonical" href="https://potatojam.com/"')
+        self.check_site("incorrect language, canonical")
+
     def test_two_links_for_one_guide(self):
         self.replace("index.html", '<div class="game-info">',
                      '</a><a href="/games/travel-merge/"><div class="game-info">')
