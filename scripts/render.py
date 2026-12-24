@@ -8,6 +8,7 @@ import sys
 from xml.sax.saxutils import escape
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
+from press import press_kit
 
 
 SITE = "https://potatojam.com"
@@ -73,6 +74,9 @@ def render():
     catalog = read_json("catalog.json")
     videos = read_json("videos.json")
     locales = {f.stem: read_json(f) for f in sorted((SOURCE / "locales").glob("*.json"))}
+    for slug, game in catalog.items():
+        yield "/press/" + slug + ".zip", press_kit(
+            SITE, slug, game, locales["en"]["games"][slug], videos.get(slug, []))
     env.globals.update(
         variants=variants, catalog=catalog, guide_data=guide_data, site=SITE,
         home_css=(TEMPLATES / "home.css").read_text(encoding="utf-8").rstrip(),
@@ -124,12 +128,13 @@ def main():
         file = ROOT / url.lstrip("/")
         if url.endswith("/"):
             file /= "index.html"
-        if file.is_file() and file.read_text(encoding="utf-8") == markup:
+        data = markup.encode("utf-8") if isinstance(markup, str) else markup
+        if file.is_file() and file.read_bytes() == data:
             continue
         changed.append(url)
         if not args.check:
             file.parent.mkdir(parents=True, exist_ok=True)
-            file.write_text(markup, encoding="utf-8")
+            file.write_bytes(data)
     if args.check and changed:
         sys.exit("Run scripts/render.py to update " + ", ".join(changed))
     print(f"{len(changed)} generated files updated.")
