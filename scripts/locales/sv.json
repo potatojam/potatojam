@@ -1,0 +1,243 @@
+{
+  "ui": {
+    "language": "Svenska",
+    "press": "Pressmaterial",
+    "choose": "Språk",
+    "home": "Startsida för Potato Jam",
+    "navigation": "Huvudmeny",
+    "games": "Spel",
+    "about": "Om oss",
+    "support": "Support",
+    "skip": "Till spelen",
+    "hello": "Hej, vi är Potato Jam",
+    "heading": "Pussel och|kortspel",
+    "intro": "Para ihop brickor, kombinera desserter eller lägg Harpan. Spela på Poki eller ladda ner ett spel till mobilen.",
+    "explore": "Välj ett spel",
+    "pick": "Dags för ett litet äventyr",
+    "all": "Våra spel",
+    "breakTime": "En spelpaus i vardagen",
+    "feature": "En älskad saga",
+    "tagline": "En liten studio med stor fantasi",
+    "made": "Spel från Potato Jam",
+    "studio": "Vi gör pussel och kortspel för webbläsare, Android och iPhone. Lägg en patiens eller visa Rödluvan vägen genom skogen.",
+    "wolf": "Sagovarg med glasögon",
+    "defold": "Skapat med Defold",
+    "contact": "Kontakta oss",
+    "privacy": "Integritetspolicy (EN)",
+    "terms": "Användarvillkor (EN)",
+    "legal": "Villkor och support",
+    "guide": "Spelguide för {game}",
+    "poki": "Spela på Poki",
+    "apple": "Hämta i App Store",
+    "google": "Ladda ned på Google Play",
+    "more": "Fler spel att prova",
+    "catalog": "Alla spel",
+    "how": "Så spelar du {game}",
+    "skipHow": "Till spelreglerna",
+    "help": "Behöver du hjälp?",
+    "example": "Exempel på ett drag",
+    "videos": "Spelvideor",
+    "trailer": "Speltrailer",
+    "walkthrough": "Lösningar för nivå 1–11",
+    "youtube": "Titta på YouTube"
+  },
+  "title": "Potato Jam | Pussel och kortspel",
+  "description": "Para ihop brickor, kombinera desserter eller lägg Harpan. Spela på Poki eller ladda ner ett spel till mobilen.",
+  "games": {
+    "travel-merge": {
+      "genre": "Picknick på ön",
+      "card": "Kombinera matsäckar och gör i ordning ön.",
+      "summary": "Hjälp resenärerna att packa mat och strandprylar. Varje färdig beställning ger mynt.",
+      "steps": [
+        "Tryck på korgen och titta på önskelistorna.",
+        "Dra ett föremål till ett likadant för att skapa något nytt.",
+        "Lämna över beställningen när allt är klart."
+      ],
+      "example": [
+        "Ge resenären med glasögon hamburgaren och drycken. Du får 60 mynt och två lediga rutor."
+      ],
+      "alt": "Hamburgaren och drycken har gröna bockar.",
+      "caption": "Spara den rosa flamingon åt gästen till vänster."
+    },
+    "merge-summer": {
+      "genre": "Strandkafé",
+      "card": "Servera våfflor och glass vid havet.",
+      "summary": "Kombinera godsaker på sommarkaféet och använd mynten för att få mer plats.",
+      "steps": [
+        "Se vad gästerna vill ha.",
+        "Slå ihop två våfflor till en bananvåffla.",
+        "Lämna ut beställningen och röj undan växter."
+      ],
+      "example": [
+        "Du har 145 mynt. Gästen till höger betalar 12 till. Med 157 kan du låsa upp rutan för 150 där uppe."
+      ],
+      "alt": "En klar beställning värd 12 och en låst ruta för 150.",
+      "caption": "Till vänster kostar en ruta bara 15 mynt."
+    },
+    "king-of-mahjong": {
+      "genre": "Mahjong med juveler",
+      "card": "Hitta par och samla stjärnor längs vägen.",
+      "summary": "Ju längre fri väg mellan juvelerna, desto fler stjärnor. Prova dagens utmaning i kalendern eller spela maraton.",
+      "steps": [
+        "Välj två likadana juveler.",
+        "Förbind dem med en fri linje som svänger högst två gånger i rät vinkel.",
+        "Ta bort alla par."
+      ],
+      "example": [
+        "Börja vid den övre röda juvelen. Gå ner, åt vänster och ner igen till den andra."
+      ],
+      "alt": "Ett spår av stjärnor mellan två röda juveler.",
+      "caption": "Ett kort drag kan öppna en lång väg."
+    },
+    "market-sort": {
+      "genre": "Sortera matvaror",
+      "card": "Lägg varje fruktsort i en egen låda.",
+      "summary": "Sortera varor direkt i webbläsaren på Poki utan installation eller hämta spelet för Android.",
+      "steps": [
+        "Välj gruppen vid lådans öppning.",
+        "Flytta gruppen till en tom låda eller till likadana varor om alla får plats.",
+        "Fyll varje låda med en enda sorts vara."
+      ],
+      "example": [
+        "Flytta de tre jordgubbarna till den fjärde. Då fylls lådan och du har kvar en tom låda till nästa drag."
+      ],
+      "alt": "Tre jordgubbar på väg till en hylla med en jordgubbe.",
+      "caption": "Flytta undan apelsinen för att komma åt kiwin."
+    },
+    "bring-me-cakes": {
+      "genre": "Sagolabyrint",
+      "card": "Visa Rödluvan vägen förbi vargarna till mormor.",
+      "summary": "Samla bakverk i skogen. Videon visar hur du klarar nivå 1–11 och undviker vargarna.",
+      "steps": [
+        "Svep uppåt, nedåt eller åt sidan. Rödluvan glider tills något tar emot.",
+        "Glid över bakverken och håll koll på vargarna.",
+        "Ta dig till utgången. Ångra ett drag eller be mormor om en ledtråd."
+      ],
+      "example": [
+        "Planera baklänges från bakverket. Hitta ett träd som kan hejda Rödluvan precis där hon ska svänga."
+      ],
+      "alt": "Rödluvan till vänster, tre vargar och två bakverk i labyrinten.",
+      "caption": "Vänta med dynamiten tills du vet vilka hinder du behöver."
+    },
+    "onet-master": {
+      "genre": "Para ihop brickor online",
+      "card": "Förbind likadana bilder med högst två svängar.",
+      "summary": "Spela på Poki och hitta par bland frukter, sötsaker och juveler.",
+      "steps": [
+        "Välj två likadana bilder.",
+        "Linjen måste gå genom lediga rutor och får ha högst två räta vinklar.",
+        "Töm brädet. Brickorna kan flytta sig efter ett drag."
+      ],
+      "example": [
+        "Gå åt höger från jordgubben, sedan ner och till vänster. Tre sträckor ger bara två svängar."
+      ],
+      "alt": "En gul linje mellan två jordgubbar.",
+      "caption": "Behövs en tredje sväng? Ta bort ett annat par först."
+    },
+    "1010-color-match": {
+      "genre": "Färgblock på 10×10 rutor",
+      "card": "Gruppera minst tre block i samma färg.",
+      "summary": "Placera figurer på ett bräde med 10×10 rutor och få bort flera färggrupper i samma drag.",
+      "steps": [
+        "Dra en figur till lediga rutor.",
+        "Minst tre block i samma färg försvinner om de delar sida.",
+        "Försök få bort två grupper samtidigt för en kombination."
+      ],
+      "example": [
+        "Placera den blå rutan ovanför något av de två blå blocken med lila ädelstenar. Då får du båda stenarna."
+      ],
+      "alt": "Två blå block med ädelstenar mitt på brädet.",
+      "caption": "Block som bara möts i hörnen räknas inte."
+    },
+    "domino-merge": {
+      "genre": "Slå ihop tärningar",
+      "card": "Vrid tärningspar och starta kedjereaktioner.",
+      "summary": "Kombinera lika tärningar på ett bräde med 5×5 rutor för att få högre tal.",
+      "steps": [
+        "Tryck på ett par för att vrida det innan du placerar det.",
+        "Minst tre lika tärningar intill varandra blir en med en prick till.",
+        "Tre bonustärningar rensar rutorna runtom."
+      ],
+      "example": [
+        "Lägg en fyra mellan två andra fyror. Finns det femmor ovanför och nedanför blir den nya femman direkt en sexa."
+      ],
+      "alt": "En blå fyra dras till luckan mellan två fyror.",
+      "caption": "Tänk på var den nya tärningen hamnar."
+    },
+    "solitaire-klondike": {
+      "genre": "Harpan utan reklam",
+      "card": "En liten gratisapp för dig som vill lägga patiens offline utan reklam.",
+      "summary": "Lägg Harpan offline utan reklam i en liten gratisapp för Android och iPhone. I webbläsaren finns Solitaire Klondike 2.0 på Poki.",
+      "steps": [
+        "Bygg nedåt i de sju kolumnerna och växla mellan rött och svart.",
+        "Vänd upp dolda kort och dra från högen. Bara en kung får börja en tom kolumn.",
+        "Bygg fyra svithögar från ess till kung."
+      ],
+      "example": [
+        "Lägg ruter tre på spader fyra i andra kolumnen. Ruter fyra är också röd och fungerar därför inte."
+      ],
+      "alt": "Ruter tre i tredje kolumnen och två synliga fyror.",
+      "caption": "Försök vända upp ett dolt kort innan du drar ett nytt."
+    },
+    "color-merge-lines": {
+      "genre": "Slå ihop färgprickar",
+      "card": "Bilda en rad eller en vinkel med likadana prickar.",
+      "summary": "Flytta prickar längs en fri väg. Det nya talet hamnar på målrutan.",
+      "steps": [
+        "Välj en prick och en ledig ruta som går att nå.",
+        "Samla minst tre likadana prickar sida vid sida.",
+        "De blir en prick med nästa tal."
+      ],
+      "example": [
+        "För den röda ettan till luckan till höger. Om mitten är fri kan du flytta dit den gula tvåan nere till vänster. Tre tvåor ger en blå trea."
+      ],
+      "alt": "Röda ettor till höger och två gula tvåor.",
+      "caption": "Se upp för nya prickar som kan blockera vägen."
+    },
+    "numbers": {
+      "genre": "Talpar",
+      "card": "Hitta lika tal eller par som blir tio.",
+      "summary": "Ta bort två femmor eller en fyra och en sexa. Vilket par öppnar nästa drag?",
+      "steps": [
+        "Leta i samma rad eller kolumn.",
+        "Mellan talen får det bara finnas tomma rutor.",
+        "Töm brädet. På Android kan du lägga till kopior av talen som är kvar."
+      ],
+      "example": [
+        "På Android kan du ta bort de gula tvåorna diagonalt. I båda versionerna kan slutet av en rad bilda par med början av nästa."
+      ],
+      "alt": "Två femmor lodrätt och två tvåor diagonalt.",
+      "caption": "Jämför också det första och sista talet på brädet."
+    },
+    "onet-paradise": {
+      "genre": "Tropiska par",
+      "card": "Hitta par i lugn takt eller på tid.",
+      "summary": "Para ihop strandmotiv på Poki. ProGamesLab ger ut Androidversionen.",
+      "steps": [
+        "Välj två likadana brickor.",
+        "Följ en fri väg med högst två svängar. Du får gå utanför brädet.",
+        "Ta bort alla par för att klara nivån."
+      ],
+      "example": [
+        "På Poki har Normal nivåer, Leisure varar så länge du har drag kvar och Time börjar med 60 sekunder. På Android kan du spela maraton."
+      ],
+      "alt": "En gul linje går ovanför två ankare.",
+      "caption": "Gå upp, åt sidan och ner till det andra ankaret."
+    },
+    "monster-duo": {
+      "genre": "Skogens monster",
+      "card": "Hitta tvillingarna och väck skogen till liv.",
+      "summary": "Spela på Poki och hjälp skogens små väsen att hitta sin tvilling.",
+      "steps": [
+        "Jämför färg och antal ögon.",
+        "Dra en fri linje med högst två svängar mellan dem.",
+        "Töm brädet och upptäck nya väsen."
+      ],
+      "example": [
+        "De lila monstren med tre ögon kan mötas via luckan i mitten. De orange till höger står intill varandra och behöver bara en rak linje."
+      ],
+      "alt": "Två grupper av monster med en öppning i mitten.",
+      "caption": "Leta efter nya vägar efter varje par."
+    }
+  }
+}

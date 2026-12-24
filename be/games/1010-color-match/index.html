@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="be">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1010 Color Match – Каляровыя блокі 10×10 | Potato Jam</title>
+    <meta name="description" content="1010 Color Match – Складайце фігуры на полі 10×10 так, каб вызваляць клеткі і рабіць камбінацыі.">
+    <link rel="canonical" href="https://potatojam.com/be/games/1010-color-match/">
+    <link rel="alternate" hreflang="be" href="https://potatojam.com/be/games/1010-color-match/">
+    <link rel="alternate" hreflang="en" href="https://potatojam.com/games/1010-color-match/">
+    <link rel="alternate" hreflang="sv" href="https://potatojam.com/sv/games/1010-color-match/">
+    <link rel="alternate" hreflang="uk" href="https://potatojam.com/uk/games/1010-color-match/">
+    <link rel="alternate" hreflang="x-default" href="https://potatojam.com/games/1010-color-match/">
+    <style>
+        .languages {
+            position: relative;
+            z-index: 4;
+            font-size: 14px;
+            color: var(--ink);
+        }
+
+        .languages summary {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 44px;
+            padding: 6px 12px;
+            list-style: none;
+            cursor: pointer;
+            font-weight: 750;
+            border-radius: 24px;
+            background: #eaf0d8;
+        }
+
+        .languages summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .languages summary::after {
+            content: "";
+            width: 5px;
+            height: 5px;
+            margin: -3px 1px 0 2px;
+            border: solid currentColor;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+
+        .languages[open] summary::after {
+            transform: rotate(225deg);
+            margin-top: 3px;
+        }
+
+        .languages ul {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            width: min(328px, 100vw - 42px);
+            max-height: min(65vh, 500px);
+            overflow: auto;
+            margin: 6px 0;
+            padding: 8px;
+            list-style: none;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--paper);
+            box-shadow: 0 8px 26px rgb(61 48 30 / 18%);
+        }
+
+        .languages a {
+            display: block;
+            padding: 10px 12px;
+            min-height: 44px;
+            border-radius: 10px;
+            color: inherit;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .languages [aria-current] {
+            color: #fff;
+            background: #b8322b;
+        }
+
+        .languages a:not([aria-current]):hover,
+        .languages summary:hover {
+            background: #ffebc1;
+        }
+
+        .languages :focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: -3px;
+        }
+
+        /* Preserve the transparent padding in Google's two official badge layouts. */
+        html .store-link img.play-local {
+            width: 135px;
+            max-width: none;
+            height: auto;
+            margin: -6px 0.5px;
+        }
+
+        html[lang="be"] .store-link img.play-local {
+            width: 154px;
+            margin: -9.8px -9px;
+        }
+    </style>
+    <meta property="og:site_name" content="Potato Jam">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="1010 Color Match – Каляровыя блокі 10×10 | Potato Jam">
+    <meta property="og:description" content="1010 Color Match – Складайце фігуры на полі 10×10 так, каб вызваляць клеткі і рабіць камбінацыі.">
+    <meta property="og:url" content="https://potatojam.com/be/games/1010-color-match/">
+    <meta property="og:image" content="https://potatojam.com/img/optimized/1010-color-match-1200.webp">
+    <meta property="og:image:alt" content="1010 Color Match">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    <meta property="og:image:type" content="image/webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="author" content="Potato Jam">
+    <meta name="twitter:title" content="1010 Color Match – Каляровыя блокі 10×10 | Potato Jam">
+    <meta name="twitter:description" content="1010 Color Match – Складайце фігуры на полі 10×10 так, каб вызваляць клеткі і рабіць камбінацыі.">
+    <meta name="twitter:image" content="https://potatojam.com/img/optimized/1010-color-match-1200.webp">
+    <meta name="twitter:image:alt" content="1010 Color Match">
+    <meta name="twitter:site" content="@potatojam">
+    <meta name="theme-color" content="#fff9e9">
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Усе гульні","item":"https://potatojam.com/be/"},{"@type":"ListItem","position":2,"name":"1010 Color Match","item":"https://potatojam.com/be/games/1010-color-match/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/be/games/1010-color-match/#game","url":"https://potatojam.com/be/games/1010-color-match/","name":"1010 Color Match","description":"Складайце фігуры на полі 10×10 так, каб вызваляць клеткі і рабіць камбінацыі.","genre":"Каляровыя блокі 10×10","image":"https://potatojam.com/img/optimized/1010-color-match-1200.webp","screenshot":"https://potatojam.com/img/guides/1010-color-match.webp","applicationCategory":"GameApplication","gamePlatform":["Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://play.google.com/store/apps/details?id=com.potatojam.colormatch1010\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/1010-color-match"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/1010-color-match"},"operatingSystem":["Android"],"installUrl":["https://play.google.com/store/apps/details?id=com.potatojam.colormatch1010\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"1010 Color Match: Block Puzzle - Gameplay Trailer","uploadDate":"2026-12-07T13:48:15-08:00","duration":"PT0M24S","url":"https://www.youtube.com/watch?v=XbF5cL9NNI8","thumbnailUrl":"https://i.ytimg.com/vi/XbF5cL9NNI8/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/XbF5cL9NNI8"}]}]}</script>
+    <link rel="stylesheet" href="/css/game.css">
+    <style>
+        .videos {
+            padding: 0 var(--gutter) 40px;
+        }
+
+        .videos h2 {
+            margin-bottom: 16px;
+            font-size: 28px;
+        }
+
+        .clip {
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--cream);
+        }
+
+        .clip + .clip {
+            margin-top: 12px;
+        }
+
+        .clip summary {
+            display: flex;
+            gap: 8px 14px;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 14px 18px;
+            cursor: pointer;
+            font-weight: 750;
+            list-style: none;
+        }
+
+        .clip summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .clip summary::before {
+            content: "";
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--coral) center / 16px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='white' d='M3 0L16 8L3 16Z'/%3E%3C/svg%3E");
+        }
+
+        .clip[open] summary::before {
+            background-image: linear-gradient(white, white);
+            background-size: 16px 3px;
+        }
+
+        .clip summary span {
+            margin-inline-start: auto;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .clip summary:hover, .clip[open] summary {
+            color: var(--coral);
+        }
+
+        .clip summary:focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: 3px;
+            border-radius: 16px;
+        }
+
+        .clip iframe {
+            display: block;
+            margin-inline: auto;
+            width: min(100%, 840px);
+            aspect-ratio: 16 / 9;
+            border: 0;
+            background: #151515;
+        }
+
+        .clip a {
+            display: inline-block;
+            margin: 12px 18px 16px;
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#how-to-play">Да правілаў</a>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="/be/" aria-label="Галоўная Potato Jam">
+                <img src="/img/optimized/logo-300.webp" width="300" height="154" alt="Potato Jam">
+            </a>
+            <nav class="crumbs" aria-label="Усе гульні">
+                <a class="all-games" href="/be/#games">Усе гульні</a>
+                <span aria-hidden="true">›</span>
+                <span aria-current="page">1010 Color Match</span>
+            </nav>
+            <nav aria-label="Навігацыя">
+                <a href="#support">Дапамога</a>
+            </nav>
+            <details class="languages">
+                <summary aria-label="Мова · Беларуская">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/>
+                    </svg>
+                    BE
+                </summary>
+                <ul>
+                    <li><a href="/be/games/1010-color-match/" lang="be" hreflang="be" aria-current="page">Беларуская</a></li>
+                    <li><a href="/games/1010-color-match/" lang="en" hreflang="en">English</a></li>
+                    <li><a href="/sv/games/1010-color-match/" lang="sv" hreflang="sv">Svenska</a></li>
+                    <li><a href="/uk/games/1010-color-match/" lang="uk" hreflang="uk">Українська</a></li>
+                </ul>
+            </details>
+        </header>
+        <main>
+            <section class="intro" aria-labelledby="game-title">
+                <div class="title">
+                    <p class="genre">Каляровыя блокі 10×10</p>
+                    <h1 id="game-title">1010 Color Match</h1>
+                </div>
+                <picture class="cover">
+                    <source media="(max-width: 740px)" srcset="/img/optimized/icon-1010-color-match-128.webp 128w, /img/optimized/icon-1010-color-match-240.webp 240w, /img/optimized/icon-1010-color-match-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="384" height="384">
+                    <img src="/img/optimized/1010-color-match-800.webp" srcset="/img/optimized/1010-color-match-480.webp 480w, /img/optimized/1010-color-match-800.webp 800w, /img/optimized/1010-color-match-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
+                </picture>
+                <p class="summary">Складайце фігуры на полі 10×10 так, каб вызваляць клеткі і рабіць камбінацыі.</p>
+                <div class="game-stores">
+                    <a class="store-link" href="https://play.google.com/store/apps/details?id=com.potatojam.colormatch1010&amp;referrer=utm_source%3Dpotatojam" aria-label="Спампаваць з Google Play — 1010 Color Match">
+                        <img class="play-local" src="/img/badges/be/google-play.png" width="646" height="250" alt="Спампаваць з Google Play">
+                    </a>
+                    <a class="store-link" href="https://poki.com/en/g/1010-color-match" aria-label="Гуляць на Poki — 1010 Color Match">
+                        <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Гуляць на Poki">
+                    </a>
+                </div>
+            </section>
+
+            <section class="guide" id="how-to-play" aria-labelledby="guide-title">
+                <div>
+                    <h2 id="guide-title">Як гуляць у 1010 Color Match</h2>
+                    <ol>
+                        <li>Перацягніце фігуру на вольныя клеткі.</li>
+                        <li>Тры ці больш аднакаляровых блокаў са спольнымі бакамі знікаюць.</li>
+                        <li>Паспрабуйце адным ходам сабраць дзве рознакаляровыя групы.</li>
+                    </ol>
+                    <div class="example">
+                        <h3>Прыклад ходу</h3>
+                        <p>Пастаўце сіні квадрат над адным з двух сініх блокаў з фіялетавымі камянямі. Група з трох вызваліць абодва камяні.</p>
+                    </div>
+                </div>
+                <figure class="portrait">
+                    <img src="/img/guides/1010-color-match.webp" width="540" height="960" alt="Два сінія блокі з камянямі стаяць побач." loading="lazy" decoding="async">
+                    <figcaption>Дотыку вугламі недастаткова.</figcaption>
+                </figure>
+            </section>
+
+            <section class="videos" aria-labelledby="video-title">
+                <h2 id="video-title">Відэа гульні</h2>
+                <details class="clip" data-video="XbF5cL9NNI8">
+                    <summary>Трэйлер гульні <span>YouTube · 0:24</span></summary>
+                    <a href="https://www.youtube.com/watch?v=XbF5cL9NNI8" rel="noreferrer">Глядзець на YouTube</a>
+                </details>
+            </section>
+            <script>
+                // A closed preview makes no player, thumbnail or API requests.
+                for (const clip of document.querySelectorAll(".clip")) {
+                    clip.addEventListener("toggle", () => {
+                        const current = clip.querySelector("iframe");
+                        if (!clip.open) {
+                            if (current) current.remove();
+                            return;
+                        }
+                        if (current) return;
+                        const player = document.createElement("iframe");
+                        player.title = document.getElementById("game-title").textContent + " — " + clip.querySelector("summary").textContent;
+                        player.allowFullscreen = true;
+                        player.referrerPolicy = "strict-origin-when-cross-origin";
+                        player.src = "https://www.youtube-nocookie.com/embed/" + clip.dataset.video;
+                        clip.insertBefore(player, clip.querySelector("a"));
+                    });
+                }
+            </script>
+
+            <section class="related" aria-labelledby="related-title">
+                <h2 id="related-title">Іншыя гульні</h2>
+                <div class="recommendations">
+                        <a href="/be/games/color-merge-lines/">
+                            <img src="/img/optimized/icon-color-merge-lines-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Color Merge Lines</strong>Злучайце аднолькавыя кропкі ў лінію або вугал.</span>
+                        </a>
+                        <a href="/be/games/numbers/">
+                            <img src="/img/optimized/icon-numbers-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Numbers</strong>Знаходзьце роўныя лікі ці суму дзесяць.</span>
+                        </a>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer" id="support">
+            <p>Патрэбна дапамога? <a href="mailto:support@potatojam.com">support@potatojam.com</a></p>
+            <nav aria-label="Дакументы і дапамога">
+                <a href="/press/1010-color-match.zip" download>Для прэсы (ZIP)</a>
+                <a href="/policy.html">Палітыка прыватнасці (EN)</a>
+                <a href="/tou.html">Умовы карыстання (EN)</a>
+            </nav>
+            <p class="fineprint" lang="en">© Potato Jam · Google Play and the Google Play logo are trademarks of Google LLC.</p>
+        </footer>
+    </div>
+</body>
+</html>
