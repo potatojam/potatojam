@@ -15,14 +15,11 @@ This site is configured to work with GitHub Pages. Follow these steps to deploy:
 6. Select **/ (root)** as the folder
 7. Click **Save**
 
-### 2. Custom Domain (Optional)
-If you want to use a custom domain:
-1. In the Pages settings, add your domain in the **Custom domain** field
-2. Create a `CNAME` file in your repository root with your domain name
+### 2. Custom Domain
+The repository's `CNAME` and canonical URLs use `potatojam.com`. Keep the Pages custom domain consistent with them.
 
 ### 3. Access Your Site
-- Your site will be available at: `https://[username].github.io/[repository-name]`
-- Or at your custom domain if configured
+Open [potatojam.com](https://potatojam.com/) after deployment. The catalog links and guide assets use paths such as `/games/numbers/` and `/css/game.css`. Serve the site at the origin root for previews too. A repository subpath would send those requests outside the preview.
 
 ## Site Structure
 
@@ -41,6 +38,7 @@ If you want to use a custom domain:
 - `img/optimized/` - Responsive WebP images delivered by the homepage
 - `scripts/optimize-images.py` - Rebuilds the responsive image variants
 - `scripts/check-seo.py` - Checks the catalog links, metadata and sitemap
+- `scripts/test_check_seo.py` - Tests the checker against temporary copies of the site
 - `_config.yml` - GitHub Pages publishing exclusions for repository documentation and scripts
 - `fonts/` - Custom fonts
 
@@ -101,13 +99,15 @@ To preview the site locally, run `python3 -m http.server 4173 --bind 127.0.0.1` 
 
 The homepage styles live in the `<style>` element in `index.html` to avoid an additional render-blocking request. The hero keeps high fetch priority and uses a responsive image source; game covers and footer images remain lazy-loaded. Button colors provide at least 4.5:1 contrast with their white text.
 
-To rebuild the image variants, install ImageMagick 7 and run `python3 scripts/optimize-images.py`. This is an asset maintenance step; the site has no build requirement or runtime JavaScript. The script preserves transparency, uses lossless compression for the studio and Defold logos, and matches the existing 16:9 crop for desktop covers.
+To rebuild the image variants, install ImageMagick 7 and run `python3 scripts/optimize-images.py`. The generated assets are checked in, so this step is optional for a preview. The script preserves transparency, uses lossless compression for the studio and Defold logos, and matches the existing 16:9 crop for desktop covers.
 
 GitHub Pages currently serves static assets with a 10-minute cache lifetime. Browser cache headers must be changed at the hosting or CDN layer; HTML cache directives or a Pages-unsupported `_headers` file would not resolve that PageSpeed warning.
 
 Temporary mockups, generated working images, and preview screenshots belong in the ignored `output/` directory; only the final assets used by the site are committed.
 
 GitHub Pages excludes `README.md`, `scripts/` and `output/` from deployment through `_config.yml`. The local Python preview serves the repository directly and does not apply these publishing exclusions. `accounts.html` remains available at its direct URL, without a link on the homepage.
+
+The catalog and guides work without JavaScript. The account form uses JavaScript to prepare an email draft. With JavaScript disabled, the page still provides direct email instructions. To check history navigation, open `/accounts.html?1` or `/accounts.html?2`, change the selected game, follow the privacy link and go Back. The play link should match the restored selection.
 
 ## Maintaining game guides
 
