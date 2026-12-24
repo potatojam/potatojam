@@ -2,7 +2,7 @@
 """Check the static catalog and sitemap with Python's standard library."""
 
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from pathlib import Path
 import sys
@@ -35,6 +35,14 @@ class Link:
     alt: str = ""
 
 
+@dataclass
+class Card:
+    links: list = field(default_factory=list)
+    stores: list = field(default_factory=list)
+    titles: list = field(default_factory=list)
+    covers: int = 0
+
+
 class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
@@ -42,12 +50,10 @@ class Page(HTMLParser):
         self.descriptions = []
         self.headings = []
         self.titles = []
-        self.card_links = []
-        self.card_covers = {}
-        self.card_stores = {}
+        self.cards = []
+        self.card = None
         self.stores = []
-        self.current_stores = None
-        self.in_heading = False
+        self.in_guide = False
         self.in_related = False
         self.recommendations = []
         self.link = None
@@ -63,34 +69,26 @@ class Page(HTMLParser):
             self.capture = tag
             self.parts = []
         elif tag == "article" and "game-card" in classes:
-            self.current_stores = []
-            self.current_covers = []
+            self.card = Card()
+            self.cards.append(self.card)
         elif tag == "section" and "related" in classes:
             self.in_related = True
-        elif tag == "h3":
-            self.in_heading = True
         elif tag == "a":
-            href = attrs.get("href") or ""
-            self.link = Link(href)
-            if "game-cover" in classes and self.current_stores is not None:
-                self.current_covers.append(href)
+            self.link = Link(attrs.get("href") or "", attrs.get("aria-label") or "")
             if "store-link" in classes:
-                self.link.label = attrs.get("aria-label") or ""
-                stores = self.current_stores if self.current_stores is not None else self.stores
+                stores = self.card.stores if self.card else self.stores
                 stores.append(self.link)
-            if self.in_related:
+            elif self.card:
+                self.card.links.append(self.link)
+                self.in_guide = "game-guide" in classes
+            elif self.in_related:
                 self.recommendations.append(self.link)
-            if self.in_heading and self.current_stores is not None:
-                self.capture = tag
-                self.parts = []
-                self.card_url = href
-                # The cover and badges can appear on either side of the heading.
-                self.card_covers[href] = self.current_covers
-                self.card_stores[href] = self.current_stores
+        elif self.in_guide and "game-cover" in classes:
+            self.card.covers += 1
         elif tag == "img" and self.link:
             self.link.image = (attrs.get("src") or "").removeprefix("/")
             self.link.alt = attrs.get("alt") or ""
-        elif tag == "strong" and self.in_related and self.link:
+        elif (tag == "h3" and self.in_guide) or (tag == "strong" and self.in_related and self.link):
             self.capture = tag
             self.parts = []
         elif tag == "link" and "canonical" in (attrs.get("rel") or "").lower().split():
@@ -111,21 +109,20 @@ class Page(HTMLParser):
 
     def handle_endtag(self, tag):
         if tag == "article":
-            self.current_stores = None
+            self.card = None
         elif tag == "section":
             self.in_related = False
-        elif tag == "h3":
-            self.in_heading = False
         elif tag == "a":
             self.link = None
+            self.in_guide = False
         if tag == self.capture:
             text = " ".join(" ".join(self.parts).split())
             if tag == "title":
                 self.titles.append(text)
             elif tag == "h1":
                 self.headings.append(text)
-            elif tag == "a":
-                self.card_links.append((self.card_url, text))
+            elif tag == "h3" and self.card:
+                self.card.titles.append(text)
             elif tag == "strong" and self.link:
                 self.link.label = text
             self.capture = None
@@ -201,15 +198,21 @@ def check(root):
             seen[key] = path
 
     expected = Counter((path, pages[path].headings[0]) for path in guides if pages[path].headings)
-    cards = Counter(pages["/"].card_links)
+    cards = Counter()
+    for number, card in enumerate(pages["/"].cards, 1):
+        if len(card.links) != 1 or card.covers != 1 or len(card.titles) != 1 or not card.links[0].image:
+            yield f"Homepage card {number} needs one guide link containing its cover and title"
+            continue
+        link = card.links[0]
+        name = card.titles[0]
+        cards[link.href, name] += 1
+        if link.label != f"{name} game guide":
+            yield f"Homepage guide link for {name} has an incorrect accessible label"
+        if link.href in guides:
+            yield from check_badges(link.href, name, card.stores, pages[link.href].stores)
     if cards != expected:
         yield f"Homepage game links missing {list(expected - cards)}, unexpected {list(cards - expected)}"
     for path in sorted(guides):
-        if pages["/"].card_covers.get(path) != [path]:
-            yield f"The homepage cover for {path} should open the same guide as the title"
-        advertised = pages["/"].card_stores.get(path, [])
-        if pages[path].headings:
-            yield from check_badges(path, pages[path].headings[0], advertised, pages[path].stores)
         related = pages[path].recommendations
         if len(related) != 2 or len({link.href for link in related}) != 2:
             yield f"{path} needs two distinct recommendations"

@@ -72,6 +72,23 @@ class CheckSEOTests(unittest.TestCase):
         )
         self.check_site("canonical sitemap")
 
+    def test_two_links_for_one_guide(self):
+        self.replace("index.html", '<div class="game-info">',
+                     '</a><a href="/games/travel-merge/"><div class="game-info">')
+        self.check_site("one guide link")
+
+    def test_missing_cover(self):
+        self.replace("index.html", 'class="game-cover"', 'class="decoration"')
+        self.check_site("one guide link")
+
+    def test_misdirected_guide(self):
+        self.replace("index.html", 'href="/games/travel-merge/"', 'href="/games/numbers/"')
+        self.check_site("Homepage game links")
+
+    def test_wrong_guide_label(self):
+        self.replace("index.html", "Numbers game guide", "Travel Merge game guide")
+        self.check_site("accessible label")
+
     def test_swapped_store_destinations(self):
         for page in ("index.html", "games/numbers/index.html"):
             self.replace(page, NUMBERS_ANDROID, "TEMP")

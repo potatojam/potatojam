@@ -111,7 +111,7 @@ GitHub Pages excludes `README.md`, `scripts/` and `output/` from deployment thro
 
 ## Maintaining game guides
 
-1. Link the homepage title and cover to the same game guide. The mobile icon shares the cover link. If a guide is unavailable, link the artwork to the verified game instead. Keep the Poki and store badges linked directly to their respective editions.
+1. Use one `game-guide` link around the homepage cover, mobile icon and game information. This gives keyboard users one stop for the guide. Keep the Poki and store badges outside it and link them directly to their respective editions.
 2. Match the guide's H1 to the homepage title. Write a distinct page title, description and worked example. Check the moves against the board, including any differences between editions. Update the image dimensions, alt text and caption together.
 3. Use the same HTTPS address for the canonical, Open Graph URL and sitemap entry. Keep the two Onet URLs ending in `.html`. Use a trailing slash for guides under `/games/`. Recommend two other games by their exact titles and canonical paths.
 4. Run `python3 scripts/check-seo.py`. To test the published file layout with the GitHub Pages gem installed, run `github-pages build --destination output/site` and `python3 scripts/check-seo.py output/site`. The checks run offline. Test the external play links separately.
