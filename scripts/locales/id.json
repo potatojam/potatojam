@@ -1,0 +1,243 @@
+{
+  "ui": {
+    "language": "Bahasa Indonesia",
+    "press": "Kit pers",
+    "choose": "Bahasa",
+    "home": "Beranda Potato Jam",
+    "navigation": "Menu utama",
+    "games": "Game",
+    "about": "Tentang kami",
+    "support": "Bantuan",
+    "skip": "Ke daftar game",
+    "hello": "Halo, kami Potato Jam",
+    "heading": "Teka-teki dan|permainan kartu",
+    "intro": "Cari pasangan gambar, gabungkan camilan, atau main Solitaire. Main di Poki atau unduh game ke ponselmu.",
+    "explore": "Jelajahi game",
+    "pick": "Petualangan singkat",
+    "all": "Game kami",
+    "breakTime": "Teman saat istirahat",
+    "feature": "Dongeng favorit",
+    "tagline": "Studio kecil dengan imajinasi luas",
+    "made": "Game dari Potato Jam",
+    "studio": "Kami membuat teka-teki dan permainan kartu untuk browser, Android, dan iPhone. Main Solitaire atau bantu si Kerudung Merah keluar dari hutan.",
+    "wolf": "Serigala berkacamata dalam dongeng",
+    "defold": "Dibuat dengan Defold",
+    "contact": "Hubungi kami",
+    "privacy": "Kebijakan privasi (EN)",
+    "terms": "Ketentuan penggunaan (EN)",
+    "legal": "Ketentuan dan bantuan",
+    "guide": "Panduan {game}",
+    "poki": "Main di Poki",
+    "apple": "Unduh di App Store",
+    "google": "Dapatkan di Google Play",
+    "more": "Coba game lainnya",
+    "catalog": "Semua game",
+    "how": "Cara bermain {game}",
+    "skipHow": "Ke petunjuk bermain",
+    "help": "Perlu bantuan?",
+    "example": "Contoh langkah",
+    "videos": "Video permainan",
+    "trailer": "Cuplikan game",
+    "walkthrough": "Panduan level 1–11",
+    "youtube": "Tonton di YouTube"
+  },
+  "title": "Potato Jam | Teka-teki dan permainan kartu",
+  "description": "Cari pasangan gambar, gabungkan camilan, atau main Solitaire. Main di Poki atau unduh game ke ponselmu.",
+  "games": {
+    "travel-merge": {
+      "genre": "Piknik di pulau",
+      "card": "Gabungkan makanan dan siapkan pulau untuk wisatawan.",
+      "summary": "Siapkan bekal dan perlengkapan pantai untuk memenuhi pesanan dan mendapatkan koin.",
+      "steps": [
+        "Ketuk keranjang lalu lihat pesanan.",
+        "Seret benda ke benda yang sama untuk membuat benda baru.",
+        "Serahkan pesanan saat semuanya siap."
+      ],
+      "example": [
+        "Berikan burger dan minuman kepada wisatawan berkacamata. Kamu mendapat 60 koin dan dua petak kosong."
+      ],
+      "alt": "Burger dan minuman dengan tanda centang hijau.",
+      "caption": "Simpan pelampung flamingo untuk pesanan di kiri."
+    },
+    "merge-summer": {
+      "genre": "Kafe tepi pantai",
+      "card": "Sajikan wafel dan es krim untuk pelanggan.",
+      "summary": "Gabungkan hidangan manis di kafe musim panas dan buka ruang untuk resep baru.",
+      "steps": [
+        "Lihat pesanan di meja.",
+        "Gabungkan dua wafel menjadi wafel pisang.",
+        "Sajikan pesanan lalu gunakan koin untuk menyingkirkan tanaman."
+      ],
+      "example": [
+        "Kamu punya 145 koin. Pesanan di kanan memberi 12 koin lagi. Dengan 157 koin kamu bisa membuka petak di atas seharga 150."
+      ],
+      "alt": "Pesanan senilai 12 koin dan petak terkunci seharga 150.",
+      "caption": "Petak di kiri hanya butuh 15 koin."
+    },
+    "king-of-mahjong": {
+      "genre": "Mahjong permata",
+      "card": "Hubungkan permata kembar untuk mengumpulkan bintang.",
+      "summary": "Makin panjang jalur bebasnya, makin banyak bintangnya. Coba tantangan harian di kalender atau mode maraton.",
+      "steps": [
+        "Pilih dua permata yang sama.",
+        "Hubungkan tanpa melewati ubin lain dengan maksimal dua belokan siku-siku.",
+        "Singkirkan semua pasangan."
+      ],
+      "example": [
+        "Dari permata merah di atas, turun, belok kiri, lalu turun lagi ke permata kedua."
+      ],
+      "alt": "Jejak bintang menghubungkan dua permata merah.",
+      "caption": "Pasangan yang dekat bisa membuka jalur panjang."
+    },
+    "market-sort": {
+      "genre": "Game menyortir barang",
+      "card": "Pisahkan buah sesuai jenisnya ke dalam kotak.",
+      "summary": "Rapikan belanjaan langsung di browser lewat Poki tanpa instalasi atau unduh game untuk Android.",
+      "steps": [
+        "Pilih kelompok barang di bagian depan kotak.",
+        "Pindahkan ke kotak kosong atau ke barang sejenis jika muat.",
+        "Isi setiap kotak dengan satu jenis barang."
+      ],
+      "example": [
+        "Pindahkan tiga stroberi ke tempat satu stroberi. Kotak itu penuh dan kotak kosong masih bisa dipakai untuk langkah berikutnya."
+      ],
+      "alt": "Tiga stroberi menuju rak berisi satu stroberi.",
+      "caption": "Geser jeruk agar kiwi bisa diambil."
+    },
+    "bring-me-cakes": {
+      "genre": "Labirin dongeng",
+      "card": "Bantu si Kerudung Merah menghindari serigala dan menemui Nenek.",
+      "summary": "Kumpulkan kue di hutan. Tonton panduan video untuk menyelesaikan level 1 sampai 11.",
+      "steps": [
+        "Usap ke atas, bawah, kiri, atau kanan. Tokohmu meluncur sampai menabrak penghalang.",
+        "Lewati kue untuk mengambilnya dan perhatikan serigala.",
+        "Capai pintu keluar. Batalkan langkah atau minta petunjuk dari Nenek jika perlu."
+      ],
+      "example": [
+        "Telusuri jalan mundur dari kue. Cari pohon yang bisa menghentikan si Kerudung Merah tepat di tempat ia harus berbelok."
+      ],
+      "alt": "Si Kerudung Merah di kiri, tiga serigala dan dua kue di labirin.",
+      "caption": "Pastikan penghalang tidak lagi diperlukan sebelum memakai dinamit."
+    },
+    "onet-master": {
+      "genre": "Game onet online",
+      "card": "Hubungkan gambar kembar dengan maksimal dua belokan.",
+      "summary": "Cari pasangan buah, permen, dan permata di Poki.",
+      "steps": [
+        "Ketuk dua gambar yang sama.",
+        "Cari jalur kosong dengan paling banyak dua belokan siku-siku.",
+        "Kosongkan papan. Ubin bisa bergeser setelah dipasangkan."
+      ],
+      "example": [
+        "Dari satu stroberi, bergerak ke kanan, turun, lalu ke kiri. Ada tiga ruas dan hanya dua belokan."
+      ],
+      "alt": "Garis kuning menghubungkan dua stroberi.",
+      "caption": "Jika butuh belokan ketiga, singkirkan pasangan lain dulu."
+    },
+    "1010-color-match": {
+      "genre": "Blok warna 10×10",
+      "card": "Satukan setidaknya tiga blok sewarna.",
+      "summary": "Pasang bentuk pada papan 10×10 dan hilangkan beberapa kelompok sekaligus untuk membuat kombo.",
+      "steps": [
+        "Seret bentuk ke petak kosong.",
+        "Tiga blok sewarna atau lebih yang bersentuhan di sisi akan hilang.",
+        "Coba hilangkan dua warna sekaligus."
+      ],
+      "example": [
+        "Taruh persegi biru di atas salah satu dari dua blok biru berisi permata ungu. Tiga blok itu akan melepaskan kedua permata."
+      ],
+      "alt": "Dua blok biru berisi permata di tengah papan.",
+      "caption": "Blok yang hanya bersentuhan di sudut tidak dihitung."
+    },
+    "domino-merge": {
+      "genre": "Gabungkan dadu",
+      "card": "Putar pasangan dadu untuk memulai reaksi berantai.",
+      "summary": "Gabungkan dadu dengan angka yang sama di papan 5×5 agar nilainya naik.",
+      "steps": [
+        "Ketuk pasangan dadu untuk memutarnya sebelum diletakkan.",
+        "Tiga dadu yang sama atau lebih akan menyatu menjadi dadu dengan satu titik tambahan.",
+        "Gabungkan tiga dadu bonus untuk membersihkan petak sekitar."
+      ],
+      "example": [
+        "Taruh angka empat di antara dua angka empat lainnya. Jika ada lima di atas dan bawah, lima yang baru langsung menjadi enam."
+      ],
+      "alt": "Dadu biru bermata empat masuk ke celah di baris tengah.",
+      "caption": "Perkirakan letak dadu baru sebelum bermain."
+    },
+    "solitaire-klondike": {
+      "genre": "Solitaire Klondike tanpa iklan",
+      "card": "Aplikasi kecil dan gratis untuk bermain offline tanpa iklan.",
+      "summary": "Main Solitaire offline tanpa iklan di aplikasi ringan dan gratis untuk Android dan iPhone. Di browser, coba Solitaire Klondike 2.0 di Poki.",
+      "steps": [
+        "Susun kartu dari besar ke kecil di tujuh kolom dengan warna merah dan hitam bergantian.",
+        "Buka kartu tertutup dan ambil dari tumpukan. Hanya raja yang bisa mengawali kolom kosong.",
+        "Susun empat tumpukan sesuai lambang dari as sampai raja."
+      ],
+      "example": [
+        "Letakkan tiga wajik di atas empat sekop di kolom kedua. Empat wajik juga merah sehingga tidak cocok."
+      ],
+      "alt": "Tiga wajik di kolom ketiga dan dua kartu empat yang terbuka.",
+      "caption": "Coba buka kartu tertutup sebelum mengambil kartu baru."
+    },
+    "color-merge-lines": {
+      "genre": "Gabungkan titik warna",
+      "card": "Susun angka yang sama menjadi garis atau huruf L.",
+      "summary": "Pindahkan titik lewat jalur kosong. Angka baru akan tetap di petak tujuan.",
+      "steps": [
+        "Pilih titik dan petak kosong yang bisa dicapai.",
+        "Satukan sedikitnya tiga titik yang sama secara mendatar atau tegak.",
+        "Kelompok itu menjadi satu titik dengan angka berikutnya."
+      ],
+      "example": [
+        "Geser 1 merah ke celah di kanan. Jika tengah tetap kosong, pindahkan 2 kuning dari kiri bawah ke sana. Tiga angka 2 menjadi 3 biru."
+      ],
+      "alt": "Angka 1 merah di kanan dan dua angka 2 kuning.",
+      "caption": "Perhatikan letak titik baru."
+    },
+    "numbers": {
+      "genre": "Pasangan angka",
+      "card": "Cari angka yang sama atau berjumlah sepuluh.",
+      "summary": "Hapus dua angka 5 atau angka 4 dan 6. Pasangan mana yang membuka langkah berikutnya?",
+      "steps": [
+        "Cari pasangan pada baris atau kolom yang sama.",
+        "Hanya petak kosong yang boleh ada di antaranya.",
+        "Kosongkan papan. Di Android kamu bisa menambah salinan angka yang tersisa."
+      ],
+      "example": [
+        "Di Android, dua angka 2 kuning dapat dipasangkan secara diagonal. Di kedua versi, periksa akhir baris dan awal baris berikutnya."
+      ],
+      "alt": "Dua angka 5 vertikal dan dua angka 2 diagonal.",
+      "caption": "Bandingkan juga angka pertama dan terakhir di papan."
+    },
+    "onet-paradise": {
+      "genre": "Onet tropis",
+      "card": "Cari pasangan dengan santai atau berpacu dengan waktu.",
+      "summary": "Hubungkan gambar pantai di Poki. Versi Android diterbitkan oleh ProGamesLab.",
+      "steps": [
+        "Pilih dua ubin bergambar sama.",
+        "Ikuti jalur kosong dengan maksimal dua belokan, termasuk di luar papan.",
+        "Hilangkan semua pasangan untuk menuntaskan level."
+      ],
+      "example": [
+        "Di Poki, Normal terdiri dari beberapa level, Leisure berlanjut selama masih ada langkah, dan Time dimulai dengan 60 detik. Di Android, coba maraton."
+      ],
+      "alt": "Garis kuning melintas di atas dua jangkar.",
+      "caption": "Naik, geser ke samping, lalu turun ke jangkar kedua."
+    },
+    "monster-duo": {
+      "genre": "Monster hutan",
+      "card": "Temukan si kembar dan hidupkan kembali hutan.",
+      "summary": "Bantu setiap roh hutan menemukan kembarannya di Poki.",
+      "steps": [
+        "Bandingkan warna dan hitung matanya.",
+        "Hubungkan dengan garis bebas yang berbelok maksimal dua kali.",
+        "Kosongkan papan untuk menemukan roh baru."
+      ],
+      "example": [
+        "Monster ungu bermata tiga bisa dihubungkan lewat celah tengah dengan tiga ruas garis. Monster oranye di kanan berdampingan sehingga cukup dihubungkan dengan garis lurus."
+      ],
+      "alt": "Dua kelompok monster dipisahkan jalur kosong.",
+      "caption": "Cari jalur baru setiap kali satu pasangan hilang."
+    }
+  }
+}

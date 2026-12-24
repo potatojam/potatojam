@@ -1,0 +1,243 @@
+{
+  "ui": {
+    "language": "Tiếng Việt",
+    "press": "Bộ tư liệu báo chí",
+    "choose": "Ngôn ngữ",
+    "home": "Trang chủ Potato Jam",
+    "navigation": "Menu chính",
+    "games": "Trò chơi",
+    "about": "Giới thiệu",
+    "support": "Hỗ trợ",
+    "skip": "Đến danh sách trò chơi",
+    "hello": "Xin chào, chúng tôi là Potato Jam",
+    "heading": "Game giải đố|và xếp bài",
+    "intro": "Ghép cặp hình, kết hợp món tráng miệng hoặc xếp bài Solitaire. Chơi trên Poki hoặc tải game về điện thoại.",
+    "explore": "Khám phá trò chơi",
+    "pick": "Một chuyến phiêu lưu nhỏ",
+    "all": "Trò chơi của chúng tôi",
+    "breakTime": "Chơi một ván lúc nghỉ",
+    "feature": "Chuyện cổ tích quen thuộc",
+    "tagline": "Một nhóm nhỏ với trí tưởng tượng phong phú",
+    "made": "Trò chơi của Potato Jam",
+    "studio": "Chúng tôi làm game giải đố và xếp bài cho trình duyệt, Android và iPhone. Bạn có thể xếp bài hoặc dẫn Cô bé quàng khăn đỏ qua rừng.",
+    "wolf": "Sói đeo kính trong truyện cổ tích",
+    "defold": "Tạo bằng Defold",
+    "contact": "Liên hệ",
+    "privacy": "Chính sách quyền riêng tư (EN)",
+    "terms": "Điều khoản sử dụng (EN)",
+    "legal": "Điều khoản và hỗ trợ",
+    "guide": "Hướng dẫn {game}",
+    "poki": "Chơi trên Poki",
+    "apple": "Tải trên App Store",
+    "google": "Tải trên Google Play",
+    "more": "Thử thêm trò chơi",
+    "catalog": "Tất cả trò chơi",
+    "how": "Cách chơi {game}",
+    "skipHow": "Đến phần hướng dẫn",
+    "help": "Bạn cần trợ giúp?",
+    "example": "Ví dụ về một nước đi",
+    "videos": "Video trò chơi",
+    "trailer": "Video giới thiệu",
+    "walkthrough": "Hướng dẫn qua màn 1–11",
+    "youtube": "Xem trên YouTube"
+  },
+  "title": "Potato Jam | Game giải đố và xếp bài",
+  "description": "Ghép cặp hình, kết hợp món tráng miệng hoặc xếp bài Solitaire. Chơi trên Poki hoặc tải game về điện thoại.",
+  "games": {
+    "travel-merge": {
+      "genre": "Dã ngoại trên đảo",
+      "card": "Ghép đồ ăn và chuẩn bị đảo đón khách.",
+      "summary": "Kết hợp đồ ăn và vật dụng đi biển để hoàn thành đơn hàng và nhận xu.",
+      "steps": [
+        "Chạm vào giỏ và xem khách cần gì.",
+        "Kéo hai món giống nhau lại để tạo món mới.",
+        "Giao đơn khi đã có đủ đồ."
+      ],
+      "example": [
+        "Giao bánh mì kẹp và nước cho vị khách đeo kính. Bạn nhận 60 xu và có thêm hai ô trống."
+      ],
+      "alt": "Dấu tích xanh cạnh bánh mì kẹp và đồ uống.",
+      "caption": "Giữ phao hồng hạc cho đơn bên trái."
+    },
+    "merge-summer": {
+      "genre": "Quán cà phê ven biển",
+      "card": "Làm bánh quế và kem cho khách.",
+      "summary": "Ghép các món ngọt trong quán mùa hè và mở thêm chỗ cho công thức mới.",
+      "steps": [
+        "Xem món khách gọi tại quầy.",
+        "Ghép hai bánh quế thành bánh quế chuối.",
+        "Giao món và dùng xu dọn cây."
+      ],
+      "example": [
+        "Bạn có 145 xu. Đơn bên phải mang lại thêm 12 xu. Với 157 xu, bạn có thể mở ô giá 150 ở phía trên."
+      ],
+      "alt": "Đơn hàng trị giá 12 xu và ô bị khóa giá 150 xu.",
+      "caption": "Bên trái có ô chỉ cần 15 xu."
+    },
+    "king-of-mahjong": {
+      "genre": "Mạt chược nối đá quý",
+      "card": "Nối các viên đá giống nhau để thu thập sao.",
+      "summary": "Đường nối càng dài, bạn càng nhận được nhiều sao. Thử câu đố hằng ngày trong lịch hoặc chế độ marathon.",
+      "steps": [
+        "Chọn hai viên đá giống nhau.",
+        "Nối qua ô trống và rẽ vuông góc tối đa hai lần.",
+        "Loại bỏ tất cả các cặp."
+      ],
+      "example": [
+        "Từ viên đá đỏ phía trên, đi xuống, rẽ trái rồi đi xuống lần nữa để tới viên còn lại."
+      ],
+      "alt": "Vệt sao nối hai viên đá đỏ.",
+      "caption": "Ghép một cặp gần nhau có thể mở ra đường dài."
+    },
+    "market-sort": {
+      "genre": "Game sắp xếp hàng hóa",
+      "card": "Xếp riêng từng loại trái cây vào hộp.",
+      "summary": "Chơi xếp hàng siêu thị ngay trên trình duyệt với Poki mà không cần cài đặt hoặc tải game cho Android.",
+      "steps": [
+        "Chọn nhóm hàng ở phía trước hộp.",
+        "Chuyển cả nhóm vào hộp trống hoặc hộp có cùng loại hàng nếu còn đủ chỗ.",
+        "Xếp đầy mỗi hộp bằng một loại hàng."
+      ],
+      "example": [
+        "Chuyển ba quả dâu đến hộp có một quả. Bạn sẽ có một hộp đầy và vẫn giữ được hộp trống cho lượt sau."
+      ],
+      "alt": "Ba quả dâu đang chuyển đến kệ có một quả.",
+      "caption": "Tạm dời quả cam để lấy kiwi."
+    },
+    "bring-me-cakes": {
+      "genre": "Mê cung cổ tích",
+      "card": "Dẫn Cô bé quàng khăn đỏ tránh sói để đến nhà bà.",
+      "summary": "Thu thập bánh trong mê cung giữa rừng. Xem video hướng dẫn vượt qua các màn từ 1 đến 11.",
+      "steps": [
+        "Vuốt lên, xuống, trái hoặc phải. Cô bé trượt đến khi gặp vật cản.",
+        "Trượt qua bánh để nhặt và để ý lũ sói.",
+        "Đến lối ra. Bạn có thể đi lại một nước hoặc xin bà gợi ý."
+      ],
+      "example": [
+        "Lần ngược đường từ chiếc bánh. Tìm cái cây giúp cô bé dừng đúng chỗ cần rẽ."
+      ],
+      "alt": "Cô bé ở bên trái, ba con sói và hai chiếc bánh trong mê cung.",
+      "caption": "Trước khi dùng thuốc nổ, hãy xem bạn có cần vật cản để dừng lại không."
+    },
+    "onet-master": {
+      "genre": "Game nối hình trực tuyến",
+      "card": "Nối hai hình giống nhau với tối đa hai lần rẽ.",
+      "summary": "Tìm cặp trái cây, bánh kẹo và đá quý trên Poki.",
+      "steps": [
+        "Chạm vào hai hình giống nhau.",
+        "Tìm đường trống có tối đa hai góc vuông.",
+        "Dọn hết bàn chơi. Các ô có thể dịch chuyển sau mỗi lượt."
+      ],
+      "example": [
+        "Từ quả dâu, đi sang phải, đi xuống rồi sang trái. Đường có ba đoạn nhưng chỉ rẽ hai lần."
+      ],
+      "alt": "Đường màu vàng nối hai quả dâu.",
+      "caption": "Nếu phải rẽ lần thứ ba, hãy ghép cặp khác trước."
+    },
+    "1010-color-match": {
+      "genre": "Xếp khối màu 10×10",
+      "card": "Gom ít nhất ba khối cùng màu.",
+      "summary": "Xếp hình trên lưới 10×10 và xóa nhiều nhóm trong một lượt để tạo combo.",
+      "steps": [
+        "Kéo hình vào các ô trống.",
+        "Ít nhất ba khối cùng màu chung cạnh sẽ biến mất.",
+        "Thử xóa hai màu cùng lúc."
+      ],
+      "example": [
+        "Đặt ô vuông xanh dương phía trên một trong hai khối xanh dương chứa đá quý tím. Nhóm ba khối giúp bạn lấy cả hai viên đá."
+      ],
+      "alt": "Hai khối xanh dương có đá quý ở giữa bàn.",
+      "caption": "Chạm nhau ở góc không được tính."
+    },
+    "domino-merge": {
+      "genre": "Ghép xúc xắc",
+      "card": "Xoay cặp xúc xắc để tạo chuỗi kết hợp.",
+      "summary": "Ghép xúc xắc cùng số trên bàn 5×5 để tăng số chấm.",
+      "steps": [
+        "Chạm vào cặp xúc xắc để xoay trước khi đặt.",
+        "Ít nhất ba viên giống nhau nằm cạnh nhau sẽ hợp thành một viên có thêm một chấm.",
+        "Ghép ba viên thưởng để dọn các ô xung quanh."
+      ],
+      "example": [
+        "Đặt viên bốn chấm vào giữa hai viên bốn chấm khác. Nếu trên và dưới đều có viên năm chấm, viên mới sẽ ghép tiếp thành sáu chấm."
+      ],
+      "alt": "Viên bốn chấm màu xanh đang vào khoảng trống ở hàng giữa.",
+      "caption": "Tính trước vị trí viên mới."
+    },
+    "solitaire-klondike": {
+      "genre": "Xếp bài Solitaire không quảng cáo",
+      "card": "Ứng dụng nhỏ gọn miễn phí, chơi ngoại tuyến không quảng cáo.",
+      "summary": "Chơi Solitaire Klondike ngoại tuyến không quảng cáo bằng ứng dụng miễn phí, nhỏ gọn cho Android và iPhone. Trên trình duyệt, thử Solitaire Klondike 2.0 trên Poki.",
+      "steps": [
+        "Xếp bảy cột giảm dần, xen kẽ đỏ và đen.",
+        "Lật bài úp và rút từ bộ bài. Chỉ quân K mới được mở đầu cột trống.",
+        "Xếp bốn chồng theo chất từ A đến K."
+      ],
+      "example": [
+        "Đặt 3 rô lên 4 bích ở cột thứ hai. Quân 4 rô cũng màu đỏ nên không phù hợp."
+      ],
+      "alt": "Quân 3 rô ở cột thứ ba và hai quân 4 đang mở.",
+      "caption": "Thử lật một lá bài úp trước khi rút thêm."
+    },
+    "color-merge-lines": {
+      "genre": "Ghép chấm màu",
+      "card": "Xếp các số giống nhau thành hàng hoặc chữ L.",
+      "summary": "Di chuyển chấm theo đường trống. Số mới nằm ở ô đích.",
+      "steps": [
+        "Chọn một chấm và ô trống có thể tới được.",
+        "Đặt ít nhất ba chấm giống nhau cạnh nhau theo hàng ngang hoặc dọc.",
+        "Chúng hợp thành một chấm mang số kế tiếp."
+      ],
+      "example": [
+        "Đưa số 1 đỏ vào khe bên phải. Nếu giữa bàn vẫn trống, đưa số 2 vàng từ góc dưới bên trái vào đó. Ba số 2 tạo thành số 3 xanh dương."
+      ],
+      "alt": "Các số 1 đỏ bên phải và hai số 2 vàng.",
+      "caption": "Để ý nơi các chấm mới xuất hiện."
+    },
+    "numbers": {
+      "genre": "Ghép cặp số",
+      "card": "Tìm hai số bằng nhau hoặc có tổng bằng mười.",
+      "summary": "Xóa hai số 5 hay cặp 4 và 6? Hãy chọn cặp mở đường cho lượt sau.",
+      "steps": [
+        "Tìm cặp trong cùng hàng hoặc cột.",
+        "Giữa hai số chỉ được có ô trống.",
+        "Xóa hết các số. Trên Android bạn có thể thêm bản sao của các số còn lại."
+      ],
+      "example": [
+        "Trên Android có thể ghép hai số 2 vàng theo đường chéo. Ở cả hai bản, hãy kiểm tra cuối hàng và đầu hàng tiếp theo."
+      ],
+      "alt": "Hai số 5 theo chiều dọc và hai số 2 theo đường chéo.",
+      "caption": "So sánh cả số đầu và cuối còn trên bàn."
+    },
+    "onet-paradise": {
+      "genre": "Nối hình nhiệt đới",
+      "card": "Ghép cặp thong thả hoặc chạy đua với thời gian.",
+      "summary": "Nối hình bãi biển trên Poki. Bản Android do ProGamesLab phát hành.",
+      "steps": [
+        "Chọn hai ô giống nhau.",
+        "Đi theo đường trống với tối đa hai lần rẽ, có thể vòng ngoài bàn.",
+        "Xóa hết các cặp để qua màn."
+      ],
+      "example": [
+        "Trên Poki, Normal có nhiều màn, Leisure chơi đến khi hết nước đi và Time bắt đầu với 60 giây. Trên Android, thử chế độ marathon."
+      ],
+      "alt": "Đường vàng đi phía trên hai chiếc neo.",
+      "caption": "Đi lên, sang ngang rồi xuống chiếc neo còn lại."
+    },
+    "monster-duo": {
+      "genre": "Quái vật trong rừng",
+      "card": "Tìm các cặp song sinh để hồi sinh khu rừng.",
+      "summary": "Giúp các tinh linh trong rừng tìm bạn giống mình trên Poki.",
+      "steps": [
+        "So sánh màu và đếm số mắt.",
+        "Nối cặp qua ô trống với tối đa hai lần rẽ.",
+        "Dọn bàn để gặp các tinh linh mới."
+      ],
+      "example": [
+        "Hai quái vật tím ba mắt được nối bằng ba đoạn qua khe giữa. Hai con màu cam bên phải ở cạnh nhau nên chỉ cần một đường thẳng."
+      ],
+      "alt": "Hai nhóm quái vật ngăn cách bởi một lối trống.",
+      "caption": "Tìm đường mới sau mỗi cặp."
+    }
+  }
+}
