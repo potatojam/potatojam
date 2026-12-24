@@ -105,6 +105,8 @@
         if (location.search === "?1") game.value = "Onet Paradise";
         if (location.search === "?2") game.value = "Onet Master";
         updateGameLink();
+        // Back and Forward can restore the selection without a change event.
+        window.addEventListener("pageshow", updateGameLink);
         game.addEventListener("change", updateGameLink);
         form.addEventListener("input", () => { instructions.hidden = true; });
         form.addEventListener("submit", event => {
