@@ -59,7 +59,7 @@
       ],
       "alt": "A completed burger and drink order between two unfinished orders for beach gear and luggage.",
       "caption": "The green checks mark items you already have. The middle order is ready to serve.",
-      "title": "Travel Merge – How to Merge & Fill Orders | Potato Jam",
+      "title": "Travel Merge – Island Merge Game & Picnic Orders | Potato Jam",
       "description": "Learn when to merge picnic items and when to serve them in Travel Merge. Follow a 60-coin order, free up space and unlock new destinations on Poki.",
       "teaser": "Fill picnic orders and explore new islands."
     },
@@ -79,7 +79,7 @@
       ],
       "alt": "A Merge Summer board with 145 coins, a finished order worth 12 and a locked square priced at 150.",
       "caption": "Compare the price on each green square with the coins above the counter.",
-      "title": "Merge Summer – Café Orders & Dessert Merges | Potato Jam",
+      "title": "Merge Summer – Café & Dessert Merge Game | Potato Jam",
       "description": "Find out how to make new desserts, serve café orders and unlock more board space in Merge Summer. Play on Poki or get the Android game on Google Play.",
       "teaser": "Make desserts for a seaside café."
     },
@@ -99,12 +99,12 @@
       ],
       "alt": "A trail of stars links a red jewel in the top right to its match near the bottom left.",
       "caption": "The open row in the middle makes a long path possible with just two turns.",
-      "title": "King of Mahjong – Onet Rules & Star Tips | Potato Jam",
+      "title": "King of Mahjong – Connect Tiles & Earn Stars | Potato Jam",
       "description": "Learn how to connect mahjong tiles, earn more stars from distant pairs and choose between Calendar and Marathon in King of Mahjong on Poki and Android.",
       "teaser": "Try longer paths to earn extra stars."
     },
     "market-sort": {
-      "genre": "Sorting puzzle",
+      "genre": "Grocery sorting puzzle",
       "card": "Sort groceries into boxes, one kind of item per box.",
       "summary": "A strawberry has landed on the wrong shelf. Sort the groceries so each box holds just one kind of item. Play in your browser on Poki without installing anything, or get the Android app.",
       "steps": [
@@ -119,8 +119,8 @@
       ],
       "alt": "Three strawberries moving onto a shelf with one more strawberry, above an empty box.",
       "caption": "Four berries fit together. The empty box below them is still available for the next move.",
-      "title": "Market Sort – Sorting Rules & Box Strategy | Potato Jam",
-      "description": "Play Market Sort in your browser on Poki or get the Android app. See how to sort groceries, uncover hidden items and keep an empty box for tricky moves.",
+      "title": "Market Sort – Play the Grocery Sorting Game Online | Potato Jam",
+      "description": "Play Market Sort on Poki without installing anything, or get the Android app. Sort groceries, uncover hidden items and learn when to use the empty box.",
       "teaser": "Pack each box with matching goods."
     },
     "bring-me-cakes": {
@@ -139,14 +139,14 @@
       ],
       "alt": "Little Red Riding Hood on the left of a forest maze, with three wolves and cakes at the top and bottom right.",
       "caption": "Find the two cakes first, then trace a route back toward Red.",
-      "title": "Bring Me Cakes – Sliding Maze Guide | Potato Jam",
-      "description": "Help Little Red Riding Hood collect cakes for Granny. Learn how to plan a slide, avoid wolves and get unstuck in Bring Me Cakes on Poki, iPhone and Android.",
+      "title": "Bring Me Cakes – Maze Walkthrough, Levels 1–11 | Potato Jam",
+      "description": "Watch the Bring Me Cakes walkthrough for levels 1–11. Plan a safe path past the wolves, collect cakes and help Little Red Riding Hood reach Granny.",
       "teaser": "Plan a route through a fairy-tale maze."
     },
     "onet-master": {
-      "genre": "Tile matching",
+      "genre": "Onet tile matching",
       "card": "Connect matching tiles with a path that turns at most twice.",
-      "summary": "Can you spot a path between two strawberries? Match fruit, sweets and gems to clear the board. Even a pair on opposite sides can be one move away.",
+      "summary": "Play Onet Master online on Poki. To clear a board, connect pairs of fruit, sweets and gems. Can you find a path between the two strawberries in the picture?",
       "steps": [
         "Tap a tile, then tap another with the same picture. You only need to choose the endpoints.",
         "The path between them must stay clear of other tiles. It can go straight or turn a corner once or twice.",
@@ -159,12 +159,12 @@
       ],
       "alt": "Two strawberries on a fruit board joined by a yellow path that bends twice.",
       "caption": "Follow the yellow line from the top strawberry. Both corners are in empty spaces.",
-      "title": "Onet Master – Tile Matching Rules & Tips | Potato Jam",
+      "title": "Onet Master – Play Online & Learn the Two-Turn Rule | Potato Jam",
       "description": "Learn the two-turn rule in Onet Master, see how to connect two strawberries around a crowded board and play the tile matching game on Poki.",
       "teaser": "Join matching tiles in two turns or fewer."
     },
     "1010-color-match": {
-      "genre": "Block puzzle",
+      "genre": "10×10 color block puzzle",
       "card": "Fit shapes on a 10×10 board to clear groups of three or more blocks of one color.",
       "summary": "Every shape is a small puzzle of its own. Fit it into the grid so its colors meet the blocks already there, then watch the board open up.",
       "steps": [
@@ -179,12 +179,12 @@
       ],
       "alt": "A 10 by 10 event board with two blue gem blocks in the center and one blue square below the grid.",
       "caption": "The counters above this Android event board show six boxes and eight gems to collect.",
-      "title": "1010 Color Match – Block Puzzle Rules & Combos | Potato Jam",
+      "title": "1010 Color Match – 10×10 Block Puzzle & Combos | Potato Jam",
       "description": "Learn to place shapes on the 10×10 board in 1010 Color Match. See how neighboring colors clear, how to set up a combo and where to play on Poki and Android.",
       "teaser": "Fit colorful shapes together on a grid."
     },
     "domino-merge": {
-      "genre": "Dice puzzle",
+      "genre": "Dice merge puzzle",
       "card": "Rotate dominoes and match three dice to make a bigger number.",
       "summary": "You have 25 spaces, two blue fours and just the die you need. Place it well and a single move can start a whole chain of merges.",
       "steps": [
@@ -199,14 +199,14 @@
       ],
       "alt": "A blue four being dragged into the gap between two other fours in the middle row of the board.",
       "caption": "The center square connects both blue dice at once.",
-      "title": "Domino Merge! – Dice Rules & Chain Merges | Potato Jam",
+      "title": "Domino Merge! – Dice Puzzle & Chain Reactions | Potato Jam",
       "description": "See how to rotate a domino, make a higher die and start a chain of merges on a 5×5 board. Play Domino Merge! on Poki or download it for Android.",
       "teaser": "Rotate dice and set up chain reactions."
     },
     "solitaire-klondike": {
-      "genre": "Solitaire",
-      "card": "Build each suit from ace to king. The lightweight mobile app works offline without ads.",
-      "summary": "Play a hand of solitaire offline without ads. The Android and iPhone apps are small and free to download. To play in your browser, try Solitaire Klondike 2.0 on Poki.",
+      "genre": "Offline solitaire without ads",
+      "card": "Play Klondike offline without ads. The free mobile app is a small download.",
+      "summary": "Classic Solitaire Klondike is a small, free solitaire app for Android and iPhone. Play offline without ads, even in three-card draw. For browser play, open Solitaire Klondike 2.0 on Poki.",
       "steps": [
         "In the seven columns, put a card on one of the opposite color that ranks one higher. You can also move an ordered run together.",
         "Turn over newly uncovered cards. Draw from the stock when you need more options. Only a king or a run starting with a king can fill an empty column.",
@@ -220,12 +220,12 @@
       "alt": "A Klondike deal with the four of spades in column two, the three of diamonds in column three and a second four in column six.",
       "caption": "Check both rank and color when choosing between the two fours.",
       "title": "Classic Solitaire Klondike – No Ads on Mobile | Potato Jam",
-      "description": "Play Classic Solitaire Klondike offline without ads. Get the free, lightweight app for Android or iPhone and learn the rules with a sample deal.",
+      "description": "Get Classic Solitaire Klondike for Android or iPhone. Play offline without ads, choose one or three cards per draw and learn the rules from a sample deal.",
       "teaser": "Play offline in a small, ad-free mobile app."
     },
     "color-merge-lines": {
       "genre": "Color puzzle",
-      "card": "Slide three dots of the same color into a line to merge them.",
+      "card": "Join three numbered dots along their edges. A line or an L shape works.",
       "summary": "A red dot slides between two others and a yellow dot takes their place. Where you finish each move decides whether you can make another match right away.",
       "steps": [
         "Pick a dot and choose an empty square it can reach. Keep a path of empty squares open between the two.",
@@ -239,14 +239,14 @@
       ],
       "alt": "A red 1 slides between two red 1s on the right. Yellow 2s sit at the top center and bottom left.",
       "caption": "Check where the next dots will appear before counting on that center square.",
-      "title": "Color Merge Lines – How to Merge Dots | Potato Jam",
+      "title": "Color Merge Lines – How to Merge Numbered Dots | Potato Jam",
       "description": "Learn how to move numbered dots in Color Merge Lines. Follow two moves to turn red 1s into a blue 3, then play the puzzle in your browser on Poki.",
       "teaser": "Slide matching dots together to level up."
     },
     "numbers": {
-      "genre": "Number matching",
+      "genre": "Number matching puzzle",
       "card": "Pair equal numbers or find two that add up to 10.",
-      "summary": "A 6 can go with another 6 or with a 4. Finding a match is only half the puzzle. The pair you choose can reveal a path to two more numbers.",
+      "summary": "In Numbers, pair two equal numbers or make ten. Matching a 6 with a 4 instead of another 6 can open a path to your next pair. Try it on Android or in your browser on Poki.",
       "steps": [
         "Choose two equal numbers or two that add up to ten. Start with neighbors in the same row or column.",
         "Look across the gaps left by earlier matches. Two numbers can still pair if no other number stands between them.",
@@ -259,7 +259,7 @@
       ],
       "alt": "A number puzzle with blue outlines around 4 and 6, two vertical fives and two diagonal twos.",
       "caption": "The fives satisfy both rules. They’re equal and their sum is ten.",
-      "title": "Numbers – How to Match Pairs & Make 10 | Potato Jam",
+      "title": "Numbers – Match Pairs & Make 10 on Web or Android | Potato Jam",
       "description": "Learn which numbers pair up, how to make ten and when to look across empty spaces in Numbers. See examples for Android and the web game on Poki.",
       "teaser": "Pair equal numbers or make ten."
     },
@@ -279,12 +279,12 @@
       ],
       "alt": "Two anchor tiles connected by a yellow line running along the empty top row of the beach board.",
       "caption": "Go up, across and down to connect the anchors without crossing a tile.",
-      "title": "Onet Paradise – How to Play & Game Modes | Potato Jam",
+      "title": "Onet Paradise – Tile Matching Game & Modes | Potato Jam",
       "description": "Learn to match tiles around the edges of the Onet Paradise board, compare three ways to play and find the web and Android editions.",
       "teaser": "Try a timed round of tropical tile matching."
     },
     "monster-duo": {
-      "genre": "Forest tile puzzle",
+      "genre": "Monster tile matching",
       "card": "Pair up little monsters to bring a magical forest back to life.",
       "summary": "Each little monster is a forest spirit. Find its twin on the board and bring the woodland back to life, one pair at a time.",
       "steps": [
@@ -299,7 +299,7 @@
       ],
       "alt": "The highlighted purple monsters connect through a gap between two groups of tiles. Two orange monsters touch on the right.",
       "caption": "The narrow gap down the center can connect creatures on opposite sides.",
-      "title": "Monster Duo – Monster Matching Guide | Potato Jam",
+      "title": "Monster Duo – How to Match Monster Tiles Online | Potato Jam",
       "description": "Find matching creatures, spot open paths and help the forest recover in Monster Duo. Learn the two-turn rule and play the web game on Poki.",
       "teaser": "Reunite creatures to restore the forest."
     }
