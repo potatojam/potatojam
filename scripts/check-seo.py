@@ -5,6 +5,7 @@ from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 import sys
+from urllib.robotparser import RobotFileParser
 import xml.etree.ElementTree as ET
 
 
@@ -37,13 +38,14 @@ class Page(HTMLParser):
             self.links.add(href)
             if self.capture == "h3":
                 self.heading_links.append(href)
-        elif tag == "link" and attrs.get("rel") == "canonical":
+        elif tag == "link" and "canonical" in (attrs.get("rel") or "").lower().split():
             self.canonicals.append(attrs.get("href", ""))
         elif tag == "meta":
-            content = attrs.get("content", "").strip()
-            if attrs.get("name") == "description":
+            content = (attrs.get("content") or "").strip()
+            name = (attrs.get("name") or "").lower()
+            if name == "description":
                 self.descriptions.append(content)
-            if attrs.get("name") in ("robots", "googlebot"):
+            if name in ("robots", "googlebot"):
                 directives = content.lower().replace(",", " ").split()
                 if "noindex" in directives or "none" in directives:
                     self.noindex = True
@@ -93,19 +95,36 @@ def check(root):
         if not (pages[path].links & (guides - {path})):
             yield f"{path} has no links to other guides"
 
-    sitemap = ET.parse(root / "sitemap.xml")
-    urls = [loc.text for loc in sitemap.findall("s:url/s:loc", {"s": SITEMAP_NS})]
+    ns = {"s": SITEMAP_NS}
+    sitemap = ET.parse(root / "sitemap.xml").getroot()
+    if sitemap.tag != f"{{{SITEMAP_NS}}}urlset":
+        yield "Expected a sitemap urlset with the sitemap namespace"
+    urls = []
+    for entry in sitemap.findall("s:url", ns):
+        locations = entry.findall("s:loc", ns)
+        if len(locations) != 1 or not (locations[0].text or "").strip():
+            yield "Each sitemap entry needs one nonempty loc"
+            continue
+        urls.append(locations[0].text.strip())
     required = Counter(SITE + path for path in paths)
     actual = Counter(urls)
     if actual != required:
         yield f"Sitemap missing {list(required - actual)}, extra or repeated {list(actual - required)}"
-    if f"Sitemap: {SITE}/sitemap.xml" not in (root / "robots.txt").read_text().splitlines():
+    robots = RobotFileParser()
+    robots.parse((root / "robots.txt").read_text(encoding="utf-8").splitlines())
+    if f"{SITE}/sitemap.xml" not in (robots.site_maps() or []):
         yield "robots.txt should advertise the canonical sitemap"
+    for url in sorted(required):
+        if not robots.can_fetch("Googlebot", url):
+            yield f"robots.txt blocks Googlebot from {url}"
 
 
 if __name__ == "__main__":
     root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
-    problems = list(check(root))
+    try:
+        problems = list(check(root))
+    except (OSError, ET.ParseError) as error:
+        sys.exit(f"Could not check the site. {error}")
     if problems:
         sys.exit("\n".join(problems))
     print("Catalog links, page metadata and sitemap agree.")
