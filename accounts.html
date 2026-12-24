@@ -72,11 +72,14 @@
                     <label for="game">Game</label>
                     <select name="game" id="game" required>
                         <option value="">Select a game</option>
-                        <option value="Onet Paradise" data-url="https://play.google.com/store/apps/details?id=com.potatojam.onet_paradise.match_two_tiles">Onet Paradise</option>
-                        <option value="Onet Master" data-url="https://poki.com/en/g/onet-master">Onet Master</option>
+                        <option>Onet Paradise</option>
+                        <option>Onet Master</option>
                     </select>
                 </p>
-                <p id="link" hidden><a></a></p>
+                <p id="link" hidden>
+                    <a data-game="Onet Paradise" href="https://play.google.com/store/apps/details?id=com.potatojam.onet_paradise.match_two_tiles">Play Onet Paradise</a>
+                    <a data-game="Onet Master" href="https://poki.com/en/g/onet-master">Play Onet Master</a>
+                </p>
                 <button type="submit">Open email draft</button>
             </form>
             <div id="instructions" role="status" hidden>
@@ -92,11 +95,9 @@
         const instructions = document.getElementById("instructions");
 
         function updateGameLink() {
-            const play = link.querySelector("a");
             link.hidden = !game.value;
-            if (game.value) {
-                play.href = game.selectedOptions[0].dataset.url;
-                play.textContent = "Play " + game.value;
+            for (const play of link.querySelectorAll("a")) {
+                play.hidden = play.dataset.game !== game.value;
             }
         }
 
