@@ -1,4 +1,6 @@
 {% from "badges.html" import badges with context %}
+{% from "videos.html" import preview with context %}
+{% set trailer = videos | selectattr('kind', 'equalto', 'trailer') | first | default(none) %}
 <!DOCTYPE html>
 <html lang="{{ lang }}">
 <head>
@@ -34,6 +36,11 @@
                     <p class="genre">{{ text.genre }}</p>
                     <h1 id="game-title">{{ game.name }}</h1>
                 </div>
+{% if trailer %}
+                <picture class="cover clip-icon">
+                    <img src="/img/optimized/icon-{{ slug }}-128.webp" srcset="{{ variants('icon-' ~ slug, [128, 240, 384]) }}" sizes="(max-width: 520px) 21vw, 110px" width="128" height="128" alt="" loading="lazy">
+                </picture>
+{% else %}
                 <picture class="cover{{ ' cover--logo' if slug == 'color-merge-lines' else '' }}">
                     <source media="(max-width: 740px)" srcset="{{ variants('icon-' ~ slug, [128, 240, 384]) }}" sizes="(max-width: 520px) 21vw, 110px" width="384" height="384">
 {% if slug == 'color-merge-lines' %}
@@ -42,10 +49,14 @@
                     <img src="/img/optimized/{{ slug }}-800.webp" srcset="{{ variants(slug, [480, 800, 1200]) }}" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
 {% endif %}
                 </picture>
+{% endif %}
                 <p class="summary">{{ text.summary }}</p>
                 <div class="game-stores">
 {{ badges(game) | trim | indent(20, true) }}
                 </div>
+{% if trailer %}
+{{ preview(trailer) | indent(16, true) }}
+{% endif %}
             </section>
 
             <section class="guide" id="how-to-play" aria-labelledby="guide-title">
@@ -62,6 +73,9 @@
                         <p>{{ paragraph }}</p>
 {% endfor %}
                     </div>
+{% for video in videos if video != trailer %}
+{{ preview(video) | indent(20, true) }}
+{% endfor %}
                 </div>
                 <figure{% if game.screenshot.height > game.screenshot.width %} class="portrait"{% endif %}>
                     <img src="{{ game.screenshot.src }}" width="{{ game.screenshot.width }}" height="{{ game.screenshot.height }}" alt="{{ text.alt }}" loading="lazy" decoding="async">
@@ -69,10 +83,6 @@
                 </figure>
             </section>
 
-{% if videos %}
-{% include 'videos.html' %}
-
-{% endif %}
             <section class="related" aria-labelledby="related-title">
                 <h2 id="related-title">{{ ui.more }}</h2>
                 <div class="recommendations">
@@ -95,5 +105,10 @@
             <p class="fineprint" lang="en">© Potato Jam{% if 'app-store' in game.stores %} · Apple and the Apple logo are trademarks of Apple Inc. App Store is a service mark of Apple Inc.{% endif %}{% if 'google-play' in game.stores or game.edition is defined %} · Google Play and the Google Play logo are trademarks of Google LLC.{% endif %}</p>
         </footer>
     </div>
+{% if videos %}
+    <script>
+{{ video_js | safe | indent(8, true) }}
+    </script>
+{% endif %}
 </body>
 </html>

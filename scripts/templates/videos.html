@@ -1,28 +1,20 @@
-            <section class="videos" aria-labelledby="video-title">
-                <h2 id="video-title">{{ ui.videos }}</h2>
-{% for video in videos %}
-                <details class="clip" data-video="{{ video.id }}">
-                    <summary>{{ ui[video.kind] }} <span>YouTube · {{ video.time }}</span></summary>
-                    <a href="https://www.youtube.com/watch?v={{ video.id }}" rel="noreferrer">{{ ui.youtube }}</a>
-                </details>
-{% endfor %}
-            </section>
-            <script>
-                // A closed preview makes no player, thumbnail or API requests.
-                for (const clip of document.querySelectorAll(".clip")) {
-                    clip.addEventListener("toggle", () => {
-                        const current = clip.querySelector("iframe");
-                        if (!clip.open) {
-                            if (current) current.remove();
-                            return;
-                        }
-                        if (current) return;
-                        const player = document.createElement("iframe");
-                        player.title = document.getElementById("game-title").textContent + " — " + clip.querySelector("summary").textContent;
-                        player.allowFullscreen = true;
-                        player.referrerPolicy = "strict-origin-when-cross-origin";
-                        player.src = "https://www.youtube-nocookie.com/embed/" + clip.dataset.video;
-                        clip.insertBefore(player, clip.querySelector("a"));
-                    });
-                }
-            </script>
+{% macro preview(video) -%}
+{% set watch = 'https://www.youtube.com/watch?v=' ~ video.id %}
+{% set label = game.name ~ ' — ' ~ ui[video.kind] %}
+<div class="clip" data-video="{{ video.id }}">
+    <div class="clip-stage">
+        <a class="clip-preview" href="{{ watch }}" rel="noreferrer" aria-label="{{ ui.playVideo }} — {{ label }} (YouTube, {{ video.time }})">
+{% if video.kind == 'trailer' %}
+            <img src="/img/optimized/{{ slug }}-800.webp" srcset="{{ variants(slug, [320, 480, 800, 1200]) }}" sizes="(max-width: 740px) 90vw, (max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
+{% else %}
+            <img src="/img/videos/{{ video.id }}.webp" width="640" height="480" alt="" loading="lazy" decoding="async">
+{% endif %}
+            <span class="clip-label"><span>{{ ui[video.kind] }}<small>YouTube · {{ video.time }}</small></span></span>
+        </a>
+    </div>
+    <div class="clip-controls" hidden>
+        <button type="button">{{ ui.closeVideo }}</button>
+        <a href="{{ watch }}" rel="noreferrer">{{ ui.youtube }}</a>
+    </div>
+</div>
+{%- endmacro %}

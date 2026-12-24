@@ -84,6 +84,7 @@ def render():
         language_css=(TEMPLATES / "languages.css").read_text(encoding="utf-8").rstrip(),
         home_css=(TEMPLATES / "home.css").read_text(encoding="utf-8").rstrip(),
         video_css=(TEMPLATES / "videos.css").read_text(encoding="utf-8").rstrip(),
+        video_js=(TEMPLATES / "videos.js").read_text(encoding="utf-8").rstrip(),
     )
     env.policies["json.dumps_kwargs"] = {"ensure_ascii": False, "separators": (",", ":")}
     paths = []

@@ -36,9 +36,10 @@
     "skipHow": "게임 방법으로 이동",
     "help": "도움이 필요하세요?",
     "example": "플레이 예시",
-    "videos": "게임 영상",
+    "playVideo": "동영상 재생",
+    "closeVideo": "동영상 닫기",
     "trailer": "게임 예고편",
-    "walkthrough": "1|11단계 공략",
+    "walkthrough": "1~11단계 공략",
     "youtube": "YouTube에서 보기"
   },
   "title": "Potato Jam | 퍼즐과 카드 게임",

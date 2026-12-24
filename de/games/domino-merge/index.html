@@ -143,81 +143,136 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Alle Spiele","item":"https://potatojam.com/de/"},{"@type":"ListItem","position":2,"name":"Domino Merge!","item":"https://potatojam.com/de/games/domino-merge/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/de/games/domino-merge/#game","url":"https://potatojam.com/de/games/domino-merge/","name":"Domino Merge!","description":"Verbinde gleiche Würfel auf einem 5×5-Feld, um höhere Augenzahlen zu erreichen.","genre":"Würfel kombinieren","image":"https://potatojam.com/img/optimized/domino-merge-1200.webp","screenshot":"https://potatojam.com/img/guides/domino-merge.webp","applicationCategory":"GameApplication","gamePlatform":["Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://play.google.com/store/apps/details?id=com.potatojam.dominomerge\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/domino-merge"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/domino-merge"},"operatingSystem":["Android"],"installUrl":["https://play.google.com/store/apps/details?id=com.potatojam.dominomerge\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"Domino Merge! Dice Puzzle - Gameplay Trailer","uploadDate":"2026-11-20T10:24:47-08:00","duration":"PT0M20S","url":"https://www.youtube.com/watch?v=b4sczb-Lhhg","thumbnailUrl":"https://i.ytimg.com/vi/b4sczb-Lhhg/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/b4sczb-Lhhg"}]}]}</script>
     <link rel="stylesheet" href="/css/game.css">
     <style>
-        .videos {
-            padding: 0 var(--gutter) 40px;
-        }
-
-        .videos h2 {
-            margin-bottom: 16px;
-            font-size: 28px;
-        }
-
-        .clip {
-            border: 1px solid var(--line);
-            border-radius: 16px;
-            background: var(--cream);
-        }
-
-        .clip + .clip {
-            margin-top: 12px;
-        }
-
-        .clip summary {
-            display: flex;
-            gap: 8px 14px;
-            align-items: center;
-            flex-wrap: wrap;
-            padding: 14px 18px;
-            cursor: pointer;
-            font-weight: 750;
-            list-style: none;
-        }
-
-        .clip summary::-webkit-details-marker {
+        .clip-icon {
             display: none;
         }
 
-        .clip summary::before {
-            content: "";
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background: var(--coral) center / 16px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='white' d='M3 0L16 8L3 16Z'/%3E%3C/svg%3E");
+        .intro .clip {
+            grid-area: art;
         }
 
-        .clip[open] summary::before {
-            background-image: linear-gradient(white, white);
-            background-size: 16px 3px;
+        .guide .clip {
+            margin-top: 24px;
         }
 
-        .clip summary span {
-            margin-inline-start: auto;
-            font-size: 14px;
-            color: var(--muted);
-        }
-
-        .clip summary:hover, .clip[open] summary {
-            color: var(--coral);
-        }
-
-        .clip summary:focus-visible {
-            outline: 3px solid #276585;
-            outline-offset: 3px;
-            border-radius: 16px;
-        }
-
-        .clip iframe {
-            display: block;
-            margin-inline: auto;
-            width: min(100%, 840px);
+        .clip-stage {
+            position: relative;
+            container-type: inline-size;
+            width: 100%;
             aspect-ratio: 16 / 9;
+            min-height: 200px;
+            background: #211e20;
+            border-radius: 18px;
+            box-shadow: 0 6px 20px rgb(50 42 21 / 10%);
+        }
+
+        .clip-preview, .clip-stage iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
             border: 0;
+            border-radius: inherit;
+        }
+
+        .clip-preview {
+            overflow: hidden;
+        }
+
+        .clip-preview img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+
+        /* Preserve the entire cover when the player's 200px minimum makes it taller. */
+        @container (max-width: 356px) {
+            .clip-preview img {
+                mask-image: linear-gradient(black 72%, transparent);
+            }
+        }
+
+        .clip-stage iframe {
+            border-radius: 4px;
             background: #151515;
         }
 
-        .clip a {
-            display: inline-block;
-            margin: 12px 18px 16px;
+        .clip-label::before {
+            content: "";
+            flex: none;
+            width: clamp(46px, 5vw, 60px);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            border: 3px solid white;
+            background: var(--coral) 55% center / 38% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 24'%3E%3Cpath fill='white' d='M1 2Q1 0 3 1L19 11Q21 12 19 13L3 23Q1 24 1 22Z'/%3E%3C/svg%3E");
+            box-shadow: 0 3px 14px rgb(0 0 0 / 32%);
+        }
+
+        .clip-preview:hover .clip-label::before, .clip-preview:focus-visible .clip-label::before {
+            background-color: #df3b31;
+        }
+
+        .clip-label {
+            position: absolute;
+            inset: auto 0 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 60px clamp(14px, 1.7vw, 24px) clamp(14px, 1.7vw, 24px);
+            border-radius: 0 0 18px 18px;
+            background: linear-gradient(transparent, rgb(0 0 0 / 65%) 62%, rgb(0 0 0 / 88%));
+            color: white;
+            font-weight: 700;
+            font-size: clamp(16px, 1.6vw, 20px);
+            line-height: 1.3;
+            text-shadow: 0 1px 3px rgb(0 0 0 / 65%);
+        }
+
+        .clip-label small {
+            display: block;
+            margin-top: 2px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .clip-controls:not([hidden]) {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0 12px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .clip-controls button, .clip-controls a {
+            padding: 10px 0;
+        }
+
+        .clip-controls button {
+            border: 0;
+            background: transparent;
+            font: inherit;
+            color: var(--ink);
+            cursor: pointer;
+        }
+
+        .clip-controls button::before {
+            content: "×";
+            margin-right: 6px;
+            font-size: 18px;
+            line-height: 1;
+        }
+
+        @media (max-width: 740px) {
+            .clip-icon {
+                display: block;
+            }
+
+            .intro .clip {
+                grid-area: auto / 1 / auto / -1;
+                margin-top: 8px;
+            }
         }
     </style>
 </head>
@@ -270,9 +325,8 @@
                     <p class="genre">Würfel kombinieren</p>
                     <h1 id="game-title">Domino Merge!</h1>
                 </div>
-                <picture class="cover">
-                    <source media="(max-width: 740px)" srcset="/img/optimized/icon-domino-merge-128.webp 128w, /img/optimized/icon-domino-merge-240.webp 240w, /img/optimized/icon-domino-merge-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="384" height="384">
-                    <img src="/img/optimized/domino-merge-800.webp" srcset="/img/optimized/domino-merge-480.webp 480w, /img/optimized/domino-merge-800.webp 800w, /img/optimized/domino-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
+                <picture class="cover clip-icon">
+                    <img src="/img/optimized/icon-domino-merge-128.webp" srcset="/img/optimized/icon-domino-merge-128.webp 128w, /img/optimized/icon-domino-merge-240.webp 240w, /img/optimized/icon-domino-merge-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="128" height="128" alt="" loading="lazy">
                 </picture>
                 <p class="summary">Verbinde gleiche Würfel auf einem 5×5-Feld, um höhere Augenzahlen zu erreichen.</p>
                 <div class="game-stores">
@@ -282,6 +336,18 @@
                     <a class="store-link" href="https://poki.com/en/g/domino-merge" aria-label="Auf Poki spielen — Domino Merge!">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Auf Poki spielen">
                     </a>
+                </div>
+                <div class="clip" data-video="b4sczb-Lhhg">
+                    <div class="clip-stage">
+                        <a class="clip-preview" href="https://www.youtube.com/watch?v=b4sczb-Lhhg" rel="noreferrer" aria-label="Video abspielen — Domino Merge! — Spieltrailer (YouTube, 0:20)">
+                            <img src="/img/optimized/domino-merge-800.webp" srcset="/img/optimized/domino-merge-320.webp 320w, /img/optimized/domino-merge-480.webp 480w, /img/optimized/domino-merge-800.webp 800w, /img/optimized/domino-merge-1200.webp 1200w" sizes="(max-width: 740px) 90vw, (max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
+                            <span class="clip-label"><span>Spieltrailer<small>YouTube · 0:20</small></span></span>
+                        </a>
+                    </div>
+                    <div class="clip-controls" hidden>
+                        <button type="button">Video schließen</button>
+                        <a href="https://www.youtube.com/watch?v=b4sczb-Lhhg" rel="noreferrer">Auf YouTube ansehen</a>
+                    </div>
                 </div>
             </section>
 
@@ -303,33 +369,6 @@
                     <figcaption>Überlege, wo der neue Würfel landet.</figcaption>
                 </figure>
             </section>
-
-            <section class="videos" aria-labelledby="video-title">
-                <h2 id="video-title">Spielvideos</h2>
-                <details class="clip" data-video="b4sczb-Lhhg">
-                    <summary>Spieltrailer <span>YouTube · 0:20</span></summary>
-                    <a href="https://www.youtube.com/watch?v=b4sczb-Lhhg" rel="noreferrer">Auf YouTube ansehen</a>
-                </details>
-            </section>
-            <script>
-                // A closed preview makes no player, thumbnail or API requests.
-                for (const clip of document.querySelectorAll(".clip")) {
-                    clip.addEventListener("toggle", () => {
-                        const current = clip.querySelector("iframe");
-                        if (!clip.open) {
-                            if (current) current.remove();
-                            return;
-                        }
-                        if (current) return;
-                        const player = document.createElement("iframe");
-                        player.title = document.getElementById("game-title").textContent + " — " + clip.querySelector("summary").textContent;
-                        player.allowFullscreen = true;
-                        player.referrerPolicy = "strict-origin-when-cross-origin";
-                        player.src = "https://www.youtube-nocookie.com/embed/" + clip.dataset.video;
-                        clip.insertBefore(player, clip.querySelector("a"));
-                    });
-                }
-            </script>
 
             <section class="related" aria-labelledby="related-title">
                 <h2 id="related-title">Weitere Spiele</h2>
@@ -355,5 +394,51 @@
             <p class="fineprint" lang="en">© Potato Jam · Google Play and the Google Play logo are trademarks of Google LLC.</p>
         </footer>
     </div>
+    <script>
+        // Keep the direct link usable without JavaScript or when opening a new tab.
+        {
+            let stopCurrent;
+            for (const clip of document.querySelectorAll(".clip")) {
+                const preview = clip.querySelector(".clip-preview");
+                const controls = clip.querySelector(".clip-controls");
+                const close = controls.querySelector("button");
+                preview.setAttribute("role", "button");
+                preview.addEventListener("keydown", event => {
+                    if (event.key === " ") {
+                        event.preventDefault();
+                        preview.click();
+                    }
+                });
+                preview.addEventListener("click", event => {
+                    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button) return;
+                    event.preventDefault();
+                    if (stopCurrent) stopCurrent();
+
+                    const player = document.createElement("iframe");
+                    player.title = preview.getAttribute("aria-label");
+                    player.allow = "autoplay; encrypted-media; picture-in-picture";
+                    player.allowFullscreen = true;
+                    player.referrerPolicy = "strict-origin-when-cross-origin";
+                    player.src = "https://www.youtube-nocookie.com/embed/" + clip.dataset.video
+                        + "?autoplay=1&playsinline=1&hl=" + document.documentElement.lang;
+                    preview.hidden = true;
+                    preview.after(player);
+                    controls.hidden = false;
+                    player.focus({preventScroll: true});
+
+                    stopCurrent = () => {
+                        player.remove();
+                        preview.hidden = false;
+                        controls.hidden = true;
+                        stopCurrent = null;
+                    };
+                });
+                close.addEventListener("click", () => {
+                    stopCurrent();
+                    preview.focus();
+                });
+            }
+        }
+    </script>
 </body>
 </html>

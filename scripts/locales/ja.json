@@ -36,7 +36,8 @@
     "skipHow": "遊び方へ",
     "help": "お困りですか？",
     "example": "手順の例",
-    "videos": "プレイ動画",
+    "playVideo": "動画を再生",
+    "closeVideo": "動画を閉じる",
     "trailer": "ゲーム紹介動画",
     "walkthrough": "レベル1〜11の攻略動画",
     "youtube": "YouTubeで見る"

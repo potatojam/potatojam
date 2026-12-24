@@ -88,9 +88,9 @@ class CheckSEOTests(unittest.TestCase):
         self.check_site("language menu must link to every equivalent page")
 
     def test_video_players_must_wait_for_interaction(self):
-        self.replace("ja/games/bring-me-cakes/index.html", '<section class="videos"',
+        self.replace("ja/games/bring-me-cakes/index.html", '<div class="clip"',
                      '<iframe src="https://www.youtube-nocookie.com/embed/KaEW52ApZgs"></iframe>'
-                     '<section class="videos"')
+                     '<div class="clip"')
         self.check_site("loads external resources before interaction")
 
     def test_translations_must_be_self_canonical(self):

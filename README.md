@@ -129,7 +129,9 @@ Each language in `scripts/locales` has a complete catalog. The filename supplies
 
 The renderer also creates one English press kit per game at `/press/<slug>.zip`. Check the play links, contact information and images in the ZIP after changing the English copy or artwork. Translated guides label these downloads as English.
 
-Use the [Potato Jam channel](https://www.youtube.com/channel/UC4MdFt44ZbFW0_kDp1rSdJg/videos) for trailer and walkthrough metadata. Check that the guide loads without YouTube requests, even after scrolling to the videos. Opening one video should create one privacy-enhanced player, and closing it should remove the player. With JavaScript disabled, expanding the same control should reveal the direct video link.
+Use the [Potato Jam channel](https://www.youtube.com/channel/UC4MdFt44ZbFW0_kDp1rSdJg/videos) for trailer and walkthrough metadata. The first trailer uses the game's responsive cover artwork alongside the introduction. Walkthroughs appear after the worked example. Store each walkthrough's thumbnail in `img/videos/<video-id>.webp` (the channel's 640 × 480 WebP thumbnail with the 16:9 image centered).
+
+Check a narrow screen and a desktop layout. Scrolling past the previews should make no third-party requests. Clicking Play or pressing Enter or Space should load just the selected privacy-enhanced player and request inline playback. On Bring Me Cakes, switching videos should remove the first player. Closing playback should restore focus to the preview. With JavaScript disabled the same preview links directly to the video on YouTube.
 
 The sitemap includes the homepage, guides, privacy policy and terms. Omit redirects, verification files, duplicate paths and the direct-use account form. The PHP-style directories send visitors to the current legal pages with an immediate HTML refresh and a fallback link. Use `https://potatojam.com/policy.html` and `https://potatojam.com/tou.html` in new listings.
 

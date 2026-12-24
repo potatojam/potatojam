@@ -36,7 +36,8 @@
     "skipHow": "Aller aux règles",
     "help": "Besoin d’aide ?",
     "example": "Exemple de coup",
-    "videos": "Vidéos du jeu",
+    "playVideo": "Lire la vidéo",
+    "closeVideo": "Fermer la vidéo",
     "trailer": "Bande-annonce du jeu",
     "walkthrough": "Solution des niveaux 1 à 11",
     "youtube": "Voir sur YouTube"
