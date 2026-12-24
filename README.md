@@ -116,6 +116,8 @@ GitHub Pages excludes `README.md`, `scripts/` and `output/` from deployment thro
 3. Use the same HTTPS address for the canonical, Open Graph URL and sitemap entry. Keep the two Onet URLs ending in `.html`. Use a trailing slash for guides under `/games/`. Link related titles through their preferred addresses.
 4. Run `python3 scripts/check-seo.py`. To test the published file layout with the GitHub Pages gem installed, run `github-pages build --destination output/site` and `python3 scripts/check-seo.py output/site`. The checks run offline. Test the external play links separately.
 
+The checker expects `robots.txt` to allow every crawler at `/` and list the canonical sitemap once. If that policy changes, update the check and its tests together. Run `python3 scripts/test_check_seo.py` to test the checker with temporary copies of the site.
+
 The sitemap includes the homepage, guides, privacy policy and terms. Omit redirects, verification files, duplicate paths and the direct-use account form. The PHP-style directories send visitors to the current legal pages with an immediate HTML refresh and a fallback link. Use `https://potatojam.com/policy.html` and `https://potatojam.com/tou.html` in new listings.
 
 ### Guide sources

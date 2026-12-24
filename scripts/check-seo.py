@@ -5,7 +5,6 @@ from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 import sys
-from urllib.robotparser import RobotFileParser
 import xml.etree.ElementTree as ET
 
 
@@ -91,6 +90,27 @@ class Page(HTMLParser):
             self.capture = None
 
 
+def check_robots(path):
+    # Check the site's explicit allow-all policy. Wildcards and rule precedence
+    # in urllib.robotparser differ from Google's interpretation of robots.txt.
+    rules = []
+    sitemaps = []
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
+        line = line.partition("#")[0].strip()
+        if not line:
+            continue
+        field, _, value = line.partition(":")
+        field = field.strip().lower()
+        if field == "sitemap":
+            sitemaps.append(value.strip())
+        else:
+            rules.append((field, value.strip()))
+    if rules != [("user-agent", "*"), ("allow", "/")]:
+        yield "robots.txt must use only User-agent: * and Allow: / for crawler rules"
+    if sitemaps != [f"{SITE}/sitemap.xml"]:
+        yield "robots.txt should advertise the canonical sitemap exactly once"
+
+
 def check(root):
     guides = {"/onet-master.html", "/onet-paradise.html"}
     guides.update(f"/games/{p.parent.name}/" for p in (root / "games").glob("*/index.html"))
@@ -141,13 +161,7 @@ def check(root):
     actual = Counter(urls)
     if actual != required:
         yield f"Sitemap missing {list(required - actual)}, extra or repeated {list(actual - required)}"
-    robots = RobotFileParser()
-    robots.parse((root / "robots.txt").read_text(encoding="utf-8").splitlines())
-    if f"{SITE}/sitemap.xml" not in (robots.site_maps() or []):
-        yield "robots.txt should advertise the canonical sitemap"
-    for url in sorted(required):
-        if not robots.can_fetch("Googlebot", url):
-            yield f"robots.txt blocks Googlebot from {url}"
+    yield from check_robots(root / "robots.txt")
 
 
 if __name__ == "__main__":
