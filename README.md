@@ -127,6 +127,10 @@ Each badge's artwork, accessible label and destination must agree on the platfor
 
 Each language in `scripts/locales` has a complete catalog. The filename supplies the language tag, with a lowercase path on disk. English stays at the root and supplies the default alternative. The renderer links equivalent pages in the language picker and head, with a self-canonical URL per translation. Account, policy and terms pages remain at their original English URLs. No language detection or redirect is required.
 
+The renderer also creates one English press kit per game at `/press/<slug>.zip`. Check the play links, contact information and images in the ZIP after changing the English copy or artwork. Translated guides label these downloads as English.
+
+Use the [Potato Jam channel](https://www.youtube.com/channel/UC4MdFt44ZbFW0_kDp1rSdJg/videos) for trailer and walkthrough metadata. Check that the guide loads without YouTube requests, even after scrolling to the videos. Opening one video should create one privacy-enhanced player, and closing it should remove the player. With JavaScript disabled, expanding the same control should reveal the direct video link.
+
 The sitemap includes the homepage, guides, privacy policy and terms. Omit redirects, verification files, duplicate paths and the direct-use account form. The PHP-style directories send visitors to the current legal pages with an immediate HTML refresh and a fallback link. Use `https://potatojam.com/policy.html` and `https://potatojam.com/tou.html` in new listings.
 
 ### Guide sources
