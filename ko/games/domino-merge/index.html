@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domino Merge! – 주사위 합치기 | Potato Jam</title>
+    <meta name="description" content="Domino Merge! – 5×5 칸에 같은 눈의 주사위를 모아 더 큰 숫자를 만드세요.">
+    <link rel="canonical" href="https://potatojam.com/ko/games/domino-merge/">
+    <link rel="alternate" hreflang="be" href="https://potatojam.com/be/games/domino-merge/">
+    <link rel="alternate" hreflang="de" href="https://potatojam.com/de/games/domino-merge/">
+    <link rel="alternate" hreflang="en" href="https://potatojam.com/games/domino-merge/">
+    <link rel="alternate" hreflang="es" href="https://potatojam.com/es/games/domino-merge/">
+    <link rel="alternate" hreflang="ja" href="https://potatojam.com/ja/games/domino-merge/">
+    <link rel="alternate" hreflang="ko" href="https://potatojam.com/ko/games/domino-merge/">
+    <link rel="alternate" hreflang="pt-BR" href="https://potatojam.com/pt-br/games/domino-merge/">
+    <link rel="alternate" hreflang="sv" href="https://potatojam.com/sv/games/domino-merge/">
+    <link rel="alternate" hreflang="th" href="https://potatojam.com/th/games/domino-merge/">
+    <link rel="alternate" hreflang="uk" href="https://potatojam.com/uk/games/domino-merge/">
+    <link rel="alternate" hreflang="x-default" href="https://potatojam.com/games/domino-merge/">
+    <style>
+        .languages {
+            position: relative;
+            z-index: 4;
+            font-size: 14px;
+            color: var(--ink);
+        }
+
+        .languages summary {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 44px;
+            padding: 6px 12px;
+            list-style: none;
+            cursor: pointer;
+            font-weight: 750;
+            border-radius: 24px;
+            background: #eaf0d8;
+        }
+
+        .languages summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .languages summary::after {
+            content: "";
+            width: 5px;
+            height: 5px;
+            margin: -3px 1px 0 2px;
+            border: solid currentColor;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+
+        .languages[open] summary::after {
+            transform: rotate(225deg);
+            margin-top: 3px;
+        }
+
+        .languages ul {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            width: min(328px, 100vw - 42px);
+            max-height: min(65vh, 500px);
+            overflow: auto;
+            margin: 6px 0;
+            padding: 8px;
+            list-style: none;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--paper);
+            box-shadow: 0 8px 26px rgb(61 48 30 / 18%);
+        }
+
+        .languages a {
+            display: block;
+            padding: 10px 12px;
+            min-height: 44px;
+            border-radius: 10px;
+            color: inherit;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .languages [aria-current] {
+            color: #fff;
+            background: #b8322b;
+        }
+
+        .languages a:not([aria-current]):hover,
+        .languages summary:hover {
+            background: #ffebc1;
+        }
+
+        .languages :focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: -3px;
+        }
+
+        /* Preserve the transparent padding in Google's two official badge layouts. */
+        html .store-link img.play-local {
+            width: 135px;
+            max-width: none;
+            height: auto;
+            margin: -6px 0.5px;
+        }
+
+        html[lang="be"] .store-link img.play-local {
+            width: 154px;
+            margin: -9.8px -9px;
+        }
+    </style>
+    <meta property="og:site_name" content="Potato Jam">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Domino Merge! – 주사위 합치기 | Potato Jam">
+    <meta property="og:description" content="Domino Merge! – 5×5 칸에 같은 눈의 주사위를 모아 더 큰 숫자를 만드세요.">
+    <meta property="og:url" content="https://potatojam.com/ko/games/domino-merge/">
+    <meta property="og:image" content="https://potatojam.com/img/optimized/domino-merge-1200.webp">
+    <meta property="og:image:alt" content="Domino Merge!">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    <meta property="og:image:type" content="image/webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="author" content="Potato Jam">
+    <meta name="twitter:title" content="Domino Merge! – 주사위 합치기 | Potato Jam">
+    <meta name="twitter:description" content="Domino Merge! – 5×5 칸에 같은 눈의 주사위를 모아 더 큰 숫자를 만드세요.">
+    <meta name="twitter:image" content="https://potatojam.com/img/optimized/domino-merge-1200.webp">
+    <meta name="twitter:image:alt" content="Domino Merge!">
+    <meta name="twitter:site" content="@potatojam">
+    <meta name="theme-color" content="#fff9e9">
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"모든 게임","item":"https://potatojam.com/ko/"},{"@type":"ListItem","position":2,"name":"Domino Merge!","item":"https://potatojam.com/ko/games/domino-merge/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/ko/games/domino-merge/#game","url":"https://potatojam.com/ko/games/domino-merge/","name":"Domino Merge!","description":"5×5 칸에 같은 눈의 주사위를 모아 더 큰 숫자를 만드세요.","genre":"주사위 합치기","image":"https://potatojam.com/img/optimized/domino-merge-1200.webp","screenshot":"https://potatojam.com/img/guides/domino-merge.webp","applicationCategory":"GameApplication","gamePlatform":["Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://play.google.com/store/apps/details?id=com.potatojam.dominomerge\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/domino-merge"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/domino-merge"},"operatingSystem":["Android"],"installUrl":["https://play.google.com/store/apps/details?id=com.potatojam.dominomerge\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"Domino Merge! Dice Puzzle - Gameplay Trailer","uploadDate":"2026-11-20T10:24:47-08:00","duration":"PT0M20S","url":"https://www.youtube.com/watch?v=b4sczb-Lhhg","thumbnailUrl":"https://i.ytimg.com/vi/b4sczb-Lhhg/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/b4sczb-Lhhg"}]}]}</script>
+    <link rel="stylesheet" href="/css/game.css">
+    <style>
+        .videos {
+            padding: 0 var(--gutter) 40px;
+        }
+
+        .videos h2 {
+            margin-bottom: 16px;
+            font-size: 28px;
+        }
+
+        .clip {
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--cream);
+        }
+
+        .clip + .clip {
+            margin-top: 12px;
+        }
+
+        .clip summary {
+            display: flex;
+            gap: 8px 14px;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 14px 18px;
+            cursor: pointer;
+            font-weight: 750;
+            list-style: none;
+        }
+
+        .clip summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .clip summary::before {
+            content: "";
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--coral) center / 16px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='white' d='M3 0L16 8L3 16Z'/%3E%3C/svg%3E");
+        }
+
+        .clip[open] summary::before {
+            background-image: linear-gradient(white, white);
+            background-size: 16px 3px;
+        }
+
+        .clip summary span {
+            margin-inline-start: auto;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .clip summary:hover, .clip[open] summary {
+            color: var(--coral);
+        }
+
+        .clip summary:focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: 3px;
+            border-radius: 16px;
+        }
+
+        .clip iframe {
+            display: block;
+            margin-inline: auto;
+            width: min(100%, 840px);
+            aspect-ratio: 16 / 9;
+            border: 0;
+            background: #151515;
+        }
+
+        .clip a {
+            display: inline-block;
+            margin: 12px 18px 16px;
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#how-to-play">게임 방법으로 이동</a>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="/ko/" aria-label="Potato Jam 홈">
+                <img src="/img/optimized/logo-300.webp" width="300" height="154" alt="Potato Jam">
+            </a>
+            <nav class="crumbs" aria-label="모든 게임">
+                <a class="all-games" href="/ko/#games">모든 게임</a>
+                <span aria-hidden="true">›</span>
+                <span aria-current="page">Domino Merge!</span>
+            </nav>
+            <nav aria-label="주 메뉴">
+                <a href="#support">고객 지원</a>
+            </nav>
+            <details class="languages">
+                <summary aria-label="언어 · 한국어">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/>
+                    </svg>
+                    KO
+                </summary>
+                <ul>
+                    <li><a href="/be/games/domino-merge/" lang="be" hreflang="be">Беларуская</a></li>
+                    <li><a href="/de/games/domino-merge/" lang="de" hreflang="de">Deutsch</a></li>
+                    <li><a href="/games/domino-merge/" lang="en" hreflang="en">English</a></li>
+                    <li><a href="/es/games/domino-merge/" lang="es" hreflang="es">Español</a></li>
+                    <li><a href="/ja/games/domino-merge/" lang="ja" hreflang="ja">日本語</a></li>
+                    <li><a href="/ko/games/domino-merge/" lang="ko" hreflang="ko" aria-current="page">한국어</a></li>
+                    <li><a href="/pt-br/games/domino-merge/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+                    <li><a href="/sv/games/domino-merge/" lang="sv" hreflang="sv">Svenska</a></li>
+                    <li><a href="/th/games/domino-merge/" lang="th" hreflang="th">ไทย</a></li>
+                    <li><a href="/uk/games/domino-merge/" lang="uk" hreflang="uk">Українська</a></li>
+                </ul>
+            </details>
+        </header>
+        <main>
+            <section class="intro" aria-labelledby="game-title">
+                <div class="title">
+                    <p class="genre">주사위 합치기</p>
+                    <h1 id="game-title">Domino Merge!</h1>
+                </div>
+                <picture class="cover">
+                    <source media="(max-width: 740px)" srcset="/img/optimized/icon-domino-merge-128.webp 128w, /img/optimized/icon-domino-merge-240.webp 240w, /img/optimized/icon-domino-merge-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="384" height="384">
+                    <img src="/img/optimized/domino-merge-800.webp" srcset="/img/optimized/domino-merge-480.webp 480w, /img/optimized/domino-merge-800.webp 800w, /img/optimized/domino-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
+                </picture>
+                <p class="summary">5×5 칸에 같은 눈의 주사위를 모아 더 큰 숫자를 만드세요.</p>
+                <div class="game-stores">
+                    <a class="store-link" href="https://play.google.com/store/apps/details?id=com.potatojam.dominomerge&amp;referrer=utm_source%3Dpotatojam" aria-label="Google Play에서 다운로드 — Domino Merge!">
+                        <img class="play-local" src="/img/badges/ko/google-play.png" width="646" height="250" alt="Google Play에서 다운로드">
+                    </a>
+                    <a class="store-link" href="https://poki.com/en/g/domino-merge" aria-label="Poki에서 플레이 — Domino Merge!">
+                        <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Poki에서 플레이">
+                    </a>
+                </div>
+            </section>
+
+            <section class="guide" id="how-to-play" aria-labelledby="guide-title">
+                <div>
+                    <h2 id="guide-title">Domino Merge! 플레이 방법</h2>
+                    <ol>
+                        <li>놓기 전에 주사위 쌍을 눌러 돌리세요.</li>
+                        <li>같은 주사위가 세 개 이상 붙으면 눈이 하나 늘어요.</li>
+                        <li>보너스 주사위 세 개를 모으면 주변이 비워져요.</li>
+                    </ol>
+                    <div class="example">
+                        <h3>플레이 예시</h3>
+                        <p>4 두 개 사이에 4를 놓으세요. 위아래에 5가 있으면 새로 생긴 5가 바로 합쳐져 6이 돼요.</p>
+                    </div>
+                </div>
+                <figure class="portrait">
+                    <img src="/img/guides/domino-merge.webp" width="540" height="960" alt="가운데 줄의 4 사이로 이동하는 파란색 4." loading="lazy" decoding="async">
+                    <figcaption>새 주사위가 생길 위치를 생각하세요.</figcaption>
+                </figure>
+            </section>
+
+            <section class="videos" aria-labelledby="video-title">
+                <h2 id="video-title">게임 영상</h2>
+                <details class="clip" data-video="b4sczb-Lhhg">
+                    <summary>게임 예고편 <span>YouTube · 0:20</span></summary>
+                    <a href="https://www.youtube.com/watch?v=b4sczb-Lhhg" rel="noreferrer">YouTube에서 보기</a>
+                </details>
+            </section>
+            <script>
+                // A closed preview makes no player, thumbnail or API requests.
+                for (const clip of document.querySelectorAll(".clip")) {
+                    clip.addEventListener("toggle", () => {
+                        const current = clip.querySelector("iframe");
+                        if (!clip.open) {
+                            if (current) current.remove();
+                            return;
+                        }
+                        if (current) return;
+                        const player = document.createElement("iframe");
+                        player.title = document.getElementById("game-title").textContent + " — " + clip.querySelector("summary").textContent;
+                        player.allowFullscreen = true;
+                        player.referrerPolicy = "strict-origin-when-cross-origin";
+                        player.src = "https://www.youtube-nocookie.com/embed/" + clip.dataset.video;
+                        clip.insertBefore(player, clip.querySelector("a"));
+                    });
+                }
+            </script>
+
+            <section class="related" aria-labelledby="related-title">
+                <h2 id="related-title">추천 게임</h2>
+                <div class="recommendations">
+                        <a href="/ko/games/color-merge-lines/">
+                            <img src="/img/optimized/icon-color-merge-lines-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Color Merge Lines</strong>같은 숫자를 일자나 ㄱ자로 모으세요.</span>
+                        </a>
+                        <a href="/ko/games/travel-merge/">
+                            <img src="/img/optimized/icon-travel-merge-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Travel Merge</strong>간식을 합치고 여행객을 위해 섬을 꾸며 보세요.</span>
+                        </a>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer" id="support">
+            <p>도움이 필요하세요? <a href="mailto:support@potatojam.com">support@potatojam.com</a></p>
+            <nav aria-label="약관 및 고객 지원">
+                <a href="/press/domino-merge.zip" download>보도 자료 (ZIP)</a>
+                <a href="/policy.html">개인정보 처리방침 (영어)</a>
+                <a href="/tou.html">이용약관 (영어)</a>
+            </nav>
+            <p class="fineprint" lang="en">© Potato Jam · Google Play and the Google Play logo are trademarks of Google LLC.</p>
+        </footer>
+    </div>
+</body>
+</html>

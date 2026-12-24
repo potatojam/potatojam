@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Merge Lines – 数字と色のパズル | Potato Jam</title>
+    <meta name="description" content="Color Merge Lines – 空いたマスを通って点を動かします。合体した数字は移動先に残ります。">
+    <link rel="canonical" href="https://potatojam.com/ja/games/color-merge-lines/">
+    <link rel="alternate" hreflang="be" href="https://potatojam.com/be/games/color-merge-lines/">
+    <link rel="alternate" hreflang="de" href="https://potatojam.com/de/games/color-merge-lines/">
+    <link rel="alternate" hreflang="en" href="https://potatojam.com/games/color-merge-lines/">
+    <link rel="alternate" hreflang="es" href="https://potatojam.com/es/games/color-merge-lines/">
+    <link rel="alternate" hreflang="ja" href="https://potatojam.com/ja/games/color-merge-lines/">
+    <link rel="alternate" hreflang="ko" href="https://potatojam.com/ko/games/color-merge-lines/">
+    <link rel="alternate" hreflang="pt-BR" href="https://potatojam.com/pt-br/games/color-merge-lines/">
+    <link rel="alternate" hreflang="sv" href="https://potatojam.com/sv/games/color-merge-lines/">
+    <link rel="alternate" hreflang="th" href="https://potatojam.com/th/games/color-merge-lines/">
+    <link rel="alternate" hreflang="uk" href="https://potatojam.com/uk/games/color-merge-lines/">
+    <link rel="alternate" hreflang="x-default" href="https://potatojam.com/games/color-merge-lines/">
+    <style>
+        .languages {
+            position: relative;
+            z-index: 4;
+            font-size: 14px;
+            color: var(--ink);
+        }
+
+        .languages summary {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 44px;
+            padding: 6px 12px;
+            list-style: none;
+            cursor: pointer;
+            font-weight: 750;
+            border-radius: 24px;
+            background: #eaf0d8;
+        }
+
+        .languages summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .languages summary::after {
+            content: "";
+            width: 5px;
+            height: 5px;
+            margin: -3px 1px 0 2px;
+            border: solid currentColor;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+
+        .languages[open] summary::after {
+            transform: rotate(225deg);
+            margin-top: 3px;
+        }
+
+        .languages ul {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            width: min(328px, 100vw - 42px);
+            max-height: min(65vh, 500px);
+            overflow: auto;
+            margin: 6px 0;
+            padding: 8px;
+            list-style: none;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--paper);
+            box-shadow: 0 8px 26px rgb(61 48 30 / 18%);
+        }
+
+        .languages a {
+            display: block;
+            padding: 10px 12px;
+            min-height: 44px;
+            border-radius: 10px;
+            color: inherit;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .languages [aria-current] {
+            color: #fff;
+            background: #b8322b;
+        }
+
+        .languages a:not([aria-current]):hover,
+        .languages summary:hover {
+            background: #ffebc1;
+        }
+
+        .languages :focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: -3px;
+        }
+
+        /* Preserve the transparent padding in Google's two official badge layouts. */
+        html .store-link img.play-local {
+            width: 135px;
+            max-width: none;
+            height: auto;
+            margin: -6px 0.5px;
+        }
+
+        html[lang="be"] .store-link img.play-local {
+            width: 154px;
+            margin: -9.8px -9px;
+        }
+    </style>
+    <meta property="og:site_name" content="Potato Jam">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Color Merge Lines – 数字と色のパズル | Potato Jam">
+    <meta property="og:description" content="Color Merge Lines – 空いたマスを通って点を動かします。合体した数字は移動先に残ります。">
+    <meta property="og:url" content="https://potatojam.com/ja/games/color-merge-lines/">
+    <meta property="og:image" content="https://potatojam.com/img/ColorMergeLines.jpg">
+    <meta property="og:image:alt" content="Color Merge Lines">
+    <meta property="og:image:width" content="628">
+    <meta property="og:image:height" content="628">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta name="twitter:card" content="summary">
+    <meta name="author" content="Potato Jam">
+    <meta name="twitter:title" content="Color Merge Lines – 数字と色のパズル | Potato Jam">
+    <meta name="twitter:description" content="Color Merge Lines – 空いたマスを通って点を動かします。合体した数字は移動先に残ります。">
+    <meta name="twitter:image" content="https://potatojam.com/img/ColorMergeLines.jpg">
+    <meta name="twitter:image:alt" content="Color Merge Lines">
+    <meta name="twitter:site" content="@potatojam">
+    <meta name="theme-color" content="#fff9e9">
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ゲーム一覧","item":"https://potatojam.com/ja/"},{"@type":"ListItem","position":2,"name":"Color Merge Lines","item":"https://potatojam.com/ja/games/color-merge-lines/"}]},{"@type":["VideoGame","WebApplication"],"@id":"https://potatojam.com/ja/games/color-merge-lines/#game","url":"https://potatojam.com/ja/games/color-merge-lines/","name":"Color Merge Lines","description":"空いたマスを通って点を動かします。合体した数字は移動先に残ります。","genre":"数字と色のパズル","image":"https://potatojam.com/img/ColorMergeLines.jpg","screenshot":"https://potatojam.com/img/ColorMergeLines.jpg","applicationCategory":"GameApplication","gamePlatform":["Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://poki.com/en/g/color-merge-lines"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/color-merge-lines"},"browserRequirements":"HTML5"}]}</script>
+    <link rel="stylesheet" href="/css/game.css">
+</head>
+<body>
+    <a class="skip-link" href="#how-to-play">遊び方へ</a>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="/ja/" aria-label="Potato Jam ホーム">
+                <img src="/img/optimized/logo-300.webp" width="300" height="154" alt="Potato Jam">
+            </a>
+            <nav class="crumbs" aria-label="ゲーム一覧">
+                <a class="all-games" href="/ja/#games">ゲーム一覧</a>
+                <span aria-hidden="true">›</span>
+                <span aria-current="page">Color Merge Lines</span>
+            </nav>
+            <nav aria-label="メインメニュー">
+                <a href="#support">サポート</a>
+            </nav>
+            <details class="languages">
+                <summary aria-label="言語 · 日本語">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/>
+                    </svg>
+                    JA
+                </summary>
+                <ul>
+                    <li><a href="/be/games/color-merge-lines/" lang="be" hreflang="be">Беларуская</a></li>
+                    <li><a href="/de/games/color-merge-lines/" lang="de" hreflang="de">Deutsch</a></li>
+                    <li><a href="/games/color-merge-lines/" lang="en" hreflang="en">English</a></li>
+                    <li><a href="/es/games/color-merge-lines/" lang="es" hreflang="es">Español</a></li>
+                    <li><a href="/ja/games/color-merge-lines/" lang="ja" hreflang="ja" aria-current="page">日本語</a></li>
+                    <li><a href="/ko/games/color-merge-lines/" lang="ko" hreflang="ko">한국어</a></li>
+                    <li><a href="/pt-br/games/color-merge-lines/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+                    <li><a href="/sv/games/color-merge-lines/" lang="sv" hreflang="sv">Svenska</a></li>
+                    <li><a href="/th/games/color-merge-lines/" lang="th" hreflang="th">ไทย</a></li>
+                    <li><a href="/uk/games/color-merge-lines/" lang="uk" hreflang="uk">Українська</a></li>
+                </ul>
+            </details>
+        </header>
+        <main>
+            <section class="intro" aria-labelledby="game-title">
+                <div class="title">
+                    <p class="genre">数字と色のパズル</p>
+                    <h1 id="game-title">Color Merge Lines</h1>
+                </div>
+                <picture class="cover cover--logo">
+                    <source media="(max-width: 740px)" srcset="/img/optimized/icon-color-merge-lines-128.webp 128w, /img/optimized/icon-color-merge-lines-240.webp 240w, /img/optimized/icon-color-merge-lines-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="384" height="384">
+                    <img src="/img/optimized/color-merge-lines-logo-490.webp" width="490" height="216" alt="" fetchpriority="high">
+                </picture>
+                <p class="summary">空いたマスを通って点を動かします。合体した数字は移動先に残ります。</p>
+                <div class="game-stores">
+                    <a class="store-link" href="https://poki.com/en/g/color-merge-lines" aria-label="Pokiで遊ぶ — Color Merge Lines">
+                        <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Pokiで遊ぶ">
+                    </a>
+                </div>
+            </section>
+
+            <section class="guide" id="how-to-play" aria-labelledby="guide-title">
+                <div>
+                    <h2 id="guide-title">Color Merge Linesの遊び方</h2>
+                    <ol>
+                        <li>点と、そこから行ける空きマスを選びます。</li>
+                        <li>同じ点を上下左右に3つ以上つなげます。</li>
+                        <li>数字が1つ大きな点に変わります。</li>
+                    </ol>
+                    <div class="example">
+                        <h3>手順の例</h3>
+                        <p>赤い1を右の隙間に入れます。中央が空いたままなら左下の黄色い2をそこへ動かします。2が3つそろって青い3になります。</p>
+                    </div>
+                </div>
+                <figure>
+                    <img src="/img/ColorMergeLines.jpg" width="628" height="628" alt="右に赤い1、上と左下に黄色い2。" loading="lazy" decoding="async">
+                    <figcaption>新しい点の位置も確認しましょう。</figcaption>
+                </figure>
+            </section>
+
+            <section class="related" aria-labelledby="related-title">
+                <h2 id="related-title">こちらもおすすめ</h2>
+                <div class="recommendations">
+                        <a href="/ja/games/domino-merge/">
+                            <img src="/img/optimized/icon-domino-merge-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Domino Merge!</strong>サイコロのペアを回して連鎖を狙おう。</span>
+                        </a>
+                        <a href="/ja/games/1010-color-match/">
+                            <img src="/img/optimized/icon-1010-color-match-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>1010 Color Match</strong>同じ色のブロックを3つ以上つなげよう。</span>
+                        </a>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer" id="support">
+            <p>お困りですか？ <a href="mailto:support@potatojam.com">support@potatojam.com</a></p>
+            <nav aria-label="規約とサポート">
+                <a href="/press/color-merge-lines.zip" download>プレスキット (ZIP)</a>
+                <a href="/policy.html">プライバシーポリシー（英語）</a>
+                <a href="/tou.html">利用規約（英語）</a>
+            </nav>
+            <p class="fineprint" lang="en">© Potato Jam</p>
+        </footer>
+    </div>
+</body>
+</html>
