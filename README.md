@@ -27,14 +27,20 @@ If you want to use a custom domain:
 ## Site Structure
 
 - `index.html` - Homepage with game portfolio and inline responsive styles
+- `games/<slug>/index.html` - Game guides served at `/games/<slug>/`
+- `onet-master.html` and `onet-paradise.html` - Game guides at their original share URLs
+- `css/game.css` and `img/guides/` - Shared guide styles and optimized gameplay examples
+- `robots.txt` and `sitemap.xml` - Crawler instructions and canonical public pages
 - `policy.html` - Privacy policy
 - `tou.html` - Terms of Use and Software License
 - `eula.html` - Compatibility redirect to `tou.html` for existing links
+- `policy.php/index.html` and `eula.php/index.html` - Static redirects for old store links
 - `accounts.html` - Account deletion request form
 - `css/` - Stylesheets
 - `img/` - Images and game screenshots
 - `img/optimized/` - Responsive WebP images delivered by the homepage
 - `scripts/optimize-images.py` - Rebuilds the responsive image variants
+- `scripts/check-seo.py` - Checks the catalog links, metadata and sitemap
 - `_config.yml` - GitHub Pages publishing exclusions for repository documentation and scripts
 - `fonts/` - Custom fonts
 
@@ -101,7 +107,38 @@ GitHub Pages currently serves static assets with a 10-minute cache lifetime. Bro
 
 Temporary mockups, generated working images, and preview screenshots belong in the ignored `output/` directory; only the final assets used by the site are committed.
 
-GitHub Pages excludes `README.md` and the `scripts/` directory from deployment through `_config.yml`, keeping these maintenance files off the public website and out of search results. The local Python preview serves the repository directly and does not apply these publishing exclusions. `accounts.html` remains available at its direct URL, without a link on the homepage.
+GitHub Pages excludes `README.md`, `scripts/` and `output/` from deployment through `_config.yml`. The local Python preview serves the repository directly and does not apply these publishing exclusions. `accounts.html` remains available at its direct URL, without a link on the homepage.
+
+## Maintaining game guides
+
+1. Link the game title on the homepage to its guide. Keep the cover and play badges linked directly to the verified editions. Check the publisher and platform before adding a store link.
+2. Match the guide's H1 to the homepage title. Write a distinct page title, description and worked example. Check the moves against the board, including any differences between editions. Update the image dimensions, alt text and caption together.
+3. Use the same HTTPS address for the canonical, Open Graph URL and sitemap entry. Keep the two Onet URLs ending in `.html`. Use a trailing slash for guides under `/games/`. Link related titles through their preferred addresses.
+4. Run `python3 scripts/check-seo.py`. To test the published file layout with the GitHub Pages gem installed, run `github-pages build --destination output/site` and `python3 scripts/check-seo.py output/site`. The checks run offline. Test the external play links separately.
+
+The sitemap includes the homepage, guides, privacy policy and terms. Omit redirects, verification files, duplicate paths and the direct-use account form. The PHP-style directories send visitors to the current legal pages with an immediate HTML refresh and a fallback link. Use `https://potatojam.com/policy.html` and `https://potatojam.com/tou.html` in new listings.
+
+### Guide sources
+
+The examples use the English Google Play listings reviewed on 24 December 2026 and the corresponding web games linked from the catalog. Screenshot numbers count still images from one, skipping trailers. The order can change. Identify the board by its caption when refreshing the local WebP files in `img/guides/`. The homepage optimization script does not generate these files.
+
+| Game | Google Play listing or studio source | Image |
+| --- | --- | --- |
+| Travel Merge | Studio project `travel-merge/store/google-play/travel-merge.json` | `03-fill-orders.png` |
+| Merge Summer | [Match & Serve](https://play.google.com/store/apps/details?id=com.potatojam.mergesummer) | 3 |
+| King of Mahjong | [Onet Puzzle](https://play.google.com/store/apps/details?id=com.potatojam.onet.mahjong.king) | 2 |
+| Market Sort | [Goods Match](https://play.google.com/store/apps/details?id=com.potatojam.market.sort) | 1 |
+| Bring Me Cakes | [Fairy Maze](https://play.google.com/store/apps/details?id=com.bringmecakes) | 1 |
+| Onet Master | Studio project `onet-master/store-listings/google-play/onet-master.json` | `02-match-pairs.png` |
+| 1010 Color Match | [Block Puzzle](https://play.google.com/store/apps/details?id=com.potatojam.colormatch1010) | 2 |
+| Domino Merge! | [Dice Puzzle](https://play.google.com/store/apps/details?id=com.potatojam.dominomerge) | 1 |
+| Classic Solitaire Klondike | [Classic Solitaire Klondike](https://play.google.com/store/apps/details?id=com.potatojam.classic.solitaire.klondike) | 1 |
+| Color Merge Lines | [Web game](https://poki.com/en/g/color-merge-lines) and studio illustration | `img/ColorMergeLines.jpg` |
+| Numbers | [Brain Match Game](https://play.google.com/store/apps/details?id=com.potatojam.two.numbers) | 1 |
+| Onet Paradise | [Connect 2 Tiles](https://play.google.com/store/apps/details?id=com.potatojam.onet_paradise.match_two_tiles) | 2 |
+| Monster Duo | [Onet Monster Duo](https://play.google.com/store/apps/details?id=com.potatojam.onet.monster.duo) | 2 |
+
+ProGamesLab publishes the last two Android listings. Onet Paradise retains its existing Android link with a publisher credit. Monster Duo links to the web game. Travel Merge and Onet Master use studio materials and link to Poki until their public mobile listings can be verified.
 
 ## Legal pages
 
