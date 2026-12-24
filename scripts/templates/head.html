@@ -3,6 +3,15 @@
     <title>{{ title }}</title>
     <meta name="description" content="{{ description }}">
     <link rel="canonical" href="{{ canonical }}">
+{% if languages|length > 1 %}
+{% for code in languages %}
+    <link rel="alternate" hreflang="{{ code }}" href="{{ site }}{{ localized(code, path) }}">
+{% endfor %}
+    <link rel="alternate" hreflang="x-default" href="{{ site }}{{ path }}">
+    <style>
+{{ language_css | safe | indent(8, true) }}
+    </style>
+{% endif %}
     <meta property="og:site_name" content="Potato Jam">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{{ title }}">

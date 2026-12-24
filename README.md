@@ -92,6 +92,7 @@ Store badge source files are stored locally in `img/badges/`. Logos and letterin
 - `poki-light.svg`: the supplied light Poki badge from the `Badge` asset folder.
 - `app-store.svg`: [Apple's official black App Store badge](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg).
 - `google-play.svg`: the English digital SVG from [Google's Partner Marketing Hub](https://partnermarketinghub.withgoogle.com/brands/google-play/google-play/lockups-icons-badges/#badges), downloaded on October 17, 2026.
+- Language folders contain unmodified official artwork from [Google Play](https://play.google.com/intl/en_us/badges/) and [Apple Marketing Tools](https://tools.applemediaservices.com/). The Ukrainian Google file uses the source identifier `ua`. Apple's tool returned English for Belarusian and Ukrainian, so both pages use the English Apple artwork with translated accessible labels.
 
 All badges have a 136 × 40 px visible frame with 10 px of clear space on every side. App Store and Google Play use matching black CSS frames, with only their original border edges clipped so the artwork is not stretched. The App Store badge comes first where available. Badges wrap on smaller screens instead of shrinking. Source guidelines: [Apple's badge guidelines](https://developer.apple.com/app-store/marketing/guidelines/) and the Google guidelines linked above; the uniform framing is a site-specific presentation adjustment.
 
@@ -123,6 +124,8 @@ Use Python 3.9 or newer with `python3 -m pip install -r scripts/requirements.txt
 The checker expects `robots.txt` to allow every crawler at `/` and list the canonical sitemap once. If that policy changes, update the check and its tests together. Run `python3 scripts/test_check_seo.py` to test the checker with temporary copies of the site.
 
 Each badge's artwork, accessible label and destination must agree on the platform. Keep the same play URLs on the homepage and guide. Record separately published editions that appear only on a guide in `GUIDE_ONLY` in the checker, along with their publisher credit.
+
+Each language in `scripts/locales` has a complete catalog. The filename supplies the language tag, with a lowercase path on disk. English stays at the root and supplies the default alternative. The renderer links equivalent pages in the language picker and head, with a self-canonical URL per translation. Account, policy and terms pages remain at their original English URLs. No language detection or redirect is required.
 
 The sitemap includes the homepage, guides, privacy policy and terms. Omit redirects, verification files, duplicate paths and the direct-use account form. The PHP-style directories send visitors to the current legal pages with an immediate HTML refresh and a fallback link. Use `https://potatojam.com/policy.html` and `https://potatojam.com/tou.html` in new listings.
 

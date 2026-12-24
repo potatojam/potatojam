@@ -93,6 +93,10 @@ a:focus-visible {
     padding: 16px var(--gutter);
 }
 
+.site-header nav:not(.crumbs) {
+    margin-left: auto;
+}
+
 .brand img {
     width: 134px;
 }
@@ -157,6 +161,7 @@ nav a:hover {
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 0.12em;
+    overflow-wrap: anywhere;
 }
 
 .summary {

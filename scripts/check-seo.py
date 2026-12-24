@@ -5,6 +5,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from pathlib import Path
+import re
 import sys
 import xml.etree.ElementTree as ET
 
@@ -47,6 +48,10 @@ class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
         self.canonicals = []
+        self.lang = ""
+        self.alternates = []
+        self.switches = []
+        self.social_urls = []
         self.descriptions = []
         self.headings = []
         self.titles = []
@@ -65,7 +70,9 @@ class Page(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         classes = (attrs.get("class") or "").split()
-        if tag in ("title", "h1"):
+        if tag == "html":
+            self.lang = attrs.get("lang", "")
+        elif tag in ("title", "h1"):
             self.capture = tag
             self.parts = []
         elif tag == "article" and "game-card" in classes:
@@ -75,6 +82,8 @@ class Page(HTMLParser):
             self.in_related = True
         elif tag == "a":
             self.link = Link(attrs.get("href") or "", attrs.get("aria-label") or "")
+            if "hreflang" in attrs:
+                self.switches.append((attrs["hreflang"], self.link.href))
             if "store-link" in classes:
                 stores = self.card.stores if self.card else self.stores
                 stores.append(self.link)
@@ -93,11 +102,15 @@ class Page(HTMLParser):
             self.parts = []
         elif tag == "link" and "canonical" in (attrs.get("rel") or "").lower().split():
             self.canonicals.append(attrs.get("href", ""))
+        elif tag == "link" and "alternate" in (attrs.get("rel") or "").lower().split():
+            self.alternates.append((attrs.get("hreflang"), attrs.get("href")))
         elif tag == "meta":
             content = (attrs.get("content") or "").strip()
             name = (attrs.get("name") or "").lower()
             if name == "description":
                 self.descriptions.append(content)
+            if attrs.get("property") == "og:url":
+                self.social_urls.append(content)
             if name in ("robots", "googlebot"):
                 directives = content.lower().replace(",", " ").split()
                 if "noindex" in directives or "none" in directives:
@@ -176,6 +189,59 @@ def check_robots(path):
         yield "robots.txt should advertise the canonical sitemap exactly once"
 
 
+def language_folders(root):
+    return sorted(p.parent.name for p in root.glob("*/index.html")
+                  if re.fullmatch(r"[a-z]{2}(-[a-z]{2})?", p.parent.name))
+
+
+def check_languages(root, pages, guides, paths):
+    prefixes = {"en": ""}
+    for folder in language_folders(root):
+        language, _, country = folder.partition("-")
+        code = language + ("-" + country.upper() if country else "")
+        prefixes[code] = "/" + folder
+    for base in sorted(guides | {"/"}):
+        destinations = [(lang, prefix + base) for lang, prefix in prefixes.items()]
+        alternates = [(lang, SITE + path) for lang, path in destinations]
+        alternates.append(("x-default", SITE + base))
+        for lang, path in destinations:
+            paths.add(path)
+            file = root / path.lstrip("/")
+            page = pages[base] if lang == "en" else Page(file / "index.html" if path.endswith("/") else file)
+            if page.lang != lang or page.canonicals != [SITE + path] or page.social_urls != [SITE + path] or page.noindex:
+                yield f"{path} incorrect language, canonical, sharing URL or indexing policy"
+            if len(prefixes) > 1:
+                if Counter(page.alternates) != Counter(alternates):
+                    yield f"{path} incorrect hreflang alternates"
+                if Counter(page.switches) != Counter(destinations):
+                    yield f"{path} language menu must link to every equivalent page"
+            if lang == "en":
+                continue
+            for field in ("titles", "headings", "descriptions"):
+                values = getattr(page, field)
+                if len(values) != 1 or not values[0]:
+                    yield f"{path} needs one nonempty value for {field}"
+            if page.descriptions == pages[base].descriptions:
+                yield f"{path} needs a localized description"
+            prefix = prefixes[lang]
+            if base == "/":
+                if len(page.cards) != len(pages["/"].cards):
+                    yield f"{path} game count differs from the original catalog"
+                for card, original in zip(page.cards, pages["/"].cards):
+                    if (len(card.links) != 1 or card.covers != 1 or card.titles != original.titles
+                            or [a.href for a in card.links] != [prefix + a.href for a in original.links]
+                            or [a.href for a in card.stores] != [a.href for a in original.stores]):
+                        yield f"{path} wrong title, guide link or store badge for {original.titles}"
+            else:
+                if page.headings != pages[base].headings:
+                    yield f"{path} game title differs from its catalog entry"
+                if [a.href for a in page.stores] != [a.href for a in pages[base].stores]:
+                    yield f"{path} store links differ from the English guide"
+                if [(a.href, a.label) for a in page.recommendations] != [
+                        (prefix + a.href, a.label) for a in pages[base].recommendations]:
+                    yield f"{path} incorrect localized recommendations"
+
+
 def check(root):
     guides = {"/onet-master.html", "/onet-paradise.html"}
     guides.update(f"/games/{p.parent.name}/" for p in (root / "games").glob("*/index.html"))
@@ -220,6 +286,7 @@ def check(root):
             if link.href == path or link.href not in guides or pages[link.href].headings != [link.label]:
                 yield f"{path} invalid recommendation {link.label!r} linking to {link.href!r}"
 
+    yield from check_languages(root, pages, guides, paths)
     ns = {"s": SITEMAP_NS}
     sitemap = ET.parse(root / "sitemap.xml").getroot()
     if sitemap.tag != f"{{{SITEMAP_NS}}}urlset":

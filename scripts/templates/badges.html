@@ -1,12 +1,18 @@
 {% macro badge(key, url, name, publisher='') -%}
 {% set label = {'poki-light': ui.poki, 'google-play': ui.google, 'app-store': ui.apple}[key] %}
 {% set width = {'poki-light': 136, 'app-store': 120, 'google-play': 135}[key] %}
-{% set framed = key != 'poki-light' %}
+{% set localized_play = key == 'google-play' and lang != 'en' %}
+{% set local_apple = key == 'app-store' and lang not in ('en', 'be', 'uk') %}
+{% set framed = key != 'poki-light' and not localized_play %}
 <a class="store-link" href="{{ url }}" aria-label="{{ label }} — {{ name }}{% if publisher %}{{ ' by ' if lang == 'en' else ' · ' }}{{ publisher }}{% endif %}">
 {% if framed %}
     <span class="store-badge-frame">
 {% endif %}
-    {{ '    ' if framed else '' }}<img src="{{ asset }}img/badges/{{ key }}.svg" width="{{ width }}" height="40" alt="{{ label }}"{% if home %} loading="lazy" decoding="async"{% endif %}>
+{% if localized_play %}
+    <img class="play-local" src="/img/badges/{{ lang | lower }}/google-play.png" width="646" height="250" alt="{{ label }}"{% if home %} loading="lazy" decoding="async"{% endif %}>
+{% else %}
+    {{ '    ' if framed else '' }}<img src="{{ asset }}img/badges/{% if local_apple %}{{ lang | lower }}/{% endif %}{{ key }}.svg" width="{{ width }}" height="40" alt="{{ label }}"{% if home %} loading="lazy" decoding="async"{% endif %}>
+{% endif %}
 {% if framed %}
     </span>
 {% endif %}

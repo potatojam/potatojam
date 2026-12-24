@@ -21,7 +21,11 @@ class CheckSEOTests(unittest.TestCase):
         directory = tempfile.TemporaryDirectory()
         self.addCleanup(directory.cleanup)
         self.site = Path(directory.name)
-        for pattern in ("*.html", "games/*/index.html", "robots.txt", "sitemap.xml"):
+        patterns = ["*.html", "games/*/index.html", "robots.txt", "sitemap.xml"]
+        for locale in (ROOT / "scripts/locales").glob("*.json"):
+            if locale.stem != "en":
+                patterns.append(locale.stem.lower() + "/**/*.html")
+        for pattern in patterns:
             for source in ROOT.glob(pattern):
                 copy = self.site / source.relative_to(ROOT)
                 copy.parent.mkdir(parents=True, exist_ok=True)

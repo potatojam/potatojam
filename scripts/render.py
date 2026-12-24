@@ -79,6 +79,9 @@ def render():
             SITE, slug, game, locales["en"]["games"][slug], videos.get(slug, []))
     env.globals.update(
         variants=variants, catalog=catalog, guide_data=guide_data, site=SITE,
+        localized=localized,
+        languages={k: v["ui"]["language"] for k, v in locales.items()},
+        language_css=(TEMPLATES / "languages.css").read_text(encoding="utf-8").rstrip(),
         home_css=(TEMPLATES / "home.css").read_text(encoding="utf-8").rstrip(),
         video_css=(TEMPLATES / "videos.css").read_text(encoding="utf-8").rstrip(),
     )
@@ -107,7 +110,7 @@ def render():
                 description = text.get("description", f'{game["name"]} – {text["summary"]}')
             template = env.get_template("home.html" if home else "guide.html")
             yield url, template.render(
-                lang=lang, ui=ui, copy=copy, home=home, root=localized(lang, "/"),
+                lang=lang, path=path, ui=ui, copy=copy, home=home, root=localized(lang, "/"),
                 prefix=localized(lang, ""), asset="" if home and lang == "en" else "/",
                 slug=slug, game=game, text=text, videos=videos.get(slug, []),
                 title=title, description=description, canonical=SITE + url, image=SITE + image,
