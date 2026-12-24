@@ -1,0 +1,243 @@
+{
+  "ui": {
+    "language": "Español",
+    "press": "Kit de prensa",
+    "choose": "Idioma",
+    "home": "Inicio de Potato Jam",
+    "navigation": "Menú principal",
+    "games": "Juegos",
+    "about": "Nosotros",
+    "support": "Ayuda",
+    "skip": "Ir a los juegos",
+    "hello": "Hola, somos Potato Jam",
+    "heading": "Juegos de lógica|y de cartas",
+    "intro": "Une fichas, combina postres o juega al solitario. Elige un juego en Poki o descárgalo en tu móvil.",
+    "explore": "Ver los juegos",
+    "pick": "Una pequeña aventura",
+    "all": "Nuestros juegos",
+    "breakTime": "Una partida para descansar",
+    "feature": "Un cuento clásico",
+    "tagline": "Un pequeño estudio con mucha imaginación",
+    "made": "Juegos de Potato Jam",
+    "studio": "Creamos rompecabezas y juegos de cartas para navegador, Android y iPhone. Prueba el solitario o guía a Caperucita Roja por el bosque.",
+    "wolf": "Lobo de cuento con gafas",
+    "defold": "Creado con Defold",
+    "contact": "Contáctanos",
+    "privacy": "Política de privacidad (EN)",
+    "terms": "Condiciones de uso (EN)",
+    "legal": "Información legal y ayuda",
+    "guide": "Guía de {game}",
+    "poki": "Jugar en Poki",
+    "apple": "Descargar en el App Store",
+    "google": "Descargar en Google Play",
+    "more": "Más juegos para probar",
+    "catalog": "Todos los juegos",
+    "how": "Cómo jugar a {game}",
+    "skipHow": "Ir a las instrucciones",
+    "help": "¿Necesitas ayuda?",
+    "example": "Ejemplo de jugada",
+    "videos": "Vídeos del juego",
+    "trailer": "Tráiler del juego",
+    "walkthrough": "Solución de los niveles 1 a 11",
+    "youtube": "Ver en YouTube"
+  },
+  "title": "Potato Jam | Juegos de lógica y de cartas",
+  "description": "Une fichas, combina postres o juega al solitario. Elige un juego en Poki o descárgalo en tu móvil.",
+  "games": {
+    "travel-merge": {
+      "genre": "Pícnic en la isla",
+      "card": "Combina aperitivos y prepara la isla para los viajeros.",
+      "summary": "Reúne comida y accesorios de playa para completar pedidos y ganar monedas.",
+      "steps": [
+        "Toca la cesta y consulta los pedidos.",
+        "Arrastra un objeto sobre otro igual para crear uno nuevo.",
+        "Entrega cada pedido en cuanto esté completo."
+      ],
+      "example": [
+        "Dale la hamburguesa y la bebida a la viajera con gafas. Ganarás 60 monedas y liberarás dos casillas."
+      ],
+      "alt": "El pedido de hamburguesa y bebida tiene dos marcas verdes.",
+      "caption": "Guarda el flamenco inflable para el pedido de la izquierda."
+    },
+    "merge-summer": {
+      "genre": "Cafetería junto al mar",
+      "card": "Prepara helados y gofres para tus clientes.",
+      "summary": "Combina postres en la cafetería de verano y abre espacio para nuevas recetas.",
+      "steps": [
+        "Mira qué piden los clientes.",
+        "Une dos gofres para preparar uno con plátano.",
+        "Entrega los postres y usa las monedas para despejar la zona."
+      ],
+      "example": [
+        "Tienes 145 monedas y el pedido de la derecha vale 12. Con 157 puedes abrir la casilla de arriba que cuesta 150."
+      ],
+      "alt": "Un pedido de 12 monedas junto a una casilla de 150.",
+      "caption": "Hay una casilla más barata a la izquierda por 15 monedas."
+    },
+    "king-of-mahjong": {
+      "genre": "Mahjong de joyas",
+      "card": "Conecta joyas iguales para ganar estrellas.",
+      "summary": "Cuanto más largo sea el camino libre entre joyas, más estrellas ganarás. Prueba el reto diario del calendario o el maratón.",
+      "steps": [
+        "Elige dos joyas idénticas.",
+        "Únelas sin atravesar otras fichas y con un máximo de dos giros de 90 grados.",
+        "Elimina todas las parejas."
+      ],
+      "example": [
+        "Desde la joya roja superior, baja, gira a la izquierda y vuelve a bajar hasta la otra joya."
+      ],
+      "alt": "Una estela de estrellas une dos joyas rojas.",
+      "caption": "Una pareja cercana puede abrir un camino largo."
+    },
+    "market-sort": {
+      "genre": "Ordenar productos",
+      "card": "Coloca cada tipo de fruta en su propia caja.",
+      "summary": "Ordena productos del supermercado en Poki sin instalar nada en tu navegador o descarga el juego para Android.",
+      "steps": [
+        "Selecciona el grupo más cercano a la abertura de la caja.",
+        "Pásalo a una caja vacía o con productos iguales si caben todos.",
+        "Llena cada caja con un solo producto."
+      ],
+      "example": [
+        "Mueve las tres fresas junto a la cuarta. Así completas una caja y conservas la vacía para la próxima jugada."
+      ],
+      "alt": "Tres fresas se mueven hacia un estante con una sola fresa.",
+      "caption": "Aparta la naranja para llegar al kiwi."
+    },
+    "bring-me-cakes": {
+      "genre": "Laberinto de cuento",
+      "card": "Guía a Caperucita Roja hasta la abuela y evita a los lobos.",
+      "summary": "Recoge los pasteles del bosque. En el vídeo encontrarás la solución de los niveles 1 a 11.",
+      "steps": [
+        "Desliza el dedo en una de las cuatro direcciones. Caperucita avanza hasta chocar con un obstáculo.",
+        "Pasa por los pasteles y vigila a los lobos.",
+        "Llega a la salida. Puedes deshacer un movimiento o pedir una pista a la abuela."
+      ],
+      "example": [
+        "Traza la ruta al revés desde el pastel. Busca un árbol que detenga a Caperucita justo donde necesita girar."
+      ],
+      "alt": "Caperucita a la izquierda, tres lobos y dos pasteles en el laberinto.",
+      "caption": "Antes de usar la dinamita, comprueba si necesitas el obstáculo para frenar."
+    },
+    "onet-master": {
+      "genre": "Conectar parejas en línea",
+      "card": "Une parejas de fichas con dos giros como máximo.",
+      "summary": "Juega en Poki y encuentra las parejas de frutas, dulces y joyas.",
+      "steps": [
+        "Toca dos imágenes iguales.",
+        "Busca una ruta libre con dos giros de 90 grados como máximo.",
+        "Despeja el tablero. Las fichas pueden cambiar de sitio tras cada jugada."
+      ],
+      "example": [
+        "Desde una fresa, ve a la derecha, baja y gira a la izquierda. Son tres tramos y solo dos giros."
+      ],
+      "alt": "Una línea amarilla une dos fresas.",
+      "caption": "Si necesitas otro giro, elimina antes una pareja que bloquee el paso."
+    },
+    "1010-color-match": {
+      "genre": "Bloques de colores 10×10",
+      "card": "Agrupa tres o más bloques del mismo color.",
+      "summary": "Encaja piezas en una cuadrícula de 10×10 y elimina varios grupos en una sola jugada para hacer un combo.",
+      "steps": [
+        "Arrastra la pieza a casillas vacías.",
+        "Los grupos de tres o más bloques del mismo color unidos por los lados desaparecen.",
+        "Intenta eliminar dos colores a la vez."
+      ],
+      "example": [
+        "Coloca el cuadrado azul encima de cualquiera de los dos bloques azules con gemas moradas. El grupo de tres libera las dos gemas."
+      ],
+      "alt": "Dos bloques azules con gemas en el centro.",
+      "caption": "El contacto por las esquinas no cuenta."
+    },
+    "domino-merge": {
+      "genre": "Combinar dados",
+      "card": "Gira parejas de dados y crea reacciones en cadena.",
+      "summary": "Une dados iguales en un tablero de 5×5 para aumentar su valor.",
+      "steps": [
+        "Toca la pareja para girarla antes de colocarla.",
+        "Tres o más dados iguales juntos se convierten en uno de valor superior.",
+        "Combina tres dados especiales para despejar las casillas vecinas."
+      ],
+      "example": [
+        "Pon un cuatro entre los otros dos. Si hay un cinco arriba y otro abajo, el nuevo cinco se convertirá en un seis."
+      ],
+      "alt": "Un cuatro azul se mueve entre otros dos cuatros.",
+      "caption": "Planea dónde quedará el nuevo dado."
+    },
+    "solitaire-klondike": {
+      "genre": "Solitario Klondike sin anuncios",
+      "card": "Una aplicación ligera y gratuita para jugar sin conexión ni anuncios.",
+      "summary": "Juega al solitario sin conexión y sin anuncios en una app ligera y gratuita para Android y iPhone. En el navegador, prueba Solitaire Klondike 2.0 en Poki.",
+      "steps": [
+        "Ordena las siete columnas de mayor a menor alternando rojo y negro.",
+        "Destapa cartas y roba del mazo. Solo un rey puede iniciar una columna vacía.",
+        "Completa los cuatro palos del as al rey en sus pilas."
+      ],
+      "example": [
+        "Pon el tres de diamantes sobre el cuatro de picas de la segunda columna. El cuatro de diamantes también es rojo y no sirve."
+      ],
+      "alt": "Un tres de diamantes en la tercera columna y dos cuatros a la vista.",
+      "caption": "Intenta descubrir una carta antes de robar otra."
+    },
+    "color-merge-lines": {
+      "genre": "Combinar puntos de colores",
+      "card": "Forma líneas o figuras en L con números iguales.",
+      "summary": "Mueve los puntos por casillas libres. El número nuevo aparece en la casilla de destino.",
+      "steps": [
+        "Elige un punto y una casilla vacía a la que puedas llegar.",
+        "Junta al menos tres puntos iguales por los lados.",
+        "El grupo se convierte en un punto con el número siguiente."
+      ],
+      "example": [
+        "Lleva el 1 rojo al hueco de la derecha. Si el centro sigue libre, mueve allí el 2 amarillo de abajo a la izquierda. Los tres doses forman un 3 azul."
+      ],
+      "alt": "Unos rojos a la derecha y dos doses amarillos.",
+      "caption": "Observa dónde aparecen los puntos nuevos."
+    },
+    "numbers": {
+      "genre": "Parejas de números",
+      "card": "Busca números iguales o parejas que sumen diez.",
+      "summary": "Elimina dos cincos o un cuatro y un seis. ¿Qué pareja abre la siguiente jugada?",
+      "steps": [
+        "Busca números en la misma fila o columna.",
+        "Entre ellos solo puede haber casillas vacías.",
+        "Despeja el tablero. En Android puedes añadir copias de los números restantes."
+      ],
+      "example": [
+        "En Android puedes unir los doses amarillos en diagonal. En ambas versiones, comprueba el final de una fila y el inicio de la siguiente."
+      ],
+      "alt": "Dos cincos en vertical y dos doses en diagonal.",
+      "caption": "Compara también el primer y el último número del tablero."
+    },
+    "onet-paradise": {
+      "genre": "Parejas tropicales",
+      "card": "Une fichas a tu ritmo o a contrarreloj.",
+      "summary": "Busca parejas de motivos playeros en Poki. ProGamesLab publica la versión para Android.",
+      "steps": [
+        "Elige dos fichas iguales.",
+        "Traza una ruta libre con un máximo de dos giros, incluso por fuera del tablero.",
+        "Elimina las parejas para completar el nivel."
+      ],
+      "example": [
+        "En Poki, Normal ofrece niveles, Leisure dura mientras haya movimientos y Time empieza con 60 segundos. En Android puedes probar el maratón."
+      ],
+      "alt": "Una línea amarilla pasa por encima de dos anclas.",
+      "caption": "Sube, avanza hacia un lado y baja hasta la otra ancla."
+    },
+    "monster-duo": {
+      "genre": "Monstruos del bosque",
+      "card": "Encuentra a los gemelos y devuelve la vida al bosque.",
+      "summary": "Ayuda a cada espíritu del bosque a encontrar a su pareja en Poki.",
+      "steps": [
+        "Compara el color y cuenta los ojos.",
+        "Une la pareja con una línea libre de hasta dos giros.",
+        "Despeja el tablero para descubrir nuevos espíritus."
+      ],
+      "example": [
+        "Los monstruos morados de tres ojos se unen en tres tramos por el hueco central. Los naranjas de la derecha están juntos y se conectan en línea recta."
+      ],
+      "alt": "Dos grupos de monstruos separados por un pasillo.",
+      "caption": "Busca nuevas rutas tras eliminar cada pareja."
+    }
+  }
+}

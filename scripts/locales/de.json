@@ -1,0 +1,243 @@
+{
+  "ui": {
+    "language": "Deutsch",
+    "press": "Pressepaket",
+    "choose": "Sprache",
+    "home": "Potato Jam Startseite",
+    "navigation": "Hauptmenü",
+    "games": "Spiele",
+    "about": "Über uns",
+    "support": "Hilfe",
+    "skip": "Zu den Spielen",
+    "hello": "Hallo, wir sind Potato Jam",
+    "heading": "Denkspiele und|Kartenspiele",
+    "intro": "Finde Paare, kombiniere Desserts oder leg eine Runde Solitär. Spiele auf Poki oder lade ein Spiel auf dein Handy.",
+    "explore": "Spiele entdecken",
+    "pick": "Ein kleines Abenteuer",
+    "all": "Unsere Spiele",
+    "breakTime": "Eine Runde für die Pause",
+    "feature": "Ein beliebtes Märchen",
+    "tagline": "Kleines Studio mit viel Fantasie",
+    "made": "Spiele von Potato Jam",
+    "studio": "Wir entwickeln Denkspiele und Kartenspiele für Browser, Android und iPhone. Leg eine Patience oder hilf Rotkäppchen aus dem Waldlabyrinth.",
+    "wolf": "Märchenwolf mit Brille",
+    "defold": "Mit Defold entwickelt",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz (EN)",
+    "terms": "Nutzungsbedingungen (EN)",
+    "legal": "Rechtliches und Hilfe",
+    "guide": "Spielanleitung für {game}",
+    "poki": "Auf Poki spielen",
+    "apple": "Im App Store laden",
+    "google": "Bei Google Play herunterladen",
+    "more": "Weitere Spiele",
+    "catalog": "Alle Spiele",
+    "how": "So spielst du {game}",
+    "skipHow": "Zur Anleitung",
+    "help": "Brauchst du Hilfe?",
+    "example": "Beispielzug",
+    "videos": "Spielvideos",
+    "trailer": "Spieltrailer",
+    "walkthrough": "Lösung für Level 1 bis 11",
+    "youtube": "Auf YouTube ansehen"
+  },
+  "title": "Potato Jam | Denkspiele und Kartenspiele",
+  "description": "Finde Paare, kombiniere Desserts oder leg eine Runde Solitär. Spiele auf Poki oder lade ein Spiel auf dein Handy.",
+  "games": {
+    "travel-merge": {
+      "genre": "Inselpicknick",
+      "card": "Kombiniere Snacks und richte die Insel ein.",
+      "summary": "Stelle Essen und Strandzubehör für Reisende zusammen. Für jede Lieferung gibt es Münzen.",
+      "steps": [
+        "Tippe auf den Korb und prüfe die Bestellungen.",
+        "Ziehe einen Gegenstand auf einen gleichen, um etwas Neues zu erhalten.",
+        "Liefere die fertige Bestellung aus."
+      ],
+      "example": [
+        "Gib der Reisenden mit Brille den Burger und das Getränk. So bekommst du 60 Münzen und zwei freie Felder."
+      ],
+      "alt": "Burger und Getränk sind grün abgehakt.",
+      "caption": "Hebe den rosa Flamingo für den Auftrag links auf."
+    },
+    "merge-summer": {
+      "genre": "Strandcafé",
+      "card": "Serviere deinen Gästen Waffeln und Eis.",
+      "summary": "Kombiniere Süßspeisen im Sommercafé und schaffe Platz für neue Rezepte.",
+      "steps": [
+        "Schau nach, was die Gäste bestellen.",
+        "Aus zwei Waffeln wird eine Bananenwaffel.",
+        "Serviere die Bestellung und entferne mit den Münzen Pflanzen."
+      ],
+      "example": [
+        "Du hast 145 Münzen und bekommst rechts weitere 12. Mit 157 kannst du das Feld für 150 oben freischalten."
+      ],
+      "alt": "Eine fertige Bestellung für 12 Münzen und ein gesperrtes Feld für 150.",
+      "caption": "Links gibt es ein günstigeres Feld für 15 Münzen."
+    },
+    "king-of-mahjong": {
+      "genre": "Mahjong mit Edelsteinen",
+      "card": "Verbinde gleiche Edelsteine und sammle Sterne.",
+      "summary": "Je länger der freie Weg zwischen den Steinen, desto mehr Sterne bekommst du. Probiere die Tagesaufgabe im Kalender oder den Marathon.",
+      "steps": [
+        "Wähle zwei gleiche Edelsteine aus.",
+        "Verbinde sie auf freiem Weg mit höchstens zwei rechtwinkligen Kurven.",
+        "Entferne alle Paare."
+      ],
+      "example": [
+        "Gehe vom oberen roten Stein nach unten, nach links und wieder nach unten zum zweiten Stein."
+      ],
+      "alt": "Eine Sternenspur verbindet zwei rote Edelsteine.",
+      "caption": "Ein kurzes Paar kann einen langen Weg öffnen."
+    },
+    "market-sort": {
+      "genre": "Lebensmittel sortieren",
+      "card": "Sortiere jede Obstsorte in eine eigene Kiste.",
+      "summary": "Sortiere Waren direkt im Browser auf Poki ohne Installation oder lade das Spiel für Android herunter.",
+      "steps": [
+        "Wähle die vordere Gruppe einer Kiste.",
+        "Verschiebe sie in eine leere Kiste oder zu gleichen Waren, wenn genug Platz ist.",
+        "Fülle jede Kiste mit einer einzigen Sorte."
+      ],
+      "example": [
+        "Lege die drei Erdbeeren zur vierten. So wird die Kiste voll und die leere bleibt für den nächsten Zug frei."
+      ],
+      "alt": "Drei Erdbeeren bewegen sich zu einer einzelnen Erdbeere.",
+      "caption": "Räume die Orange zur Seite, um an die Kiwi zu kommen."
+    },
+    "bring-me-cakes": {
+      "genre": "Märchenlabyrinth",
+      "card": "Führe Rotkäppchen an den Wölfen vorbei zur Großmutter.",
+      "summary": "Sammle Kuchen im Wald. Das Video zeigt dir die Lösung für Level 1 bis 11.",
+      "steps": [
+        "Wische nach oben, unten, links oder rechts. Rotkäppchen rutscht bis zum nächsten Hindernis.",
+        "Sammle unterwegs Kuchen und achte auf die Wölfe.",
+        "Erreiche den Ausgang. Nimm bei Bedarf einen Zug zurück oder bitte die Großmutter um einen Tipp."
+      ],
+      "example": [
+        "Plane vom Kuchen aus rückwärts. Welcher Baum hält Rotkäppchen genau dort auf, wo sie abbiegen muss?"
+      ],
+      "alt": "Rotkäppchen links, drei Wölfe und zwei Kuchen im Labyrinth.",
+      "caption": "Überlege vor dem Einsatz von Dynamit, ob du das Hindernis zum Bremsen brauchst."
+    },
+    "onet-master": {
+      "genre": "Paare verbinden",
+      "card": "Verbinde gleiche Bilder mit höchstens zwei Kurven.",
+      "summary": "Finde auf Poki die passenden Paare unter Früchten, Süßigkeiten und Edelsteinen.",
+      "steps": [
+        "Wähle zwei gleiche Bilder.",
+        "Der Weg muss frei sein und darf höchstens zwei rechte Winkel haben.",
+        "Räume das Feld ab. Die Steine können nachrücken."
+      ],
+      "example": [
+        "Gehe von der Erdbeere nach rechts, nach unten und dann nach links. Das sind drei Strecken und nur zwei Kurven."
+      ],
+      "alt": "Eine gelbe Linie verbindet zwei Erdbeeren.",
+      "caption": "Brauchst du eine dritte Kurve, entferne zuerst ein anderes Paar."
+    },
+    "1010-color-match": {
+      "genre": "Farbblöcke auf 10×10 Feldern",
+      "card": "Bilde Gruppen aus mindestens drei gleichfarbigen Blöcken.",
+      "summary": "Lege Formen auf das 10×10-Feld und räume mehrere Farbgruppen in einem Zug ab.",
+      "steps": [
+        "Ziehe eine Form auf freie Felder.",
+        "Mindestens drei gleichfarbige Blöcke mit gemeinsamen Kanten verschwinden.",
+        "Löse zwei Gruppen gleichzeitig auf, um eine Kombo zu erzielen."
+      ],
+      "example": [
+        "Setze das blaue Quadrat über einen der beiden blauen Blöcke mit lila Edelsteinen. Die Dreiergruppe gibt beide Steine frei."
+      ],
+      "alt": "Zwei blaue Blöcke mit Edelsteinen in der Mitte.",
+      "caption": "Berührungen an den Ecken zählen nicht."
+    },
+    "domino-merge": {
+      "genre": "Würfel kombinieren",
+      "card": "Drehe Würfelpaare und starte Kettenreaktionen.",
+      "summary": "Verbinde gleiche Würfel auf einem 5×5-Feld, um höhere Augenzahlen zu erreichen.",
+      "steps": [
+        "Tippe vor dem Ablegen auf das Paar, um es zu drehen.",
+        "Mindestens drei benachbarte gleiche Würfel ergeben einen mit einem Auge mehr.",
+        "Drei Bonuswürfel räumen die umliegenden Felder ab."
+      ],
+      "example": [
+        "Lege die Vier zwischen die beiden anderen Vieren. Liegen oben und unten schon Fünfen, wird aus der neuen Fünf gleich eine Sechs."
+      ],
+      "alt": "Eine blaue Vier passt in die Lücke zwischen zwei Vieren.",
+      "caption": "Überlege, wo der neue Würfel landet."
+    },
+    "solitaire-klondike": {
+      "genre": "Klondike Solitär ohne Werbung",
+      "card": "Eine kleine kostenlose App für Solitär ohne Werbung, auch offline.",
+      "summary": "Spiele Solitär offline und ohne Werbung in einer kleinen kostenlosen App für Android und iPhone. Im Browser gibt es Solitaire Klondike 2.0 auf Poki.",
+      "steps": [
+        "Lege die Karten in sieben Spalten absteigend und abwechselnd rot und schwarz aus.",
+        "Decke verdeckte Karten auf und ziehe vom Stapel. Nur ein König darf eine leere Spalte beginnen.",
+        "Baue für jede Kartenfarbe einen Stapel vom Ass bis zum König auf."
+      ],
+      "example": [
+        "Lege die Karo-Drei auf die Pik-Vier in der zweiten Spalte. Die Karo-Vier ist ebenfalls rot und passt daher nicht."
+      ],
+      "alt": "Die Karo-Drei in der dritten Spalte und zwei offene Vieren.",
+      "caption": "Versuche vor dem Nachziehen eine Karte aufzudecken."
+    },
+    "color-merge-lines": {
+      "genre": "Farbpunkte verbinden",
+      "card": "Bilde Reihen oder Winkel aus gleichen Zahlen.",
+      "summary": "Verschiebe Punkte über freie Felder. Die neue Zahl bleibt am Ziel liegen.",
+      "steps": [
+        "Wähle einen Punkt und ein erreichbares leeres Feld.",
+        "Verbinde mindestens drei gleiche Punkte über ihre Seiten.",
+        "Aus ihnen wird ein Punkt mit der nächsthöheren Zahl."
+      ],
+      "example": [
+        "Schiebe die rote Eins in die Lücke rechts. Bleibt die Mitte frei, ziehe die gelbe Zwei von links unten dorthin. Drei Zweien ergeben eine blaue Drei."
+      ],
+      "alt": "Rote Einsen rechts und zwei gelbe Zweien.",
+      "caption": "Achte darauf, wo neue Punkte erscheinen."
+    },
+    "numbers": {
+      "genre": "Zahlenpaare",
+      "card": "Finde gleiche Zahlen oder Paare mit der Summe zehn.",
+      "summary": "Entferne zwei Fünfen oder eine Vier und eine Sechs. Welches Paar macht den nächsten Zug möglich?",
+      "steps": [
+        "Suche in derselben Zeile oder Spalte.",
+        "Dazwischen dürfen nur leere Felder liegen.",
+        "Leere das Feld. Auf Android kannst du die übrigen Zahlen kopieren und anfügen."
+      ],
+      "example": [
+        "Auf Android lassen sich die gelben Zweien diagonal verbinden. Prüfe in beiden Versionen das Zeilenende und den Anfang der nächsten Zeile."
+      ],
+      "alt": "Zwei Fünfen untereinander und zwei Zweien diagonal.",
+      "caption": "Vergleiche auch die erste und letzte Zahl auf dem Feld."
+    },
+    "onet-paradise": {
+      "genre": "Tropische Paare",
+      "card": "Finde Paare in Ruhe oder gegen die Uhr.",
+      "summary": "Verbinde Strandmotive auf Poki. Die Android-Version erscheint bei ProGamesLab.",
+      "steps": [
+        "Wähle zwei gleiche Motive.",
+        "Finde einen freien Weg mit höchstens zwei Kurven, auch am äußeren Rand entlang.",
+        "Entferne alle Paare, um das Level zu beenden."
+      ],
+      "example": [
+        "Auf Poki bietet Normal einzelne Level. Leisure läuft, solange du Züge hast, und Time startet mit 60 Sekunden. Auf Android gibt es einen Marathon."
+      ],
+      "alt": "Eine gelbe Linie verläuft über zwei Ankern.",
+      "caption": "Gehe nach oben, zur Seite und zum anderen Anker hinunter."
+    },
+    "monster-duo": {
+      "genre": "Waldmonster",
+      "card": "Finde die Zwillinge und erwecke den Wald zum Leben.",
+      "summary": "Hilf auf Poki jedem Waldgeist, seinen Zwilling zu finden.",
+      "steps": [
+        "Vergleiche Farbe und Augenzahl.",
+        "Verbinde das Paar mit einer freien Linie mit höchstens zwei Kurven.",
+        "Räume das Feld ab und entdecke neue Geister."
+      ],
+      "example": [
+        "Die lila Monster mit drei Augen erreichst du in drei Abschnitten durch die Mitte. Die orangefarbenen Nachbarn rechts verbindest du direkt."
+      ],
+      "alt": "Zwei Monstergruppen mit einer Lücke in der Mitte.",
+      "caption": "Suche nach jedem Paar nach neuen Wegen."
+    }
+  }
+}

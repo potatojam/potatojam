@@ -1,0 +1,243 @@
+{
+  "ui": {
+    "language": "Português (Brasil)",
+    "press": "Kit de imprensa",
+    "choose": "Idioma",
+    "home": "Início da Potato Jam",
+    "navigation": "Menu principal",
+    "games": "Jogos",
+    "about": "Sobre nós",
+    "support": "Suporte",
+    "skip": "Ir para os jogos",
+    "hello": "Olá, somos a Potato Jam",
+    "heading": "Quebra-cabeças|e jogos de cartas",
+    "intro": "Forme pares, combine sobremesas ou jogue Paciência. Divirta-se na Poki ou baixe um jogo no celular.",
+    "explore": "Explorar jogos",
+    "pick": "Uma aventura rapidinha",
+    "all": "Nossos jogos",
+    "breakTime": "Uma partida na hora da pausa",
+    "feature": "Um conto de fadas",
+    "tagline": "Um estúdio pequeno com muita imaginação",
+    "made": "Jogos da Potato Jam",
+    "studio": "Criamos jogos de raciocínio e de cartas para navegador, Android e iPhone. Que tal jogar Paciência ou guiar a Chapeuzinho Vermelho pela floresta?",
+    "wolf": "Lobo de óculos de um conto de fadas",
+    "defold": "Feito com Defold",
+    "contact": "Fale com a gente",
+    "privacy": "Política de privacidade (EN)",
+    "terms": "Termos de uso (EN)",
+    "legal": "Termos e suporte",
+    "guide": "Guia de {game}",
+    "poki": "Jogar na Poki",
+    "apple": "Baixar na App Store",
+    "google": "Baixar no Google Play",
+    "more": "Outros jogos para experimentar",
+    "catalog": "Todos os jogos",
+    "how": "Como jogar {game}",
+    "skipHow": "Ir para as instruções",
+    "help": "Precisa de ajuda?",
+    "example": "Exemplo de jogada",
+    "videos": "Vídeos do jogo",
+    "trailer": "Trailer do jogo",
+    "walkthrough": "Passo a passo das fases 1 a 11",
+    "youtube": "Assistir no YouTube"
+  },
+  "title": "Potato Jam | Quebra-cabeças e jogos de cartas",
+  "description": "Forme pares, combine sobremesas ou jogue Paciência. Divirta-se na Poki ou baixe um jogo no celular.",
+  "games": {
+    "travel-merge": {
+      "genre": "Piquenique na ilha",
+      "card": "Combine lanches e prepare a ilha para receber os turistas.",
+      "summary": "Junte itens iguais para montar pedidos de comida e acessórios de praia. Cada entrega rende moedas.",
+      "steps": [
+        "Toque na cesta e confira os pedidos.",
+        "Arraste um item até outro igual para criar um novo.",
+        "Entregue o pedido assim que estiver completo."
+      ],
+      "example": [
+        "A viajante de óculos já pode receber o hambúrguer e a bebida. A entrega rende 60 moedas e libera dois espaços."
+      ],
+      "alt": "O hambúrguer e a bebida estão marcados em verde.",
+      "caption": "Guarde a boia de flamingo para o pedido da esquerda."
+    },
+    "merge-summer": {
+      "genre": "Café à beira-mar",
+      "card": "Prepare waffles e sorvetes para os clientes.",
+      "summary": "Combine doces no café de verão e use as moedas para abrir espaço para novas receitas.",
+      "steps": [
+        "Confira os pedidos no balcão.",
+        "Junte dois waffles para fazer um waffle de banana.",
+        "Entregue os doces e retire as plantas com as moedas."
+      ],
+      "example": [
+        "Você tem 145 moedas. O pedido da direita rende mais 12. Com 157, já dá para liberar a casa de 150 lá em cima."
+      ],
+      "alt": "Pedido pronto de 12 moedas e uma casa bloqueada de 150.",
+      "caption": "À esquerda há uma opção de apenas 15 moedas."
+    },
+    "king-of-mahjong": {
+      "genre": "Mahjong de joias",
+      "card": "Ligue joias iguais e ganhe estrelas.",
+      "summary": "Quanto maior o caminho livre entre as joias, mais estrelas você ganha. Experimente o desafio diário do calendário ou a maratona.",
+      "steps": [
+        "Escolha duas joias iguais.",
+        "Ligue as peças sem cruzar outras e faça no máximo duas curvas de 90 graus.",
+        "Remova todos os pares."
+      ],
+      "example": [
+        "A partir da joia vermelha de cima, desça, vire à esquerda e desça de novo até a outra."
+      ],
+      "alt": "Uma trilha de estrelas liga duas joias vermelhas.",
+      "caption": "Um par próximo pode abrir um caminho longo."
+    },
+    "market-sort": {
+      "genre": "Organize o mercado",
+      "card": "Separe as frutas e deixe cada caixa com um só produto.",
+      "summary": "Organize as compras no navegador pela Poki sem instalar nada ou baixe o jogo para Android.",
+      "steps": [
+        "Escolha o grupo na frente da caixa.",
+        "Mova o grupo para uma caixa vazia ou junto de produtos iguais se houver espaço.",
+        "Complete cada caixa com um tipo de produto."
+      ],
+      "example": [
+        "Junte os três morangos ao que está sozinho. A caixa fica cheia e a vazia continua disponível."
+      ],
+      "alt": "Três morangos a caminho da prateleira com um morango.",
+      "caption": "Tire a laranja da frente para alcançar o kiwi."
+    },
+    "bring-me-cakes": {
+      "genre": "Labirinto de conto de fadas",
+      "card": "Leve os bolinhos até a vovó sem esbarrar nos lobos.",
+      "summary": "Guie a Chapeuzinho Vermelho pela floresta. Veja no vídeo como passar pelas fases 1 a 11.",
+      "steps": [
+        "Deslize o dedo para cima, para baixo ou para os lados. Ela só para ao encontrar um obstáculo.",
+        "Pegue os bolinhos e observe os lobos.",
+        "Chegue à saída. Se precisar, desfaça a jogada ou peça uma dica à vovó."
+      ],
+      "example": [
+        "Trace o caminho de volta a partir do bolinho. Procure uma árvore que faça a menina parar no ponto certo para virar."
+      ],
+      "alt": "Chapeuzinho à esquerda, três lobos e dois bolinhos no labirinto.",
+      "caption": "Antes de usar a dinamite, veja se vai precisar do obstáculo."
+    },
+    "onet-master": {
+      "genre": "Jogo de ligar pares",
+      "card": "Ligue figuras iguais com até duas curvas.",
+      "summary": "Jogue na Poki e encontre pares de frutas, doces e joias antes de limpar o tabuleiro.",
+      "steps": [
+        "Toque em duas peças iguais.",
+        "O caminho precisa estar livre e pode ter até duas curvas de 90 graus.",
+        "Elimine todos os pares. As peças podem mudar de lugar."
+      ],
+      "example": [
+        "Saia do morango pela direita, desça e siga para a esquerda. São três trechos e só duas curvas."
+      ],
+      "alt": "Uma linha amarela liga os morangos.",
+      "caption": "Se faltar uma curva, retire outro par primeiro."
+    },
+    "1010-color-match": {
+      "genre": "Blocos coloridos 10×10",
+      "card": "Combine três ou mais blocos da mesma cor.",
+      "summary": "Encaixe peças na grade 10×10 e faça combos eliminando vários grupos na mesma jogada.",
+      "steps": [
+        "Arraste a peça para casas livres.",
+        "Três ou mais blocos da mesma cor unidos pelos lados desaparecem.",
+        "Tente eliminar duas cores de uma só vez."
+      ],
+      "example": [
+        "Ponha o quadrado azul acima de um dos dois blocos azuis com joias roxas. O trio libera as duas joias."
+      ],
+      "alt": "Dois blocos azuis com joias no centro do tabuleiro.",
+      "caption": "Encostar só as pontas não vale."
+    },
+    "domino-merge": {
+      "genre": "Jogo de juntar dados",
+      "card": "Gire os pares de dados para criar reações em cadeia.",
+      "summary": "Combine dados iguais num tabuleiro 5×5 para aumentar a pontuação de cada dado.",
+      "steps": [
+        "Toque no par para girar antes de encaixar.",
+        "Três ou mais dados iguais vizinhos viram um dado de valor maior.",
+        "Junte três dados especiais para limpar a área ao redor."
+      ],
+      "example": [
+        "Coloque o quatro entre os outros dois quatros. Se já houver um cinco acima e outro abaixo, o novo cinco vira um seis na hora."
+      ],
+      "alt": "Um quatro azul entra no espaço entre outros dois.",
+      "caption": "Planeje onde o novo dado vai aparecer."
+    },
+    "solitaire-klondike": {
+      "genre": "Paciência Klondike sem anúncios",
+      "card": "Um jogo leve e grátis para jogar offline no celular, sem anúncios.",
+      "summary": "Jogue Paciência offline e sem anúncios em um app leve e grátis para Android e iPhone. No navegador, experimente Solitaire Klondike 2.0 na Poki.",
+      "steps": [
+        "Nas sete colunas, alterne vermelho e preto em ordem decrescente.",
+        "Vire as cartas escondidas e compre do monte. Só um rei pode iniciar uma coluna vazia.",
+        "Separe os quatro naipes do ás ao rei nas pilhas de destino."
+      ],
+      "example": [
+        "Ponha o três de ouros sobre o quatro de espadas na segunda coluna. O quatro de ouros também é vermelho e não serve."
+      ],
+      "alt": "Três de ouros na terceira coluna e dois quatros à vista.",
+      "caption": "Tente revelar uma carta antes de comprar outra."
+    },
+    "color-merge-lines": {
+      "genre": "Fusão de pontos coloridos",
+      "card": "Junte números iguais em linha ou em L.",
+      "summary": "Leve os pontos por casas livres. O número novo fica onde o movimento termina.",
+      "steps": [
+        "Escolha um ponto e uma casa vazia acessível.",
+        "Junte pelo menos três pontos iguais pelos lados.",
+        "O grupo vira um ponto com o número seguinte."
+      ],
+      "example": [
+        "Leve o 1 vermelho ao espaço à direita. Se o centro continuar livre, mova o 2 amarelo do canto inferior esquerdo até lá. Os três formam um 3 azul."
+      ],
+      "alt": "Números 1 vermelhos à direita e dois números 2 amarelos.",
+      "caption": "Observe onde aparecem os novos pontos."
+    },
+    "numbers": {
+      "genre": "Pares de números",
+      "card": "Encontre números iguais ou pares que somam dez.",
+      "summary": "Remova dois números 5 ou um 4 e um 6. Qual par libera a próxima jogada?",
+      "steps": [
+        "Procure pares na mesma linha ou coluna.",
+        "Só pode haver espaços vazios entre os números.",
+        "Limpe o tabuleiro. No Android, você pode adicionar cópias dos números restantes."
+      ],
+      "example": [
+        "No Android dá para juntar os dois números 2 amarelos na diagonal. Nas duas versões, confira o fim de uma linha e o começo da próxima."
+      ],
+      "alt": "Dois números 5 na vertical e dois números 2 na diagonal.",
+      "caption": "Compare também o primeiro e o último número do tabuleiro."
+    },
+    "onet-paradise": {
+      "genre": "Pares tropicais",
+      "card": "Ligue pares no seu ritmo ou contra o relógio.",
+      "summary": "Combine figuras de praia na Poki. A ProGamesLab publica a versão para Android.",
+      "steps": [
+        "Escolha duas peças iguais.",
+        "Faça até duas curvas num caminho livre, inclusive por fora do tabuleiro.",
+        "Remova os pares para concluir a fase."
+      ],
+      "example": [
+        "Na Poki, Normal tem fases, Leisure dura enquanto houver jogadas e Time começa com 60 segundos. No Android, experimente a maratona."
+      ],
+      "alt": "Uma linha amarela passa por cima das duas âncoras.",
+      "caption": "Suba, vá para o lado e desça até a outra âncora."
+    },
+    "monster-duo": {
+      "genre": "Monstros da floresta",
+      "card": "Encontre os gêmeos e devolva a vida à floresta.",
+      "summary": "Ajude cada espírito da floresta a encontrar seu par na Poki.",
+      "steps": [
+        "Compare as cores e conte os olhos.",
+        "Trace uma linha livre com até duas curvas.",
+        "Limpe o tabuleiro para descobrir novos espíritos."
+      ],
+      "example": [
+        "Os monstros roxos de três olhos se ligam em três trechos pelo espaço central. Os laranjas à direita estão lado a lado e se ligam em linha reta."
+      ],
+      "alt": "Dois grupos de monstros separados por uma faixa vazia.",
+      "caption": "Procure novos caminhos depois de cada par."
+    }
+  }
+}
