@@ -135,6 +135,8 @@ Use the [Potato Jam channel](https://www.youtube.com/channel/UC4MdFt44ZbFW0_kDp1
 
 Check a narrow screen and a desktop layout. Scrolling past the previews should make no third-party requests. Clicking Play or pressing Enter or Space should load just the selected privacy-enhanced player and request inline playback. On Bring Me Cakes, switching videos should remove the first player. Closing playback should restore focus to the preview. With JavaScript disabled the same preview links directly to the video on YouTube.
 
+Open and close the Merge Summer trailer on desktop and both videos on the German Bring Me Cakes page at 320 px wide. The title, store badges, video frame and content below the player should stay in place, even when the controls wrap. Tab should skip the hidden controls.
+
 The sitemap includes the homepage, guides, privacy policy and terms. Omit redirects, verification files, duplicate paths and the direct-use account form. The PHP-style directories send visitors to the current legal pages with an immediate HTML refresh and a fallback link. Use `https://potatojam.com/policy.html` and `https://potatojam.com/tou.html` in new listings.
 
 ### Guide sources

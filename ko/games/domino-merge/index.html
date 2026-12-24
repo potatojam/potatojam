@@ -147,6 +147,17 @@
             display: none;
         }
 
+        /* Let the controls use part of the space below the video. */
+        .clip {
+            margin-bottom: -16px;
+        }
+
+        @media (min-width: 951px) {
+            .clip {
+                margin-bottom: -40px;
+            }
+        }
+
         .intro .clip {
             grid-area: art;
         }
@@ -235,24 +246,33 @@
             font-weight: 600;
         }
 
-        .clip-controls:not([hidden]) {
+        .clip-controls {
             display: flex;
-            flex-wrap: wrap;
             justify-content: space-between;
             align-items: center;
-            gap: 0 12px;
+            gap: 12px;
             font-size: 14px;
             font-weight: 700;
+        }
+
+        /* Keep the localized controls in the layout even when their labels wrap. */
+        .clip-controls[hidden] {
+            visibility: hidden;
         }
 
         .clip-controls button, .clip-controls a {
             padding: 10px 0;
         }
 
+        .clip-controls a {
+            text-align: end;
+        }
+
         .clip-controls button {
             border: 0;
             background: transparent;
             font: inherit;
+            text-align: start;
             color: var(--ink);
             cursor: pointer;
         }
