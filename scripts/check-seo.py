@@ -21,6 +21,10 @@ class Page(HTMLParser):
         self.headings = []
         self.titles = []
         self.card_links = []
+        self.card_stores = {}
+        self.stores = set()
+        self.current_stores = None
+        self.in_heading = False
         self.links = set()
         self.noindex = False
         self.capture = None
@@ -29,15 +33,27 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        if tag in ("title", "h1", "h3"):
+        classes = (attrs.get("class") or "").split()
+        if tag in ("title", "h1"):
             self.capture = tag
             self.parts = []
-            self.heading_links = []
+        elif tag == "article" and "game-card" in classes:
+            self.current_stores = set()
+        elif tag == "h3":
+            self.in_heading = True
         elif tag == "a":
-            href = attrs.get("href", "")
+            href = attrs.get("href") or ""
             self.links.add(href)
-            if self.capture == "h3":
-                self.heading_links.append(href)
+            if "store-link" in classes:
+                self.stores.add(href)
+                if self.current_stores is not None:
+                    self.current_stores.add(href)
+            if self.in_heading and self.current_stores is not None:
+                self.capture = tag
+                self.parts = []
+                self.card_url = href
+                # The badges can follow the heading in the same article.
+                self.card_stores[href] = self.current_stores
         elif tag == "link" and "canonical" in (attrs.get("rel") or "").lower().split():
             self.canonicals.append(attrs.get("href", ""))
         elif tag == "meta":
@@ -55,14 +71,18 @@ class Page(HTMLParser):
             self.parts.append(data)
 
     def handle_endtag(self, tag):
+        if tag == "article":
+            self.current_stores = None
+        elif tag == "h3":
+            self.in_heading = False
         if tag == self.capture:
             text = " ".join(" ".join(self.parts).split())
             if tag == "title":
                 self.titles.append(text)
             elif tag == "h1":
                 self.headings.append(text)
-            elif tag == "h3":
-                self.card_links.extend((href, text) for href in self.heading_links)
+            elif tag == "a":
+                self.card_links.append((self.card_url, text))
             self.capture = None
 
 
@@ -91,7 +111,11 @@ def check(root):
     cards = Counter(pages["/"].card_links)
     if cards != expected:
         yield f"Homepage game links missing {list(expected - cards)}, unexpected {list(cards - expected)}"
-    for path in guides:
+    for path in sorted(guides):
+        # A guide can also link to a separately published edition.
+        advertised = pages["/"].card_stores.get(path, set())
+        if not advertised or "" in advertised or not advertised <= pages[path].stores:
+            yield f"{path} should offer all the play links shown on its homepage card"
         if not (pages[path].links & (guides - {path})):
             yield f"{path} has no links to other guides"
 
