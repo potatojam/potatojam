@@ -7,105 +7,114 @@
     <meta name="description" content="Prepare an email to Potato Jam support to request account deletion for Onet Paradise or Onet Master.">
     <link rel="canonical" href="https://potatojam.com/accounts.html">
     <link rel="icon" href="img/favicon.ico" type="image/x-icon">
-    <link href="css/template_2.css?60" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/legal.css">
+    <style>
+        .legal-shell {
+            max-width: 720px;
+        }
+
+        main {
+            padding: clamp(24px, 5vw, 40px);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 4px;
+            font-weight: 600;
+        }
+
+        input, select, button {
+            width: 100%;
+            min-height: 44px;
+            padding: 8px 12px;
+            border: 1px solid var(--muted);
+            border-radius: 8px;
+            background: white;
+            color: var(--ink);
+            font: inherit;
+        }
+
+        button {
+            border-color: var(--coral);
+            background: var(--coral);
+            color: white;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        form :focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: 3px;
+        }
+
+        #instructions, .fallback {
+            margin: 20px 0 0;
+        }
+    </style>
 </head>
 <body>
-<section class="block4">
-<img src="img/logo.png" alt="Potato Jam" width="1176" height="602" style="width: 80%; height: auto">
-<section class="block2">
-<h1>Account deletion request</h1>
-<div class="first-text">
+    <div class="legal-shell">
+        <header class="site-header">
+            <a class="brand" href="/" aria-label="Potato Jam home">
+                <img src="/img/optimized/logo-300.webp" width="300" height="154" alt="Potato Jam">
+            </a>
+            <a href="/policy.html">Privacy policy</a>
+        </header>
+        <main>
+            <h1>Account deletion request</h1>
+            <form id="accountForm" hidden>
+                <p>Enter your in-game nickname and choose a game. Review the draft in your email app and send it to request deletion.</p>
+                <p>
+                    <label for="nickname">Nickname</label>
+                    <input type="text" name="nickname" id="nickname" required pattern=".*\S.*">
+                </p>
+                <p>
+                    <label for="game">Game</label>
+                    <select name="game" id="game" required>
+                        <option value="">Select a game</option>
+                        <option value="Onet Paradise" data-url="https://play.google.com/store/apps/details?id=com.potatojam.onet_paradise.match_two_tiles">Onet Paradise</option>
+                        <option value="Onet Master" data-url="https://poki.com/en/g/onet-master">Onet Master</option>
+                    </select>
+                </p>
+                <p id="link" hidden><a></a></p>
+                <button type="submit">Open email draft</button>
+            </form>
+            <div id="instructions" role="status" hidden>
+                <p>Send the email to complete your account deletion request. Your account will be removed within 3 days after we receive your email.</p>
+            </div>
+            <p class="fallback">You can also email <a href="mailto:support@potatojam.com">support@potatojam.com</a> directly. Include your nickname, the game and your request to delete the account.</p>
+        </main>
+    </div>
+    <script>
+        const form = document.getElementById("accountForm");
+        const game = document.getElementById("game");
+        const link = document.getElementById("link");
+        const instructions = document.getElementById("instructions");
 
-<div>
-  <form id="accountForm" onsubmit="return handleSubmit(event)">
-    <p>Please fill out this form to request your account deletion.</p>
-    <p><label for="nickname">Nickname</label> <input type="text" name="nickname" id="nickname" required></p>
-    <p><label for="game">Game</label> <select name="game" id="game" onchange="showLink()" required>
-      <option value="">Select a game</option>
-      <option value="Onet Paradise">Onet Paradise</option>
-      <option value="Onet Master">Onet Master</option>
-    </select></p>
-    <br>
-    <p id="link"></p>
-    <br>
-    <p><input type="submit" value="Request account removal"></p>
-    <br><br><br>
-  </form>
-</div>
-</div>
+        function updateGameLink() {
+            const play = link.querySelector("a");
+            link.hidden = !game.value;
+            if (game.value) {
+                play.href = game.selectedOptions[0].dataset.url;
+                play.textContent = "Play " + game.value;
+            }
+        }
 
-<script>
-// Check URL parameters and set default game selection
-function setDefaultGame() {
-  const query = window.location.search.slice(1);
-  const gameSelect = document.getElementById("game");
-  
-  if (query === "1") {
-    gameSelect.value = "Onet Paradise";
-  } else if (query === "2") {
-    gameSelect.value = "Onet Master";
-  }
-  
-  showLink(); // Update the link display
-}
-
-// Define a function to show the link based on the game selection
-function showLink() {
-  const game = document.getElementById("game");
-  const link = document.getElementById("link");
-
-  const gameValue = game.value;
-  const gameText = game.options[game.selectedIndex].text;
-
-  // Check the game value and set the link accordingly
-  if (gameValue === "Onet Paradise") {
-    link.innerHTML = "You can play <a href='https://play.google.com/store/apps/details?id=com.potatojam.onet_paradise.match_two_tiles'>" + gameText + "</a> here.";
-  } else if (gameValue === "Onet Master") {
-    link.innerHTML = "You can play <a href='https://poki.com/en/g/onet-master'>" + gameText + "</a> here.";
-  } else {
-    link.innerHTML = "";
-  }
-}
-
-// Handle form submission
-function handleSubmit(event) {
-  event.preventDefault();
-  
-  const nickname = document.getElementById("nickname").value;
-  const game = document.getElementById("game").value;
-  
-  if (!nickname || !game) {
-    alert("Please enter your nickname and select a game.");
-    return false;
-  }
-  
-  // Create email content
-  const subject = "Account deletion request";
-  const body = `The user with the nickname ${nickname} has requested to delete their account for the game ${game}`;
-  const mailtoLink = `mailto:support@potatojam.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  
-  // Open email client
-  window.location.href = mailtoLink;
-  
-  // Show confirmation message
-  document.querySelector('.first-text div').innerHTML = `
-    <p>Thank you for your request. Your email client should open with a pre-filled message.</p>
-    <p>Please send the email to complete your account deletion request.</p>
-    <p>Your account will be removed during the next 3 days after we receive your email.</p>
-    <br>
-    <p><a href="accounts.html">Submit another request</a></p>
-  `;
-  
-  return false;
-}
-
-// Initialize the page
-window.onload = function() {
-  setDefaultGame();
-};
-</script>
-
-</section>
-</section>
+        // Older links from the games use a bare ?1 or ?2 selector.
+        if (location.search === "?1") game.value = "Onet Paradise";
+        if (location.search === "?2") game.value = "Onet Master";
+        updateGameLink();
+        game.addEventListener("change", updateGameLink);
+        form.addEventListener("input", () => { instructions.hidden = true; });
+        form.addEventListener("submit", event => {
+            event.preventDefault();
+            const nickname = document.getElementById("nickname").value;
+            const subject = "Account deletion request";
+            const body = `The user with the nickname ${nickname} has requested to delete their account for the game ${game.value}`;
+            instructions.hidden = false;
+            location.href = `mailto:support@potatojam.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        });
+        form.hidden = false;
+    </script>
 </body>
 </html>
