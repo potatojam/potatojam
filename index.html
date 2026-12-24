@@ -228,11 +228,12 @@
         }
 
         .hero-description {
-            max-width: 425px;
+            max-width: min(36vw, 425px);
             margin-top: 22px;
             color: #423d36;
             font-size: 19px;
             line-height: 1.55;
+            text-wrap: balance;
         }
 
         .explore-button {
@@ -575,12 +576,12 @@
             }
 
             .hero-copy {
-                width: 62%;
+                width: 52%;
                 padding-left: 32px;
             }
 
             .hero-art {
-                left: 36%;
+                left: 40%;
             }
 
             .games-section {
@@ -641,11 +642,10 @@
             }
 
             .hero h1 {
-                font-size: 55px;
+                font-size: clamp(38px, 6.5vw, 52px);
             }
 
             .hero-description {
-                max-width: 310px;
                 font-size: 17px;
             }
 
