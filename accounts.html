@@ -1,20 +1,26 @@
 <!DOCTYPE html>
-<html>
-<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
     <title>Account Deletion Request - Potato Jam</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prepare an email to Potato Jam support to request account deletion for Onet Paradise or Onet Master.">
+    <link rel="canonical" href="https://potatojam.com/accounts.html">
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
     <link href="css/template_2.css?60" rel="stylesheet" />
 </head>
 <body>
-<section class="block4"><img class="center_img" src="img/logo.png" width="80%" />
+<section class="block4">
+<img src="img/logo.png" alt="Potato Jam" width="1176" height="602" style="width: 80%; height: auto">
 <section class="block2">
+<h1>Account deletion request</h1>
 <div class="first-text">
 
 <div>
   <form id="accountForm" onsubmit="return handleSubmit(event)">
     <p>Please fill out this form to request your account deletion.</p>
-    <p>Nickname: <input type="text" name="nickname" id="nickname" required></p>
-    <p>Game: <select name="game" id="game" onchange="showLink()" required>
+    <p><label for="nickname">Nickname</label> <input type="text" name="nickname" id="nickname" required></p>
+    <p><label for="game">Game</label> <select name="game" id="game" onchange="showLink()" required>
       <option value="">Select a game</option>
       <option value="Onet Paradise">Onet Paradise</option>
       <option value="Onet Master">Onet Master</option>
@@ -99,6 +105,7 @@ window.onload = function() {
 };
 </script>
 
+</section>
 </section>
 </body>
 </html>
