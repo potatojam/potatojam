@@ -1,0 +1,243 @@
+{
+  "ui": {
+    "language": "Polski",
+    "press": "Materiały prasowe",
+    "choose": "Język",
+    "home": "Strona główna Potato Jam",
+    "navigation": "Menu główne",
+    "games": "Gry",
+    "about": "O nas",
+    "support": "Pomoc",
+    "skip": "Przejdź do gier",
+    "hello": "Cześć, tu Potato Jam",
+    "heading": "Łamigłówki|i gry karciane",
+    "intro": "Dobieraj płytki w pary, łącz desery lub ułóż pasjansa. Zagraj na Poki albo pobierz grę na telefon.",
+    "explore": "Zobacz gry",
+    "pick": "Czas na małą przygodę",
+    "all": "Nasze gry",
+    "breakTime": "Partyjka w przerwie",
+    "feature": "Znana bajka",
+    "tagline": "Małe studio z wielką wyobraźnią",
+    "made": "Gry od Potato Jam",
+    "studio": "Tworzymy gry logiczne i karciane na przeglądarki, Androida i iPhone’a. Ułóż pasjansa lub pomóż Czerwonemu Kapturkowi wyjść z lasu.",
+    "wolf": "Bajkowy wilk w okularach",
+    "defold": "Gra powstała w Defold",
+    "contact": "Kontakt",
+    "privacy": "Polityka prywatności (EN)",
+    "terms": "Warunki korzystania (EN)",
+    "legal": "Zasady i pomoc",
+    "guide": "Poradnik do gry {game}",
+    "poki": "Zagraj na Poki",
+    "apple": "Pobierz w App Store",
+    "google": "Pobierz z Google Play",
+    "more": "Wypróbuj też",
+    "catalog": "Wszystkie gry",
+    "how": "Jak grać w {game}",
+    "skipHow": "Przejdź do zasad",
+    "help": "Potrzebujesz pomocy?",
+    "example": "Przykładowy ruch",
+    "videos": "Filmy z gry",
+    "trailer": "Zwiastun gry",
+    "walkthrough": "Rozwiązania poziomów 1–11",
+    "youtube": "Obejrzyj na YouTube"
+  },
+  "title": "Potato Jam | Łamigłówki i gry karciane",
+  "description": "Dobieraj płytki w pary, łącz desery lub ułóż pasjansa. Zagraj na Poki albo pobierz grę na telefon.",
+  "games": {
+    "travel-merge": {
+      "genre": "Piknik na wyspie",
+      "card": "Łącz przekąski i przygotuj wyspę na przyjęcie gości.",
+      "summary": "Przygotuj jedzenie i akcesoria plażowe dla podróżnych. Za każde zamówienie dostaniesz monety.",
+      "steps": [
+        "Dotknij koszyka i sprawdź zamówienia.",
+        "Przeciągnij przedmiot na identyczny, aby stworzyć nowy.",
+        "Oddaj zamówienie, gdy wszystko będzie gotowe."
+      ],
+      "example": [
+        "Daj podróżniczce w okularach burgera i napój. Dostaniesz 60 monet i zwolnisz dwa pola."
+      ],
+      "alt": "Zielone znaczniki przy burgerze i napoju.",
+      "caption": "Zachowaj dmuchanego flaminga do zamówienia po lewej."
+    },
+    "merge-summer": {
+      "genre": "Kawiarnia nad morzem",
+      "card": "Podawaj gościom gofry i lody.",
+      "summary": "Łącz słodycze w letniej kawiarni i rób miejsce na nowe przepisy.",
+      "steps": [
+        "Sprawdź, co zamówili goście.",
+        "Połącz dwa gofry, żeby dostać gofra z bananem.",
+        "Podaj deser i wydaj monety na usunięcie roślin."
+      ],
+      "example": [
+        "Masz 145 monet. Za zamówienie po prawej dostaniesz jeszcze 12. Mając 157 monet, możesz odblokować górne pole za 150."
+      ],
+      "alt": "Gotowe zamówienie za 12 monet i zablokowane pole za 150.",
+      "caption": "Po lewej jest też tańsze pole za 15 monet."
+    },
+    "king-of-mahjong": {
+      "genre": "Mahjong z klejnotami",
+      "card": "Łącz jednakowe klejnoty i zbieraj gwiazdki.",
+      "summary": "Im dłuższa wolna droga, tym więcej gwiazdek zdobędziesz. Spróbuj codziennego wyzwania w kalendarzu lub maratonu.",
+      "steps": [
+        "Wybierz dwa identyczne klejnoty.",
+        "Połącz je wolną linią, która może skręcić pod kątem prostym najwyżej dwa razy.",
+        "Usuń wszystkie pary."
+      ],
+      "example": [
+        "Od górnego czerwonego klejnotu idź w dół, w lewo i ponownie w dół do drugiego."
+      ],
+      "alt": "Ślad gwiazdek łączy dwa czerwone klejnoty.",
+      "caption": "Bliska para może otworzyć długą drogę."
+    },
+    "market-sort": {
+      "genre": "Sortowanie zakupów",
+      "card": "Rozłóż każdy rodzaj owoców w osobnej skrzynce.",
+      "summary": "Sortuj produkty w przeglądarce na Poki bez instalowania gry lub pobierz ją na Androida.",
+      "steps": [
+        "Wybierz grupę produktów z przodu skrzynki.",
+        "Przenieś ją do pustej skrzynki lub do takich samych produktów, jeśli jest dość miejsca.",
+        "Wypełnij każdą skrzynkę jednym rodzajem towaru."
+      ],
+      "example": [
+        "Przenieś trzy truskawki do czwartej. Wypełnisz skrzynkę, a pustą zachowasz na następny ruch."
+      ],
+      "alt": "Trzy truskawki przesuwają się na półkę z jedną truskawką.",
+      "caption": "Przełóż pomarańczę, żeby dostać się do kiwi."
+    },
+    "bring-me-cakes": {
+      "genre": "Bajkowy labirynt",
+      "card": "Przeprowadź Czerwonego Kapturka obok wilków do babci.",
+      "summary": "Zbierz ciastka w lesie. Film pokazuje, jak przejść poziomy od 1 do 11.",
+      "steps": [
+        "Przesuń palcem w jednym z czterech kierunków. Bohaterka sunie aż do przeszkody.",
+        "Zbieraj po drodze ciastka i obserwuj wilki.",
+        "Dotrzyj do wyjścia. Możesz cofnąć ruch lub poprosić babcię o podpowiedź."
+      ],
+      "example": [
+        "Zaplanuj drogę od końca, zaczynając od ciastka. Znajdź drzewo, które zatrzyma bohaterkę w miejscu skrętu."
+      ],
+      "alt": "Czerwony Kapturek po lewej, trzy wilki i dwa ciastka w labiryncie.",
+      "caption": "Przed użyciem dynamitu sprawdź, czy przeszkoda przyda się do hamowania."
+    },
+    "onet-master": {
+      "genre": "Łączenie par online",
+      "card": "Połącz identyczne obrazki linią z najwyżej dwoma zakrętami.",
+      "summary": "Znajduj pary wśród owoców, słodyczy i klejnotów na Poki.",
+      "steps": [
+        "Dotknij dwóch identycznych płytek.",
+        "Znajdź wolną drogę z najwyżej dwoma zakrętami pod kątem prostym.",
+        "Oczyść planszę. Po ruchu płytki mogą się przesunąć."
+      ],
+      "example": [
+        "Od truskawki idź w prawo, w dół i w lewo. To trzy odcinki i tylko dwa zakręty."
+      ],
+      "alt": "Żółta linia łączy dwie truskawki.",
+      "caption": "Jeśli potrzeba trzeciego zakrętu, usuń najpierw inną parę."
+    },
+    "1010-color-match": {
+      "genre": "Kolorowe klocki 10×10",
+      "card": "Zbierz co najmniej trzy klocki tego samego koloru.",
+      "summary": "Układaj figury na planszy 10×10 i usuwaj kilka grup jednym ruchem, aby zdobyć combo.",
+      "steps": [
+        "Przeciągnij figurę na wolne pola.",
+        "Trzy lub więcej klocków jednego koloru stykających się bokami znika.",
+        "Spróbuj usunąć dwa kolory jednocześnie."
+      ],
+      "example": [
+        "Umieść niebieski kwadrat nad jednym z dwóch niebieskich klocków z fioletowymi klejnotami. Grupa trzech uwolni oba klejnoty."
+      ],
+      "alt": "Dwa niebieskie klocki z klejnotami pośrodku planszy.",
+      "caption": "Zetknięcie rogami nie wystarczy."
+    },
+    "domino-merge": {
+      "genre": "Łączenie kostek",
+      "card": "Obracaj pary kostek i wywołuj reakcje łańcuchowe.",
+      "summary": "Łącz jednakowe kostki na planszy 5×5, żeby zwiększyć liczbę oczek.",
+      "steps": [
+        "Dotknij pary przed ułożeniem, aby ją obrócić.",
+        "Co najmniej trzy jednakowe sąsiednie kostki tworzą jedną z dodatkowym oczkiem.",
+        "Połącz trzy kostki bonusowe, żeby oczyścić sąsiednie pola."
+      ],
+      "example": [
+        "Połóż czwórkę między dwiema pozostałymi. Jeśli u góry i na dole są piątki, nowa piątka od razu zmieni się w szóstkę."
+      ],
+      "alt": "Niebieska czwórka trafia w lukę między dwiema czwórkami.",
+      "caption": "Zaplanuj, gdzie zostanie nowa kostka."
+    },
+    "solitaire-klondike": {
+      "genre": "Pasjans Klondike bez reklam",
+      "card": "Mała darmowa aplikacja do gry offline bez reklam.",
+      "summary": "Układaj pasjansa offline bez reklam w małej, darmowej aplikacji na Androida i iPhone’a. W przeglądarce zagraj w Solitaire Klondike 2.0 na Poki.",
+      "steps": [
+        "W siedmiu kolumnach układaj karty malejąco, na przemian czerwone i czarne.",
+        "Odkrywaj zakryte karty i dobieraj ze stosu. Pustą kolumnę zaczyna tylko król.",
+        "Ułóż cztery stosy od asa do króla według kolorów karcianych."
+      ],
+      "example": [
+        "Połóż trójkę karo na czwórce pik w drugiej kolumnie. Czwórka karo też jest czerwona, więc nie pasuje."
+      ],
+      "alt": "Trójka karo w trzeciej kolumnie i dwie odkryte czwórki.",
+      "caption": "Spróbuj odsłonić kartę, zanim dobierzesz następną."
+    },
+    "color-merge-lines": {
+      "genre": "Łączenie kolorowych kropek",
+      "card": "Ułóż linię lub literę L z jednakowych liczb.",
+      "summary": "Przesuwaj kropki po wolnych polach. Nowa liczba zostaje na polu docelowym.",
+      "steps": [
+        "Wybierz kropkę i dostępne puste pole.",
+        "Połącz bokami co najmniej trzy jednakowe kropki.",
+        "Powstanie jedna kropka z kolejną liczbą."
+      ],
+      "example": [
+        "Wsuń czerwoną jedynkę w lukę po prawej. Jeśli środek pozostanie pusty, przesuń tam żółtą dwójkę z lewego dolnego rogu. Trzy dwójki dadzą niebieską trójkę."
+      ],
+      "alt": "Czerwone jedynki po prawej i dwie żółte dwójki.",
+      "caption": "Zwracaj uwagę na nowe kropki."
+    },
+    "numbers": {
+      "genre": "Pary liczb",
+      "card": "Szukaj równych liczb lub par o sumie dziesięć.",
+      "summary": "Usunąć dwie piątki czy czwórkę i szóstkę? Wybierz parę, która umożliwi kolejny ruch.",
+      "steps": [
+        "Szukaj w tym samym wierszu lub kolumnie.",
+        "Między liczbami mogą być tylko puste pola.",
+        "Oczyść planszę. Na Androidzie możesz dodać kopie pozostałych liczb."
+      ],
+      "example": [
+        "Na Androidzie połączysz żółte dwójki po przekątnej. W obu wersjach sprawdź koniec wiersza i początek następnego."
+      ],
+      "alt": "Dwie piątki w pionie i dwie dwójki po przekątnej.",
+      "caption": "Porównaj też pierwszą i ostatnią liczbę na planszy."
+    },
+    "onet-paradise": {
+      "genre": "Tropikalne pary",
+      "card": "Dobieraj pary bez pośpiechu lub na czas.",
+      "summary": "Łącz plażowe obrazki na Poki. Wersję na Androida wydaje ProGamesLab.",
+      "steps": [
+        "Wybierz dwie takie same płytki.",
+        "Znajdź wolną drogę z najwyżej dwoma zakrętami. Możesz wyjść poza planszę.",
+        "Usuń wszystkie pary, by ukończyć poziom."
+      ],
+      "example": [
+        "Na Poki tryb Normal ma poziomy, w Leisure grasz do wyczerpania ruchów, a Time zaczynasz z 60 sekundami. Na Androidzie spróbuj maratonu."
+      ],
+      "alt": "Żółta linia biegnie nad dwiema kotwicami.",
+      "caption": "Idź w górę, w bok i w dół do drugiej kotwicy."
+    },
+    "monster-duo": {
+      "genre": "Leśne stworki",
+      "card": "Znajdź bliźniaki i przywróć las do życia.",
+      "summary": "Pomóż leśnym duszkom znaleźć swoje pary na Poki.",
+      "steps": [
+        "Porównaj kolory i policz oczy.",
+        "Połącz parę wolną linią, która skręca najwyżej dwa razy.",
+        "Oczyść planszę i odkryj nowe duszki."
+      ],
+      "example": [
+        "Fioletowe stworki z trojgiem oczu połączysz trzema odcinkami przez środek. Pomarańczowe po prawej są obok siebie, więc wystarczy prosta linia."
+      ],
+      "alt": "Dwie grupy stworków rozdzielone pustym pasem.",
+      "caption": "Po każdej parze poszukaj nowych dróg."
+    }
+  }
+}

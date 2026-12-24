@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bring Me Cakes – Сказочный лабиринт | Potato Jam</title>
+    <meta name="description" content="Bring Me Cakes – Соберите пирожные в лесном лабиринте. В видео с прохождением уровней 1–11 можно подсмотреть безопасный маршрут.">
+    <link rel="canonical" href="https://potatojam.com/ru/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="be" href="https://potatojam.com/be/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="de" href="https://potatojam.com/de/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="en" href="https://potatojam.com/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="es" href="https://potatojam.com/es/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="fr" href="https://potatojam.com/fr/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="id" href="https://potatojam.com/id/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="it" href="https://potatojam.com/it/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="ja" href="https://potatojam.com/ja/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="ko" href="https://potatojam.com/ko/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="nl" href="https://potatojam.com/nl/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="pl" href="https://potatojam.com/pl/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="pt-BR" href="https://potatojam.com/pt-br/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="ru" href="https://potatojam.com/ru/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="sv" href="https://potatojam.com/sv/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="th" href="https://potatojam.com/th/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="uk" href="https://potatojam.com/uk/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="vi" href="https://potatojam.com/vi/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="x-default" href="https://potatojam.com/games/bring-me-cakes/">
+    <style>
+        .languages {
+            position: relative;
+            z-index: 4;
+            font-size: 14px;
+            color: var(--ink);
+        }
+
+        .languages summary {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 44px;
+            padding: 6px 12px;
+            list-style: none;
+            cursor: pointer;
+            font-weight: 750;
+            border-radius: 24px;
+            background: #eaf0d8;
+        }
+
+        .languages summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .languages summary::after {
+            content: "";
+            width: 5px;
+            height: 5px;
+            margin: -3px 1px 0 2px;
+            border: solid currentColor;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+
+        .languages[open] summary::after {
+            transform: rotate(225deg);
+            margin-top: 3px;
+        }
+
+        .languages ul {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            width: min(328px, 100vw - 42px);
+            max-height: min(65vh, 500px);
+            overflow: auto;
+            margin: 6px 0;
+            padding: 8px;
+            list-style: none;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--paper);
+            box-shadow: 0 8px 26px rgb(61 48 30 / 18%);
+        }
+
+        .languages a {
+            display: block;
+            padding: 10px 12px;
+            min-height: 44px;
+            border-radius: 10px;
+            color: inherit;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .languages [aria-current] {
+            color: #fff;
+            background: #b8322b;
+        }
+
+        .languages a:not([aria-current]):hover,
+        .languages summary:hover {
+            background: #ffebc1;
+        }
+
+        .languages :focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: -3px;
+        }
+
+        /* Preserve the transparent padding in Google's two official badge layouts. */
+        html .store-link img.play-local {
+            width: 135px;
+            max-width: none;
+            height: auto;
+            margin: -6px 0.5px;
+        }
+
+        html[lang="be"] .store-link img.play-local {
+            width: 154px;
+            margin: -9.8px -9px;
+        }
+    </style>
+    <meta property="og:site_name" content="Potato Jam">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Bring Me Cakes – Сказочный лабиринт | Potato Jam">
+    <meta property="og:description" content="Bring Me Cakes – Соберите пирожные в лесном лабиринте. В видео с прохождением уровней 1–11 можно подсмотреть безопасный маршрут.">
+    <meta property="og:url" content="https://potatojam.com/ru/games/bring-me-cakes/">
+    <meta property="og:image" content="https://potatojam.com/img/optimized/bring-me-cakes-1200.webp">
+    <meta property="og:image:alt" content="Bring Me Cakes">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    <meta property="og:image:type" content="image/webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="author" content="Potato Jam">
+    <meta name="twitter:title" content="Bring Me Cakes – Сказочный лабиринт | Potato Jam">
+    <meta name="twitter:description" content="Bring Me Cakes – Соберите пирожные в лесном лабиринте. В видео с прохождением уровней 1–11 можно подсмотреть безопасный маршрут.">
+    <meta name="twitter:image" content="https://potatojam.com/img/optimized/bring-me-cakes-1200.webp">
+    <meta name="twitter:image:alt" content="Bring Me Cakes">
+    <meta name="twitter:site" content="@potatojam">
+    <meta name="theme-color" content="#fff9e9">
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Все игры","item":"https://potatojam.com/ru/"},{"@type":"ListItem","position":2,"name":"Bring Me Cakes","item":"https://potatojam.com/ru/games/bring-me-cakes/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/ru/games/bring-me-cakes/#game","url":"https://potatojam.com/ru/games/bring-me-cakes/","name":"Bring Me Cakes","description":"Соберите пирожные в лесном лабиринте. В видео с прохождением уровней 1–11 можно подсмотреть безопасный маршрут.","genre":"Сказочный лабиринт","image":"https://potatojam.com/img/optimized/bring-me-cakes-1200.webp","screenshot":"https://potatojam.com/img/guides/bring-me-cakes.webp","applicationCategory":"GameApplication","gamePlatform":["iOS","Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://apps.apple.com/us/app/bring-me-cakes-fairy-maze/id1167655230","https://play.google.com/store/apps/details?id=com.bringmecakes\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/bring-me-cakes"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/bring-me-cakes"},"operatingSystem":["iOS","Android"],"installUrl":["https://apps.apple.com/us/app/bring-me-cakes-fairy-maze/id1167655230","https://play.google.com/store/apps/details?id=com.bringmecakes\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"Bring me Cakes - Gameplay Trailer","uploadDate":"2017-04-26T08:24:15-07:00","duration":"PT0M30S","url":"https://www.youtube.com/watch?v=KaEW52ApZgs","thumbnailUrl":"https://i.ytimg.com/vi/KaEW52ApZgs/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/KaEW52ApZgs"},{"@type":"VideoObject","name":"Bring me Cakes - Gameplay (Levels 1 - 11)","uploadDate":"2026-11-06T09:29:13-08:00","duration":"PT4M20S","url":"https://www.youtube.com/watch?v=xci9liX4SRY","thumbnailUrl":"https://i.ytimg.com/vi/xci9liX4SRY/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/xci9liX4SRY"}]}]}</script>
+    <link rel="stylesheet" href="/css/game.css">
+    <style>
+        .videos {
+            padding: 0 var(--gutter) 40px;
+        }
+
+        .videos h2 {
+            margin-bottom: 16px;
+            font-size: 28px;
+        }
+
+        .clip {
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--cream);
+        }
+
+        .clip + .clip {
+            margin-top: 12px;
+        }
+
+        .clip summary {
+            display: flex;
+            gap: 8px 14px;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 14px 18px;
+            cursor: pointer;
+            font-weight: 750;
+            list-style: none;
+        }
+
+        .clip summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .clip summary::before {
+            content: "";
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--coral) center / 16px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='white' d='M3 0L16 8L3 16Z'/%3E%3C/svg%3E");
+        }
+
+        .clip[open] summary::before {
+            background-image: linear-gradient(white, white);
+            background-size: 16px 3px;
+        }
+
+        .clip summary span {
+            margin-inline-start: auto;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .clip summary:hover, .clip[open] summary {
+            color: var(--coral);
+        }
+
+        .clip summary:focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: 3px;
+            border-radius: 16px;
+        }
+
+        .clip iframe {
+            display: block;
+            margin-inline: auto;
+            width: min(100%, 840px);
+            aspect-ratio: 16 / 9;
+            border: 0;
+            background: #151515;
+        }
+
+        .clip a {
+            display: inline-block;
+            margin: 12px 18px 16px;
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#how-to-play">К правилам</a>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="/ru/" aria-label="Главная Potato Jam">
+                <img src="/img/optimized/logo-300.webp" width="300" height="154" alt="Potato Jam">
+            </a>
+            <nav class="crumbs" aria-label="Все игры">
+                <a class="all-games" href="/ru/#games">Все игры</a>
+                <span aria-hidden="true">›</span>
+                <span aria-current="page">Bring Me Cakes</span>
+            </nav>
+            <nav aria-label="Основное меню">
+                <a href="#support">Помощь</a>
+            </nav>
+            <details class="languages">
+                <summary aria-label="Язык · Русский">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/>
+                    </svg>
+                    RU
+                </summary>
+                <ul>
+                    <li><a href="/be/games/bring-me-cakes/" lang="be" hreflang="be">Беларуская</a></li>
+                    <li><a href="/de/games/bring-me-cakes/" lang="de" hreflang="de">Deutsch</a></li>
+                    <li><a href="/games/bring-me-cakes/" lang="en" hreflang="en">English</a></li>
+                    <li><a href="/es/games/bring-me-cakes/" lang="es" hreflang="es">Español</a></li>
+                    <li><a href="/fr/games/bring-me-cakes/" lang="fr" hreflang="fr">Français</a></li>
+                    <li><a href="/id/games/bring-me-cakes/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+                    <li><a href="/it/games/bring-me-cakes/" lang="it" hreflang="it">Italiano</a></li>
+                    <li><a href="/ja/games/bring-me-cakes/" lang="ja" hreflang="ja">日本語</a></li>
+                    <li><a href="/ko/games/bring-me-cakes/" lang="ko" hreflang="ko">한국어</a></li>
+                    <li><a href="/nl/games/bring-me-cakes/" lang="nl" hreflang="nl">Nederlands</a></li>
+                    <li><a href="/pl/games/bring-me-cakes/" lang="pl" hreflang="pl">Polski</a></li>
+                    <li><a href="/pt-br/games/bring-me-cakes/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+                    <li><a href="/ru/games/bring-me-cakes/" lang="ru" hreflang="ru" aria-current="page">Русский</a></li>
+                    <li><a href="/sv/games/bring-me-cakes/" lang="sv" hreflang="sv">Svenska</a></li>
+                    <li><a href="/th/games/bring-me-cakes/" lang="th" hreflang="th">ไทย</a></li>
+                    <li><a href="/uk/games/bring-me-cakes/" lang="uk" hreflang="uk">Українська</a></li>
+                    <li><a href="/vi/games/bring-me-cakes/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+                </ul>
+            </details>
+        </header>
+        <main>
+            <section class="intro" aria-labelledby="game-title">
+                <div class="title">
+                    <p class="genre">Сказочный лабиринт</p>
+                    <h1 id="game-title">Bring Me Cakes</h1>
+                </div>
+                <picture class="cover">
+                    <source media="(max-width: 740px)" srcset="/img/optimized/icon-bring-me-cakes-128.webp 128w, /img/optimized/icon-bring-me-cakes-240.webp 240w, /img/optimized/icon-bring-me-cakes-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="384" height="384">
+                    <img src="/img/optimized/bring-me-cakes-800.webp" srcset="/img/optimized/bring-me-cakes-480.webp 480w, /img/optimized/bring-me-cakes-800.webp 800w, /img/optimized/bring-me-cakes-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
+                </picture>
+                <p class="summary">Соберите пирожные в лесном лабиринте. В видео с прохождением уровней 1–11 можно подсмотреть безопасный маршрут.</p>
+                <div class="game-stores">
+                    <a class="store-link" href="https://apps.apple.com/us/app/bring-me-cakes-fairy-maze/id1167655230" aria-label="Загрузить в App Store — Bring Me Cakes">
+                        <span class="store-badge-frame">
+                            <img src="/img/badges/ru/app-store.svg" width="120" height="40" alt="Загрузить в App Store">
+                        </span>
+                    </a>
+                    <a class="store-link" href="https://play.google.com/store/apps/details?id=com.bringmecakes&amp;referrer=utm_source%3Dpotatojam" aria-label="Скачать в Google Play — Bring Me Cakes">
+                        <img class="play-local" src="/img/badges/ru/google-play.png" width="646" height="250" alt="Скачать в Google Play">
+                    </a>
+                    <a class="store-link" href="https://poki.com/en/g/bring-me-cakes" aria-label="Играть на Poki — Bring Me Cakes">
+                        <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Играть на Poki">
+                    </a>
+                </div>
+            </section>
+
+            <section class="guide" id="how-to-play" aria-labelledby="guide-title">
+                <div>
+                    <h2 id="guide-title">Как играть в Bring Me Cakes</h2>
+                    <ol>
+                        <li>Проведите пальцем вверх, вниз, влево или вправо. Героиня скользит до препятствия.</li>
+                        <li>По пути собирайте пирожные и следите за волками.</li>
+                        <li>Доберитесь до выхода. Можно отменить ход или попросить подсказку у бабушки.</li>
+                    </ol>
+                    <div class="example">
+                        <h3>Пример хода</h3>
+                        <p>Проследите путь от пирожного в обратную сторону. Найдите дерево, которое остановит Красную Шапочку там, где нужно повернуть.</p>
+                    </div>
+                </div>
+                <figure class="portrait">
+                    <img src="/img/guides/bring-me-cakes.webp" width="540" height="960" alt="Красная Шапочка слева, три волка и два пирожных в лабиринте." loading="lazy" decoding="async">
+                    <figcaption>Прежде чем использовать динамит, проверьте, пригодится ли вам препятствие.</figcaption>
+                </figure>
+            </section>
+
+            <section class="videos" aria-labelledby="video-title">
+                <h2 id="video-title">Видео об игре</h2>
+                <details class="clip" data-video="KaEW52ApZgs">
+                    <summary>Трейлер игры <span>YouTube · 0:30</span></summary>
+                    <a href="https://www.youtube.com/watch?v=KaEW52ApZgs" rel="noreferrer">Смотреть на YouTube</a>
+                </details>
+                <details class="clip" data-video="xci9liX4SRY">
+                    <summary>Прохождение уровней 1–11 <span>YouTube · 4:20</span></summary>
+                    <a href="https://www.youtube.com/watch?v=xci9liX4SRY" rel="noreferrer">Смотреть на YouTube</a>
+                </details>
+            </section>
+            <script>
+                // A closed preview makes no player, thumbnail or API requests.
+                for (const clip of document.querySelectorAll(".clip")) {
+                    clip.addEventListener("toggle", () => {
+                        const current = clip.querySelector("iframe");
+                        if (!clip.open) {
+                            if (current) current.remove();
+                            return;
+                        }
+                        if (current) return;
+                        const player = document.createElement("iframe");
+                        player.title = document.getElementById("game-title").textContent + " — " + clip.querySelector("summary").textContent;
+                        player.allowFullscreen = true;
+                        player.referrerPolicy = "strict-origin-when-cross-origin";
+                        player.src = "https://www.youtube-nocookie.com/embed/" + clip.dataset.video;
+                        clip.insertBefore(player, clip.querySelector("a"));
+                    });
+                }
+            </script>
+
+            <section class="related" aria-labelledby="related-title">
+                <h2 id="related-title">Попробуйте другие игры</h2>
+                <div class="recommendations">
+                        <a href="/ru/games/market-sort/">
+                            <img src="/img/optimized/icon-market-sort-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Market Sort</strong>Разложите фрукты по ящикам.</span>
+                        </a>
+                        <a href="/ru/games/numbers/">
+                            <img src="/img/optimized/icon-numbers-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Numbers</strong>Ищите равные числа или пары с суммой десять.</span>
+                        </a>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer" id="support">
+            <p>Нужна помощь? <a href="mailto:support@potatojam.com">support@potatojam.com</a></p>
+            <nav aria-label="Документы и поддержка">
+                <a href="/press/bring-me-cakes.zip" download>Пресс-кит (ZIP)</a>
+                <a href="/policy.html">Политика конфиденциальности (EN)</a>
+                <a href="/tou.html">Условия использования (EN)</a>
+            </nav>
+            <p class="fineprint" lang="en">© Potato Jam · Apple and the Apple logo are trademarks of Apple Inc. App Store is a service mark of Apple Inc. · Google Play and the Google Play logo are trademarks of Google LLC.</p>
+        </footer>
+    </div>
+</body>
+</html>
