@@ -91,9 +91,9 @@ class CheckSEOTests(unittest.TestCase):
 
     def test_swapped_store_destinations(self):
         for page in ("index.html", "games/numbers/index.html"):
-            self.replace(page, NUMBERS_ANDROID, "TEMP")
-            self.replace(page, NUMBERS_WEB, NUMBERS_ANDROID)
-            self.replace(page, "TEMP", NUMBERS_WEB)
+            self.replace(page, f'href="{NUMBERS_ANDROID}"', 'href="TEMP"')
+            self.replace(page, f'href="{NUMBERS_WEB}"', f'href="{NUMBERS_ANDROID}"')
+            self.replace(page, 'href="TEMP"', f'href="{NUMBERS_WEB}"')
         self.check_site("badge")
 
     def test_repeated_store_destination(self):
@@ -101,7 +101,7 @@ class CheckSEOTests(unittest.TestCase):
         self.check_site("badge")
 
     def test_wrong_game_on_same_platform(self):
-        self.replace("games/numbers/index.html", NUMBERS_WEB, "https://poki.com/en/g/onet-master")
+        self.replace("games/numbers/index.html", f'href="{NUMBERS_WEB}"', 'href="https://poki.com/en/g/onet-master"')
         self.check_site("badge")
 
     def test_wrong_badge_label(self):

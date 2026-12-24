@@ -28,6 +28,45 @@ def localized(lang, path):
     return ("" if lang == "en" else "/" + lang.lower()) + path
 
 
+def guide_data(game, text, ui, canonical, root, image, videos):
+    """Describe only the editions and videos offered on the page."""
+    crumbs = {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": ui["catalog"], "item": root},
+            {"@type": "ListItem", "position": 2, "name": game["name"], "item": canonical},
+        ],
+    }
+    stores = game["stores"]
+    platforms = {"google-play": "Android", "app-store": "iOS", "poki-light": "Web browser"}
+    mobile = [platforms[k] for k in stores if k != "poki-light"]
+    app = {
+        "@type": ["VideoGame", "MobileApplication" if mobile else "WebApplication"],
+        "@id": canonical + "#game", "url": canonical, "name": game["name"],
+        "description": text["summary"], "genre": text["genre"],
+        "image": image, "screenshot": SITE + game["screenshot"]["src"],
+        "applicationCategory": "GameApplication",
+        "gamePlatform": [platforms[k] for k in stores],
+        "author": {"@type": "Organization", "@id": SITE + "/#studio", "name": "Potato Jam"},
+        "sameAs": list(stores.values()),
+        "potentialAction": {"@type": "PlayAction", "target": stores["poki-light"]},
+    }
+    if mobile:
+        app["operatingSystem"] = mobile
+        app["installUrl"] = [url for k, url in stores.items() if k != "poki-light"]
+    else:
+        app["browserRequirements"] = "HTML5"
+    if videos:
+        app["video"] = [{
+            "@type": "VideoObject",
+            "name": video["title"], "uploadDate": video["date"], "duration": video["duration"],
+            "url": "https://www.youtube.com/watch?v=" + video["id"],
+            "thumbnailUrl": f'https://i.ytimg.com/vi/{video["id"]}/hqdefault.jpg',
+            "embedUrl": "https://www.youtube-nocookie.com/embed/" + video["id"],
+        } for video in videos]
+    return {"@context": "https://schema.org", "@graph": [crumbs, app]}
+
+
 def render():
     env = Environment(loader=FileSystemLoader(TEMPLATES), undefined=StrictUndefined,
                       autoescape=True, trim_blocks=True, keep_trailing_newline=True)
@@ -35,10 +74,11 @@ def render():
     videos = read_json("videos.json")
     locales = {f.stem: read_json(f) for f in sorted((SOURCE / "locales").glob("*.json"))}
     env.globals.update(
-        variants=variants, catalog=catalog,
+        variants=variants, catalog=catalog, guide_data=guide_data, site=SITE,
         home_css=(TEMPLATES / "home.css").read_text(encoding="utf-8").rstrip(),
         video_css=(TEMPLATES / "videos.css").read_text(encoding="utf-8").rstrip(),
     )
+    env.policies["json.dumps_kwargs"] = {"ensure_ascii": False, "separators": (",", ":")}
     paths = []
     for lang, content in locales.items():
         ui, copy = content["ui"], content["games"]

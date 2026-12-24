@@ -3,6 +3,7 @@
 <html lang="{{ lang }}">
 <head>
     {% include "head.html" %}
+    <script type="application/ld+json">{{ guide_data(game, text, ui, canonical, site ~ root, image, videos) | tojson }}</script>
     <link rel="stylesheet" href="/css/game.css">
 {% if videos %}
     <style>
@@ -17,8 +18,12 @@
             <a class="brand" href="{{ root }}" aria-label="{{ ui.home }}">
                 <img src="/img/optimized/logo-300.webp" width="300" height="154" alt="Potato Jam">
             </a>
-            <nav aria-label="{{ ui.navigation }}">
+            <nav class="crumbs" aria-label="{{ ui.catalog }}">
                 <a class="all-games" href="{{ root }}#games">{{ ui.catalog }}</a>
+                <span aria-hidden="true">›</span>
+                <span aria-current="page">{{ game.name }}</span>
+            </nav>
+            <nav aria-label="{{ ui.navigation }}">
                 <a href="#support">{{ ui.support }}</a>
             </nav>
         </header>

@@ -135,6 +135,22 @@ nav a:hover {
     align-self: end;
 }
 
+.crumbs {
+    flex: 1;
+    justify-content: flex-start;
+    gap: 6px 12px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+@media (max-width: 850px) {
+    .crumbs {
+        order: 1;
+        flex-basis: 100%;
+        font-size: 13px;
+    }
+}
+
 .genre {
     color: var(--coral);
     font-size: 12px;
