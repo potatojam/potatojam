@@ -108,6 +108,7 @@
     "bring-me-cakes": {
       "genre": "Labirin dongeng",
       "card": "Bantu si Kerudung Merah menghindari serigala dan menemui Nenek.",
+      "shareDescription": "Hindari serigala dan antar kue ke rumah Nenek.",
       "summary": "Kumpulkan kue di hutan. Tonton panduan video untuk menyelesaikan level 1 sampai 11.",
       "steps": [
         "Usap ke atas, bawah, kiri, atau kanan. Tokohmu meluncur sampai menabrak penghalang.",

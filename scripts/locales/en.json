@@ -68,6 +68,7 @@
     "merge-summer": {
       "genre": "Food merge puzzle",
       "card": "Merge waffles and ice cream to fill orders at your seaside café.",
+      "shareDescription": "Merge waffles and ice cream at your seaside café.",
       "summary": "Your seaside café starts small. A couple of plain waffles can become a banana waffle, and each order brings you a little closer to a bigger kitchen.",
       "steps": [
         "Read the pictures over the counter. Each customer wants a particular combination of treats and drinks.",
@@ -128,6 +129,7 @@
     "bring-me-cakes": {
       "genre": "Fairy-tale maze",
       "card": "Slide Little Red Riding Hood through a forest maze, dodge wolves and deliver cakes to Granny.",
+      "shareDescription": "Dodge wolves and deliver cakes to Granny in a forest maze.",
       "summary": "Granny is waiting for her cakes. The trouble is that Little Red Riding Hood slides straight past a turn unless something stops her. Can you find a safe route through the wolves?",
       "steps": [
         "Swipe up, down, left or right to slide along the path. Look for the tree or rock that will stop you.",
@@ -168,6 +170,7 @@
     "1010-color-match": {
       "genre": "10×10 color block puzzle",
       "card": "Fit shapes on a 10×10 board to clear groups of three or more blocks of one color.",
+      "shareDescription": "Match three blocks of one color on a 10×10 board.",
       "summary": "Every shape is a small puzzle of its own. Fit it into the grid so its colors meet the blocks already there, then watch the board open up.",
       "steps": [
         "Drag a shape onto empty squares on the 10×10 grid. Every block in the piece needs a free space.",
