@@ -93,6 +93,17 @@ class CheckSEOTests(unittest.TestCase):
                      '<div class="clip"')
         self.check_site("loads external resources before interaction")
 
+    def test_video_previews_must_use_local_artwork_at_every_size(self):
+        self.replace("de/games/solitaire-klondike/index.html",
+                     "/img/optimized/solitaire-klondike-480.webp 480w",
+                     "https://i.ytimg.com/vi/7wReXN7ZBpI/hqdefault.jpg 480w")
+        self.check_site("loads external resources before interaction")
+
+    def test_lazy_walkthrough_thumbnail_must_also_be_local(self):
+        self.replace("uk/games/bring-me-cakes/index.html", 'src="/img/videos/xci9liX4SRY.webp"',
+                     'src="https://i.ytimg.com/vi/xci9liX4SRY/hqdefault.jpg"')
+        self.check_site("loads external resources before interaction")
+
     def test_translations_must_be_self_canonical(self):
         self.replace("be/index.html", 'rel="canonical" href="https://potatojam.com/be/"',
                      'rel="canonical" href="https://potatojam.com/"')

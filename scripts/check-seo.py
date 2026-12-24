@@ -75,6 +75,11 @@ class Page(HTMLParser):
         # A link to the video is fine. No player, poster or script should
         # make contact with another origin before the visitor opens it.
         resources = [attrs.get("src"), attrs.get("poster")]
+        # A browser can choose any responsive variant instead of the fallback src.
+        for key in ("srcset", "imagesrcset"):
+            for candidate in (attrs.get(key) or "").split(","):
+                if candidate.strip():
+                    resources.append(candidate.split()[0])
         if tag == "link" and set((attrs.get("rel") or "").lower().split()) & {
                 "preload", "preconnect", "prefetch", "dns-prefetch", "stylesheet"}:
             resources.append(attrs.get("href"))
