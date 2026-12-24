@@ -358,6 +358,31 @@
             letter-spacing: -0.035em;
         }
 
+        .game-info h3 a {
+            display: inline-block;
+            position: relative;
+            padding-right: 0.9em;
+        }
+
+        .game-info h3 a::after {
+            content: "";
+            position: absolute;
+            top: 0.38em;
+            right: 0.2em;
+            width: 0.35em;
+            height: 0.35em;
+            border: solid var(--coral-dark);
+            border-width: 2px 2px 0 0;
+            transform: rotate(45deg);
+        }
+
+        .game-info h3 a:hover,
+        .game-info h3 a:focus-visible {
+            color: var(--coral-dark);
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
         .game-info > p:not(.eyebrow) {
             margin-top: 7px;
             color: var(--muted);
@@ -1102,7 +1127,7 @@
                             </picture>
                         </a>
                         <div class="game-info">
-                            <h3>Onet Master</h3>
+                            <h3><a href="/onet-master.html">Onet Master</a></h3>
                             <p>Connect matching tiles with a path that turns at most twice.</p>
                         </div>
                         <div class="game-stores">
