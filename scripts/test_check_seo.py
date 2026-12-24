@@ -21,7 +21,7 @@ class CheckSEOTests(unittest.TestCase):
         directory = tempfile.TemporaryDirectory()
         self.addCleanup(directory.cleanup)
         self.site = Path(directory.name)
-        patterns = ["*.html", "games/*/index.html", "robots.txt", "sitemap.xml"]
+        patterns = ["*.html", "games/*/index.html", "img/icons/*.webp", "robots.txt", "sitemap.xml"]
         for locale in (ROOT / "scripts/locales").glob("*.json"):
             if locale.stem != "en":
                 patterns.append(locale.stem.lower() + "/**/*.html")
@@ -86,6 +86,29 @@ class CheckSEOTests(unittest.TestCase):
         self.replace("sv/onet-master.html", 'href="/pt-br/onet-master.html" lang="pt-BR"',
                      'href="/pt-br/" lang="pt-BR"')
         self.check_site("language menu must link to every equivalent page")
+
+    def test_share_title_must_use_the_game_name(self):
+        for key in ("og:title", "twitter:title"):
+            self.replace("games/merge-summer/index.html", f'"{key}" content="Merge Summer"',
+                         f'"{key}" content="Merge Summer | Potato Jam"')
+        self.check_site("share preview")
+
+    def test_share_description_must_be_compact(self):
+        path = self.site / "uk/onet-master.html"
+        source = path.read_text(encoding="utf-8")
+        description = source.split('name="description" content="')[1].split('"')[0]
+        card = source.split('property="og:description" content="')[1].split('"')[0]
+        for key in ("og:description", "twitter:description"):
+            self.replace("uk/onet-master.html", f'"{key}" content="{card}"',
+                         f'"{key}" content="{description}"')
+        self.check_site("share preview")
+
+    def test_share_image_must_use_the_matching_square_icon(self):
+        for key in ("og:image", "twitter:image"):
+            self.replace("be/games/merge-summer/index.html",
+                         f'"{key}" content="https://potatojam.com/img/icons/merge-summer.webp"',
+                         f'"{key}" content="https://potatojam.com/img/optimized/merge-summer-1200.webp"')
+        self.check_site("share preview")
 
     def test_video_players_must_wait_for_interaction(self):
         self.replace("ja/games/bring-me-cakes/index.html", '<div class="clip"',

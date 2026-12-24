@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check the static catalog and sitemap with Python's standard library."""
 
-from collections import Counter
+from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from pathlib import Path
@@ -53,7 +53,7 @@ class Page(HTMLParser):
         self.alternates = []
         self.switches = []
         self.external_loads = []
-        self.social_urls = []
+        self.social = defaultdict(list)
         self.descriptions = []
         self.headings = []
         self.titles = []
@@ -125,8 +125,11 @@ class Page(HTMLParser):
             name = (attrs.get("name") or "").lower()
             if name == "description":
                 self.descriptions.append(content)
-            if attrs.get("property") == "og:url":
-                self.social_urls.append(content)
+            prop = attrs.get("property") or ""
+            if prop.startswith("og:"):
+                self.social[prop].append(content)
+            if name.startswith("twitter:"):
+                self.social[name].append(content)
             if name in ("robots", "googlebot"):
                 directives = content.lower().replace(",", " ").split()
                 if "noindex" in directives or "none" in directives:
@@ -210,6 +213,28 @@ def language_folders(root):
                   if re.fullmatch(r"[a-z]{2}(-[a-z]{2})?", p.parent.name))
 
 
+def check_share_preview(root, base, path, page):
+    # Game routes include both /games/<slug>/ and the original /<slug>.html.
+    icon = f"img/icons/{Path(base).stem}.webp"
+    if not (root / icon).is_file():
+        yield f"{path} missing share preview icon {icon}"
+    meta = page.social
+    expected = {
+        "og:title": page.headings, "og:image": [f"{SITE}/{icon}"],
+        "og:image:width": ["384"], "og:image:height": ["384"],
+        "og:image:type": ["image/webp"], "twitter:card": ["summary"],
+    }
+    for key, values in expected.items():
+        if meta[key] != values:
+            yield f"{path} incorrect {key} for game share preview"
+    for key in ("title", "description", "image", "image:alt"):
+        values = meta["og:" + key]
+        if len(values) != 1 or not values[0] or values != meta["twitter:" + key]:
+            yield f"{path} missing or mismatched share preview {key}"
+    if meta["og:description"] == page.descriptions:
+        yield f"{path} share preview repeats the full page description"
+
+
 def check_languages(root, pages, guides, paths):
     prefixes = {"en": ""}
     for folder in language_folders(root):
@@ -226,8 +251,10 @@ def check_languages(root, pages, guides, paths):
             page = pages[base] if lang == "en" else Page(file / "index.html" if path.endswith("/") else file)
             if page.external_loads:
                 yield f"{path} loads external resources before interaction: {page.external_loads}"
-            if page.lang != lang or page.canonicals != [SITE + path] or page.social_urls != [SITE + path] or page.noindex:
+            if page.lang != lang or page.canonicals != [SITE + path] or page.social["og:url"] != [SITE + path] or page.noindex:
                 yield f"{path} incorrect language, canonical, sharing URL or indexing policy"
+            if base != "/":
+                yield from check_share_preview(root, base, path, page)
             if len(prefixes) > 1:
                 if Counter(page.alternates) != Counter(alternates):
                     yield f"{path} incorrect hreflang alternates"
