@@ -1,4 +1,5 @@
-# Keep repository documentation and asset tooling out of the published site.
+# Keep maintenance files and local previews out of site builds.
 exclude:
   - README.md
   - scripts/
+  - output/
