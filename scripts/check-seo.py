@@ -2,6 +2,7 @@
 """Check the static catalog and sitemap with Python's standard library."""
 
 from collections import Counter
+from dataclasses import dataclass
 from html.parser import HTMLParser
 from pathlib import Path
 import sys
@@ -10,6 +11,28 @@ import xml.etree.ElementTree as ET
 
 SITE = "https://potatojam.com"
 SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+BADGES = {
+    "img/badges/poki-light.svg": ("Play on Poki", "https://poki.com/en/g/"),
+    "img/badges/app-store.svg": ("Download on the App Store", "https://apps.apple.com/"),
+    "img/badges/google-play.svg": ("Get it on Google Play", "https://play.google.com/store/apps/details?id="),
+}
+# The separately published Android edition has no homepage badge to compare.
+GUIDE_ONLY = {
+    "/onet-paradise.html": (
+        "img/badges/google-play.svg",
+        "https://play.google.com/store/apps/details?id=com.potatojam.onet_paradise.match_two_tiles"
+        "&referrer=utm_source%3Dpotatojam_share",
+        "ProGamesLab",
+    ),
+}
+
+
+@dataclass
+class Link:
+    href: str
+    label: str = ""
+    image: str = ""
+    alt: str = ""
 
 
 class Page(HTMLParser):
@@ -22,10 +45,12 @@ class Page(HTMLParser):
         self.card_links = []
         self.card_covers = {}
         self.card_stores = {}
-        self.stores = set()
+        self.stores = []
         self.current_stores = None
         self.in_heading = False
-        self.links = set()
+        self.in_related = False
+        self.recommendations = []
+        self.link = None
         self.noindex = False
         self.capture = None
         self.feed(path.read_text(encoding="utf-8"))
@@ -38,19 +63,23 @@ class Page(HTMLParser):
             self.capture = tag
             self.parts = []
         elif tag == "article" and "game-card" in classes:
-            self.current_stores = set()
+            self.current_stores = []
             self.current_covers = []
+        elif tag == "section" and "related" in classes:
+            self.in_related = True
         elif tag == "h3":
             self.in_heading = True
         elif tag == "a":
             href = attrs.get("href") or ""
-            self.links.add(href)
+            self.link = Link(href)
             if "game-cover" in classes and self.current_stores is not None:
                 self.current_covers.append(href)
             if "store-link" in classes:
-                self.stores.add(href)
-                if self.current_stores is not None:
-                    self.current_stores.add(href)
+                self.link.label = attrs.get("aria-label") or ""
+                stores = self.current_stores if self.current_stores is not None else self.stores
+                stores.append(self.link)
+            if self.in_related:
+                self.recommendations.append(self.link)
             if self.in_heading and self.current_stores is not None:
                 self.capture = tag
                 self.parts = []
@@ -58,6 +87,12 @@ class Page(HTMLParser):
                 # The cover and badges can appear on either side of the heading.
                 self.card_covers[href] = self.current_covers
                 self.card_stores[href] = self.current_stores
+        elif tag == "img" and self.link:
+            self.link.image = (attrs.get("src") or "").removeprefix("/")
+            self.link.alt = attrs.get("alt") or ""
+        elif tag == "strong" and self.in_related and self.link:
+            self.capture = tag
+            self.parts = []
         elif tag == "link" and "canonical" in (attrs.get("rel") or "").lower().split():
             self.canonicals.append(attrs.get("href", ""))
         elif tag == "meta":
@@ -77,8 +112,12 @@ class Page(HTMLParser):
     def handle_endtag(self, tag):
         if tag == "article":
             self.current_stores = None
+        elif tag == "section":
+            self.in_related = False
         elif tag == "h3":
             self.in_heading = False
+        elif tag == "a":
+            self.link = None
         if tag == self.capture:
             text = " ".join(" ".join(self.parts).split())
             if tag == "title":
@@ -87,7 +126,36 @@ class Page(HTMLParser):
                 self.headings.append(text)
             elif tag == "a":
                 self.card_links.append((self.card_url, text))
+            elif tag == "strong" and self.link:
+                self.link.label = text
             self.capture = None
+
+
+def check_badges(path, name, advertised, offered):
+    expected = {link.image: link.href for link in advertised}
+    extra_image, extra_url, publisher = GUIDE_ONLY.get(path, (None, None, None))
+    if extra_image:
+        if extra_image in expected:
+            yield f"{path} the {publisher} badge belongs only on the guide"
+        expected[extra_image] = extra_url
+    if not advertised or expected != {link.image: link.href for link in offered}:
+        yield f"{path} guide badges must match the homepage and any separately published edition"
+
+    for location, links in (("homepage", advertised), ("guide", offered)):
+        if len({link.image for link in links}) != len(links):
+            yield f"{path} repeats a {location} badge"
+        for link in links:
+            if link.image not in BADGES:
+                yield f"{path} unknown {location} badge image for {link.href}"
+                continue
+            alt, prefix = BADGES[link.image]
+            label = f"{alt} — {name}"
+            if location == "guide" and link.image == extra_image:
+                label += f" by {publisher}"
+            if not link.href.startswith(prefix) or link.href == prefix:
+                yield f"{path} {location} badge for {alt} points to {link.href!r}"
+            if link.alt != alt or link.label != label:
+                yield f"{path} {location} badge should be labeled {label!r}"
 
 
 def check_robots(path):
@@ -139,12 +207,15 @@ def check(root):
     for path in sorted(guides):
         if pages["/"].card_covers.get(path) != [path]:
             yield f"The homepage cover for {path} should open the same guide as the title"
-        # A guide can also link to a separately published edition.
-        advertised = pages["/"].card_stores.get(path, set())
-        if not advertised or "" in advertised or not advertised <= pages[path].stores:
-            yield f"{path} should offer all the play links shown on its homepage card"
-        if not (pages[path].links & (guides - {path})):
-            yield f"{path} has no links to other guides"
+        advertised = pages["/"].card_stores.get(path, [])
+        if pages[path].headings:
+            yield from check_badges(path, pages[path].headings[0], advertised, pages[path].stores)
+        related = pages[path].recommendations
+        if len(related) != 2 or len({link.href for link in related}) != 2:
+            yield f"{path} needs two distinct recommendations"
+        for link in related:
+            if link.href == path or link.href not in guides or pages[link.href].headings != [link.label]:
+                yield f"{path} invalid recommendation {link.label!r} linking to {link.href!r}"
 
     ns = {"s": SITEMAP_NS}
     sitemap = ET.parse(root / "sitemap.xml").getroot()

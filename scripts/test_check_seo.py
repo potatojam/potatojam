@@ -9,6 +9,11 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
+NUMBERS_ANDROID = (
+    "https://play.google.com/store/apps/details?id=com.potatojam.two.numbers"
+    "&amp;referrer=utm_source%3Dpotatojam"
+)
+NUMBERS_WEB = "https://poki.com/en/g/numbers"
 
 
 class CheckSEOTests(unittest.TestCase):
@@ -32,6 +37,12 @@ class CheckSEOTests(unittest.TestCase):
         else:
             self.assertNotEqual(result.returncode, 0, result.stdout)
             self.assertIn(expected_error, result.stderr)
+
+    def replace(self, filename, original, replacement):
+        path = self.site / filename
+        text = path.read_text(encoding="utf-8")
+        self.assertIn(original, text)
+        path.write_text(text.replace(original, replacement, 1), encoding="utf-8")
 
     def test_allow_all_with_comments(self):
         (self.site / "robots.txt").write_text(
@@ -60,6 +71,48 @@ class CheckSEOTests(unittest.TestCase):
             encoding="utf-8",
         )
         self.check_site("canonical sitemap")
+
+    def test_swapped_store_destinations(self):
+        for page in ("index.html", "games/numbers/index.html"):
+            self.replace(page, NUMBERS_ANDROID, "TEMP")
+            self.replace(page, NUMBERS_WEB, NUMBERS_ANDROID)
+            self.replace(page, "TEMP", NUMBERS_WEB)
+        self.check_site("badge")
+
+    def test_repeated_store_destination(self):
+        self.replace("index.html", NUMBERS_WEB, NUMBERS_ANDROID)
+        self.check_site("badge")
+
+    def test_wrong_game_on_same_platform(self):
+        self.replace("games/numbers/index.html", NUMBERS_WEB, "https://poki.com/en/g/onet-master")
+        self.check_site("badge")
+
+    def test_wrong_badge_label(self):
+        self.replace("index.html", "Play on Poki — Numbers", "Get it on Google Play — Numbers")
+        self.check_site("badge")
+
+    def test_wrong_game_in_guide_only_badge(self):
+        self.replace("onet-paradise.html", "com.potatojam.onet_paradise.match_two_tiles",
+                     "com.potatojam.mergesummer")
+        self.check_site("badge")
+
+    def test_mismatched_recommendation(self):
+        self.replace("games/numbers/index.html", "/games/solitaire-klondike/", "/games/market-sort/")
+        self.check_site("recommendation")
+
+    def test_broken_recommendation(self):
+        self.replace("games/numbers/index.html", "/games/solitaire-klondike/", "/games/missing/")
+        self.check_site("recommendation")
+
+    def test_duplicate_recommendation(self):
+        self.replace("games/numbers/index.html", "/games/solitaire-klondike/", "/games/1010-color-match/")
+        self.replace("games/numbers/index.html", "Classic Solitaire Klondike", "1010 Color Match")
+        self.check_site("recommendation")
+
+    def test_self_recommendation(self):
+        self.replace("games/numbers/index.html", "/games/solitaire-klondike/", "/games/numbers/")
+        self.replace("games/numbers/index.html", "Classic Solitaire Klondike", "Numbers")
+        self.check_site("recommendation")
 
 
 if __name__ == "__main__":
