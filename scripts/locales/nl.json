@@ -1,0 +1,243 @@
+{
+  "ui": {
+    "language": "Nederlands",
+    "press": "Perspakket",
+    "choose": "Taal",
+    "home": "Startpagina van Potato Jam",
+    "navigation": "Hoofdmenu",
+    "games": "Spellen",
+    "about": "Over ons",
+    "support": "Hulp",
+    "skip": "Naar de spellen",
+    "hello": "Hoi, wij zijn Potato Jam",
+    "heading": "Puzzels en|kaartspellen",
+    "intro": "Zoek paren, combineer toetjes of speel Patience. Speel op Poki of download een spel voor je telefoon.",
+    "explore": "Bekijk de spellen",
+    "pick": "Tijd voor een klein avontuur",
+    "all": "Onze spellen",
+    "breakTime": "Een spelletje tussendoor",
+    "feature": "Een geliefd sprookje",
+    "tagline": "Een kleine studio met veel fantasie",
+    "made": "Spellen van Potato Jam",
+    "studio": "We maken puzzels en kaartspellen voor de browser, Android en iPhone. Leg een potje Patience of wijs Roodkapje de weg door het bos.",
+    "wolf": "Sprookjeswolf met bril",
+    "defold": "Gemaakt met Defold",
+    "contact": "Neem contact op",
+    "privacy": "Privacybeleid (EN)",
+    "terms": "Gebruiksvoorwaarden (EN)",
+    "legal": "Voorwaarden en hulp",
+    "guide": "Speluitleg voor {game}",
+    "poki": "Speel op Poki",
+    "apple": "Download in de App Store",
+    "google": "Download via Google Play",
+    "more": "Probeer ook eens",
+    "catalog": "Alle spellen",
+    "how": "Zo speel je {game}",
+    "skipHow": "Naar de uitleg",
+    "help": "Hulp nodig?",
+    "example": "Voorbeeldzet",
+    "videos": "Spelvideo’s",
+    "trailer": "Speltrailer",
+    "walkthrough": "Oplossingen voor level 1 t/m 11",
+    "youtube": "Bekijk op YouTube"
+  },
+  "title": "Potato Jam | Puzzels en kaartspellen",
+  "description": "Zoek paren, combineer toetjes of speel Patience. Speel op Poki of download een spel voor je telefoon.",
+  "games": {
+    "travel-merge": {
+      "genre": "Picknick op het eiland",
+      "card": "Combineer snacks en richt het eiland in.",
+      "summary": "Verzamel eten en strandspullen voor de reizigers. Elke bestelling levert munten op.",
+      "steps": [
+        "Tik op de mand en bekijk de bestellingen.",
+        "Sleep twee gelijke voorwerpen op elkaar om iets nieuws te maken.",
+        "Lever de bestelling zodra alles klaar is."
+      ],
+      "example": [
+        "Geef de reiziger met de bril de hamburger en het drankje. Je krijgt 60 munten en twee lege vakjes."
+      ],
+      "alt": "Groene vinkjes bij de hamburger en het drankje.",
+      "caption": "Bewaar de roze flamingo voor de bestelling links."
+    },
+    "merge-summer": {
+      "genre": "Strandcafé",
+      "card": "Maak wafels en ijs voor je gasten.",
+      "summary": "Combineer lekkers in het zomercafé en maak ruimte voor nieuwe recepten.",
+      "steps": [
+        "Kijk wat de gasten bestellen.",
+        "Voeg twee wafels samen tot een bananenwafel.",
+        "Serveer de bestelling en verwijder planten met je munten."
+      ],
+      "example": [
+        "Je hebt 145 munten. De bestelling rechts levert er 12 op. Met 157 kun je het vakje bovenaan voor 150 vrijspelen."
+      ],
+      "alt": "Een bestelling van 12 munten en een vakje van 150.",
+      "caption": "Links kost een vakje maar 15 munten."
+    },
+    "king-of-mahjong": {
+      "genre": "Mahjong met edelstenen",
+      "card": "Verbind gelijke edelstenen en verzamel sterren.",
+      "summary": "Hoe langer de vrije route, hoe meer sterren je krijgt. Probeer de dagelijkse kalenderpuzzel of speel een marathon.",
+      "steps": [
+        "Kies twee gelijke edelstenen.",
+        "Verbind ze via lege vakjes met hoogstens twee haakse bochten.",
+        "Speel alle paren weg."
+      ],
+      "example": [
+        "Ga vanaf de bovenste rode steen omlaag, naar links en weer omlaag naar de tweede steen."
+      ],
+      "alt": "Een sterrenspoor verbindt twee rode stenen.",
+      "caption": "Een kort paar kan een lange route openen."
+    },
+    "market-sort": {
+      "genre": "Boodschappen sorteren",
+      "card": "Leg elke fruitsoort in een eigen krat.",
+      "summary": "Sorteer boodschappen op Poki in je browser zonder iets te installeren of download het spel voor Android.",
+      "steps": [
+        "Kies de groep vooraan in een krat.",
+        "Verplaats de groep naar een leeg krat of naar dezelfde producten als alles past.",
+        "Vul elk krat met één soort product."
+      ],
+      "example": [
+        "Leg de drie aardbeien bij de vierde. Zo vul je het krat en houd je het lege krat over voor je volgende zet."
+      ],
+      "alt": "Drie aardbeien gaan naar een plank met één aardbei.",
+      "caption": "Leg de sinaasappel even opzij om bij de kiwi te komen."
+    },
+    "bring-me-cakes": {
+      "genre": "Sprookjesdoolhof",
+      "card": "Help Roodkapje langs de wolven naar oma.",
+      "summary": "Verzamel gebakjes in het bos. In de video zie je hoe je level 1 tot en met 11 oplost.",
+      "steps": [
+        "Veeg omhoog, omlaag of opzij. Roodkapje glijdt door tot ze iets raakt.",
+        "Glijd over de gebakjes en let op de wolven.",
+        "Bereik de uitgang. Maak een zet ongedaan of vraag oma om een hint."
+      ],
+      "example": [
+        "Bedenk de route vanaf het gebakje terug. Zoek een boom die Roodkapje tegenhoudt waar ze moet afslaan."
+      ],
+      "alt": "Roodkapje links, drie wolven en twee gebakjes in het doolhof.",
+      "caption": "Kijk voor je dynamiet gebruikt of je het obstakel nog nodig hebt."
+    },
+    "onet-master": {
+      "genre": "Online paren zoeken",
+      "card": "Verbind gelijke plaatjes met hoogstens twee bochten.",
+      "summary": "Zoek op Poki de paren tussen fruit, snoep en edelstenen.",
+      "steps": [
+        "Tik op twee gelijke plaatjes.",
+        "Zoek een vrije weg met maximaal twee rechte hoeken.",
+        "Maak het bord leeg. De stenen kunnen na je zet verschuiven."
+      ],
+      "example": [
+        "Ga vanaf de aardbei naar rechts, omlaag en naar links. Dat zijn drie stukken met maar twee bochten."
+      ],
+      "alt": "Een gele lijn tussen twee aardbeien.",
+      "caption": "Heb je een derde bocht nodig? Speel eerst een ander paar weg."
+    },
+    "1010-color-match": {
+      "genre": "Gekleurde blokken 10×10",
+      "card": "Groepeer minstens drie blokken van dezelfde kleur.",
+      "summary": "Pas vormen in een raster van 10×10 en speel meerdere groepen tegelijk weg voor een combo.",
+      "steps": [
+        "Sleep een vorm naar lege vakjes.",
+        "Minstens drie blokken van dezelfde kleur die een zijde delen verdwijnen.",
+        "Probeer twee kleuren in één zet weg te spelen."
+      ],
+      "example": [
+        "Zet het blauwe vierkant boven een van de twee blauwe blokken met paarse edelstenen. Zo verzamel je beide stenen."
+      ],
+      "alt": "Twee blauwe blokken met edelstenen in het midden.",
+      "caption": "Alleen een hoek raken telt niet mee."
+    },
+    "domino-merge": {
+      "genre": "Dobbelstenen samenvoegen",
+      "card": "Draai paren en begin een kettingreactie.",
+      "summary": "Combineer gelijke dobbelstenen op een bord van 5×5 om meer ogen te krijgen.",
+      "steps": [
+        "Tik op een paar om het te draaien voor je het neerlegt.",
+        "Drie of meer gelijke buren worden één steen met een oog meer.",
+        "Drie bonusstenen maken de vakjes eromheen vrij."
+      ],
+      "example": [
+        "Leg een vier tussen de andere twee vieren. Ligt er boven en onder al een vijf, dan wordt de nieuwe vijf meteen een zes."
+      ],
+      "alt": "Een blauwe vier schuift tussen twee vieren.",
+      "caption": "Bedenk waar de nieuwe steen terechtkomt."
+    },
+    "solitaire-klondike": {
+      "genre": "Patience zonder reclame",
+      "card": "Een kleine gratis app voor offline Patience zonder reclame.",
+      "summary": "Speel Klondike Patience offline en zonder reclame in een kleine gratis app voor Android en iPhone. In de browser speel je Solitaire Klondike 2.0 op Poki.",
+      "steps": [
+        "Leg kaarten in zeven kolommen van hoog naar laag en wissel rood en zwart af.",
+        "Draai dichte kaarten om en trek van de stapel. Een lege kolom begint met een koning.",
+        "Maak per soort een stapel van aas tot koning."
+      ],
+      "example": [
+        "Leg ruiten drie op schoppen vier in de tweede kolom. Ruiten vier is ook rood en past dus niet."
+      ],
+      "alt": "Ruiten drie in de derde kolom en twee open vieren.",
+      "caption": "Probeer eerst een dichte kaart vrij te spelen."
+    },
+    "color-merge-lines": {
+      "genre": "Kleurstippen samenvoegen",
+      "card": "Maak een rij of hoek van gelijke cijfers.",
+      "summary": "Verplaats stippen via lege vakjes. Het nieuwe getal blijft op het eindvakje staan.",
+      "steps": [
+        "Kies een stip en een bereikbaar leeg vakje.",
+        "Leg minstens drie gelijke stippen naast of boven elkaar.",
+        "Ze worden één stip met het volgende getal."
+      ],
+      "example": [
+        "Schuif de rode 1 in de opening rechts. Blijft het midden vrij, verplaats dan de gele 2 van linksonder naar het midden. Drie tweeën worden een blauwe 3."
+      ],
+      "alt": "Rode enen rechts en twee gele tweeën.",
+      "caption": "Let op waar nieuwe stippen verschijnen."
+    },
+    "numbers": {
+      "genre": "Getallenparen",
+      "card": "Zoek gelijke getallen of paren die samen tien zijn.",
+      "summary": "Speel twee vijven weg of kies vier en zes. Welk paar maakt de volgende zet mogelijk?",
+      "steps": [
+        "Zoek in dezelfde rij of kolom.",
+        "Er mogen alleen lege vakjes tussen de getallen zitten.",
+        "Maak het bord leeg. Op Android kun je de overgebleven getallen kopiëren en toevoegen."
+      ],
+      "example": [
+        "Op Android kun je de gele tweeën diagonaal verbinden. Bekijk in beide versies het einde van een rij en het begin van de volgende."
+      ],
+      "alt": "Twee vijven onder elkaar en twee tweeën schuin naast elkaar.",
+      "caption": "Vergelijk ook het eerste en laatste getal op het bord."
+    },
+    "onet-paradise": {
+      "genre": "Tropische paren",
+      "card": "Zoek paren op je gemak of tegen de klok.",
+      "summary": "Verbind strandplaatjes op Poki. ProGamesLab geeft de Androidversie uit.",
+      "steps": [
+        "Kies twee gelijke stenen.",
+        "Zoek een vrije weg met maximaal twee bochten. Je mag buiten het bord om.",
+        "Speel alle paren weg om het level te halen."
+      ],
+      "example": [
+        "Op Poki heeft Normal levels, gaat Leisure door zolang je zetten hebt en begint Time met 60 seconden. Op Android kun je een marathon spelen."
+      ],
+      "alt": "Een gele lijn loopt boven twee ankers langs.",
+      "caption": "Ga omhoog, opzij en omlaag naar het andere anker."
+    },
+    "monster-duo": {
+      "genre": "Bosmonsters",
+      "card": "Zoek de tweelingen en breng het bos tot leven.",
+      "summary": "Help op Poki elke bosgeest zijn evenbeeld te vinden.",
+      "steps": [
+        "Vergelijk de kleur en tel de ogen.",
+        "Verbind het paar via een vrije lijn met hoogstens twee bochten.",
+        "Maak het bord leeg en ontdek nieuwe geesten."
+      ],
+      "example": [
+        "De paarse monsters met drie ogen verbind je in drie stukken via de opening in het midden. De oranje buren rechts liggen op één rechte lijn."
+      ],
+      "alt": "Twee groepen monsters met een opening ertussen.",
+      "caption": "Zoek na elk paar naar nieuwe routes."
+    }
+  }
+}

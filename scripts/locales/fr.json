@@ -1,0 +1,243 @@
+{
+  "ui": {
+    "language": "Français",
+    "press": "Kit de presse",
+    "choose": "Langue",
+    "home": "Accueil de Potato Jam",
+    "navigation": "Menu principal",
+    "games": "Jeux",
+    "about": "À propos",
+    "support": "Aide",
+    "skip": "Aller aux jeux",
+    "hello": "Bonjour, nous sommes Potato Jam",
+    "heading": "Jeux de logique|et de cartes",
+    "intro": "Associez des tuiles, créez des desserts ou faites une partie de solitaire. Jouez sur Poki ou téléchargez un jeu sur votre téléphone.",
+    "explore": "Découvrir les jeux",
+    "pick": "Une petite aventure",
+    "all": "Nos jeux",
+    "breakTime": "Une partie pour la pause",
+    "feature": "Un conte bien connu",
+    "tagline": "Un petit studio plein d’imagination",
+    "made": "Les jeux de Potato Jam",
+    "studio": "Nous créons des jeux de réflexion et de cartes pour navigateur, Android et iPhone. Jouez au solitaire ou guidez le Petit Chaperon rouge dans la forêt.",
+    "wolf": "Loup de conte de fées à lunettes",
+    "defold": "Créé avec Defold",
+    "contact": "Nous contacter",
+    "privacy": "Confidentialité (EN)",
+    "terms": "Conditions d’utilisation (EN)",
+    "legal": "Informations légales et aide",
+    "guide": "Guide de {game}",
+    "poki": "Jouer sur Poki",
+    "apple": "Télécharger dans l’App Store",
+    "google": "Disponible sur Google Play",
+    "more": "D’autres jeux à essayer",
+    "catalog": "Tous les jeux",
+    "how": "Comment jouer à {game}",
+    "skipHow": "Aller aux règles",
+    "help": "Besoin d’aide ?",
+    "example": "Exemple de coup",
+    "videos": "Vidéos du jeu",
+    "trailer": "Bande-annonce du jeu",
+    "walkthrough": "Solution des niveaux 1 à 11",
+    "youtube": "Voir sur YouTube"
+  },
+  "title": "Potato Jam | Jeux de logique et de cartes",
+  "description": "Associez des tuiles, créez des desserts ou faites une partie de solitaire. Jouez sur Poki ou téléchargez un jeu sur votre téléphone.",
+  "games": {
+    "travel-merge": {
+      "genre": "Pique-nique sur une île",
+      "card": "Assemblez les goûters et aménagez l’île.",
+      "summary": "Préparez des repas et des accessoires de plage pour les voyageurs. Chaque commande rapporte des pièces.",
+      "steps": [
+        "Touchez le panier et consultez les commandes.",
+        "Faites glisser un objet sur un autre identique pour en créer un nouveau.",
+        "Livrez la commande dès qu’elle est prête."
+      ],
+      "example": [
+        "Donnez le hamburger et la boisson à la voyageuse à lunettes. Vous gagnez 60 pièces et libérez deux cases."
+      ],
+      "alt": "Deux coches vertes à côté du hamburger et de la boisson.",
+      "caption": "Gardez la bouée flamant rose pour la commande de gauche."
+    },
+    "merge-summer": {
+      "genre": "Café en bord de mer",
+      "card": "Servez des gaufres et des glaces aux clients.",
+      "summary": "Fusionnez les desserts du café d’été pour faire de la place aux nouvelles recettes.",
+      "steps": [
+        "Regardez les commandes au comptoir.",
+        "Fusionnez deux gaufres pour obtenir une gaufre à la banane.",
+        "Servez les desserts et dépensez vos pièces pour enlever les plantes."
+      ],
+      "example": [
+        "Vous avez 145 pièces. La commande de droite en rapporte 12. Avec 157 pièces, vous pouvez ouvrir la case du haut à 150."
+      ],
+      "alt": "Une commande de 12 pièces et une case bloquée à 150.",
+      "caption": "À gauche, une case ne coûte que 15 pièces."
+    },
+    "king-of-mahjong": {
+      "genre": "Mah-jong de pierres précieuses",
+      "card": "Reliez les joyaux identiques pour gagner des étoiles.",
+      "summary": "Plus le chemin entre deux joyaux est long, plus vous gagnez d’étoiles. Essayez le défi quotidien du calendrier ou le marathon.",
+      "steps": [
+        "Choisissez deux joyaux identiques.",
+        "Reliez-les sans traverser de tuile et avec deux virages à angle droit au maximum.",
+        "Retirez toutes les paires."
+      ],
+      "example": [
+        "Depuis le joyau rouge du haut, descendez, tournez à gauche puis redescendez vers le second."
+      ],
+      "alt": "Une traînée d’étoiles relie deux joyaux rouges.",
+      "caption": "Une paire rapprochée peut dégager un long passage."
+    },
+    "market-sort": {
+      "genre": "Jeu de tri de produits",
+      "card": "Rangez chaque sorte de fruit dans sa caisse.",
+      "summary": "Triez les courses dans votre navigateur sur Poki sans installation ou téléchargez le jeu sur Android.",
+      "steps": [
+        "Sélectionnez le groupe à l’avant d’une caisse.",
+        "Déplacez-le dans une caisse vide ou avec des produits identiques s’il reste assez de place.",
+        "Remplissez chaque caisse d’un seul type de produit."
+      ],
+      "example": [
+        "Rapprochez les trois fraises de la fraise isolée. Vous remplissez une caisse tout en gardant la caisse vide pour le coup suivant."
+      ],
+      "alt": "Trois fraises rejoignent une fraise sur une étagère.",
+      "caption": "Écartez l’orange pour atteindre le kiwi."
+    },
+    "bring-me-cakes": {
+      "genre": "Labyrinthe de conte de fées",
+      "card": "Aidez le Petit Chaperon rouge à éviter les loups.",
+      "summary": "Ramassez les gâteaux de grand-mère dans la forêt. Retrouvez la solution des niveaux 1 à 11 en vidéo.",
+      "steps": [
+        "Balayez dans l’une des quatre directions. L’héroïne glisse jusqu’au prochain obstacle.",
+        "Passez sur les gâteaux et surveillez les loups.",
+        "Rejoignez la sortie. Vous pouvez annuler un coup ou demander un indice à grand-mère."
+      ],
+      "example": [
+        "Remontez le chemin à partir du gâteau. Cherchez l’arbre qui arrête le Petit Chaperon rouge juste où il faut pour tourner."
+      ],
+      "alt": "Le Petit Chaperon rouge à gauche, trois loups et deux gâteaux dans le labyrinthe.",
+      "caption": "Avant d’utiliser la dynamite, vérifiez si l’obstacle peut vous aider à freiner."
+    },
+    "onet-master": {
+      "genre": "Jeu de paires en ligne",
+      "card": "Reliez les images identiques en deux virages maximum.",
+      "summary": "Sur Poki, retrouvez les paires de fruits, de friandises et de pierres précieuses.",
+      "steps": [
+        "Touchez deux images identiques.",
+        "Cherchez un chemin libre avec au plus deux angles droits.",
+        "Videz le plateau. Les tuiles peuvent glisser après chaque coup."
+      ],
+      "example": [
+        "Partez de la fraise vers la droite, descendez puis tournez à gauche. Cela fait trois segments et seulement deux virages."
+      ],
+      "alt": "Une ligne jaune relie deux fraises.",
+      "caption": "S’il faut un troisième virage, retirez d’abord une autre paire."
+    },
+    "1010-color-match": {
+      "genre": "Blocs de couleur 10×10",
+      "card": "Groupez au moins trois blocs de même couleur.",
+      "summary": "Placez les formes sur une grille de 10×10 et éliminez plusieurs groupes d’un coup pour créer un combo.",
+      "steps": [
+        "Faites glisser une forme sur les cases libres.",
+        "Trois blocs ou plus de même couleur qui se touchent par les côtés disparaissent.",
+        "Essayez d’éliminer deux couleurs à la fois."
+      ],
+      "example": [
+        "Placez le carré bleu au-dessus de l’un des deux blocs bleus contenant des gemmes violettes. Le trio libère les deux gemmes."
+      ],
+      "alt": "Deux blocs bleus avec des gemmes au centre de la grille.",
+      "caption": "Les contacts par les coins ne comptent pas."
+    },
+    "domino-merge": {
+      "genre": "Fusion de dés",
+      "card": "Faites pivoter les paires de dés pour créer des réactions en chaîne.",
+      "summary": "Fusionnez des dés identiques sur une grille de 5×5 pour obtenir des valeurs plus élevées.",
+      "steps": [
+        "Touchez la paire pour la faire pivoter avant de la poser.",
+        "Au moins trois dés identiques côte à côte donnent un dé avec un point de plus.",
+        "Trois dés bonus libèrent les cases voisines."
+      ],
+      "example": [
+        "Placez un quatre entre les deux autres. S’il y a un cinq au-dessus et un autre en dessous, le nouveau cinq se transforme aussitôt en six."
+      ],
+      "alt": "Un quatre bleu se glisse entre deux autres quatre.",
+      "caption": "Prévoyez où le nouveau dé va apparaître."
+    },
+    "solitaire-klondike": {
+      "genre": "Solitaire Klondike sans publicité",
+      "card": "Une appli gratuite et légère pour jouer hors ligne sans publicité.",
+      "summary": "Jouez au solitaire hors ligne et sans publicité dans une appli légère et gratuite pour Android et iPhone. Sur navigateur, essayez Solitaire Klondike 2.0 sur Poki.",
+      "steps": [
+        "Dans les sept colonnes, alternez rouge et noir en ordre décroissant.",
+        "Retournez les cartes cachées et piochez. Seul un roi peut commencer une colonne vide.",
+        "Formez quatre piles de l’as au roi, une par famille."
+      ],
+      "example": [
+        "Posez le trois de carreau sur le quatre de pique de la deuxième colonne. Le quatre de carreau est également rouge, il ne convient donc pas."
+      ],
+      "alt": "Le trois de carreau dans la troisième colonne et deux quatre visibles.",
+      "caption": "Essayez de révéler une carte avant de piocher."
+    },
+    "color-merge-lines": {
+      "genre": "Fusion de points colorés",
+      "card": "Alignez les mêmes chiffres ou formez un L.",
+      "summary": "Déplacez les points par les cases libres. Le nouveau chiffre reste sur la case d’arrivée.",
+      "steps": [
+        "Sélectionnez un point puis une case vide accessible.",
+        "Reliez au moins trois points identiques par les côtés.",
+        "Ils fusionnent en un seul point portant le chiffre suivant."
+      ],
+      "example": [
+        "Glissez le 1 rouge dans l’espace à droite. Si le centre reste libre, déplacez-y le 2 jaune en bas à gauche. Les trois 2 forment un 3 bleu."
+      ],
+      "alt": "Des 1 rouges à droite et deux 2 jaunes.",
+      "caption": "Surveillez les nouveaux points qui apparaissent."
+    },
+    "numbers": {
+      "genre": "Paires de chiffres",
+      "card": "Trouvez des chiffres identiques ou dont la somme fait dix.",
+      "summary": "Retirez deux 5 ou un 4 et un 6. Quelle paire vous permettra de continuer ?",
+      "steps": [
+        "Cherchez sur la même ligne ou dans la même colonne.",
+        "Seules des cases vides peuvent séparer les chiffres.",
+        "Videz la grille. Sur Android, vous pouvez ajouter une copie des chiffres restants."
+      ],
+      "example": [
+        "Sur Android, les deux 2 jaunes se relient en diagonale. Dans les deux versions, vérifiez la fin d’une ligne et le début de la suivante."
+      ],
+      "alt": "Deux 5 à la verticale et deux 2 en diagonale.",
+      "caption": "Comparez aussi le premier et le dernier chiffre de la grille."
+    },
+    "onet-paradise": {
+      "genre": "Paires tropicales",
+      "card": "Trouvez les paires à votre rythme ou contre la montre.",
+      "summary": "Reliez des motifs de plage sur Poki. La version Android est éditée par ProGamesLab.",
+      "steps": [
+        "Choisissez deux tuiles identiques.",
+        "Tracez un chemin libre avec deux virages maximum, même à l’extérieur du plateau.",
+        "Retirez toutes les paires pour terminer le niveau."
+      ],
+      "example": [
+        "Sur Poki, Normal propose des niveaux, Leisure continue tant qu’il reste des coups et Time démarre à 60 secondes. Sur Android, essayez le marathon."
+      ],
+      "alt": "Une ligne jaune passe au-dessus de deux ancres.",
+      "caption": "Montez, tournez sur le côté puis redescendez vers l’autre ancre."
+    },
+    "monster-duo": {
+      "genre": "Monstres de la forêt",
+      "card": "Retrouvez les jumeaux pour redonner vie à la forêt.",
+      "summary": "Sur Poki, aidez chaque esprit de la forêt à trouver son double.",
+      "steps": [
+        "Comparez les couleurs et comptez les yeux.",
+        "Reliez la paire par un chemin libre avec deux virages maximum.",
+        "Videz le plateau pour découvrir de nouveaux esprits."
+      ],
+      "example": [
+        "Les monstres violets à trois yeux se rejoignent en trois segments par le passage central. Les deux orange à droite se touchent et se relient en ligne droite."
+      ],
+      "alt": "Deux groupes de monstres séparés par un couloir.",
+      "caption": "Cherchez de nouveaux passages après chaque paire."
+    }
+  }
+}

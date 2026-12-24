@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>King of Mahjong – Mahjong met edelstenen | Potato Jam</title>
+    <meta name="description" content="King of Mahjong – Hoe langer de vrije route, hoe meer sterren je krijgt. Probeer de dagelijkse kalenderpuzzel of speel een marathon.">
+    <link rel="canonical" href="https://potatojam.com/nl/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="be" href="https://potatojam.com/be/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="de" href="https://potatojam.com/de/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="en" href="https://potatojam.com/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="es" href="https://potatojam.com/es/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="fr" href="https://potatojam.com/fr/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="it" href="https://potatojam.com/it/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="ja" href="https://potatojam.com/ja/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="ko" href="https://potatojam.com/ko/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="nl" href="https://potatojam.com/nl/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="pt-BR" href="https://potatojam.com/pt-br/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="sv" href="https://potatojam.com/sv/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="th" href="https://potatojam.com/th/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="uk" href="https://potatojam.com/uk/games/king-of-mahjong/">
+    <link rel="alternate" hreflang="x-default" href="https://potatojam.com/games/king-of-mahjong/">
+    <style>
+        .languages {
+            position: relative;
+            z-index: 4;
+            font-size: 14px;
+            color: var(--ink);
+        }
+
+        .languages summary {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 44px;
+            padding: 6px 12px;
+            list-style: none;
+            cursor: pointer;
+            font-weight: 750;
+            border-radius: 24px;
+            background: #eaf0d8;
+        }
+
+        .languages summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .languages summary::after {
+            content: "";
+            width: 5px;
+            height: 5px;
+            margin: -3px 1px 0 2px;
+            border: solid currentColor;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+
+        .languages[open] summary::after {
+            transform: rotate(225deg);
+            margin-top: 3px;
+        }
+
+        .languages ul {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            width: min(328px, 100vw - 42px);
+            max-height: min(65vh, 500px);
+            overflow: auto;
+            margin: 6px 0;
+            padding: 8px;
+            list-style: none;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--paper);
+            box-shadow: 0 8px 26px rgb(61 48 30 / 18%);
+        }
+
+        .languages a {
+            display: block;
+            padding: 10px 12px;
+            min-height: 44px;
+            border-radius: 10px;
+            color: inherit;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .languages [aria-current] {
+            color: #fff;
+            background: #b8322b;
+        }
+
+        .languages a:not([aria-current]):hover,
+        .languages summary:hover {
+            background: #ffebc1;
+        }
+
+        .languages :focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: -3px;
+        }
+
+        /* Preserve the transparent padding in Google's two official badge layouts. */
+        html .store-link img.play-local {
+            width: 135px;
+            max-width: none;
+            height: auto;
+            margin: -6px 0.5px;
+        }
+
+        html[lang="be"] .store-link img.play-local {
+            width: 154px;
+            margin: -9.8px -9px;
+        }
+    </style>
+    <meta property="og:site_name" content="Potato Jam">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="King of Mahjong – Mahjong met edelstenen | Potato Jam">
+    <meta property="og:description" content="King of Mahjong – Hoe langer de vrije route, hoe meer sterren je krijgt. Probeer de dagelijkse kalenderpuzzel of speel een marathon.">
+    <meta property="og:url" content="https://potatojam.com/nl/games/king-of-mahjong/">
+    <meta property="og:image" content="https://potatojam.com/img/optimized/king-of-mahjong-1200.webp">
+    <meta property="og:image:alt" content="King of Mahjong">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    <meta property="og:image:type" content="image/webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="author" content="Potato Jam">
+    <meta name="twitter:title" content="King of Mahjong – Mahjong met edelstenen | Potato Jam">
+    <meta name="twitter:description" content="King of Mahjong – Hoe langer de vrije route, hoe meer sterren je krijgt. Probeer de dagelijkse kalenderpuzzel of speel een marathon.">
+    <meta name="twitter:image" content="https://potatojam.com/img/optimized/king-of-mahjong-1200.webp">
+    <meta name="twitter:image:alt" content="King of Mahjong">
+    <meta name="twitter:site" content="@potatojam">
+    <meta name="theme-color" content="#fff9e9">
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Alle spellen","item":"https://potatojam.com/nl/"},{"@type":"ListItem","position":2,"name":"King of Mahjong","item":"https://potatojam.com/nl/games/king-of-mahjong/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/nl/games/king-of-mahjong/#game","url":"https://potatojam.com/nl/games/king-of-mahjong/","name":"King of Mahjong","description":"Hoe langer de vrije route, hoe meer sterren je krijgt. Probeer de dagelijkse kalenderpuzzel of speel een marathon.","genre":"Mahjong met edelstenen","image":"https://potatojam.com/img/optimized/king-of-mahjong-1200.webp","screenshot":"https://potatojam.com/img/guides/king-of-mahjong.webp","applicationCategory":"GameApplication","gamePlatform":["Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://play.google.com/store/apps/details?id=com.potatojam.onet.mahjong.king\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/king-of-mahjong"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/king-of-mahjong"},"operatingSystem":["Android"],"installUrl":["https://play.google.com/store/apps/details?id=com.potatojam.onet.mahjong.king\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"King of Mahjong: Onet Puzzle - Gameplay Trailer","uploadDate":"2026-12-02T06:27:35-08:00","duration":"PT0M24S","url":"https://www.youtube.com/watch?v=kkb_c6ugJWs","thumbnailUrl":"https://i.ytimg.com/vi/kkb_c6ugJWs/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/kkb_c6ugJWs"}]}]}</script>
+    <link rel="stylesheet" href="/css/game.css">
+    <style>
+        .videos {
+            padding: 0 var(--gutter) 40px;
+        }
+
+        .videos h2 {
+            margin-bottom: 16px;
+            font-size: 28px;
+        }
+
+        .clip {
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--cream);
+        }
+
+        .clip + .clip {
+            margin-top: 12px;
+        }
+
+        .clip summary {
+            display: flex;
+            gap: 8px 14px;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 14px 18px;
+            cursor: pointer;
+            font-weight: 750;
+            list-style: none;
+        }
+
+        .clip summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .clip summary::before {
+            content: "";
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--coral) center / 16px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='white' d='M3 0L16 8L3 16Z'/%3E%3C/svg%3E");
+        }
+
+        .clip[open] summary::before {
+            background-image: linear-gradient(white, white);
+            background-size: 16px 3px;
+        }
+
+        .clip summary span {
+            margin-inline-start: auto;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .clip summary:hover, .clip[open] summary {
+            color: var(--coral);
+        }
+
+        .clip summary:focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: 3px;
+            border-radius: 16px;
+        }
+
+        .clip iframe {
+            display: block;
+            margin-inline: auto;
+            width: min(100%, 840px);
+            aspect-ratio: 16 / 9;
+            border: 0;
+            background: #151515;
+        }
+
+        .clip a {
+            display: inline-block;
+            margin: 12px 18px 16px;
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#how-to-play">Naar de uitleg</a>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="/nl/" aria-label="Startpagina van Potato Jam">
+                <img src="/img/optimized/logo-300.webp" width="300" height="154" alt="Potato Jam">
+            </a>
+            <nav class="crumbs" aria-label="Alle spellen">
+                <a class="all-games" href="/nl/#games">Alle spellen</a>
+                <span aria-hidden="true">›</span>
+                <span aria-current="page">King of Mahjong</span>
+            </nav>
+            <nav aria-label="Hoofdmenu">
+                <a href="#support">Hulp</a>
+            </nav>
+            <details class="languages">
+                <summary aria-label="Taal · Nederlands">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/>
+                    </svg>
+                    NL
+                </summary>
+                <ul>
+                    <li><a href="/be/games/king-of-mahjong/" lang="be" hreflang="be">Беларуская</a></li>
+                    <li><a href="/de/games/king-of-mahjong/" lang="de" hreflang="de">Deutsch</a></li>
+                    <li><a href="/games/king-of-mahjong/" lang="en" hreflang="en">English</a></li>
+                    <li><a href="/es/games/king-of-mahjong/" lang="es" hreflang="es">Español</a></li>
+                    <li><a href="/fr/games/king-of-mahjong/" lang="fr" hreflang="fr">Français</a></li>
+                    <li><a href="/it/games/king-of-mahjong/" lang="it" hreflang="it">Italiano</a></li>
+                    <li><a href="/ja/games/king-of-mahjong/" lang="ja" hreflang="ja">日本語</a></li>
+                    <li><a href="/ko/games/king-of-mahjong/" lang="ko" hreflang="ko">한국어</a></li>
+                    <li><a href="/nl/games/king-of-mahjong/" lang="nl" hreflang="nl" aria-current="page">Nederlands</a></li>
+                    <li><a href="/pt-br/games/king-of-mahjong/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+                    <li><a href="/sv/games/king-of-mahjong/" lang="sv" hreflang="sv">Svenska</a></li>
+                    <li><a href="/th/games/king-of-mahjong/" lang="th" hreflang="th">ไทย</a></li>
+                    <li><a href="/uk/games/king-of-mahjong/" lang="uk" hreflang="uk">Українська</a></li>
+                </ul>
+            </details>
+        </header>
+        <main>
+            <section class="intro" aria-labelledby="game-title">
+                <div class="title">
+                    <p class="genre">Mahjong met edelstenen</p>
+                    <h1 id="game-title">King of Mahjong</h1>
+                </div>
+                <picture class="cover">
+                    <source media="(max-width: 740px)" srcset="/img/optimized/icon-king-of-mahjong-128.webp 128w, /img/optimized/icon-king-of-mahjong-240.webp 240w, /img/optimized/icon-king-of-mahjong-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="384" height="384">
+                    <img src="/img/optimized/king-of-mahjong-800.webp" srcset="/img/optimized/king-of-mahjong-480.webp 480w, /img/optimized/king-of-mahjong-800.webp 800w, /img/optimized/king-of-mahjong-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
+                </picture>
+                <p class="summary">Hoe langer de vrije route, hoe meer sterren je krijgt. Probeer de dagelijkse kalenderpuzzel of speel een marathon.</p>
+                <div class="game-stores">
+                    <a class="store-link" href="https://play.google.com/store/apps/details?id=com.potatojam.onet.mahjong.king&amp;referrer=utm_source%3Dpotatojam" aria-label="Download via Google Play — King of Mahjong">
+                        <img class="play-local" src="/img/badges/nl/google-play.png" width="646" height="250" alt="Download via Google Play">
+                    </a>
+                    <a class="store-link" href="https://poki.com/en/g/king-of-mahjong" aria-label="Speel op Poki — King of Mahjong">
+                        <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Speel op Poki">
+                    </a>
+                </div>
+            </section>
+
+            <section class="guide" id="how-to-play" aria-labelledby="guide-title">
+                <div>
+                    <h2 id="guide-title">Zo speel je King of Mahjong</h2>
+                    <ol>
+                        <li>Kies twee gelijke edelstenen.</li>
+                        <li>Verbind ze via lege vakjes met hoogstens twee haakse bochten.</li>
+                        <li>Speel alle paren weg.</li>
+                    </ol>
+                    <div class="example">
+                        <h3>Voorbeeldzet</h3>
+                        <p>Ga vanaf de bovenste rode steen omlaag, naar links en weer omlaag naar de tweede steen.</p>
+                    </div>
+                </div>
+                <figure class="portrait">
+                    <img src="/img/guides/king-of-mahjong.webp" width="540" height="960" alt="Een sterrenspoor verbindt twee rode stenen." loading="lazy" decoding="async">
+                    <figcaption>Een kort paar kan een lange route openen.</figcaption>
+                </figure>
+            </section>
+
+            <section class="videos" aria-labelledby="video-title">
+                <h2 id="video-title">Spelvideo’s</h2>
+                <details class="clip" data-video="kkb_c6ugJWs">
+                    <summary>Speltrailer <span>YouTube · 0:24</span></summary>
+                    <a href="https://www.youtube.com/watch?v=kkb_c6ugJWs" rel="noreferrer">Bekijk op YouTube</a>
+                </details>
+            </section>
+            <script>
+                // A closed preview makes no player, thumbnail or API requests.
+                for (const clip of document.querySelectorAll(".clip")) {
+                    clip.addEventListener("toggle", () => {
+                        const current = clip.querySelector("iframe");
+                        if (!clip.open) {
+                            if (current) current.remove();
+                            return;
+                        }
+                        if (current) return;
+                        const player = document.createElement("iframe");
+                        player.title = document.getElementById("game-title").textContent + " — " + clip.querySelector("summary").textContent;
+                        player.allowFullscreen = true;
+                        player.referrerPolicy = "strict-origin-when-cross-origin";
+                        player.src = "https://www.youtube-nocookie.com/embed/" + clip.dataset.video;
+                        clip.insertBefore(player, clip.querySelector("a"));
+                    });
+                }
+            </script>
+
+            <section class="related" aria-labelledby="related-title">
+                <h2 id="related-title">Probeer ook eens</h2>
+                <div class="recommendations">
+                        <a href="/nl/onet-master.html">
+                            <img src="/img/optimized/icon-onet-master-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Onet Master</strong>Verbind gelijke plaatjes met hoogstens twee bochten.</span>
+                        </a>
+                        <a href="/nl/games/monster-duo/">
+                            <img src="/img/optimized/icon-monster-duo-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Monster Duo</strong>Zoek de tweelingen en breng het bos tot leven.</span>
+                        </a>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer" id="support">
+            <p>Hulp nodig? <a href="mailto:support@potatojam.com">support@potatojam.com</a></p>
+            <nav aria-label="Voorwaarden en hulp">
+                <a href="/press/king-of-mahjong.zip" download>Perspakket (ZIP)</a>
+                <a href="/policy.html">Privacybeleid (EN)</a>
+                <a href="/tou.html">Gebruiksvoorwaarden (EN)</a>
+            </nav>
+            <p class="fineprint" lang="en">© Potato Jam · Google Play and the Google Play logo are trademarks of Google LLC.</p>
+        </footer>
+    </div>
+</body>
+</html>
