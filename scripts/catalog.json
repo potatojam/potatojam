@@ -1,0 +1,226 @@
+{
+  "travel-merge": {
+    "name": "Travel Merge",
+    "path": "/games/travel-merge/",
+    "stores": {
+      "poki-light": "https://poki.com/en/g/travel-merge"
+    },
+    "related": [
+      "merge-summer",
+      "domino-merge"
+    ],
+    "screenshot": {
+      "src": "/img/guides/travel-merge.webp",
+      "width": 540,
+      "height": 960
+    }
+  },
+  "merge-summer": {
+    "name": "Merge Summer",
+    "path": "/games/merge-summer/",
+    "stores": {
+      "google-play": "https://play.google.com/store/apps/details?id=com.potatojam.mergesummer&referrer=utm_source%3Dpotatojam",
+      "poki-light": "https://poki.com/en/g/merge-summer"
+    },
+    "related": [
+      "travel-merge",
+      "market-sort"
+    ],
+    "screenshot": {
+      "src": "/img/guides/merge-summer.webp",
+      "width": 540,
+      "height": 960
+    }
+  },
+  "king-of-mahjong": {
+    "name": "King of Mahjong",
+    "path": "/games/king-of-mahjong/",
+    "stores": {
+      "google-play": "https://play.google.com/store/apps/details?id=com.potatojam.onet.mahjong.king&referrer=utm_source%3Dpotatojam",
+      "poki-light": "https://poki.com/en/g/king-of-mahjong"
+    },
+    "related": [
+      "onet-master",
+      "monster-duo"
+    ],
+    "screenshot": {
+      "src": "/img/guides/king-of-mahjong.webp",
+      "width": 540,
+      "height": 960
+    }
+  },
+  "market-sort": {
+    "name": "Market Sort",
+    "path": "/games/market-sort/",
+    "stores": {
+      "google-play": "https://play.google.com/store/apps/details?id=com.potatojam.market.sort&referrer=utm_source%3Dpotatojam",
+      "poki-light": "https://poki.com/en/g/market-sort"
+    },
+    "related": [
+      "merge-summer",
+      "bring-me-cakes"
+    ],
+    "screenshot": {
+      "src": "/img/guides/market-sort.webp",
+      "width": 540,
+      "height": 960
+    }
+  },
+  "bring-me-cakes": {
+    "name": "Bring Me Cakes",
+    "path": "/games/bring-me-cakes/",
+    "stores": {
+      "app-store": "https://apps.apple.com/us/app/bring-me-cakes-fairy-maze/id1167655230",
+      "google-play": "https://play.google.com/store/apps/details?id=com.bringmecakes&referrer=utm_source%3Dpotatojam",
+      "poki-light": "https://poki.com/en/g/bring-me-cakes"
+    },
+    "related": [
+      "market-sort",
+      "numbers"
+    ],
+    "featured": true,
+    "screenshot": {
+      "src": "/img/guides/bring-me-cakes.webp",
+      "width": 540,
+      "height": 960
+    }
+  },
+  "onet-master": {
+    "name": "Onet Master",
+    "path": "/onet-master.html",
+    "stores": {
+      "poki-light": "https://poki.com/en/g/onet-master"
+    },
+    "related": [
+      "onet-paradise",
+      "king-of-mahjong"
+    ],
+    "screenshot": {
+      "src": "/img/guides/onet-master.webp",
+      "width": 540,
+      "height": 960
+    }
+  },
+  "1010-color-match": {
+    "name": "1010 Color Match",
+    "path": "/games/1010-color-match/",
+    "stores": {
+      "google-play": "https://play.google.com/store/apps/details?id=com.potatojam.colormatch1010&referrer=utm_source%3Dpotatojam",
+      "poki-light": "https://poki.com/en/g/1010-color-match"
+    },
+    "related": [
+      "color-merge-lines",
+      "numbers"
+    ],
+    "screenshot": {
+      "src": "/img/guides/1010-color-match.webp",
+      "width": 540,
+      "height": 960
+    }
+  },
+  "domino-merge": {
+    "name": "Domino Merge!",
+    "path": "/games/domino-merge/",
+    "stores": {
+      "google-play": "https://play.google.com/store/apps/details?id=com.potatojam.dominomerge&referrer=utm_source%3Dpotatojam",
+      "poki-light": "https://poki.com/en/g/domino-merge"
+    },
+    "related": [
+      "color-merge-lines",
+      "travel-merge"
+    ],
+    "screenshot": {
+      "src": "/img/guides/domino-merge.webp",
+      "width": 540,
+      "height": 960
+    }
+  },
+  "solitaire-klondike": {
+    "name": "Classic Solitaire Klondike",
+    "path": "/games/solitaire-klondike/",
+    "stores": {
+      "app-store": "https://apps.apple.com/us/app/classic-solitaire-klondike/id1290718651",
+      "google-play": "https://play.google.com/store/apps/details?id=com.potatojam.classic.solitaire.klondike&referrer=utm_source%3Dpotatojam",
+      "poki-light": "https://poki.com/en/g/solitaire-klondike-2"
+    },
+    "related": [
+      "numbers",
+      "bring-me-cakes"
+    ],
+    "screenshot": {
+      "src": "/img/guides/solitaire-klondike.webp",
+      "width": 540,
+      "height": 960
+    }
+  },
+  "color-merge-lines": {
+    "name": "Color Merge Lines",
+    "path": "/games/color-merge-lines/",
+    "stores": {
+      "poki-light": "https://poki.com/en/g/color-merge-lines"
+    },
+    "related": [
+      "domino-merge",
+      "1010-color-match"
+    ],
+    "screenshot": {
+      "src": "/img/ColorMergeLines.jpg",
+      "width": 628,
+      "height": 628
+    }
+  },
+  "numbers": {
+    "name": "Numbers",
+    "path": "/games/numbers/",
+    "stores": {
+      "google-play": "https://play.google.com/store/apps/details?id=com.potatojam.two.numbers&referrer=utm_source%3Dpotatojam",
+      "poki-light": "https://poki.com/en/g/numbers"
+    },
+    "related": [
+      "solitaire-klondike",
+      "1010-color-match"
+    ],
+    "screenshot": {
+      "src": "/img/guides/numbers.webp",
+      "width": 540,
+      "height": 960
+    }
+  },
+  "onet-paradise": {
+    "name": "Onet Paradise",
+    "path": "/onet-paradise.html",
+    "stores": {
+      "poki-light": "https://poki.com/en/g/onet-paradise"
+    },
+    "related": [
+      "onet-master",
+      "monster-duo"
+    ],
+    "edition": {
+      "store": "google-play",
+      "url": "https://play.google.com/store/apps/details?id=com.potatojam.onet_paradise.match_two_tiles&referrer=utm_source%3Dpotatojam_share",
+      "publisher": "ProGamesLab"
+    },
+    "screenshot": {
+      "src": "/img/guides/onet-paradise.webp",
+      "width": 1052,
+      "height": 592
+    }
+  },
+  "monster-duo": {
+    "name": "Monster Duo",
+    "path": "/games/monster-duo/",
+    "stores": {
+      "poki-light": "https://poki.com/en/g/monster-duo"
+    },
+    "related": [
+      "onet-paradise",
+      "king-of-mahjong"
+    ],
+    "screenshot": {
+      "src": "/img/guides/monster-duo.webp",
+      "width": 1052,
+      "height": 592
+    }
+  }
+}

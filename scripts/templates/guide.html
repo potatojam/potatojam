@@ -1,0 +1,92 @@
+{% from "badges.html" import badges with context %}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+    {% include "head.html" %}
+    <link rel="stylesheet" href="/css/game.css">
+{% if videos %}
+    <style>
+{{ video_css | safe | indent(8, true) }}
+    </style>
+{% endif %}
+</head>
+<body>
+    <a class="skip-link" href="#how-to-play">{{ ui.skipHow }}</a>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="{{ root }}" aria-label="{{ ui.home }}">
+                <img src="/img/optimized/logo-300.webp" width="300" height="154" alt="Potato Jam">
+            </a>
+            <nav aria-label="{{ ui.navigation }}">
+                <a class="all-games" href="{{ root }}#games">{{ ui.catalog }}</a>
+                <a href="#support">{{ ui.support }}</a>
+            </nav>
+        </header>
+        <main>
+            <section class="intro" aria-labelledby="game-title">
+                <div class="title">
+                    <p class="genre">{{ text.genre }}</p>
+                    <h1 id="game-title">{{ game.name }}</h1>
+                </div>
+                <picture class="cover{{ ' cover--logo' if slug == 'color-merge-lines' else '' }}">
+                    <source media="(max-width: 740px)" srcset="{{ variants('icon-' ~ slug, [128, 240, 384]) }}" sizes="(max-width: 520px) 21vw, 110px" width="384" height="384">
+{% if slug == 'color-merge-lines' %}
+                    <img src="/img/optimized/color-merge-lines-logo-490.webp" width="490" height="216" alt="" fetchpriority="high">
+{% else %}
+                    <img src="/img/optimized/{{ slug }}-800.webp" srcset="{{ variants(slug, [480, 800, 1200]) }}" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
+{% endif %}
+                </picture>
+                <p class="summary">{{ text.summary }}</p>
+                <div class="game-stores">
+{{ badges(game) | trim | indent(20, true) }}
+                </div>
+            </section>
+
+            <section class="guide" id="how-to-play" aria-labelledby="guide-title">
+                <div>
+                    <h2 id="guide-title">{{ ui.how.format(game=game.name) }}</h2>
+                    <ol>
+{% for step in text.steps %}
+                        <li>{{ step }}</li>
+{% endfor %}
+                    </ol>
+                    <div class="example">
+                        <h3>{{ text.question | default(ui.example) }}</h3>
+{% for paragraph in text.example %}
+                        <p>{{ paragraph }}</p>
+{% endfor %}
+                    </div>
+                </div>
+                <figure{% if game.screenshot.height > game.screenshot.width %} class="portrait"{% endif %}>
+                    <img src="{{ game.screenshot.src }}" width="{{ game.screenshot.width }}" height="{{ game.screenshot.height }}" alt="{{ text.alt }}" loading="lazy" decoding="async">
+                    <figcaption>{{ text.caption }}</figcaption>
+                </figure>
+            </section>
+
+{% if videos %}
+{% include 'videos.html' %}
+
+{% endif %}
+            <section class="related" aria-labelledby="related-title">
+                <h2 id="related-title">{{ ui.more }}</h2>
+                <div class="recommendations">
+{% for related in game.related %}
+                        <a href="{{ prefix }}{{ catalog[related].path }}">
+                            <img src="/img/optimized/icon-{{ related }}-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>{{ catalog[related].name }}</strong>{{ copy[related].teaser | default(copy[related].card) }}</span>
+                        </a>
+{% endfor %}
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer" id="support">
+            <p>{{ ui.help }} <a href="mailto:support@potatojam.com">support@potatojam.com</a></p>
+            <nav aria-label="{{ ui.legal }}">
+                <a href="/policy.html">{{ ui.privacy }}</a>
+                <a href="/tou.html">{{ ui.terms }}</a>
+            </nav>
+            <p class="fineprint" lang="en">© Potato Jam{% if 'app-store' in game.stores %} · Apple and the Apple logo are trademarks of Apple Inc. App Store is a service mark of Apple Inc.{% endif %}{% if 'google-play' in game.stores or game.edition is defined %} · Google Play and the Google Play logo are trademarks of Google LLC.{% endif %}</p>
+        </footer>
+    </div>
+</body>
+</html>

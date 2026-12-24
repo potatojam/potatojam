@@ -1,0 +1,143 @@
+{% from "badges.html" import badges with context %}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+    {% include "head.html" %}
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "name": "Potato Jam",
+                "alternateName": "PotatoJam",
+                "url": "https://potatojam.com/",
+                "publisher": { "@id": "https://potatojam.com/#studio" }
+            },
+            {
+                "@type": "Organization",
+                "@id": "https://potatojam.com/#studio",
+                "name": "Potato Jam",
+                "alternateName": "PotatoJam",
+                "url": "https://potatojam.com/",
+                "logo": "https://potatojam.com/img/logo.png",
+                "email": "support@potatojam.com",
+                "sameAs": ["https://play.google.com/store/apps/dev?id=7403148584192540790"]
+            }
+        ]
+    }
+    </script>
+    <!-- Inline homepage styles avoid an extra request before the first paint. -->
+    <style>
+{{ home_css | safe | indent(8, true) }}
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#games">{{ ui.skip }}</a>
+    <div class="site-shell" id="top">
+        <header class="site-header">
+            <a class="brand" href="./" aria-label="{{ ui.home }}">
+                <img src="{{ asset }}img/optimized/logo-300.webp" srcset="{{ asset }}img/optimized/logo-150.webp 150w, {{ asset }}img/optimized/logo-300.webp 300w, {{ asset }}img/optimized/logo-450.webp 450w" sizes="(max-width: 360px) 90px, (max-width: 600px) 112px, 150px" width="300" height="154" alt="Potato Jam">
+            </a>
+            <nav aria-label="{{ ui.navigation }}">
+                <a class="nav-games" href="#games">{{ ui.games }}</a>
+                <a href="#about">{{ ui.about }}</a>
+                <a href="#support">{{ ui.support }}</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero" aria-labelledby="hero-heading">
+                <div class="hero-art" aria-hidden="true">
+                    <img src="{{ asset }}img/optimized/home-hero-800.webp" srcset="{{ asset }}img/optimized/home-hero-480.webp 480w, {{ asset }}img/optimized/home-hero-800.webp 800w, {{ asset }}img/optimized/home-hero-1280.webp 1280w, {{ asset }}img/optimized/home-hero-1920.webp 1920w" sizes="(max-width: 600px) max(100vw, 410px), (max-width: 850px) 730px, (max-width: 1050px) 790px, 870px" width="1920" height="1080" alt="" fetchpriority="high">
+                </div>
+                <div class="hero-copy">
+                    <p class="eyebrow">{{ ui.hello }}</p>
+                    <h1 id="hero-heading">{{ ui.heading.split("|") | join("<br>" | safe) }}<img class="hero-potato" src="{{ asset }}img/optimized/potato-64.webp" width="64" height="64" alt="" aria-hidden="true"></h1>
+                    <p class="hero-description">{{ ui.intro }}</p>
+                    <a class="explore-button" href="#games">
+                        {{ ui.explore }}
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M5 5L19 19M19 8V19H8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </section>
+
+            <section class="games-section" id="games" aria-labelledby="games-heading">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">{{ ui.pick }}</p>
+                        <h2 id="games-heading">{{ ui.all }}</h2>
+                    </div>
+                    <p>{{ ui.breakTime }}</p>
+                </div>
+                <div class="games-grid">
+{% for key, entry in catalog.items() %}
+                    <article class="game-card{% if entry.featured is defined %} game-card--featured{% endif %}{% if entry.stores|length > 1 %} game-card--multi{% endif %}">
+                        <a class="game-guide" href="{{ prefix }}{{ entry.path }}" aria-label="{{ ui.guide.format(game=entry.name) }}">
+                            <div class="game-cover{{ ' game-cover--merge-lines' if key == 'color-merge-lines' else '' }}">
+{% if key == 'color-merge-lines' %}
+                                <picture class="merge-lines-board">
+                                    <source media="(max-width: 600px)" srcset="{{ asset }}img/optimized/icon-color-merge-lines-128.webp 128w, {{ asset }}img/optimized/icon-color-merge-lines-240.webp 240w, {{ asset }}img/optimized/icon-color-merge-lines-384.webp 384w" sizes="calc(34vw - 24px)" width="384" height="384">
+                                    <img src="{{ asset }}img/optimized/icon-color-merge-lines-384.webp" srcset="{{ asset }}img/optimized/icon-color-merge-lines-128.webp 128w, {{ asset }}img/optimized/icon-color-merge-lines-240.webp 240w, {{ asset }}img/optimized/icon-color-merge-lines-384.webp 384w" sizes="(max-width: 850px) calc((100vw - 160px) / 4), (max-width: 1050px) calc((100vw - 208px) / 6), (max-width: 1336px) calc((100vw - 276px) / 6), 177px" width="384" height="384" alt="" loading="lazy" decoding="async">
+                                </picture>
+                                <img class="merge-lines-logo" src="{{ asset }}img/optimized/color-merge-lines-logo-180.webp" srcset="{{ asset }}img/optimized/color-merge-lines-logo-180.webp 180w, {{ asset }}img/optimized/color-merge-lines-logo-360.webp 360w, {{ asset }}img/optimized/color-merge-lines-logo-490.webp 490w" sizes="(max-width: 600px) 0px, (max-width: 850px) calc((100vw - 216px) / 4), (max-width: 1050px) calc((100vw - 292px) / 6), (max-width: 1336px) calc((100vw - 360px) / 6), 163px" width="490" height="216" alt="" loading="lazy" decoding="async">
+{% else %}
+                                <picture>
+                                    <source media="(max-width: 600px)" srcset="{{ asset }}img/optimized/icon-{{ key }}-128.webp 128w, {{ asset }}img/optimized/icon-{{ key }}-240.webp 240w, {{ asset }}img/optimized/icon-{{ key }}-384.webp 384w" sizes="calc(34vw - 24px)" width="384" height="384">
+                                    <img src="{{ asset }}img/optimized/{{ key }}-800.webp" srcset="{{ asset }}img/optimized/{{ key }}-320.webp 320w, {{ asset }}img/optimized/{{ key }}-480.webp 480w, {{ asset }}img/optimized/{{ key }}-800.webp 800w, {{ asset }}img/optimized/{{ key }}-1200.webp 1200w" sizes="{% if entry.featured is defined %}(max-width: 850px) max(460px, calc((100vw - 84px) / 2)), 650px{% else %}(max-width: 850px) calc((100vw - 104px) / 2), (max-width: 1050px) calc((100vw - 124px) / 3), (max-width: 1336px) calc((100vw - 192px) / 3), 382px{% endif %}" width="800" height="450" alt="" loading="lazy" decoding="async">
+                                </picture>
+{% endif %}
+                            </div>
+                            <div class="game-info">
+{% if entry.featured is defined %}
+                                <p class="eyebrow">{{ ui.feature }}</p>
+{% endif %}
+                                <h3>{{ entry.name }}</h3>
+                                <p>{{ copy[key].card }}</p>
+                            </div>
+                        </a>
+                        <div class="game-stores">
+{{ badges(entry) | trim | indent(28, true) }}
+                        </div>
+                    </article>
+{% if not loop.last %}
+
+{% endif %}
+{% endfor %}
+                </div>
+            </section>
+
+            <section class="about-section" id="about" aria-labelledby="about-heading">
+                <img class="studio-mascot" src="{{ asset }}img/optimized/studio-mascot-216.webp" srcset="{{ asset }}img/optimized/studio-mascot-144.webp 144w, {{ asset }}img/optimized/studio-mascot-216.webp 216w, {{ asset }}img/optimized/studio-mascot-324.webp 324w" sizes="(max-width: 600px) 70px, 108px" width="216" height="216" alt="{{ ui.wolf }}" loading="lazy" decoding="async">
+                <div class="about-copy">
+                    <p class="eyebrow">{{ ui.tagline }}</p>
+                    <h2 id="about-heading">{{ ui.made }}</h2>
+                    <p>{{ ui.studio }}</p>
+                </div>
+                <a class="defold-link" href="https://defold.com/" aria-label="{{ ui.defold }}">
+                    <img src="{{ asset }}img/optimized/made-with-defold-144.webp" srcset="{{ asset }}img/optimized/made-with-defold-96.webp 96w, {{ asset }}img/optimized/made-with-defold-144.webp 144w, {{ asset }}img/optimized/made-with-defold-216.webp 216w" sizes="(max-width: 600px) 50px, (max-width: 1050px) 64px, 72px" width="144" height="186" alt="{{ ui.defold }}" loading="lazy" decoding="async">
+                </a>
+            </section>
+        </main>
+
+        <footer class="site-footer" id="support">
+            <div class="footer-main">
+                <div>
+                    <p class="footer-title">{{ ui.contact }}</p>
+                    <a class="support-link" href="mailto:support@potatojam.com">support@potatojam.com</a>
+                </div>
+                <nav aria-label="{{ ui.legal }}">
+                    <a href="{{ asset }}policy.html">{{ ui.privacy }}</a>
+                    <a href="{{ asset }}tou.html">{{ ui.terms }}</a>
+                </nav>
+            </div>
+            <div class="footer-fineprint">
+                <p>© Potato Jam</p>
+                <p lang="en">Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

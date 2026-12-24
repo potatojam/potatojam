@@ -1,0 +1,22 @@
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <meta name="description" content="{{ description }}">
+    <link rel="canonical" href="{{ canonical }}">
+    <meta property="og:site_name" content="Potato Jam">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ description }}">
+    <meta property="og:url" content="{{ canonical }}">
+    <meta property="og:image" content="{{ image }}">
+    <meta name="twitter:card" content="{{ 'summary' if slug == 'color-merge-lines' else 'summary_large_image' }}">
+{% if home %}
+    <meta name="author" content="Potato Jam">
+    <meta name="twitter:title" content="{{ title }}">
+    <meta name="twitter:description" content="{{ description }}">
+    <meta name="twitter:image" content="{{ image }}">
+    <meta name="twitter:site" content="@potatojam">
+{% endif %}
+    <meta name="theme-color" content="#fff9e9">
+    <link rel="icon" href="{{ asset }}img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="{{ asset }}img/apple-touch-icon.png">

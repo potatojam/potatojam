@@ -111,6 +111,10 @@ The catalog and guides work without JavaScript. The account form uses JavaScript
 
 ## Maintaining game guides
 
+The homepage and game guides are generated static files. Edit the game names, platforms and routes in `scripts/catalog.json`, the channel metadata in `scripts/videos.json`, the writing in `scripts/locales/` and the page layouts in `scripts/templates/`. The guide stylesheet is `css/game.css`. Keep account and legal pages separate.
+
+Use Python 3.9 or newer with `python3 -m pip install -r scripts/requirements.txt` in a virtual environment. Run `python3 scripts/render.py` and commit the regenerated pages and sitemap with the source changes. The command `python3 scripts/render.py --check` detects stale output. GitHub Pages and the local preview serve the checked-in HTML directly.
+
 1. Use one `game-guide` link around the homepage cover, mobile icon and game information. This gives keyboard users one stop for the guide. Keep the Poki and store badges outside it and link them directly to their respective editions.
 2. Match the guide's H1 to the homepage title. Write a distinct page title, description and worked example. Check the moves against the board, including any differences between editions. Update the image dimensions, alt text and caption together.
 3. Use the same HTTPS address for the canonical, Open Graph URL and sitemap entry. Keep the two Onet URLs ending in `.html`. Use a trailing slash for guides under `/games/`. Recommend two other games by their exact titles and canonical paths.

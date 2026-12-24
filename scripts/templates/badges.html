@@ -1,0 +1,22 @@
+{% macro badge(key, url, name, publisher='') -%}
+{% set label = {'poki-light': ui.poki, 'google-play': ui.google, 'app-store': ui.apple}[key] %}
+{% set width = {'poki-light': 136, 'app-store': 120, 'google-play': 135}[key] %}
+{% set framed = key != 'poki-light' %}
+<a class="store-link" href="{{ url }}" aria-label="{{ label }} — {{ name }}{% if publisher %}{{ ' by ' if lang == 'en' else ' · ' }}{{ publisher }}{% endif %}">
+{% if framed %}
+    <span class="store-badge-frame">
+{% endif %}
+    {{ '    ' if framed else '' }}<img src="{{ asset }}img/badges/{{ key }}.svg" width="{{ width }}" height="40" alt="{{ label }}"{% if home %} loading="lazy" decoding="async"{% endif %}>
+{% if framed %}
+    </span>
+{% endif %}
+</a>
+{%- endmacro %}
+{% macro badges(game) -%}
+{% for key, url in game.stores.items() %}
+{{ badge(key, url, game.name) }}
+{% endfor %}
+{% if game.edition is defined and not home %}
+{{ badge(game.edition.store, game.edition.url, game.name, game.edition.publisher) }}
+{% endif %}
+{%- endmacro %}
