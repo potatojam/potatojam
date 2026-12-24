@@ -31,8 +31,7 @@
 <script>
 // Check URL parameters and set default game selection
 function setDefaultGame() {
-  const urlParams = new URLSearchParams(window.location.search);
-  const query = urlParams.toString();
+  const query = window.location.search.slice(1);
   const gameSelect = document.getElementById("game");
   
   if (query === "1") {
@@ -56,7 +55,7 @@ function showLink() {
   if (gameValue === "Onet Paradise") {
     link.innerHTML = "You can play <a href='https://play.google.com/store/apps/details?id=com.potatojam.onet_paradise.match_two_tiles'>" + gameText + "</a> here.";
   } else if (gameValue === "Onet Master") {
-    link.innerHTML = "You can play <a href='https://play.google.com/store/apps/details?id=com.potatojam.onet.master.connect.match.pairs'>" + gameText + "</a> here.";
+    link.innerHTML = "You can play <a href='https://poki.com/en/g/onet-master'>" + gameText + "</a> here.";
   } else {
     link.innerHTML = "";
   }
@@ -102,4 +101,4 @@ window.onload = function() {
 
 </section>
 </body>
-</html> 
+</html>
