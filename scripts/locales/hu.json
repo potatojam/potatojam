@@ -114,7 +114,7 @@
       },
       "steps": [
         "Válassz egy csoportot a doboz elejéről. A mögötte lévő áruhoz csak ezután férsz hozzá.",
-        "Tedd üres dobozba, vagy olyanba, ahol van elég hely, és ugyanilyen árut találsz.",
+        "Válassz üres dobozt vagy olyat, amelyikben elöl ugyanaz az áru van. Csak annyi darab kerül át, amennyi befér.",
         "Ha egy doboz megtelt egyféle áruval, kész a csomag. Folytasd a válogatást a többi dobozban."
       ],
       "question": "Mikor használd az üres dobozt?",

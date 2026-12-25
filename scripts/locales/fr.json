@@ -111,7 +111,7 @@
       },
       "steps": [
         "Sélectionnez le groupe à l’avant d’une caisse.",
-        "Déplacez-le dans une caisse vide ou avec des produits identiques s’il reste assez de place.",
+        "Choisissez une caisse vide ou une caisse avec le même produit à l’avant. Seuls les articles qui tiennent dans la caisse sont déplacés.",
         "Remplissez chaque caisse d’un seul type de produit."
       ],
       "example": [

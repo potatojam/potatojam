@@ -111,7 +111,7 @@
       },
       "steps": [
         "Wähle die vordere Gruppe einer Kiste.",
-        "Verschiebe sie in eine leere Kiste oder zu gleichen Waren, wenn genug Platz ist.",
+        "Wähle eine leere Kiste oder eine mit der gleichen Ware vorne. Es werden nur so viele Stücke verschoben, wie hineinpassen.",
         "Fülle jede Kiste mit einer einzigen Sorte."
       ],
       "example": [

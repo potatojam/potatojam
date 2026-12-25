@@ -111,7 +111,7 @@
       },
       "steps": [
         "Seleziona il gruppo davanti nella cassetta.",
-        "Spostalo in una cassetta vuota o con prodotti uguali se c’è spazio per tutti.",
+        "Scegli una cassetta vuota o con lo stesso prodotto davanti. Si spostano solo i pezzi che ci stanno.",
         "Riempi ogni cassetta con un solo tipo di prodotto."
       ],
       "example": [

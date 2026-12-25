@@ -111,7 +111,7 @@
       },
       "steps": [
         "Välj gruppen vid lådans öppning.",
-        "Flytta gruppen till en tom låda eller till likadana varor om alla får plats.",
+        "Välj en tom låda eller en låda med samma vara längst fram. Så många varor som får plats flyttas över.",
         "Fyll varje låda med en enda sorts vara."
       ],
       "example": [

@@ -111,7 +111,7 @@
       },
       "steps": [
         "Pilih kelompok barang di bagian depan kotak.",
-        "Pindahkan ke kotak kosong atau ke barang sejenis jika muat.",
+        "Pilih kotak kosong atau kotak dengan barang yang sama di bagian depan. Hanya barang yang muat yang akan berpindah.",
         "Isi setiap kotak dengan satu jenis barang."
       ],
       "example": [

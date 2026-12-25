@@ -111,7 +111,7 @@
       },
       "steps": [
         "Escolha o grupo na frente da caixa.",
-        "Mova o grupo para uma caixa vazia ou junto de produtos iguais se houver espaço.",
+        "Escolha uma caixa vazia ou com o mesmo produto na frente. Só vão passar os itens que couberem na caixa.",
         "Complete cada caixa com um tipo de produto."
       ],
       "example": [

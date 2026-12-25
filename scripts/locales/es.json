@@ -111,7 +111,7 @@
       },
       "steps": [
         "Selecciona el grupo más cercano a la abertura de la caja.",
-        "Pásalo a una caja vacía o con productos iguales si caben todos.",
+        "Elige una caja vacía o una que tenga el mismo producto delante. Solo se moverán las unidades que quepan.",
         "Llena cada caja con un solo producto."
       ],
       "example": [

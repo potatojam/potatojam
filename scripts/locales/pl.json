@@ -111,7 +111,7 @@
       },
       "steps": [
         "Wybierz grupę produktów z przodu skrzynki.",
-        "Przenieś ją do pustej skrzynki lub do takich samych produktów, jeśli jest dość miejsca.",
+        "Wybierz pustą skrzynkę lub taką, w której z przodu jest ten sam produkt. Przeniesie się tylko tyle sztuk, ile się zmieści.",
         "Wypełnij każdą skrzynkę jednym rodzajem towaru."
       ],
       "example": [

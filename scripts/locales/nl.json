@@ -111,7 +111,7 @@
       },
       "steps": [
         "Kies de groep vooraan in een krat.",
-        "Verplaats de groep naar een leeg krat of naar dezelfde producten als alles past.",
+        "Kies een leeg krat of een krat met hetzelfde product vooraan. Er gaan zoveel stuks over als er in het krat passen.",
         "Vul elk krat met één soort product."
       ],
       "example": [

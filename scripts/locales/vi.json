@@ -111,7 +111,7 @@
       },
       "steps": [
         "Chọn nhóm hàng ở phía trước hộp.",
-        "Chuyển cả nhóm vào hộp trống hoặc hộp có cùng loại hàng nếu còn đủ chỗ.",
+        "Chọn hộp trống hoặc hộp có cùng loại hàng ở phía trước. Chỉ những món vừa chỗ trống mới được chuyển sang.",
         "Xếp đầy mỗi hộp bằng một loại hàng."
       ],
       "example": [
