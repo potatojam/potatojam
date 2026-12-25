@@ -58,6 +58,8 @@ class Page(HTMLParser):
         self.descriptions = []
         self.video_links = []
         self.json_ld = []
+        self.in_figure = False
+        self.screenshot = {}
         self.headings = []
         self.titles = []
         self.cards = []
@@ -91,9 +93,16 @@ class Page(HTMLParser):
                 self.external_loads.append(resource)
         if tag == "html":
             self.lang = attrs.get("lang", "")
-        elif tag in ("title", "h1") or (tag == "script" and attrs.get("type") == "application/ld+json"):
+        elif tag in ("title", "h1", "figcaption") or (tag == "script" and attrs.get("type") == "application/ld+json"):
             self.capture = tag
             self.parts = []
+        elif tag == "figure":
+            self.in_figure = True
+        elif tag == "img" and self.in_figure:
+            self.screenshot = {
+                "contentUrl": SITE + (attrs.get("src") or ""),
+                "width": attrs.get("width"), "height": attrs.get("height"),
+            }
         elif tag == "article" and "game-card" in classes:
             self.card = Card()
             self.cards.append(self.card)
@@ -147,6 +156,8 @@ class Page(HTMLParser):
     def handle_endtag(self, tag):
         if tag == "article":
             self.card = None
+        elif tag == "figure":
+            self.in_figure = False
         elif tag == "section":
             self.in_related = False
         elif tag == "a":
@@ -162,6 +173,8 @@ class Page(HTMLParser):
                 self.titles.append(text)
             elif tag == "h1":
                 self.headings.append(text)
+            elif tag == "figcaption":
+                self.screenshot["caption"] = text
             elif tag == "h3" and self.card:
                 self.card.titles.append(text)
             elif tag == "strong" and self.link:
@@ -255,27 +268,94 @@ def video_objects(value):
             yield from video_objects(child)
 
 
-def check_videos(path, page, descriptions):
-    links = []
+def check_structured_data(path, page, home, descriptions):
+    graph = []
     for source in page.json_ld:
         try:
             data = json.loads(source)
         except json.JSONDecodeError as error:
             yield f"{path} invalid JSON-LD: {error}"
             continue
-        for video in video_objects(data):
-            url = video.get("url")
-            links.append(url if isinstance(url, str) else "")
-            description = video.get("description")
-            if not isinstance(description, str) or not description.strip():
-                yield f"{path} missing VideoObject description for {url}"
-                continue
-            text = " ".join(description.split())
-            if text in descriptions:
-                yield f"{path} duplicates VideoObject description from {descriptions[text]}"
-            descriptions[text] = path
+        if (not isinstance(data, dict) or data.get("@context") != "https://schema.org"
+                or not isinstance(data.get("@graph"), list)):
+            yield f"{path} expected a Schema.org JSON-LD graph"
+            continue
+        graph.extend(node for node in data["@graph"] if isinstance(node, dict))
+
+    canonical = SITE + path
+    kind = "CollectionPage" if home else "WebPage"
+    nodes = [node for node in graph if node.get("@type") == kind]
+    if len(nodes) != 1:
+        yield f"{path} expected one {kind} in JSON-LD"
+        return
+    node = nodes[0]
+    if (node.get("@id") != canonical + "#webpage" or node.get("url") != canonical
+            or node.get("isPartOf") != {"@id": SITE + "/#website"}
+            or node.get("inLanguage") != page.lang or [node.get("name")] != page.titles
+            or [node.get("description")] != page.descriptions):
+        yield f"{path} {kind} metadata must match the localized page"
+    if home:
+        sites = [g.get("@id") for g in graph if g.get("@type") == "WebSite"]
+        if sites != [SITE + "/#website"]:
+            yield f"{path} expected the WebSite referenced by the localized pages"
+        yield from check_item_list(path, page, node.get("mainEntity"))
+        return
+
+    yield from check_guide_data(path, page, graph, node)
+    yield from check_videos(path, page, graph, descriptions)
+
+
+def check_guide_data(path, page, graph, node):
+    canonical = SITE + path
+    game_id = canonical + "#game"
+    games = [g for g in graph if g.get("@id") == game_id]
+    if (node.get("mainEntity") != {"@id": game_id} or len(games) != 1
+            or not isinstance(games[0].get("@type"), list) or "VideoGame" not in games[0]["@type"]
+            or games[0].get("url") != canonical or [games[0].get("name")] != page.headings):
+        yield f"{path} WebPage mainEntity must reference the game on this guide"
+    else:
+        image = games[0].get("screenshot")
+        if (not isinstance(image, dict) or image.get("@type") != "ImageObject"
+                or len(page.screenshot) != 4
+                or any(str(image.get(key)) != value for key, value in page.screenshot.items())):
+            yield f"{path} structured screenshot must match the visible figure"
+    breadcrumb_id = canonical + "#breadcrumb"
+    crumbs = [g.get("@id") for g in graph if g.get("@type") == "BreadcrumbList"]
+    if crumbs != [breadcrumb_id] or node.get("breadcrumb") != {"@id": breadcrumb_id}:
+        yield f"{path} WebPage must reference its breadcrumb"
+
+
+def check_videos(path, page, graph, descriptions):
+    links = []
+    for video in video_objects(graph):
+        url = video.get("url")
+        links.append(url if isinstance(url, str) else "")
+        description = video.get("description")
+        if not isinstance(description, str) or not description.strip():
+            yield f"{path} missing VideoObject description for {url}"
+            continue
+        text = " ".join(description.split())
+        if text in descriptions:
+            yield f"{path} duplicates VideoObject description from {descriptions[text]}"
+        descriptions[text] = path
     if Counter(links) != Counter(page.video_links):
         yield f"{path} VideoObject URLs must match the video previews"
+
+
+def check_item_list(path, page, listing):
+    count = len(page.cards)
+    if (not isinstance(listing, dict) or listing.get("@type") != "ItemList"
+            or listing.get("numberOfItems") != count
+            or not isinstance(listing.get("itemListElement"), list)
+            or len(listing["itemListElement"]) != count):
+        yield f"{path} ItemList must include every game card"
+        return
+    for position, (card, entry) in enumerate(zip(page.cards, listing["itemListElement"]), 1):
+        url = SITE + card.links[0].href if len(card.links) == 1 else None
+        if (not url or not isinstance(entry, dict) or entry.get("@type") != "ListItem"
+                or entry.get("position") != position or [entry.get("name")] != card.titles
+                or entry.get("url") != url or entry.get("item") != {"@id": url + "#game"}):
+            yield f"{path} ItemList entry {position} must match the visible game and localized guide"
 
 
 def check_languages(root, pages, guides, paths):
@@ -299,7 +379,7 @@ def check_languages(root, pages, guides, paths):
                 yield f"{path} incorrect language, canonical, sharing URL or indexing policy"
             if base != "/":
                 yield from check_share_preview(root, base, path, page)
-                yield from check_videos(path, page, video_descriptions)
+            yield from check_structured_data(path, page, base == "/", video_descriptions)
             if len(prefixes) > 1:
                 if Counter(page.alternates) != Counter(alternates):
                     yield f"{path} incorrect hreflang alternates"

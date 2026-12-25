@@ -111,14 +111,57 @@ class CheckSEOTests(unittest.TestCase):
                          f'"{key}" content="https://potatojam.com/img/optimized/merge-summer-1200.webp"')
         self.check_site("share preview")
 
-    def edit_videos(self, edit):
-        # Search Console listed both the trailer and the walkthrough on this guide.
-        filename = "pl/games/bring-me-cakes/index.html"
+    def edit_graph(self, filename, edit):
         source = (self.site / filename).read_text(encoding="utf-8")
         original = source.split('<script type="application/ld+json">')[1].split("</script>")[0]
         data = json.loads(original)
-        edit(next(node["video"] for node in data["@graph"] if "video" in node))
+        edit(data["@graph"])
         self.replace(filename, original, json.dumps(data))
+
+    def test_catalog_item_must_link_to_localized_guide(self):
+        def change_onet(graph):
+            listing = next(n["mainEntity"] for n in graph if n["@type"] == "CollectionPage")
+            item = next(i for i in listing["itemListElement"] if i["name"] == "Onet Master")
+            item["url"] = "https://potatojam.com/onet-master.html"
+
+        self.edit_graph("tr/index.html", change_onet)
+        self.check_site("ItemList entry")
+
+    def test_incomplete_catalog_markup(self):
+        def drop_last_game(graph):
+            listing = next(n["mainEntity"] for n in graph if n["@type"] == "CollectionPage")
+            listing["itemListElement"].pop()
+
+        self.edit_graph("index.html", drop_last_game)
+        self.check_site("ItemList must include every game card")
+
+    def test_missing_website_identifier(self):
+        self.edit_graph("sv/index.html", lambda graph: next(
+            n for n in graph if n["@type"] == "WebSite").pop("@id"))
+        self.check_site("expected the WebSite")
+
+    def test_wrong_guide_language(self):
+        self.replace("hi/games/numbers/index.html", '"inLanguage":"hi"', '"inLanguage":"en"')
+        self.check_site("WebPage metadata must match")
+
+    def test_wrong_game_reference(self):
+        self.replace("hu/onet-paradise.html", '"mainEntity":{"@id":"https://potatojam.com/hu/onet-paradise.html#game"}',
+                     '"mainEntity":{"@id":"https://potatojam.com/hu/onet-master.html#game"}')
+        self.check_site("WebPage mainEntity")
+
+    def test_wrong_screenshot_caption(self):
+        self.replace("games/market-sort/index.html", "<figcaption>", "<figcaption>Different caption. ")
+        self.check_site("structured screenshot")
+
+    def test_missing_breadcrumb(self):
+        self.edit_graph("games/monster-duo/index.html",
+                        lambda graph: graph.remove(next(n for n in graph if n["@type"] == "BreadcrumbList")))
+        self.check_site("WebPage must reference its breadcrumb")
+
+    def edit_videos(self, edit):
+        # Search Console listed both the trailer and the walkthrough on this guide.
+        self.edit_graph("pl/games/bring-me-cakes/index.html",
+                        lambda graph: edit(next(node["video"] for node in graph if "video" in node)))
 
     def test_game_description_cannot_replace_video_description(self):
         self.edit_videos(lambda videos: videos[1].pop("description"))
