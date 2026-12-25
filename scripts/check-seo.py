@@ -4,6 +4,7 @@
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from html.parser import HTMLParser
+import json
 from pathlib import Path
 import re
 import sys
@@ -55,6 +56,8 @@ class Page(HTMLParser):
         self.external_loads = []
         self.social = defaultdict(list)
         self.descriptions = []
+        self.video_links = []
+        self.json_ld = []
         self.headings = []
         self.titles = []
         self.cards = []
@@ -88,7 +91,7 @@ class Page(HTMLParser):
                 self.external_loads.append(resource)
         if tag == "html":
             self.lang = attrs.get("lang", "")
-        elif tag in ("title", "h1"):
+        elif tag in ("title", "h1") or (tag == "script" and attrs.get("type") == "application/ld+json"):
             self.capture = tag
             self.parts = []
         elif tag == "article" and "game-card" in classes:
@@ -100,7 +103,9 @@ class Page(HTMLParser):
             self.link = Link(attrs.get("href") or "", attrs.get("aria-label") or "")
             if "hreflang" in attrs:
                 self.switches.append((attrs["hreflang"], self.link.href))
-            if "store-link" in classes:
+            if "clip-preview" in classes:
+                self.video_links.append(self.link.href)
+            elif "store-link" in classes:
                 stores = self.card.stores if self.card else self.stores
                 stores.append(self.link)
             elif self.card:
@@ -148,6 +153,10 @@ class Page(HTMLParser):
             self.link = None
             self.in_guide = False
         if tag == self.capture:
+            if tag == "script":
+                self.json_ld.append("".join(self.parts))
+                self.capture = None
+                return
             text = " ".join(" ".join(self.parts).split())
             if tag == "title":
                 self.titles.append(text)
@@ -235,8 +244,43 @@ def check_share_preview(root, base, path, page):
         yield f"{path} share preview repeats the full page description"
 
 
+def video_objects(value):
+    if isinstance(value, dict):
+        if value.get("@type") == "VideoObject":
+            yield value
+        for child in value.values():
+            yield from video_objects(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from video_objects(child)
+
+
+def check_videos(path, page, descriptions):
+    links = []
+    for source in page.json_ld:
+        try:
+            data = json.loads(source)
+        except json.JSONDecodeError as error:
+            yield f"{path} invalid JSON-LD: {error}"
+            continue
+        for video in video_objects(data):
+            url = video.get("url")
+            links.append(url if isinstance(url, str) else "")
+            description = video.get("description")
+            if not isinstance(description, str) or not description.strip():
+                yield f"{path} missing VideoObject description for {url}"
+                continue
+            text = " ".join(description.split())
+            if text in descriptions:
+                yield f"{path} duplicates VideoObject description from {descriptions[text]}"
+            descriptions[text] = path
+    if Counter(links) != Counter(page.video_links):
+        yield f"{path} VideoObject URLs must match the video previews"
+
+
 def check_languages(root, pages, guides, paths):
     prefixes = {"en": ""}
+    video_descriptions = {}
     for folder in language_folders(root):
         language, _, country = folder.partition("-")
         code = language + ("-" + country.upper() if country else "")
@@ -255,6 +299,7 @@ def check_languages(root, pages, guides, paths):
                 yield f"{path} incorrect language, canonical, sharing URL or indexing policy"
             if base != "/":
                 yield from check_share_preview(root, base, path, page)
+                yield from check_videos(path, page, video_descriptions)
             if len(prefixes) > 1:
                 if Counter(page.alternates) != Counter(alternates):
                     yield f"{path} incorrect hreflang alternates"

@@ -1,5 +1,6 @@
 """Exercise the offline SEO check against altered copies of the site."""
 
+import json
 from pathlib import Path
 import shutil
 import subprocess
@@ -109,6 +110,36 @@ class CheckSEOTests(unittest.TestCase):
                          f'"{key}" content="https://potatojam.com/img/icons/merge-summer.webp"',
                          f'"{key}" content="https://potatojam.com/img/optimized/merge-summer-1200.webp"')
         self.check_site("share preview")
+
+    def edit_videos(self, edit):
+        # Search Console listed both the trailer and the walkthrough on this guide.
+        filename = "pl/games/bring-me-cakes/index.html"
+        source = (self.site / filename).read_text(encoding="utf-8")
+        original = source.split('<script type="application/ld+json">')[1].split("</script>")[0]
+        data = json.loads(original)
+        edit(next(node["video"] for node in data["@graph"] if "video" in node))
+        self.replace(filename, original, json.dumps(data))
+
+    def test_game_description_cannot_replace_video_description(self):
+        self.edit_videos(lambda videos: videos[1].pop("description"))
+        self.check_site("missing VideoObject description")
+
+    def test_video_description_cannot_be_blank(self):
+        self.edit_videos(lambda videos: videos[0].update(description="   "))
+        self.check_site("missing VideoObject description")
+
+    def test_walkthrough_needs_its_own_description(self):
+        self.edit_videos(lambda videos: videos[1].update(description=videos[0]["description"]))
+        self.check_site("duplicates VideoObject description")
+
+    def test_every_preview_needs_video_markup(self):
+        self.edit_videos(lambda videos: videos.pop())
+        self.check_site("VideoObject URLs must match")
+
+    def test_malformed_video_markup(self):
+        self.replace("games/merge-summer/index.html", '<script type="application/ld+json">',
+                     '<script type="application/ld+json">{')
+        self.check_site("invalid JSON-LD")
 
     def test_video_players_must_wait_for_interaction(self):
         self.replace("ja/games/bring-me-cakes/index.html", '<div class="clip"',
