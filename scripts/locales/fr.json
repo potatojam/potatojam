@@ -50,15 +50,15 @@
         "title": "Comment préparer les commandes ?",
         "intro": "Cherchez l’image de la commande dans les groupes ci-dessous. Les nombres indiquent les étapes de chaque ligne. Fusionnez deux objets identiques pour obtenir le suivant.",
         "foodTitle": "Boissons et sandwichs",
-        "food": "Touchez le panier de niveau 4 pour obtenir des verres et commencer les boissons fraîches. Une fois les sandwichs débloqués, le panier de niveau 5 peut aussi donner des hot-dogs. Deux sandwichs longs de niveau 4 donnent un burger.",
+        "food": "Touchez le panier de niveau 4 pour obtenir des verres, les premiers objets de la série des boissons fraîches. Une fois les sandwichs débloqués, le panier de niveau 5 peut aussi donner des hot-dogs. Fusionnez deux sandwichs longs de niveau 4 pour faire un burger.",
         "bagsTitle": "Sacs et bouées",
         "bags": "Touchez la moto de niveau 4 pour obtenir des sacs. Deux motos donnent une voiture bleue. Touchez-la pour tenter d’obtenir un canard jaune, la première bouée. Deux bouées rouges et blanches donnent un flamant rose.",
         "beachTitle": "Seaux et châteaux de sable",
-        "beach": "Touchez le parasol rouge sur pied de niveau 4. Assemblez les morceaux jusqu’au seau avec pelle de niveau 5. Touchez le seau pour obtenir du sable pour les châteaux. Il disparaît après la dernière utilisation.",
+        "beach": "Touchez le parasol rouge sur pied de niveau 4 pour obtenir des morceaux de seau. Assemblez-les jusqu’au seau avec pelle de niveau 5. Touchez-le pour récupérer du sable et construire des châteaux. Le seau disparaît après la dernière utilisation.",
         "shellsTitle": "Coquillages et bijoux en perles",
         "shells": "Libérez une case à côté d’un coquillage de niveau 4 ou plus. Les perles apparaissent seules tant qu’il reste des charges. Si le plateau est plein, faites d’abord de la place.",
         "fridgeTitle": "Cheesecakes, glaces et milk-shakes",
-        "fridge": "Touchez le frigo de niveau 2 pour obtenir du cheesecake. Celui de niveau 4 peut aussi donner du lait. Fusionnez les emballages jusqu’au pichet de niveau 8. Chaque pression donne une glace ou un milk-shake. Après la dernière, le pichet redevient une brique de niveau 5.",
+        "fridge": "Touchez le frigo de niveau 2 pour obtenir du cheesecake. Celui de niveau 4 peut aussi donner du lait. Fusionnez les emballages de lait jusqu’au pichet de niveau 8. Chaque fois que vous le touchez, vous obtenez une glace ou un milk-shake. Après la dernière utilisation, il redevient une brique de lait de niveau 5.",
         "tipTitle": "Plus de place ?",
         "tip": "Préparez une commande à la fois. Pour un burger et un sandwich long, gardez un sandwich et faites-en deux autres pour le burger.",
         "stages": "{name} · Étapes",
@@ -288,12 +288,14 @@
         "Livrez la commande dès qu’elle est prête."
       ],
       "example": [
-        "Donnez le hamburger et la boisson à la voyageuse à lunettes. Vous gagnez 60 pièces et libérez deux cases."
+        "Donnez le hamburger et la boisson à la voyageuse à lunettes. Vous gagnez 60 pièces et libérez deux cases.",
+        "La bouée flamant rose du voyageur de gauche est prête, mais il lui manque son sac. Gardez la bouée et préparez les bagages."
       ],
       "alt": "Deux coches vertes à côté du hamburger et de la boisson.",
-      "caption": "Gardez la bouée flamant rose pour la commande de gauche.",
+      "caption": "Les coches vertes indiquent les articles déjà prêts. Vous pouvez servir la commande du milieu.",
       "title": "Travel Merge – Combinez les ingrédients du pique-nique | Potato Jam",
-      "description": "Ouvrez le panier et préparez les commandes des voyageurs. Découvrez quand servir le burger et la boisson pour gagner 60 pièces et libérer deux cases."
+      "description": "Ouvrez le panier et préparez les commandes des voyageurs. Découvrez quand servir le burger et la boisson pour gagner 60 pièces et libérer deux cases.",
+      "question": "Faut-il servir le burger ou le fusionner ?"
     },
     "merge-summer": {
       "walkthrough": {
@@ -305,7 +307,7 @@
         "extras": "Fleurs, pièces et tickets",
         "gifts": "Ouvrez des cadeaux pour obtenir des fleurs. Les pièces et les tickets ont des séries plus courtes.",
         "tipTitle": "Quel bouton utiliser ?",
-        "tip": "Au café classique, la cafetière donne des gaufres et du café, le présentoir des gâteaux et des glaces, le sandwich des sandwichs et des cocktails. D’autres ingrédients se débloquent en jouant.",
+        "tip": "Dans le café classique, touchez la cafetière pour obtenir des gaufres et du café, le présentoir pour les gâteaux et les glaces, et l’icône du sandwich pour les sandwichs et les cocktails. Vous débloquerez d’autres ingrédients en jouant.",
         "stages": "{name} · Étapes",
         "chains": {
           "A": {
@@ -435,12 +437,14 @@
         "Servez les desserts et dépensez vos pièces pour enlever les plantes."
       ],
       "example": [
-        "Vous avez 145 pièces. La commande de droite en rapporte 12. Avec 157 pièces, vous pouvez ouvrir la case du haut à 150."
+        "Vous avez 145 pièces. La commande de droite en rapporte 12. Avec 157 pièces, vous pouvez ouvrir la case du haut à 150.",
+        "Vous avez déjà de quoi ouvrir la case à 15 pièces à gauche. Si vous découvrez un objet verrouillé, faites glisser un objet identique dessus pour le débloquer."
       ],
       "alt": "Une commande de 12 pièces et une case bloquée à 150.",
-      "caption": "À gauche, une case ne coûte que 15 pièces.",
+      "caption": "Comparez le prix des cases vertes au nombre de pièces affiché au-dessus du comptoir.",
       "title": "Merge Summer – Fusionnez les desserts du café | Potato Jam",
-      "description": "Assemblez deux gaufres pour créer un nouveau dessert. Quelle commande servir en premier pour débloquer une case dans votre café en bord de mer ?"
+      "description": "Assemblez deux gaufres pour créer un nouveau dessert. Quelle commande servir en premier pour débloquer une case dans votre café en bord de mer ?",
+      "question": "Comment libérer une case plus vite ?"
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -456,7 +460,7 @@
         "gapText": "La case libre ajoute une étoile. Cherchez ce trajet après avoir retiré une paire voisine.",
         "longScore": "7 étoiles",
         "longTitle": "Deux angles",
-        "longAlt": "Du haut à gauche, deux cases à droite, deux en bas et deux à droite jusqu’au joyau inférieur droit.",
+        "longAlt": "Du joyau en haut à gauche, avancez de deux cases à droite, de deux vers le bas et de deux à droite pour rejoindre le joyau en bas à droite.",
         "longText": "Du joyau rouge, avancez de deux cases à droite, deux en bas et deux à droite. Soit cinq cases vides et deux joyaux.",
         "tipTitle": "Quelle paire choisir ?",
         "tip": "Si une paire proche ouvre un passage, retirez-la puis cherchez des joyaux identiques de part et d’autre. En Marathon, les longs trajets remplissent aussi la jauge de vie supplémentaire."
@@ -473,12 +477,14 @@
         "Retirez toutes les paires."
       ],
       "example": [
-        "Depuis le joyau rouge du haut, descendez, tournez à gauche puis redescendez vers le second."
+        "Depuis le joyau rouge du haut, descendez, tournez à gauche puis redescendez vers le second.",
+        "Regardez aussi de l’autre côté du plateau. Si une paire proche dégage une longue rangée, retirez-la en premier. Le passage pourra servir pour plusieurs liaisons."
       ],
       "alt": "Une traînée d’étoiles relie deux joyaux rouges.",
-      "caption": "Une paire rapprochée peut dégager un long passage.",
+      "caption": "La rangée vide au milieu permet un long trajet avec seulement deux virages.",
       "title": "King of Mahjong – Reliez les tuiles pour des étoiles | Potato Jam",
-      "description": "Reliez les deux gemmes rouges en deux virages au maximum. Découvrez comment un trajet plus long peut vous rapporter davantage d’étoiles."
+      "description": "Reliez les deux gemmes rouges en deux virages au maximum. Découvrez comment un trajet plus long peut vous rapporter davantage d’étoiles.",
+      "question": "Comment gagner plus d’étoiles ?"
     },
     "market-sort": {
       "walkthrough": {
@@ -487,10 +493,10 @@
         "kiwiTitle": "Préparez la paire suivante",
         "kiwi": "Si deux caisses présentent des kiwis à l’avant, regardez derrière. Déplacez celui qui révèle un article à associer immédiatement.",
         "plumTitle": "Comptez les places",
-        "plum": "Si deux prunes cachent une fraise, une seule place ne suffit que pour une prune. Cherchez une caisse vide ou une caisse avec une prune devant et deux places libres.",
+        "plum": "Si deux prunes cachent une fraise et qu’il ne reste qu’une place, vous ne pourrez déplacer qu’une prune. Cherchez une caisse vide ou une caisse avec une prune à l’avant et deux places libres.",
         "orangeTitle": "Libérez une caisse",
         "orange": "Si deux caisses de quatre places contiennent chacune deux oranges, réunissez les deux paires. Une caisse sera pleine et l’autre libre.",
-        "undoTitle": "Annuler masque-t-il à nouveau l’article ?",
+        "undoTitle": "Si j’annule mon coup, l’article sera-t-il de nouveau caché ?",
         "undo": "Non. Dans les commandes spéciales sur Android, déplacez le groupe de devant pour voir derrière. Si vous êtes bloqué, touchez Annuler. Le groupe revient et l’article découvert reste visible."
       },
       "genre": "Jeu de tri de produits",
@@ -505,17 +511,19 @@
         "Regroupez tous les articles d’un même type dans une caisse de la bonne taille. Les caisses en trop peuvent rester vides."
       ],
       "example": [
-        "Rapprochez les trois fraises de la fraise isolée. Vous remplissez une caisse tout en gardant la caisse vide pour le coup suivant."
+        "Rapprochez les trois fraises de la fraise isolée. Vous remplissez une caisse tout en gardant la caisse vide pour le coup suivant.",
+        "Gardez la caisse vide pour trier les produits mélangés. Si une orange bloque un kiwi, déposez-la dans la caisse vide, déplacez le kiwi, puis rangez l’orange avec les autres."
       ],
       "alt": "Trois fraises rejoignent une fraise sur une étagère.",
-      "caption": "Écartez l’orange pour atteindre le kiwi.",
+      "caption": "Les quatre fraises tiennent ensemble. La caisse du dessous reste libre.",
       "title": "Market Sort – Jeu de tri gratuit sans installation | Potato Jam",
-      "description": "Jouez sur Poki dans votre navigateur ou téléchargez la version Android. Rangez les fraises ensemble pour garder une caisse vide au prochain coup."
+      "description": "Jouez sur Poki dans votre navigateur ou téléchargez la version Android. Rangez les fraises ensemble pour garder une caisse vide au prochain coup.",
+      "question": "Quand utiliser la caisse vide ?"
     },
     "bring-me-cakes": {
       "walkthrough": {
         "title": "Indices et solutions des niveaux 1 à 11",
-        "intro": "Partez du début du niveau au chapitre 1. Faites un geste par flèche et attendez que le Petit Chaperon rouge s’arrête. Si le plateau est plus large que haut, cochez {landscape} pour faire pivoter les plans et les flèches.",
+        "intro": "Recommencez le niveau du chapitre 1 depuis le début. Faites glisser votre doigt une fois par flèche et attendez que le Petit Chaperon rouge s’arrête. Si le plateau est plus large que haut, cochez « {landscape} » pour faire pivoter les plans et les flèches.",
         "landscape": "Plateau horizontal",
         "mobile": "Mobile",
         "level": "Niveau {n}",
@@ -526,7 +534,7 @@
         "down": "le bas",
         "three": "Trois gestes suffisent pour atteindre la sortie.",
         "question": "Juste un indice pour démarrer ?",
-        "help": "Ouvrez un niveau pour voir le trajet complet. Du niveau 6 au 11, suivez le parcours normal pour le bouton marron de la carte et le difficile pour le bouton rouge avec des os.",
+        "help": "Ouvrez un niveau pour voir le trajet complet. Pour les niveaux 6 à 11, suivez le parcours normal si vous avez choisi le bouton marron sur la carte, ou le parcours difficile si vous avez choisi le bouton rouge orné d’os.",
         "regular": "Normal",
         "hard": "Difficile",
         "start": "Départ",
@@ -545,12 +553,14 @@
         "Rejoignez la sortie. Vous pouvez annuler un coup ou demander un indice à grand-mère."
       ],
       "example": [
-        "Remontez le chemin à partir du gâteau. Cherchez l’arbre qui arrête le Petit Chaperon rouge juste où il faut pour tourner."
+        "Remontez le chemin à partir du gâteau. Cherchez l’arbre qui arrête le Petit Chaperon rouge juste où il faut pour tourner.",
+        "Si vous dépassez toujours le tournant, essayez d’arriver de l’autre côté avant d’utiliser la dynamite. L’obstacle que vous alliez faire sauter pourrait justement vous servir de frein."
       ],
       "alt": "Le Petit Chaperon rouge à gauche, trois loups et deux gâteaux dans le labyrinthe.",
-      "caption": "Avant d’utiliser la dynamite, vérifiez si l’obstacle peut vous aider à freiner.",
+      "caption": "Repérez les deux gâteaux, puis remontez le chemin jusqu’au Petit Chaperon rouge.",
       "title": "Bring Me Cakes – Solution vidéo des niveaux 1 à 11 | Potato Jam",
-      "description": "Suivez le Petit Chaperon rouge dans le labyrinthe. Voyez où vous arrêter pour tourner, ramasser les gâteaux et éviter les loups dans les 11 premiers niveaux."
+      "description": "Suivez le Petit Chaperon rouge dans le labyrinthe. Voyez où vous arrêter pour tourner, ramasser les gâteaux et éviter les loups dans les 11 premiers niveaux.",
+      "question": "Comment prendre un virage ?"
     },
     "onet-master": {
       "walkthrough": {
@@ -563,11 +573,11 @@
         "clearLabel": "Paire valide",
         "clearTitle": "Trois segments, deux virages",
         "clearAlt": "Trajet libre entre les fraises vers la droite, le bas et la droite.",
-        "clearText": "Sélectionnez les fraises. Depuis celle du haut, allez d’une case à droite, deux en bas et deux à droite. Les deux virages sont sur des cases vides.",
+        "clearText": "Sélectionnez les deux fraises. Depuis celle du haut, avancez d’une case à droite, descendez de deux cases et avancez encore de deux cases à droite. Les deux virages se font sur des cases vides.",
         "blockedLabel": "Pas encore",
         "blockedTitle": "Les pommes bloquent le chemin",
         "blockedAlt": "Une croix rouge marque la plus haute des deux pommes qui gênent.",
-        "blockedText": "Associez la pomme marquée à celle juste en dessous. Deux virages suffisent alors pour relier les fraises.",
+        "blockedText": "Le tracé bute sur la pomme marquée d’une croix. Associez-la à celle juste en dessous. Deux virages suffisent alors pour relier les fraises.",
         "longLabel": "Un virage de trop",
         "longTitle": "Un chemin libre ne suffit pas",
         "longAlt": "Droite, bas, droite et bas font trois virages.",
@@ -584,12 +594,14 @@
         "Videz le plateau. Les tuiles peuvent glisser après chaque coup."
       ],
       "example": [
-        "Partez de la fraise vers la droite, descendez puis tournez à gauche. Cela fait trois segments et seulement deux virages."
+        "Partez de la fraise vers la droite, descendez puis tournez à gauche. Cela fait trois segments et seulement deux virages.",
+        "Si même le plus court chemin libre exige un troisième virage, éliminez d’abord une paire qui gêne. Un indice peut vous aider à la trouver."
       ],
       "alt": "Une ligne jaune relie deux fraises.",
-      "caption": "S’il faut un troisième virage, retirez d’abord une autre paire.",
+      "caption": "Suivez le trait jaune depuis la fraise du haut. Les deux virages se trouvent sur des cases libres.",
       "title": "Onet Master – Comment relier deux tuiles identiques ? | Potato Jam",
-      "description": "Deux fruits identiques restent bloqués ? Suivez le tracé entre les fraises et comptez les virages pour découvrir quelles paires retirer sur Poki."
+      "description": "Deux fruits identiques restent bloqués ? Suivez le tracé entre les fraises et comptez les virages pour découvrir quelles paires retirer sur Poki.",
+      "question": "Pourquoi mes tuiles ne se relient-elles pas ?"
     },
     "1010-color-match": {
       "genre": "Blocs de couleur 10×10",
@@ -614,15 +626,15 @@
     "domino-merge": {
       "walkthrough": {
         "title": "Créer une réaction en chaîne",
-        "intro": "Cherchez un vide où un seul coup déclenche deux fusions. Imaginez un cinq au-dessus et un autre en dessous du vide entre les quatre bleus de l’image.",
+        "intro": "Cherchez un emplacement où un seul coup peut déclencher deux fusions. Imaginez un dé de valeur 5 au-dessus de la case vide entre les deux dés bleus de l’image, et un autre en dessous.",
         "dropLabel": "Votre coup",
         "dropTitle": "Comblez le vide",
-        "dropAlt": "Un quatre entre deux quatre, avec un cinq au-dessus et un en dessous.",
-        "dropText": "Posez un quatre entre les deux bleus. Le dé en surbrillance complète une ligne de trois quatre qui vaut 12 points.",
+        "dropAlt": "Un dé de valeur 4 entre deux autres dés de même valeur, avec un 5 au-dessus et un 5 en dessous.",
+        "dropText": "Posez un 4 entre les deux dés bleus. Le dé en surbrillance complète une ligne de trois dés de valeur 4 et vous rapporte 12 points.",
         "firstLabel": "Première fusion",
-        "firstTitle": "Les cinq s’alignent",
-        "firstAlt": "Trois cinq en colonne avec le nouveau au milieu.",
-        "firstText": "Les quatre donnent un cinq à l’endroit du dépôt. Les trois cinq fusionnent automatiquement pour 15 points de plus.",
+        "firstTitle": "Les 5 s’alignent",
+        "firstAlt": "Trois dés de valeur 5 en colonne. Le nouveau est au milieu.",
+        "firstText": "Un 5 apparaît là où vous avez posé le dé. Les trois dés de la colonne fusionnent automatiquement et vous rapportent 15 points de plus.",
         "lastLabel": "Deuxième fusion",
         "lastTitle": "Il reste un six",
         "lastAlt": "Un six au centre entouré de huit cases vides.",
@@ -642,12 +654,14 @@
         "Trois dés bonus libèrent les cases voisines."
       ],
       "example": [
-        "Placez un quatre entre les deux autres. S’il y a un cinq au-dessus et un autre en dessous, le nouveau cinq se transforme aussitôt en six."
+        "Sur l’image, glissez le 4 bleu entre les deux autres. Les trois dés fusionnent en un 5 au centre. Les cases au-dessus et en dessous sont vides, donc la fusion s’arrête là.",
+        "Si votre pièce comporte deux dés, touchez-la deux fois pour inverser leurs positions. Vous choisissez ainsi quel dé placer dans le trou tout en gardant les deux mêmes cases."
       ],
       "alt": "Un quatre bleu se glisse entre deux autres quatre.",
-      "caption": "Prévoyez où le nouveau dé va apparaître.",
+      "caption": "La case centrale permet de relier les deux dés bleus en un seul coup.",
       "title": "Domino Merge! – Déclencher une réaction en chaîne | Potato Jam",
-      "description": "Faites pivoter le domino avant de le poser. Alignez trois dés de valeur 4 pour obtenir un 5, puis un 6 dans la foulée."
+      "description": "Faites pivoter le domino avant de le poser. Alignez trois dés de valeur 4 pour obtenir un 5, puis un 6 dans la foulée.",
+      "question": "Où poser le dé ?"
     },
     "solitaire-klondike": {
       "genre": "Solitaire Klondike sans publicité",
@@ -708,13 +722,13 @@
     },
     "numbers": {
       "walkthrough": {
-        "title": "Repérer les paires entre les cases et les lignes",
+        "title": "Repérer les paires malgré les cases vides et les changements de ligne",
         "intro": "Cherchez deux nombres égaux ou dont la somme vaut 10. Si un nombre gêne, associez-le d’abord. Videz cette ligne en trois coups.",
         "gap": "case vide",
         "selected": "{n} sélectionné",
         "move": "Coup {n}",
         "clearTitle": "Dégagez le passage",
-        "clearText": "Le 3 et le 7 se touchent et font 10. Associez-les pour dégager le chemin entre le 4 et le 6.",
+        "clearText": "Le 3 et le 7 sont voisins et leur somme vaut 10. Associez-les pour libérer le passage entre le 4 et le 6.",
         "gapTitle": "Traversez le vide",
         "across": "Les croix indiquent les cases libres. Reliez le 4 et le 6 à travers le vide. Leur somme vaut 10.",
         "equalTitle": "Associez les nombres égaux",
@@ -723,7 +737,7 @@
         "breakTitle": "Entre deux lignes.",
         "break": "Lisez de gauche à droite. Le 2 en fin de ligne et le 8 au début de la suivante sont voisins et font 10.",
         "endsTitle": "Aux extrémités.",
-        "ends": "Le 7 et le 3 sont le premier et le dernier nombre encore présents. Ils forment une paire malgré les nombres entre eux.",
+        "ends": "Le 7 est le premier nombre restant et le 3 est le dernier. Vous pouvez les associer même s’il reste des nombres entre eux.",
         "tipTitle": "Avant d’ajouter des nombres,",
         "tip": "cherchez une paire au-dessus et au-dessous de chaque nouveau vide. Sur Android, vérifiez aussi les diagonales."
       },
@@ -739,12 +753,14 @@
         "Videz la grille. Sur Android, vous pouvez ajouter une copie des chiffres restants."
       ],
       "example": [
-        "Sur Android, les deux 2 jaunes se relient en diagonale. Dans les deux versions, vérifiez la fin d’une ligne et le début de la suivante."
+        "Oui, sur Android. Les deux 2 surlignés en jaune se touchent par un coin. Vous pouvez aussi associer les deux 5 de la même colonne, ainsi que le 4 et le 6 côte à côte.",
+        "Sur Android comme sur Poki, le dernier nombre d’une ligne est voisin du premier de la suivante. Vous pouvez aussi associer le premier et le dernier nombre encore en jeu s’ils sont égaux ou si leur somme vaut 10."
       ],
       "alt": "Deux 5 à la verticale et deux 2 en diagonale.",
-      "caption": "Comparez aussi le premier et le dernier chiffre de la grille.",
+      "caption": "Les deux 5 remplissent les deux conditions. Ils sont égaux et leur somme vaut 10.",
       "title": "Numbers – Paires de nombres et sommes de 10 | Potato Jam",
-      "description": "Barrez deux nombres identiques ou deux nombres dont la somme vaut 10. Repérez les paires séparées par des cases vides et les diagonales sur Android."
+      "description": "Barrez deux nombres identiques ou deux nombres dont la somme vaut 10. Repérez les paires séparées par des cases vides et les diagonales sur Android.",
+      "question": "Peut-on associer des nombres en diagonale ?"
     },
     "onet-paradise": {
       "genre": "Paires tropicales",
