@@ -46,6 +46,239 @@
   "description": "Próbáld ki a Potato Jam párosító játékait, oldj meg számrejtvényeket, vagy pasziánszozz a Pokin! Androidra és iPhone-ra is találsz játékokat.",
   "games": {
     "travel-merge": {
+      "walkthrough": {
+        "title": "Hogyan készülnek a rendelt tárgyak?",
+        "intro": "Keresd meg a rendelés képét a csoportokban. A számok a sorok szintjeit jelölik. Két egyforma tárgyból lesz a következő.",
+        "foodTitle": "Italok és szendvicsek",
+        "food": "Koppints a 4. szintű kosárra a hideg italok sorát indító poharakért. A szendvicsek feloldása után az 5. szintű kosár hot dogot is adhat. Két 4. szintű hosszú szendvicsből hamburger lesz.",
+        "bagsTitle": "Táskák és strandjátékok",
+        "bags": "A 4. szintű motorra koppintva táskákat kapsz. Két motorból kék autó lesz. Koppints rá, hogy esélyed legyen sárga kacsát kapni, az első strandjátékot. Két piros-fehér mentőövből flamingó lesz.",
+        "beachTitle": "Vödrök és homokvárak",
+        "beach": "Koppints a 4. szintű talpas piros napernyőre. Egyesítsd a részeket az 5. szintű lapátos vödörig. Koppints a vödörre a várakhoz szükséges homokért. Az utolsó használat után eltűnik.",
+        "shellsTitle": "Kagylók és gyöngyékszerek",
+        "shells": "Hagyj üresen egy mezőt egy legalább 4. szintű kagyló mellett. Amíg van töltése, magától termel gyöngyöt. Ha tele a tábla, előbb csinálj helyet.",
+        "fridgeTitle": "Sajttorta, fagylalt és turmix",
+        "fridge": "A 2. szintű hűtőre koppintva sajttortát kapsz. A 4. szintű tejet is adhat. Egyesítsd a tejesdobozokat a 8. szintű kancsóig. Minden koppintás fagyit vagy turmixot ad. Az utolsó után a kancsó ismét 5. szintű doboz lesz.",
+        "tipTitle": "Kevés a hely?",
+        "tip": "Egyszerre egy rendelést készíts. Ha hamburger és hosszú szendvics is kell, tegyél félre egy szendvicset, és készíts még kettőt a hamburgerhez.",
+        "stages": "{name} · Szintek",
+        "chains": {
+          "GA": {
+            "name": "Kosarak",
+            "items": [
+              "Fonott alap",
+              "Füles kosár",
+              "Hullámos szélű kosár",
+              "Bélelt kosár",
+              "Nyitott kosár rózsaszín masnival",
+              "Fedeles kosár rózsaszín masnival",
+              "Két palackkal",
+              "Kenyérrel és naranccsal",
+              "Hamburgerrel és kék tekerccsel"
+            ]
+          },
+          "AA": {
+            "name": "Hideg italok",
+            "items": [
+              "Pohár",
+              "Jeges pohár",
+              "Citromos víz",
+              "Narancslé",
+              "Görögdinnyelé",
+              "Epres ital rózsaszín ernyővel",
+              "Bogyós ital narancsszelettel",
+              "Piros ital lila virággal",
+              "Narancs és ananász",
+              "Zöld ital citrusszeletekkel",
+              "Kókuszital",
+              "Dinnyetál",
+              "Ananászital"
+            ]
+          },
+          "AB": {
+            "name": "Szendvicsek",
+            "items": [
+              "Hot dog",
+              "Mustáros hot dog",
+              "Salátás zsemle",
+              "Hosszú szendvics",
+              "Hamburger",
+              "Hamburger sült krumplival"
+            ]
+          },
+          "GB": {
+            "name": "Járművek",
+            "items": [
+              "Roller",
+              "Kerékpár",
+              "Robogó",
+              "Motor",
+              "Kék autó",
+              "Autó lakókocsival",
+              "Narancssárga-fehér kisbusz",
+              "Narancssárga lakóautó",
+              "Piros furgon napellenzővel"
+            ]
+          },
+          "BA": {
+            "name": "Táskák",
+            "items": [
+              "Kék erszény",
+              "Zsinóros zsák",
+              "Kék kézitáska",
+              "Csatos pénztárca",
+              "Steppelt válltáska",
+              "Iskolatáska",
+              "Sporttáska",
+              "Utazótáska",
+              "Bőrönd",
+              "Gurulós bőrönd",
+              "Bőröndkészlet"
+            ]
+          },
+          "BB": {
+            "name": "Strandjátékok",
+            "items": [
+              "Sárga kacsa",
+              "Sárga úszógumi",
+              "Piros-fehér mentőöv",
+              "Flamingó",
+              "Egyszarvú",
+              "Gumimatrac",
+              "Úszó nyugágy",
+              "Narancssárga úszógumi tetővel",
+              "Rózsaszín úszógumi tetővel"
+            ]
+          },
+          "GC": {
+            "name": "Strandfelszerelés",
+            "items": [
+              "Törött ernyő",
+              "Napernyő",
+              "Kerek sárga ernyő",
+              "Talpas piros ernyő",
+              "Strandszék",
+              "Csíkos szék",
+              "Dönthető szék",
+              "Párnázott nyugágy",
+              "Nyugágy itallal"
+            ]
+          },
+          "CG": {
+            "name": "Vödrök",
+            "items": [
+              "Vödördarabok",
+              "Piros vödör",
+              "Füles vödör",
+              "Vödör homokkal",
+              "Vödör lapáttal"
+            ]
+          },
+          "CA": {
+            "name": "Homokvárak",
+            "items": [
+              "Homokhalom",
+              "Homoktorony",
+              "Kis torony",
+              "Kis vár",
+              "Magas torony tengeri csillaggal",
+              "Két torony kagylóval és csillaggal",
+              "Három torony kagylókkal és csillaggal",
+              "Kék tetős vár",
+              "Tengerparti palota"
+            ]
+          },
+          "GD": {
+            "name": "Kagylók",
+            "items": [
+              "Kövület",
+              "Kis kék kagyló",
+              "Fésűkagyló",
+              "Rózsaszín kagyló",
+              "Csigaház",
+              "Rózsaszín csigaház",
+              "Hegyes kagyló",
+              "Tüskés kagyló",
+              "Félig nyitott osztriga gyönggyel",
+              "Nyitott osztriga gyönggyel"
+            ]
+          },
+          "DA": {
+            "name": "Gyöngyök",
+            "items": [
+              "Gyöngy",
+              "Gyűrű",
+              "Bedugós fülbevaló",
+              "Lógós fülbevaló",
+              "Arany karkötő három gyönggyel",
+              "Gyöngysor",
+              "Többsoros gyöngy",
+              "Gyöngynyaklánc",
+              "Gyöngykorona"
+            ]
+          },
+          "GE": {
+            "name": "Hűtők",
+            "items": [
+              "Üres, pókhálós hűtő",
+              "Lógó ajtó",
+              "Minihűtő",
+              "Minihűtő kék jelvénnyel",
+              "Fagyasztórekesszel",
+              "Kétajtós hűtő",
+              "Vízadagolóval",
+              "Nyitott hűtő",
+              "Teli hűtő"
+            ]
+          },
+          "EA": {
+            "name": "Sajttorta",
+            "items": [
+              "Sima szelet",
+              "Réteges szelet",
+              "Áfonyás szelet",
+              "Kis áfonyatorta",
+              "Réteges áfonyatorta",
+              "Egész áfonyás sajttorta"
+            ]
+          },
+          "EG": {
+            "name": "Tej",
+            "items": [
+              "Szakadt zacskó",
+              "Háromszögletű zacskó",
+              "Nyitott doboz",
+              "Doboz szívószállal",
+              "Tejesdoboz",
+              "Tejesüveg",
+              "Két üveg",
+              "Tejeskancsó"
+            ]
+          },
+          "EB": {
+            "name": "Fagylalt",
+            "items": [
+              "Vaníliagombóc",
+              "Csíkos gombóc",
+              "Gombóc öntettel",
+              "Két gombóc",
+              "Cseresznyés kehely",
+              "Erdei gyümölcsös kehely"
+            ]
+          },
+          "EC": {
+            "name": "Turmixok",
+            "items": [
+              "Pohár tej",
+              "Pohár szívószállal",
+              "Csíkos pohár",
+              "Tejszínhabos turmix",
+              "Eperturmix",
+              "Turmix ostyával"
+            ]
+          }
+        }
+      },
       "genre": "Piknik a szigeten",
       "card": "Párosíts finomságokat, és járd be a szigetet!",
       "summary": "Állítsd össze a nyaralók rendeléseit! Kombinálj harapnivalókat és strandfelszereléseket, hogy pénzt gyűjts az utazáshoz.",
@@ -64,6 +297,133 @@
       "description": "Nyisd ki a piknikkosarat, és párosítsd a hozzávalókat. Nézd meg, mikor érdemes átadni a hamburgert és az italt, hogy 60 érmét és két üres mezőt nyerj."
     },
     "merge-summer": {
+      "walkthrough": {
+        "title": "Kávézói receptek és kombinációk",
+        "intro": "Keresd meg a rendelés képét. A sorok mutatják, hogyan változnak a termékek. Két egyformából lesz a következő.",
+        "stage": "Gofri · 4. szint",
+        "question": "Hány gofri kell?",
+        "recipe": "Két banános gofriból egy rózsaszín lesz. Nyolc simából készíts négy lekvárosat, majd két banánosat, és egyesítsd őket.",
+        "extras": "Virágok, érmék és jegyek",
+        "gifts": "A virágsorhoz nyiss ki ajándékokat. Az érmék és a jegyek sora rövidebb.",
+        "tipTitle": "Melyik gombot válasszam?",
+        "tip": "Az alap kávézóban a kávéskanna gofrit és kávét, a tortatál tortát és fagyit, a szendvics pedig szendvicset és koktélt ad. Játék közben új hozzávalók nyílnak meg.",
+        "stages": "{name} · Szintek",
+        "chains": {
+          "A": {
+            "name": "Gofri",
+            "items": [
+              "Sima gofri",
+              "Lekváros",
+              "Banános",
+              "Rózsaszín krémes",
+              "Csokikrémes",
+              "Gofrihalom karamellel",
+              "Gofrihalom kivivel",
+              "Kivivel és tejszínnel",
+              "Csokiöntetes halom",
+              "Bogyós gyümölcsös halom",
+              "Gofritorony fagyival"
+            ]
+          },
+          "B": {
+            "name": "Kávé",
+            "items": [
+              "Kávészemek",
+              "Eszpresszó",
+              "Feketekávé",
+              "Tejeskávé",
+              "Habos kávé",
+              "Magas pohár csíkos szívószállal",
+              "Tejszínnel és eperrel",
+              "Csokoládéval"
+            ]
+          },
+          "C": {
+            "name": "Fagyi",
+            "items": [
+              "Jégkocka",
+              "Csavart jégkrém",
+              "Vaníliás pálcikás jégkrém",
+              "Csokibevonatos jégkrém",
+              "Tölcsér csokiöntettel",
+              "Gyümölcsöntettel",
+              "Eperrel és ostyával",
+              "Cukorszórással és nyalókával"
+            ]
+          },
+          "D": {
+            "name": "Torták",
+            "items": [
+              "Tészta",
+              "Kekszhalom",
+              "Muffin",
+              "Krémes sütemény",
+              "Epertorta",
+              "Piros torta gyertyával",
+              "Lila réteges torta",
+              "Rózsaszín ünnepi torta"
+            ]
+          },
+          "E": {
+            "name": "Szendvicsek",
+            "items": [
+              "Pirítós",
+              "Salátával",
+              "Paradicsommal",
+              "Sajttal",
+              "Sonkával",
+              "Uborkával",
+              "Tojással",
+              "Klubszendvics"
+            ]
+          },
+          "F": {
+            "name": "Koktélok",
+            "items": [
+              "Citrom",
+              "Limonádé",
+              "Narancsital",
+              "Citrusital sötét gyöngyökkel",
+              "Lime, cseresznye és csokiöntet",
+              "Trópusi koktél",
+              "Rózsaszín koktél"
+            ]
+          },
+          "M": {
+            "name": "Virágok",
+            "items": [
+              "Magok",
+              "Hajtás",
+              "Palánta",
+              "Rózsaszín bimbó szögletes cserépben",
+              "Rózsaszín és lila bimbók kerek cserépben",
+              "Rózsaszín és sárga virágok",
+              "Rózsaszín, sárga és lila virágok",
+              "Piros cserép sárga virágokkal",
+              "Nagy vegyes csokor",
+              "Fehér madár virágok között"
+            ]
+          },
+          "K": {
+            "name": "Érmék",
+            "items": [
+              "Egy érme",
+              "Két érme",
+              "Három érme",
+              "Négy érme",
+              "Érmehalom"
+            ]
+          },
+          "U": {
+            "name": "Jegyek",
+            "items": [
+              "Jegydarabok",
+              "Piros jegy",
+              "Lila videójegy"
+            ]
+          }
+        }
+      },
       "genre": "Desszertek a tengerparti kávézóban",
       "card": "Készíts gofrit és fagyit a vendégeidnek!",
       "summary": "Két lekváros gofriból banános gofrit készíthetsz. Szolgáld ki a vendégeket, majd a bevételből bővítsd a kávézódat!",
@@ -85,6 +445,24 @@
       "description": "Egyesíts két gofrit, és készíts új édességet. Melyik rendelést érdemes előbb teljesítened, hogy legyen elég érméd még egy mezőre?"
     },
     "king-of-mahjong": {
+      "walkthrough": {
+        "title": "Több csillag páronként",
+        "intro": "A Calendar módban egy sima pár az út minden mezőjéért egy csillagot ér. Számold bele a két ékkövet és az üres mezőket. A sarkokat csak egyszer számold.",
+        "nearScore": "2 csillag",
+        "nearTitle": "Egymás mellett",
+        "nearAlt": "Két szomszédos piros ékkő a középső sorban.",
+        "nearText": "Az ékkövek összeérnek, így csak a két saját mezőjük számít.",
+        "gapScore": "3 csillag",
+        "gapTitle": "Egy üres mező",
+        "gapAlt": "Egy mező a piros ékkövek között.",
+        "gapText": "A rés egy pluszcsillagot ér. Keress ilyen utat, ha eltűnik egy közeli pár.",
+        "longScore": "7 csillag",
+        "longTitle": "Két sarok",
+        "longAlt": "Bal fentről kettőt jobbra, kettőt le és kettőt jobbra a jobb alsó kőig.",
+        "longText": "A piros kőtől menj két mezőt jobbra, kettőt le és kettőt jobbra. Ez öt üres mező és két ékkő.",
+        "tipTitle": "Melyik pár legyen az első?",
+        "tip": "Ha egy közeli pár utat nyit, vedd le. Utána keress egyforma köveket a két oldalon. Marathon módban a hosszú utak a pluszélet jelzőjét is töltik."
+      },
       "genre": "Mahjong drágakövekkel",
       "card": "Köss össze távoli drágaköveket több csillagért!",
       "summary": "Keresd meg az egyforma drágaköveket! Minél hosszabb úton kötöd össze őket, annál több csillagot kapsz.",
@@ -106,6 +484,18 @@
       "description": "Kösd össze a piros drágaköveket legfeljebb két kanyarral. Tudd meg, miért ér több csillagot a hosszabb út, és próbáld ki a napi feladványt."
     },
     "market-sort": {
+      "walkthrough": {
+        "title": "Tippek zsúfolt táblához",
+        "intro": "Mozgatás előtt nézd meg, mennyi hely kell a csoportnak, és mit takar. Próbáld ki ezt a három trükköt.",
+        "kiwiTitle": "Készítsd elő a következő párt",
+        "kiwi": "Ha két doboz elején is kivi van, nézz mögéjük. Azt mozgasd, amelyik mögött rögtön párosítható áru van.",
+        "plumTitle": "Számold meg a helyeket",
+        "plum": "Ha két szilva takar egy epret, egy helyre csak az egyik fér. Keress üres dobozt vagy olyat, amelynek elején szilva van, és mindkettő belefér.",
+        "orangeTitle": "Üríts ki egy dobozt",
+        "orange": "Ha két négyszemes dobozban két-két narancs van, tedd őket egy helyre. Az egyik doboz megtelik, a másik kiürül.",
+        "undoTitle": "A visszavonás újra elrejti az árut?",
+        "undo": "Nem. Androidon a különleges rendeléseknél mozgasd el az első csoportot. Ha elakadsz, vond vissza a lépést. A csoport visszakerül, de a felfedett áru látható marad."
+      },
       "genre": "Bevásárlós válogatójáték",
       "card": "Válogasd szét az árut a dobozokban!",
       "summary": "Minden dobozba csak egyféle áru kerüljön! Játssz telepítés nélkül a Pokin, vagy töltsd le a játékot Androidra.",
@@ -127,6 +517,25 @@
       "description": "Játssz a Pokin böngészőből, vagy töltsd le az androidos változatot. Tedd egy dobozba az epreket, így az üres doboz megmarad a következő lépéshez."
     },
     "bring-me-cakes": {
+      "walkthrough": {
+        "title": "Tippek és megoldások az 1–11. pályához",
+        "intro": "Kezdd elölről az első fejezet kiválasztott pályáját. Nyilanként egyszer húzd el az ujjad, és várd meg, amíg Piroska megáll. Ha a tábla szélesebb a magasságánál, a térképek és a nyilak elforgatásához jelöld be a {landscape} lehetőséget.",
+        "landscape": "Fekvő tábla",
+        "mobile": "Mobil",
+        "level": "{n}. pálya",
+        "first": "Először húzd {dir}",
+        "right": "jobbra",
+        "up": "felfelé",
+        "left": "balra",
+        "down": "lefelé",
+        "three": "Három lépéssel eléred a kijáratot.",
+        "question": "Csak az első lépés érdekel?",
+        "help": "Nyisd le a pályát a teljes útvonalhoz. A 6–11. pályán a térkép barna gombja a normál, a piros, csontokkal díszített gomb a nehéz változatot jelöli.",
+        "regular": "Normál",
+        "hard": "Nehéz",
+        "start": "Kezdés",
+        "swipes": "{n} lépés"
+      },
       "genre": "Piroska útvesztője",
       "card": "Vidd el a süteményeket a nagymamának!",
       "summary": "Piroska addig csúszik, amíg valami meg nem állítja. Gyűjtsd össze a süteményeket, és kerüld el a farkasokat az erdei útvesztőben!",
@@ -149,6 +558,28 @@
       "description": "Kövesd Piroskát az első 11 pályán. Nézd meg, melyik fánál kell megállnod, hogy be tudj fordulni, összeszedd a süteményeket és elkerüld a farkasokat."
     },
     "onet-master": {
+      "walkthrough": {
+        "title": "Melyik tárgyakat kötheted össze?",
+        "intro": "Két egyforma tárgyat szabad úton, legfeljebb két derékszögű kanyarral köthetsz össze. Itt a többi lapka helyben marad. Össze tudod kötni a kijelölt epreket?",
+        "picker": "Útvonalpéldák",
+        "two": "Két kanyar",
+        "blocked": "Elzárt út",
+        "three": "Három kanyar",
+        "clearLabel": "Jó pár",
+        "clearTitle": "Három szakasz, két kanyar",
+        "clearAlt": "Szabad út jobbra, lefelé és jobbra az eprek között.",
+        "clearText": "Válaszd ki mindkét epret. A felsőtől menj egy mezőt jobbra, kettőt lefelé és kettőt jobbra. Mindkét kanyar üres mezőre esik.",
+        "blockedLabel": "Még nem",
+        "blockedTitle": "Almák az útban",
+        "blockedAlt": "Piros kereszt jelöli az utat elzáró két alma közül a felsőt.",
+        "blockedText": "Párosítsd a megjelölt almát a közvetlenül alatta lévővel. Az epreket most két kanyarral összekötheted.",
+        "longLabel": "Eggyel több kanyar",
+        "longTitle": "A szabad út sem mindig jó",
+        "longAlt": "Jobbra, le, jobbra és le három kanyart jelent.",
+        "longText": "A szaggatott vonal háromszor fordul. Párosítsd a középső sor két avokádóját. Az eprek között most lefelé, jobbra és lefelé vezet az út.",
+        "tipTitle": "Gondolkodj visszafelé.",
+        "tip": "Keress szabad sort vagy oszlopot, amelyet mindkét lapka egyenesen elér. Ott kösd össze a két véget."
+      },
       "genre": "Gyümölcsös párosítójáték",
       "card": "Találd meg a gyümölcsök és édességek párját!",
       "summary": "Köss össze egyforma gyümölcsöket, édességeket és drágaköveket a Pokin. Megtalálod az utat a két eper között?",
@@ -188,6 +619,24 @@
       "description": "Illessz egymáshoz legalább három azonos színű blokkot az oldaluk mentén. Nézd meg, hová tedd a kék négyzetet, hogy mindkét lila drágakövet megszerezd."
     },
     "domino-merge": {
+      "walkthrough": {
+        "title": "Hogyan indíts láncreakciót?",
+        "intro": "Keress rést, ahol egy lépés két egyesítést indít el. Képzelj egy-egy ötöst a képen látható kék négyesek közti rés fölé és alá.",
+        "dropLabel": "Te lépsz",
+        "dropTitle": "Töltsd ki a rést",
+        "dropAlt": "Négyes két négyes között, alul és felül egy-egy ötössel.",
+        "dropText": "Tegyél egy négyest a két kék közé. A kijelölt kockával három négyes áll sorba 12 pontért.",
+        "firstLabel": "Első egyesítés",
+        "firstTitle": "Sorakozó ötösök",
+        "firstAlt": "Három ötös egy oszlopban, középen az újjal.",
+        "firstText": "A letett kocka helyén ötös keletkezik. A három ötös magától egyesül további 15 pontért.",
+        "lastLabel": "Második egyesítés",
+        "lastTitle": "Egy hatos marad",
+        "lastAlt": "Középen egy hatos, körülötte nyolc üres mező.",
+        "lastText": "A hatos középen marad. 27 pontot szereztél, és hárommal több szabad meződ van, mint a lépés előtt.",
+        "tipTitle": "Egyenes sor kell?",
+        "tip": "Az L alak is jó. Minden kockának egy oldalával kell érintenie egy másikat a csoportból. A sarok nem elég."
+      },
       "genre": "Logikai játék dobókockákkal",
       "card": "Forgasd a dominókat, és indíts láncreakciót!",
       "summary": "Rakj egymás mellé három azonos értékű kockát az 5×5-ös táblán. Egyetlen jól elhelyezett négyesből akár hatos is lehet.",
@@ -267,6 +716,26 @@
       "description": "Hagyd szabadon a középre vezető utat, és vonj össze három piros egyest. Nézd meg, hogyan lesz két lépésből előbb sárga kettes, majd kék hármas."
     },
     "numbers": {
+      "walkthrough": {
+        "title": "Párok üres mezőkön és sorhatárokon át",
+        "intro": "Keress egyforma számokat vagy kettőt, amelyek összege 10. Ha egy szám útban van, előbb neki keress párt. Így ürítheted ki a sort három lépésben.",
+        "gap": "üres",
+        "selected": "{n} kijelölve",
+        "move": "{n}. lépés",
+        "clearTitle": "Szabadítsd fel az utat",
+        "clearText": "A 3 és a 7 szomszédos, összegük 10. Párosítsd őket, hogy a 4 és a 6 között szabaddá váljon az út.",
+        "gapTitle": "Hidald át a rést",
+        "across": "A keresztek üres mezőket jelölnek. Most már összekötheted a 4-et és a 6-ot, mert az összegük 10.",
+        "equalTitle": "Párosíts egyforma számokat",
+        "equal": "A két nyolcas egyforma. Párosítsd őket, hogy kiürüljön a sor.",
+        "otherTitle": "Két könnyen elnézhető pár",
+        "breakTitle": "Sorváltásnál.",
+        "break": "Haladj balról jobbra. A sorvégi 2 és a következő sor elején álló 8 szomszédok, összegük 10.",
+        "endsTitle": "A tábla végein.",
+        "ends": "A 7 és a 3 az első és az utolsó megmaradt szám. Akkor is párt alkotnak, ha más számok vannak közöttük.",
+        "tipTitle": "Mielőtt új számokat adnál hozzá,",
+        "tip": "nézd meg az új rések alatti és feletti mezőket. Androidon az átlókat is ellenőrizd."
+      },
       "genre": "Számpárosító játék",
       "card": "Keress azonos számokat vagy tízet adó párokat!",
       "summary": "A hatos mellé hatost vagy négyest választanál? Mindkettő jó! Tüntesd el az összes számot páronként.",
