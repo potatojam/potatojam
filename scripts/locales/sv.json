@@ -46,6 +46,239 @@
   "description": "Para ihop brickor, kombinera desserter eller lägg Harpan. Spela på Poki eller ladda ner ett spel till mobilen.",
   "games": {
     "travel-merge": {
+      "walkthrough": {
+        "title": "Hur får jag fram varorna i beställningen?",
+        "intro": "Leta upp bilden från beställningen i grupperna nedan. Siffrorna visar stegen i varje rad. Slå ihop två likadana saker för att få nästa.",
+        "foodTitle": "Drycker och smörgåsar",
+        "food": "Tryck på korgen på steg 4 för att få glas och börja med kalla drycker. När du låst upp smörgåsar kan korgen på steg 5 även ge korv med bröd. Två baguetter på steg 4 blir en hamburgare.",
+        "bagsTitle": "Väskor och badleksaker",
+        "bags": "Tryck på motorcykeln på steg 4 för väskor. Två motorcyklar blir en blå bil. Tryck på bilen så kan du få en gul anka, den första badleksaken. Två rödvita livbojar blir en flamingo.",
+        "beachTitle": "Hinkar och sandslott",
+        "beach": "Tryck på det röda parasollet med fot på steg 4. Slå ihop delarna tills du har en hink med spade på steg 5. Tryck på hinken för att få sand till slotten. Den försvinner efter sista användningen.",
+        "shellsTitle": "Snäckor och pärlsmycken",
+        "shells": "Lämna en ruta ledig bredvid en snäcka på steg 4 eller högre. Pärlor dyker upp av sig själva så länge snäckan har laddningar kvar. Är det fullt, gör plats först.",
+        "fridgeTitle": "Cheesecake, glass och milkshake",
+        "fridge": "Tryck på kylen på steg 2 för cheesecake. På steg 4 kan den även ge mjölk. Slå ihop förpackningarna till en kanna på steg 8. Varje tryck ger glass eller milkshake. Efter sista trycket blir kannan en kartong på steg 5 igen.",
+        "tipTitle": "Ont om plats?",
+        "tip": "Gör en beställning i taget. Behöver du en hamburgare och en baguette, spara en baguette och gör två till för hamburgaren.",
+        "stages": "{name} · Steg",
+        "chains": {
+          "GA": {
+            "name": "Korgar",
+            "items": [
+              "Flätad botten",
+              "Korg med handtag",
+              "Vågig kant",
+              "Tygklädd korg",
+              "Öppen med rosa rosett",
+              "Med lock och rosa rosett",
+              "Med två flaskor",
+              "Med bröd och apelsiner",
+              "Med hamburgare och blå rulle"
+            ]
+          },
+          "AA": {
+            "name": "Kalla drycker",
+            "items": [
+              "Glas",
+              "Glas med is",
+              "Citronvatten",
+              "Apelsinjuice",
+              "Vattenmelonjuice",
+              "Jordgubbsdryck med rosa parasoll",
+              "Bärdryck med apelsinskiva",
+              "Röd dryck med lila blomma",
+              "Apelsin och ananas",
+              "Grön dryck med citrusskivor",
+              "Kokosdryck",
+              "Skål av vattenmelon",
+              "Ananasdryck"
+            ]
+          },
+          "AB": {
+            "name": "Smörgåsar",
+            "items": [
+              "Korv med bröd",
+              "Med senap",
+              "Fralla med sallad",
+              "Baguette",
+              "Hamburgare",
+              "Hamburgare med pommes"
+            ]
+          },
+          "GB": {
+            "name": "Fordon",
+            "items": [
+              "Sparkcykel",
+              "Cykel",
+              "Skoter",
+              "Motorcykel",
+              "Blå bil",
+              "Bil med husvagn",
+              "Orangevit minibuss",
+              "Orange husbil",
+              "Röd skåpbil med markis"
+            ]
+          },
+          "BA": {
+            "name": "Väskor",
+            "items": [
+              "Blå påse",
+              "Påse med dragsko",
+              "Blå handväska",
+              "Börs med knäppe",
+              "Vadderad axelväska",
+              "Skolväska",
+              "Sportväska",
+              "Resväska i tyg",
+              "Resväska",
+              "Rullväska",
+              "Matchande väskor"
+            ]
+          },
+          "BB": {
+            "name": "Badleksaker",
+            "items": [
+              "Gul anka",
+              "Gul badring",
+              "Rödvit livboj",
+              "Flamingo",
+              "Enhörning",
+              "Luftmadrass",
+              "Flytande solstol",
+              "Orange flytleksak med tak",
+              "Rosa flytleksak med tak"
+            ]
+          },
+          "GC": {
+            "name": "Strandsaker",
+            "items": [
+              "Trasigt parasoll",
+              "Strandparasoll",
+              "Runt gult parasoll",
+              "Rött parasoll med fot",
+              "Strandstol",
+              "Randig stol",
+              "Fällbar stol",
+              "Solstol med dyna",
+              "Solstol med dryck"
+            ]
+          },
+          "CG": {
+            "name": "Hinkar",
+            "items": [
+              "Hinkdelar",
+              "Röd hink",
+              "Med handtag",
+              "Med sand",
+              "Med spade"
+            ]
+          },
+          "CA": {
+            "name": "Sandslott",
+            "items": [
+              "Sandhög",
+              "Sandtorn",
+              "Litet torn",
+              "Litet slott",
+              "Högt torn med sjöstjärna",
+              "Två torn med snäcka och sjöstjärna",
+              "Tre torn med snäckor och sjöstjärna",
+              "Slott med blått tak",
+              "Palats vid havet"
+            ]
+          },
+          "GD": {
+            "name": "Snäckor",
+            "items": [
+              "Fossil",
+              "Liten blå snäcka",
+              "Kammussla",
+              "Rosa snäcka",
+              "Spiralsnäcka",
+              "Rosa trumpetsnäcka",
+              "Spetsig snäcka",
+              "Taggig snäcka",
+              "Halvöppet ostron med pärla",
+              "Öppet ostron med pärla"
+            ]
+          },
+          "DA": {
+            "name": "Pärlor",
+            "items": [
+              "Pärla",
+              "Pärlring",
+              "Öronstift",
+              "Hängande örhängen",
+              "Guldarmband med tre pärlor",
+              "Pärlrad",
+              "Flera pärlrader",
+              "Pärlhalsband",
+              "Pärlkrona"
+            ]
+          },
+          "GE": {
+            "name": "Kylskåp",
+            "items": [
+              "Tomt med spindelnät",
+              "Lös dörr",
+              "Minikyl",
+              "Minikyl med blått märke",
+              "Med frysfack",
+              "Dubbla dörrar",
+              "Med vattenautomat",
+              "Öppet",
+              "Välfyllt"
+            ]
+          },
+          "EA": {
+            "name": "Cheesecake",
+            "items": [
+              "Enkel bit",
+              "Bit i lager",
+              "Bit med blåbär",
+              "Liten blåbärskaka",
+              "Blåbärstårta i lager",
+              "Hel blåbärscheesecake"
+            ]
+          },
+          "EG": {
+            "name": "Mjölk",
+            "items": [
+              "Trasig påse",
+              "Trekantig påse",
+              "Öppen kartong",
+              "Kartong med sugrör",
+              "Mjölkkartong",
+              "Flaska",
+              "Två flaskor",
+              "Kanna"
+            ]
+          },
+          "EB": {
+            "name": "Glass",
+            "items": [
+              "Vaniljkula",
+              "Randig kula",
+              "Kula med sås",
+              "Två kulor",
+              "Glass med körsbär",
+              "Glass med bär"
+            ]
+          },
+          "EC": {
+            "name": "Milkshake",
+            "items": [
+              "Mugg med mjölk",
+              "Mugg med sugrör",
+              "Randig mugg",
+              "Med grädde",
+              "Med jordgubbar",
+              "Med rån"
+            ]
+          }
+        }
+      },
       "genre": "Picknick på ön",
       "card": "Kombinera matsäckar och gör i ordning ön.",
       "summary": "Hjälp resenärerna att packa mat och strandprylar. Varje färdig beställning ger mynt.",
@@ -63,6 +296,133 @@
       "description": "Öppna picknickkorgen och fixa mat åt resenärerna. Se när du kan servera en hamburgare och en dryck för att få 60 mynt och två lediga rutor."
     },
     "merge-summer": {
+      "walkthrough": {
+        "title": "Recept och kombinationer på kaféet",
+        "intro": "Leta upp bilden från beställningen. Varje rad visar hur en vara förändras. Slå ihop två likadana för att gå vidare ett steg.",
+        "stage": "Våfflor · Steg 4",
+        "question": "Hur många våfflor behövs?",
+        "recipe": "Två bananvåfflor blir en rosa våffla. Gör fyra syltvåfflor av åtta vanliga. Gör sedan två bananvåfflor och slå ihop dem.",
+        "extras": "Blommor, mynt och biljetter",
+        "gifts": "Öppna presenter för att börja samla blommor. Mynt och biljetter har kortare serier.",
+        "tipTitle": "Vilken knapp ska jag trycka på?",
+        "tip": "På det vanliga kaféet ger kaffekannan våfflor och kaffe, tårtfatet tårtor och glass och smörgåsen smörgåsar och drinkar. Du låser upp fler ingredienser efter hand.",
+        "stages": "{name} · Steg",
+        "chains": {
+          "A": {
+            "name": "Våfflor",
+            "items": [
+              "Vanlig våffla",
+              "Med sylt",
+              "Med banan",
+              "Med rosa kräm",
+              "Med chokladkräm",
+              "Trave med kolasås",
+              "Trave med kiwi",
+              "Trave med kiwi och grädde",
+              "Trave med chokladsås",
+              "Trave med bär",
+              "Våffeltorn med glass"
+            ]
+          },
+          "B": {
+            "name": "Kaffe",
+            "items": [
+              "Kaffebönor",
+              "Espresso",
+              "Svart kaffe",
+              "Med mjölk",
+              "Med skum",
+              "Högt glas med randigt sugrör",
+              "Med grädde och jordgubbar",
+              "Med choklad"
+            ]
+          },
+          "C": {
+            "name": "Glass",
+            "items": [
+              "Isbit",
+              "Snurrad isglass",
+              "Vaniljglass på pinne",
+              "Chokladdoppad glasspinne",
+              "Strut med chokladsås",
+              "Strut med bärsås",
+              "Strut med jordgubbe och rån",
+              "Strut med strössel och klubba"
+            ]
+          },
+          "D": {
+            "name": "Tårtor",
+            "items": [
+              "Smet",
+              "Trave med kakor",
+              "Muffins",
+              "Muffins med glasyr",
+              "Jordgubbstårta",
+              "Röd tårta med ljus",
+              "Lila tårta i lager",
+              "Rosa festtårta"
+            ]
+          },
+          "E": {
+            "name": "Smörgåsar",
+            "items": [
+              "Rostat bröd",
+              "Med sallad",
+              "Med tomat",
+              "Med ost",
+              "Med skinka",
+              "Med gurka",
+              "Med ägg",
+              "Club sandwich"
+            ]
+          },
+          "F": {
+            "name": "Drinkar",
+            "items": [
+              "Citron",
+              "Lemonad",
+              "Apelsindryck",
+              "Citrusdryck med mörka pärlor",
+              "Lime, körsbär och chokladsås",
+              "Tropisk drink",
+              "Rosa drink"
+            ]
+          },
+          "M": {
+            "name": "Blommor",
+            "items": [
+              "Frön",
+              "Skott",
+              "Planta",
+              "Rosa knopp i fyrkantig kruka",
+              "Rosa och lila knoppar i rund kruka",
+              "Rosa och gula blommor",
+              "Rosa, gula och lila blommor",
+              "Röd kruka med gula blommor",
+              "Stor blandad bukett",
+              "Vit fågel bland blommor"
+            ]
+          },
+          "K": {
+            "name": "Mynt",
+            "items": [
+              "Ett mynt",
+              "Två mynt",
+              "Tre mynt",
+              "Fyra mynt",
+              "Mynthög"
+            ]
+          },
+          "U": {
+            "name": "Biljetter",
+            "items": [
+              "Biljettbitar",
+              "Röd biljett",
+              "Lila videobiljett"
+            ]
+          }
+        }
+      },
       "genre": "Strandkafé",
       "card": "Servera våfflor och glass vid havet.",
       "summary": "Kombinera godsaker på sommarkaféet och använd mynten för att få mer plats.",
@@ -83,6 +443,24 @@
       "description": "Slå ihop två våfflor till en ny efterrätt. Se vilken beställning du ska servera först för att få råd att öppna en ruta till på kaféet."
     },
     "king-of-mahjong": {
+      "walkthrough": {
+        "title": "Få fler stjärnor per par",
+        "intro": "I kalendern ger ett vanligt par en stjärna per ruta längs vägen. Räkna båda juvelerna och de tomma rutorna. Varje hörn räknas bara en gång.",
+        "nearScore": "2 stjärnor",
+        "nearTitle": "Sida vid sida",
+        "nearAlt": "Två röda juveler bredvid varandra på mittraden.",
+        "nearText": "Juvelerna rör vid varandra. Bara deras två rutor räknas.",
+        "gapScore": "3 stjärnor",
+        "gapTitle": "En tom ruta",
+        "gapAlt": "En ruta mellan två röda juveler.",
+        "gapText": "Luckan ger en extra stjärna. Leta efter den här vägen när ett par i närheten försvinner.",
+        "longScore": "7 stjärnor",
+        "longTitle": "Två hörn",
+        "longAlt": "Från övre vänstra hörnet två åt höger, två nedåt och två åt höger till nedre högra hörnet.",
+        "longText": "Gå från den röda juvelen två rutor åt höger, två nedåt och två åt höger. Det blir fem tomma rutor och två juveler.",
+        "tipTitle": "Vilket par först?",
+        "tip": "Ta ett nära par om det öppnar en väg. Leta sedan efter lika juveler på motsatta sidor. I Maraton fyller långa vägar också mätaren för extraliv."
+      },
       "genre": "Mahjong med juveler",
       "card": "Hitta par och samla stjärnor längs vägen.",
       "summary": "Ju längre fri väg mellan juvelerna, desto fler stjärnor. Prova dagens utmaning i kalendern eller spela maraton.",
@@ -103,6 +481,18 @@
       "description": "Hitta en väg med högst två svängar mellan de röda juvelerna. Se varför en längre väg ger fler stjärnor och prova dagens utmaning."
     },
     "market-sort": {
+      "walkthrough": {
+        "title": "Tips för en full spelplan",
+        "intro": "Kontrollera hur mycket plats gruppen behöver och vad som döljer sig bakom. Prova de här tre knepen.",
+        "kiwiTitle": "Förbered nästa par",
+        "kiwi": "Har två lådor kiwi längst fram? Titta bakom frukterna och flytta den som visar en vara du genast kan para ihop.",
+        "plumTitle": "Räkna lediga platser",
+        "plum": "Om två plommon skymmer en jordgubbe räcker en plats bara till ett plommon. Hitta en tom låda eller en med plommon längst fram och plats för båda.",
+        "orangeTitle": "Frigör en hel låda",
+        "orange": "Har två lådor med fyra platser bara två apelsiner var, lägg paren tillsammans. En låda blir full och den andra ledig.",
+        "undoTitle": "Döljs varan igen om jag ångrar?",
+        "undo": "Nej. I specialbeställningar på Android kan du flytta främsta gruppen för att se vad som finns bakom. Kör du fast, tryck på Ångra. Gruppen flyttas tillbaka men varan förblir synlig."
+      },
       "genre": "Sortera matvaror",
       "card": "Lägg varje fruktsort i en egen låda.",
       "summary": "Sortera varor direkt i webbläsaren på Poki utan installation eller hämta spelet för Android.",
@@ -123,6 +513,25 @@
       "description": "Spela direkt i webbläsaren på Poki eller hämta spelet till Android. Samla jordgubbarna i en låda och spara den tomma till nästa drag."
     },
     "bring-me-cakes": {
+      "walkthrough": {
+        "title": "Ledtrådar och lösningar för nivå 1–11",
+        "intro": "Börja från början på nivån i kapitel 1. Svep en gång per pil och vänta tills Rödluvan stannar. Om spelplanen är bredare än den är hög, välj {landscape} för att vrida kartor och pilar.",
+        "landscape": "Liggande spelplan",
+        "mobile": "Mobil",
+        "level": "Nivå {n}",
+        "first": "Svep först {dir}",
+        "right": "åt höger",
+        "up": "uppåt",
+        "left": "åt vänster",
+        "down": "nedåt",
+        "three": "Tre svep tar dig till utgången.",
+        "question": "Vill du bara se första draget?",
+        "help": "Öppna en nivå för att se hela vägen. På nivå 6–11 följer du Normal om du valde den bruna knappen på kartan och Svår om du valde den röda med benknotor.",
+        "regular": "Normal",
+        "hard": "Svår",
+        "start": "Start",
+        "swipes": "Antal svep · {n}"
+      },
       "genre": "Sagolabyrint",
       "card": "Visa Rödluvan vägen förbi vargarna till mormor.",
       "summary": "Samla bakverk i skogen. Videon visar hur du klarar nivå 1–11 och undviker vargarna.",
@@ -144,6 +553,28 @@
       "description": "Följ Rödluvan genom de elva första banorna. Lär dig att stanna vid rätt träd för att svänga, samla bakverk och undvika vargarna."
     },
     "onet-master": {
+      "walkthrough": {
+        "title": "Vilka bilder går att länka ihop?",
+        "intro": "Koppla ihop två likadana bilder längs en fri väg med högst två räta vinklar. Här ligger övriga brickor kvar. Kan du koppla ihop de markerade jordgubbarna?",
+        "picker": "Exempel på vägar",
+        "two": "Två svängar",
+        "blocked": "Blockerad väg",
+        "three": "Tre svängar",
+        "clearLabel": "Giltigt par",
+        "clearTitle": "Tre sträckor, två svängar",
+        "clearAlt": "Fri väg åt höger, nedåt och åt höger mellan jordgubbarna.",
+        "clearText": "Välj båda jordgubbarna. Från den övre går du en ruta åt höger, två nedåt och två åt höger. Båda svängarna ligger i tomma rutor.",
+        "blockedLabel": "Inte än",
+        "blockedTitle": "Äpplena är i vägen",
+        "blockedAlt": "Ett rött kryss markerar det övre av två äpplen i vägen.",
+        "blockedText": "Para ihop det markerade äpplet med det direkt under. Nu räcker två svängar mellan jordgubbarna.",
+        "longLabel": "En sväng för mycket",
+        "longTitle": "En fri väg räcker inte alltid",
+        "longAlt": "Höger, nedåt, höger och nedåt kräver tre svängar.",
+        "longText": "Den streckade linjen svänger tre gånger. Para först ihop avokadorna på mittraden. Gå sedan nedåt, åt höger och nedåt mellan jordgubbarna.",
+        "tipTitle": "Tänk baklänges.",
+        "tip": "Hitta en fri rad eller kolumn som båda brickorna kan nå rakt fram. Koppla ihop ändarna där."
+      },
       "genre": "Para ihop brickor online",
       "card": "Förbind likadana bilder med högst två svängar.",
       "summary": "Spela på Poki och hitta par bland frukter, sötsaker och juveler.",
@@ -181,6 +612,24 @@
       "description": "Lägg minst tre block av samma färg kant mot kant. Se var du kan placera en enda blå ruta för att få båda de lila juvelerna."
     },
     "domino-merge": {
+      "walkthrough": {
+        "title": "Så skapar du en kedjereaktion",
+        "intro": "Leta efter en lucka där ett drag ger två sammanslagningar. Tänk dig en femma ovanför och en under luckan mellan de blå fyrorna på bilden.",
+        "dropLabel": "Ditt drag",
+        "dropTitle": "Fyll luckan",
+        "dropAlt": "En fyra mellan två fyror med en femma ovanför och en under.",
+        "dropText": "Lägg en fyra mellan de blå fyrorna. Den markerade tärningen ger en rad med tre fyror värd 12 poäng.",
+        "firstLabel": "Första steget",
+        "firstTitle": "Tre femmor i rad",
+        "firstAlt": "Tre femmor i en kolumn med den nya i mitten.",
+        "firstText": "Fyrorna blir en femma där du lade tärningen. De tre femmorna slås ihop automatiskt och ger 15 poäng till.",
+        "lastLabel": "Andra steget",
+        "lastTitle": "En sexa kvar",
+        "lastAlt": "En sexa med åtta tomma rutor runtom.",
+        "lastText": "Sexan stannar i mitten. Du får 27 poäng och tre fler lediga rutor än före draget.",
+        "tipTitle": "Krävs en rak rad?",
+        "tip": "Ett L går också bra. Varje tärning måste dela en sida med en annan i gruppen. Bara ett hörn räcker inte."
+      },
       "genre": "Slå ihop tärningar",
       "card": "Vrid tärningspar och starta kedjereaktioner.",
       "summary": "Kombinera lika tärningar på ett bräde med 5×5 rutor för att få högre tal.",
@@ -258,6 +707,26 @@
       "description": "Håll vägen till mitten fri när du flyttar de röda ettorna. Se hur du gör en gul tvåa och sedan en blå trea på bara två drag."
     },
     "numbers": {
+      "walkthrough": {
+        "title": "Hitta par över luckor och radbyten",
+        "intro": "Leta efter lika tal eller två som tillsammans blir 10. Om ett tal är i vägen, para ihop det först. Så tömmer du raden på tre drag.",
+        "gap": "tom ruta",
+        "selected": "{n} markerat",
+        "move": "Drag {n}",
+        "clearTitle": "Röj vägen",
+        "clearText": "3 och 7 är grannar och blir 10. Para ihop dem så blir det fritt mellan 4 och 6.",
+        "gapTitle": "Överbrygga luckan",
+        "across": "Kryssen visar tomma rutor. Nu kan du para ihop 4 och 6 över luckan. Summan är 10.",
+        "equalTitle": "Para ihop lika tal",
+        "equal": "Åttorna är lika. Para ihop dem för att tömma raden.",
+        "otherTitle": "Två par du lätt missar",
+        "breakTitle": "Vid radbyte.",
+        "break": "Läs från vänster till höger. Tvåan sist på raden och åttan först på nästa är grannar och blir 10.",
+        "endsTitle": "I ändarna.",
+        "ends": "7 och 3 är första och sista talet som finns kvar. De bildar ett par trots talen emellan.",
+        "tipTitle": "Innan du lägger till fler tal,",
+        "tip": "leta efter par ovanför och nedanför varje ny lucka. På Android kan du även leta diagonalt."
+      },
       "genre": "Talpar",
       "card": "Hitta lika tal eller par som blir tio.",
       "summary": "Ta bort två femmor eller en fyra och en sexa. Vilket par öppnar nästa drag?",
