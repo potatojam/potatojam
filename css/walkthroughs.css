@@ -483,3 +483,92 @@
     .path-example .path-board { max-width: 375px; justify-self: center; }
     .path-picker label { font-size: 14px; padding: 9px 12px; }
 }
+
+.sort-orders { align-items: start; }
+
+.sort-orders .walk-panel { background: #f3eafd; }
+.sort-orders .walk-panel + .walk-panel { background: #fcf0dc; }
+.sort-orders details { margin-top: 16px; border-color: #dacfc1; }
+.sort-orders summary { padding-bottom: 0; }
+.sort-orders details[open] summary { padding-bottom: 8px; }
+
+.sort-boxes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 8%;
+    margin: 20px auto;
+    max-width: 368px;
+}
+
+.sort-boxes div {
+    display: flex;
+    align-items: center;
+    gap: 4%;
+    padding: 5px 5%;
+    border-radius: 9px;
+    background: #f3c383;
+    box-shadow: 0 3px #c68a50;
+}
+
+.sort-boxes div:nth-child(even) { flex-direction: row-reverse; }
+
+.sort-boxes b {
+    color: #583318;
+    font-size: 19px;
+    width: 18%;
+    text-align: center;
+}
+
+.sort-boxes i {
+    width: 16%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #b8783c;
+}
+
+.sort-boxes .sort-short {
+    width: 68%;
+    background: #c54b69;
+    box-shadow: 0 3px #913752;
+}
+
+.sort-short:nth-child(even) { justify-self: end; }
+.sort-short b { width: 32%; color: white; }
+.sort-short i { width: 26%; border: 2px dashed white; background: transparent; }
+
+.sort-opening {
+    font-size: clamp(16px, 2vw, 21px);
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.sort-sequence {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(106px, 1fr));
+    list-style-position: inside;
+    padding: 0;
+    gap: 6px;
+    margin-top: 12px;
+}
+
+.sort-sequence li {
+    position: relative;
+    border-radius: 9px;
+    background: white;
+    padding-left: 6px;
+    font-weight: bold;
+}
+
+.sort-sequence li::marker { color: var(--muted); font-size: 12px; }
+
+.sort-sequence label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    cursor: pointer;
+}
+
+.sort-sequence input { width: 16px; height: 16px; margin: 0; accent-color: var(--green); }
+.sort-sequence :checked + span { text-decoration: line-through; color: var(--muted); }
