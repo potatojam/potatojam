@@ -112,7 +112,7 @@
       "steps": [
         "Seleziona il gruppo davanti nella cassetta.",
         "Scegli una cassetta vuota o con lo stesso prodotto davanti. Si spostano solo i pezzi che ci stanno.",
-        "Riempi ogni cassetta con un solo tipo di prodotto."
+        "Riunisci tutti i prodotti dello stesso tipo in una cassetta della misura giusta. Le cassette in più possono restare vuote."
       ],
       "example": [
         "Sposta le tre fragole accanto alla quarta. Completi la cassetta e tieni quella vuota per la prossima mossa."

@@ -112,7 +112,7 @@
       "steps": [
         "Pilih kelompok barang di bagian depan kotak.",
         "Pilih kotak kosong atau kotak dengan barang yang sama di bagian depan. Hanya barang yang muat yang akan berpindah.",
-        "Isi setiap kotak dengan satu jenis barang."
+        "Kumpulkan semua barang sejenis dalam satu kotak yang ukurannya pas. Kotak yang tersisa boleh kosong."
       ],
       "example": [
         "Pindahkan tiga stroberi ke tempat satu stroberi. Kotak itu penuh dan kotak kosong masih bisa dipakai untuk langkah berikutnya."

@@ -112,7 +112,7 @@
       "steps": [
         "Wähle die vordere Gruppe einer Kiste.",
         "Wähle eine leere Kiste oder eine mit der gleichen Ware vorne. Es werden nur so viele Stücke verschoben, wie hineinpassen.",
-        "Fülle jede Kiste mit einer einzigen Sorte."
+        "Sammle alle Artikel einer Sorte in einer Kiste der passenden Größe. Übrige Kisten können leer bleiben."
       ],
       "example": [
         "Lege die drei Erdbeeren zur vierten. So wird die Kiste voll und die leere bleibt für den nächsten Zug frei."

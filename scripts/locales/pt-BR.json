@@ -112,7 +112,7 @@
       "steps": [
         "Escolha o grupo na frente da caixa.",
         "Escolha uma caixa vazia ou com o mesmo produto na frente. Só vão passar os itens que couberem na caixa.",
-        "Complete cada caixa com um tipo de produto."
+        "Reúna todos os itens de cada tipo em uma caixa do tamanho certo. As caixas que sobrarem podem ficar vazias."
       ],
       "example": [
         "Junte os três morangos ao que está sozinho. A caixa fica cheia e a vazia continua disponível."

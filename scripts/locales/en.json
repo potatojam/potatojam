@@ -126,7 +126,7 @@
       "steps": [
         "Pick a group at the open edge of a box. Items behind it have to wait until the front is clear.",
         "Choose an empty box or one with the same item at the front. The game moves as many items from the group as the box can hold.",
-        "Keep sorting until the order is complete. In Special Orders on Android, hidden goods appear as you move the items in front of them."
+        "Pack each kind of item together in a box that fits the whole set exactly. Extra boxes can stay empty. In Special Orders on Android, moving the front items reveals hidden goods."
       ],
       "question": "When should I use the empty box?",
       "example": [

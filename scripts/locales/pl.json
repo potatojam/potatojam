@@ -112,7 +112,7 @@
       "steps": [
         "Wybierz grupę produktów z przodu skrzynki.",
         "Wybierz pustą skrzynkę lub taką, w której z przodu jest ten sam produkt. Przeniesie się tylko tyle sztuk, ile się zmieści.",
-        "Wypełnij każdą skrzynkę jednym rodzajem towaru."
+        "Zbierz wszystkie produkty jednego rodzaju w skrzynce, którą zapełnią w całości. Dodatkowe skrzynki mogą zostać puste."
       ],
       "example": [
         "Przenieś trzy truskawki do czwartej. Wypełnisz skrzynkę, a pustą zachowasz na następny ruch."

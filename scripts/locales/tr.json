@@ -115,7 +115,7 @@
       "steps": [
         "Bir kutunun önündeki ürün grubunu seç. Arkadakilere ulaşmak için önce önü boşaltmalısın.",
         "Boş bir kutu ya da en önünde aynı ürün olan bir kutu seç. Yalnızca kutuya sığan ürünler taşınır.",
-        "Tek çeşit ürünle dolan kutu paketlenmeye hazırdır. Siparişi bitirene kadar devam et."
+        "Aynı türdeki ürünlerin hepsini tam dolduracakları bir kutuda topla. Artan kutular boş kalabilir."
       ],
       "question": "Boş kutuyu ne zaman kullanmalısın?",
       "example": [

@@ -112,7 +112,7 @@
       "steps": [
         "Välj gruppen vid lådans öppning.",
         "Välj en tom låda eller en låda med samma vara längst fram. Så många varor som får plats flyttas över.",
-        "Fyll varje låda med en enda sorts vara."
+        "Samla alla varor av samma sort i en låda som de fyller precis. Lådor som blir över kan vara tomma."
       ],
       "example": [
         "Flytta de tre jordgubbarna till den fjärde. Då fylls lådan och du har kvar en tom låda till nästa drag."

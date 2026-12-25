@@ -112,7 +112,7 @@
       "steps": [
         "Selecciona el grupo más cercano a la abertura de la caja.",
         "Elige una caja vacía o una que tenga el mismo producto delante. Solo se moverán las unidades que quepan.",
-        "Llena cada caja con un solo producto."
+        "Reúne todos los artículos de cada tipo en una caja del tamaño justo. Las cajas que sobren pueden quedar vacías."
       ],
       "example": [
         "Mueve las tres fresas junto a la cuarta. Así completas una caja y conservas la vacía para la próxima jugada."

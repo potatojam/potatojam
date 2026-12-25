@@ -112,7 +112,7 @@
       "steps": [
         "Chọn nhóm hàng ở phía trước hộp.",
         "Chọn hộp trống hoặc hộp có cùng loại hàng ở phía trước. Chỉ những món vừa chỗ trống mới được chuyển sang.",
-        "Xếp đầy mỗi hộp bằng một loại hàng."
+        "Gom tất cả các món cùng loại vào một hộp vừa đủ chứa chúng. Những hộp còn lại có thể để trống."
       ],
       "example": [
         "Chuyển ba quả dâu đến hộp có một quả. Bạn sẽ có một hộp đầy và vẫn giữ được hộp trống cho lượt sau."

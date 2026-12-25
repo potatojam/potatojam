@@ -112,7 +112,7 @@
       "steps": [
         "Kies de groep vooraan in een krat.",
         "Kies een leeg krat of een krat met hetzelfde product vooraan. Er gaan zoveel stuks over als er in het krat passen.",
-        "Vul elk krat met één soort product."
+        "Verzamel alle producten van één soort in een krat dat er precies mee vol raakt. Extra kratten mogen leeg blijven."
       ],
       "example": [
         "Leg de drie aardbeien bij de vierde. Zo vul je het krat en houd je het lege krat over voor je volgende zet."
