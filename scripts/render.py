@@ -145,16 +145,16 @@ def render():
             path = "/" if home else game["path"]
             url = localized(lang, path)
             paths.append(url)
+            title, description = text["title"], text["description"]
+            if not title.strip() or not description.strip():
+                raise ValueError(f"{url} needs a search title and description")
             if home:
                 image = "/img/logo.png"
-                title, description = text["title"], text["description"]
             else:
                 if len(text["steps"]) != 3 or not text["example"]:
                     raise ValueError(f"{url} needs three steps and an example")
                 image = ("/img/ColorMergeLines.jpg" if slug == "color-merge-lines"
                          else f"/img/optimized/{slug}-1200.webp")
-                title = text.get("title", f'{game["name"]} – {text["genre"]} | Potato Jam')
-                description = text.get("description", f'{game["name"]} – {text["summary"]}')
             page = page_data("CollectionPage" if home else "WebPage", SITE + url, lang, title, description)
             root = localized(lang, "/")
             clips = videos.get(slug, [])

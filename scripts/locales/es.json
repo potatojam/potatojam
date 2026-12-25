@@ -58,7 +58,9 @@
         "Dale la hamburguesa y la bebida a la viajera con gafas. Ganarás 60 monedas y liberarás dos casillas."
       ],
       "alt": "El pedido de hamburguesa y bebida tiene dos marcas verdes.",
-      "caption": "Guarda el flamenco inflable para el pedido de la izquierda."
+      "caption": "Guarda el flamenco inflable para el pedido de la izquierda.",
+      "title": "Travel Merge – Combina comida y sirve pedidos | Potato Jam",
+      "description": "Abre la cesta de pícnic y combina los ingredientes. Descubre cuándo servir una hamburguesa y una bebida para ganar 60 monedas y liberar dos casillas."
     },
     "merge-summer": {
       "genre": "Cafetería junto al mar",
@@ -76,7 +78,9 @@
         "Tienes 145 monedas y el pedido de la derecha vale 12. Con 157 puedes abrir la casilla de arriba que cuesta 150."
       ],
       "alt": "Un pedido de 12 monedas junto a una casilla de 150.",
-      "caption": "Hay una casilla más barata a la izquierda por 15 monedas."
+      "caption": "Hay una casilla más barata a la izquierda por 15 monedas.",
+      "title": "Merge Summer – Cómo combinar postres en la cafetería | Potato Jam",
+      "description": "Junta dos gofres y prepara un nuevo postre. Mira qué pedido conviene servir primero para desbloquear otra casilla en tu cafetería junto al mar."
     },
     "king-of-mahjong": {
       "genre": "Mahjong de joyas",
@@ -94,7 +98,9 @@
         "Desde la joya roja superior, baja, gira a la izquierda y vuelve a bajar hasta la otra joya."
       ],
       "alt": "Una estela de estrellas une dos joyas rojas.",
-      "caption": "Una pareja cercana puede abrir un camino largo."
+      "caption": "Una pareja cercana puede abrir un camino largo.",
+      "title": "King of Mahjong – Une fichas y consigue más estrellas | Potato Jam",
+      "description": "Traza una ruta entre dos gemas rojas con un máximo de dos giros. Aprende a ganar más estrellas con recorridos largos y prueba el reto diario."
     },
     "market-sort": {
       "genre": "Ordenar productos",
@@ -112,7 +118,9 @@
         "Mueve las tres fresas junto a la cuarta. Así completas una caja y conservas la vacía para la próxima jugada."
       ],
       "alt": "Tres fresas se mueven hacia un estante con una sola fresa.",
-      "caption": "Aparta la naranja para llegar al kiwi."
+      "caption": "Aparta la naranja para llegar al kiwi.",
+      "title": "Market Sort – Ordena productos sin instalar nada | Potato Jam",
+      "description": "Juega en Poki desde el navegador o descarga la versión para Android. Agrupa las fresas en una caja y reserva la caja vacía para el próximo movimiento."
     },
     "bring-me-cakes": {
       "genre": "Laberinto de cuento",
@@ -131,7 +139,9 @@
         "Traza la ruta al revés desde el pastel. Busca un árbol que detenga a Caperucita justo donde necesita girar."
       ],
       "alt": "Caperucita a la izquierda, tres lobos y dos pasteles en el laberinto.",
-      "caption": "Antes de usar la dinamita, comprueba si necesitas el obstáculo para frenar."
+      "caption": "Antes de usar la dinamita, comprueba si necesitas el obstáculo para frenar.",
+      "title": "Bring Me Cakes – Guía en vídeo de los niveles 1 al 11 | Potato Jam",
+      "description": "Sigue a Caperucita Roja en los primeros 11 niveles. Aprende a usar los árboles para frenar, recoger los pasteles y esquivar a los lobos."
     },
     "onet-master": {
       "genre": "Conectar parejas en línea",
@@ -146,7 +156,9 @@
         "Desde una fresa, ve a la derecha, baja y gira a la izquierda. Son tres tramos y solo dos giros."
       ],
       "alt": "Una línea amarilla une dos fresas.",
-      "caption": "Si necesitas otro giro, elimina antes una pareja que bloquee el paso."
+      "caption": "Si necesitas otro giro, elimina antes una pareja que bloquee el paso.",
+      "title": "Onet Master – Cómo unir parejas con dos giros | Potato Jam",
+      "description": "¿Por qué no se unen dos fichas iguales? Sigue el camino entre las fresas y aprende a contar los giros antes de jugar en Poki."
     },
     "1010-color-match": {
       "genre": "Bloques de colores 10×10",
@@ -164,7 +176,9 @@
         "Coloca el cuadrado azul encima de cualquiera de los dos bloques azules con gemas moradas. El grupo de tres libera las dos gemas."
       ],
       "alt": "Dos bloques azules con gemas en el centro.",
-      "caption": "El contacto por las esquinas no cuenta."
+      "caption": "El contacto por las esquinas no cuenta.",
+      "title": "1010 Color Match – Combos de colores en 10×10 | Potato Jam",
+      "description": "Coloca tres bloques del mismo color en contacto por los lados. Descubre cómo recoger dos gemas con un solo cuadrado azul."
     },
     "domino-merge": {
       "genre": "Combinar dados",
@@ -182,7 +196,9 @@
         "Pon un cuatro entre los otros dos. Si hay un cinco arriba y otro abajo, el nuevo cinco se convertirá en un seis."
       ],
       "alt": "Un cuatro azul se mueve entre otros dos cuatros.",
-      "caption": "Planea dónde quedará el nuevo dado."
+      "caption": "Planea dónde quedará el nuevo dado.",
+      "title": "Domino Merge! – Cómo encadenar fusiones de dados | Potato Jam",
+      "description": "Gira la ficha antes de colocarla. Aprende a juntar tres cuatros para crear un cinco y preparar una reacción en cadena que termine en un seis."
     },
     "solitaire-klondike": {
       "genre": "Solitario Klondike sin anuncios",
@@ -200,7 +216,9 @@
         "Pon el tres de diamantes sobre el cuatro de picas de la segunda columna. El cuatro de diamantes también es rojo y no sirve."
       ],
       "alt": "Un tres de diamantes en la tercera columna y dos cuatros a la vista.",
-      "caption": "Intenta descubrir una carta antes de robar otra."
+      "caption": "Intenta descubrir una carta antes de robar otra.",
+      "title": "Classic Solitaire Klondike – Solitario sin anuncios | Potato Jam",
+      "description": "Juega gratis en Android y iPhone con una aplicación ligera. Aprende a ordenar las cartas y elige entre robar una o tres en cada turno."
     },
     "color-merge-lines": {
       "genre": "Combinar puntos de colores",
@@ -215,7 +233,9 @@
         "Lleva el 1 rojo al hueco de la derecha. Si el centro sigue libre, mueve allí el 2 amarillo de abajo a la izquierda. Los tres doses forman un 3 azul."
       ],
       "alt": "Unos rojos a la derecha y dos doses amarillos.",
-      "caption": "Observa dónde aparecen los puntos nuevos."
+      "caption": "Observa dónde aparecen los puntos nuevos.",
+      "title": "Color Merge Lines – Cómo unir puntos numerados | Potato Jam",
+      "description": "Deja libre el camino al centro y junta tres unos rojos. Sigue el ejemplo para conseguir un tres azul en solo dos movimientos."
     },
     "numbers": {
       "genre": "Parejas de números",
@@ -233,7 +253,9 @@
         "En Android puedes unir los doses amarillos en diagonal. En ambas versiones, comprueba el final de una fila y el inicio de la siguiente."
       ],
       "alt": "Dos cincos en vertical y dos doses en diagonal.",
-      "caption": "Compara también el primer y el último número del tablero."
+      "caption": "Compara también el primer y el último número del tablero.",
+      "title": "Numbers – Empareja números iguales o que sumen 10 | Potato Jam",
+      "description": "Busca dos cincos o un cuatro y un seis. Aprende a unir números separados por huecos y a reconocer parejas en diagonal en Android."
     },
     "onet-paradise": {
       "genre": "Parejas tropicales",
@@ -248,7 +270,9 @@
         "En Poki, Normal ofrece niveles, Leisure dura mientras haya movimientos y Time empieza con 60 segundos. En Android puedes probar el maratón."
       ],
       "alt": "Una línea amarilla pasa por encima de dos anclas.",
-      "caption": "Sube, avanza hacia un lado y baja hasta la otra ancla."
+      "caption": "Sube, avanza hacia un lado y baja hasta la otra ancla.",
+      "title": "Onet Paradise – Elige tu modo de juego de parejas | Potato Jam",
+      "description": "Une las dos anclas por el borde del tablero. Compara los tres modos de Poki y elige entre resolver niveles, jugar sin prisa o competir contra el reloj."
     },
     "monster-duo": {
       "genre": "Monstruos del bosque",
@@ -263,7 +287,9 @@
         "Los monstruos morados de tres ojos se unen en tres tramos por el hueco central. Los naranjas de la derecha están juntos y se conectan en línea recta."
       ],
       "alt": "Dos grupos de monstruos separados por un pasillo.",
-      "caption": "Busca nuevas rutas tras eliminar cada pareja."
+      "caption": "Busca nuevas rutas tras eliminar cada pareja.",
+      "title": "Monster Duo – Encuentra parejas de monstruos en línea | Potato Jam",
+      "description": "Cuenta los ojos para distinguir a los monstruos del bosque. Descubre qué pareja puedes unir directamente y cuál necesita dos giros."
     }
   }
 }

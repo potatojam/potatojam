@@ -58,7 +58,9 @@
         "Gib der Reisenden mit Brille den Burger und das Getränk. So bekommst du 60 Münzen und zwei freie Felder."
       ],
       "alt": "Burger und Getränk sind grün abgehakt.",
-      "caption": "Hebe den rosa Flamingo für den Auftrag links auf."
+      "caption": "Hebe den rosa Flamingo für den Auftrag links auf.",
+      "title": "Travel Merge – Zutaten fürs Picknick kombinieren | Potato Jam",
+      "description": "Erfülle die Wünsche deiner Inselgäste auf Poki. Sieh dir an, wann dir ein Burger und ein Getränk 60 Münzen und zwei freie Felder bringen."
     },
     "merge-summer": {
       "genre": "Desserts im Strandcafé kombinieren",
@@ -76,7 +78,9 @@
         "Du hast 145 Münzen und bekommst rechts weitere 12. Mit 157 kannst du das Feld für 150 oben freischalten."
       ],
       "alt": "Eine fertige Bestellung für 12 Münzen und ein gesperrtes Feld für 150.",
-      "caption": "Links gibt es ein günstigeres Feld für 15 Münzen."
+      "caption": "Links gibt es ein günstigeres Feld für 15 Münzen.",
+      "title": "Merge Summer – Mehr Platz für Desserts im Strandcafé | Potato Jam",
+      "description": "Aus zwei Waffeln wird eine neue Leckerei. Finde heraus, welche Bestellung du zuerst servieren kannst, um Platz in deinem Café zu schaffen."
     },
     "king-of-mahjong": {
       "genre": "Mahjong mit Edelsteinen",
@@ -94,7 +98,9 @@
         "Gehe vom oberen roten Stein nach unten, nach links und wieder nach unten zum zweiten Stein."
       ],
       "alt": "Eine Sternenspur verbindet zwei rote Edelsteine.",
-      "caption": "Ein Paar dicht beieinanderliegender Steine kann einen langen Weg öffnen."
+      "caption": "Ein Paar dicht beieinanderliegender Steine kann einen langen Weg öffnen.",
+      "title": "King of Mahjong – Steine verbinden und Sterne sammeln | Potato Jam",
+      "description": "Wie verdienst du mit einem längeren Weg mehr Sterne? Verbinde zwei rote Edelsteine mit höchstens zwei Knicken und probiere das Tagesrätsel aus."
     },
     "market-sort": {
       "genre": "Lebensmittel sortieren",
@@ -112,7 +118,9 @@
         "Lege die drei Erdbeeren zur vierten. So wird die Kiste voll und die leere bleibt für den nächsten Zug frei."
       ],
       "alt": "Drei Erdbeeren bewegen sich zu einer einzelnen Erdbeere.",
-      "caption": "Räume die Orange zur Seite, um an die Kiwi zu kommen."
+      "caption": "Räume die Orange zur Seite, um an die Kiwi zu kommen.",
+      "title": "Market Sort – Waren online sortieren ohne Download | Potato Jam",
+      "description": "Spiele auf Poki direkt im Browser oder hol dir die Android-App. Sortiere die Erdbeeren in eine Kiste und halte eine leere für den nächsten Zug frei."
     },
     "bring-me-cakes": {
       "genre": "Märchenlabyrinth",
@@ -131,7 +139,9 @@
         "Plane vom Kuchen aus rückwärts. Welcher Baum hält Rotkäppchen genau dort auf, wo sie abbiegen muss?"
       ],
       "alt": "Rotkäppchen links, drei Wölfe und zwei Kuchen im Labyrinth.",
-      "caption": "Überlege vor dem Einsatz von Dynamit, ob du das Hindernis zum Bremsen brauchst."
+      "caption": "Überlege vor dem Einsatz von Dynamit, ob du das Hindernis zum Bremsen brauchst.",
+      "title": "Bring Me Cakes – Videolösung für Level 1 bis 11 | Potato Jam",
+      "description": "Sieh dir im Video an, wie Rotkäppchen alle Kuchen einsammelt. Nutze Bäume als Bremse, um richtig abzubiegen und den Wölfen auszuweichen."
     },
     "onet-master": {
       "genre": "Paare verbinden",
@@ -146,7 +156,9 @@
         "Gehe von der Erdbeere nach rechts, nach unten und dann nach links. Das sind drei Strecken und nur zwei Kurven."
       ],
       "alt": "Eine gelbe Linie verbindet zwei Erdbeeren.",
-      "caption": "Brauchst du eine dritte Kurve, entferne zuerst ein anderes Paar."
+      "caption": "Brauchst du eine dritte Kurve, entferne zuerst ein anderes Paar.",
+      "title": "Onet Master – Paare mit höchstens zwei Ecken verbinden | Potato Jam",
+      "description": "Warum lassen sich zwei gleiche Früchte manchmal nicht verbinden? Verfolge den Weg zwischen den Erdbeeren und spiele Onet Master online auf Poki."
     },
     "1010-color-match": {
       "genre": "Farbblöcke auf 10×10 Feldern",
@@ -164,7 +176,9 @@
         "Setze das blaue Quadrat über einen der beiden blauen Blöcke mit lila Edelsteinen. Die Dreiergruppe gibt beide Steine frei."
       ],
       "alt": "Zwei blaue Blöcke mit Edelsteinen in der Mitte.",
-      "caption": "Berührungen an den Ecken zählen nicht."
+      "caption": "Berührungen an den Ecken zählen nicht.",
+      "title": "1010 Color Match – Farbkombos auf dem 10×10-Feld | Potato Jam",
+      "description": "Lege gleichfarbige Blöcke Kante an Kante. Ein einziges blaues Quadrat reicht aus, um beide Edelsteine einzusammeln. Finde den richtigen Platz."
     },
     "domino-merge": {
       "genre": "Würfel kombinieren",
@@ -182,7 +196,9 @@
         "Lege die Vier zwischen die beiden anderen Vieren. Liegen oben und unten schon Fünfen, wird aus der neuen Fünf gleich eine Sechs."
       ],
       "alt": "Eine blaue Vier passt in die Lücke zwischen zwei Vieren.",
-      "caption": "Überlege, wo der neue Würfel landet."
+      "caption": "Überlege, wo der neue Würfel landet.",
+      "title": "Domino Merge! – Kettenreaktionen mit Würfeln | Potato Jam",
+      "description": "Drehe den Dominostein und verbinde drei Würfel mit derselben Augenzahl. So wird aus drei Vieren eine Fünf und gleich darauf eine Sechs."
     },
     "solitaire-klondike": {
       "genre": "Klondike Solitär ohne Werbung",
@@ -200,7 +216,9 @@
         "Lege die Karo-Drei auf die Pik-Vier in der zweiten Spalte. Die Karo-Vier ist ebenfalls rot und passt daher nicht."
       ],
       "alt": "Die Karo-Drei in der dritten Spalte und zwei offene Vieren.",
-      "caption": "Versuche vor dem Nachziehen eine Karte aufzudecken."
+      "caption": "Versuche vor dem Nachziehen eine Karte aufzudecken.",
+      "title": "Classic Solitaire Klondike – Solitär ohne Werbung | Potato Jam",
+      "description": "Spiele kostenlos und offline auf Android und iPhone. Wähle in der kleinen App, ob du eine oder drei Karten aufdeckst. Eine Beispielpartie zeigt die Regeln."
     },
     "color-merge-lines": {
       "genre": "Farbpunkte verbinden",
@@ -215,7 +233,9 @@
         "Schiebe die rote Eins in die Lücke rechts. Bleibt die Mitte frei, ziehe die gelbe Zwei von links unten dorthin. Drei Zweien ergeben eine blaue Drei."
       ],
       "alt": "Rote Einsen rechts und zwei gelbe Zweien.",
-      "caption": "Achte darauf, wo neue Punkte erscheinen."
+      "caption": "Achte darauf, wo neue Punkte erscheinen.",
+      "title": "Color Merge Lines – Zahlenpunkte clever verschieben | Potato Jam",
+      "description": "Verbinde drei gleiche Punkte und lass den Weg zur Mitte frei. So entsteht aus roten Einsen und gelben Zweien in zwei Zügen eine blaue Drei."
     },
     "numbers": {
       "genre": "Zahlenpaare",
@@ -233,7 +253,9 @@
         "Auf Android lassen sich die gelben Zweien diagonal verbinden. Prüfe in beiden Versionen das Zeilenende und den Anfang der nächsten Zeile."
       ],
       "alt": "Zwei Fünfen untereinander und zwei Zweien diagonal.",
-      "caption": "Vergleiche auch die erste und letzte Zahl auf dem Feld."
+      "caption": "Vergleiche auch die erste und letzte Zahl auf dem Feld.",
+      "title": "Numbers – Gleiche Zahlen oder Paare mit Summe 10 | Potato Jam",
+      "description": "Streiche zwei gleiche Zahlen oder ein Paar wie 4 und 6. Prüfe, wann du Lücken überbrücken und auf Android auch diagonal spielen kannst."
     },
     "onet-paradise": {
       "genre": "Tropische Paare",
@@ -248,7 +270,9 @@
         "Auf Poki bietet Normal einzelne Level. Leisure läuft, solange du Züge hast, und Time startet mit 60 Sekunden. Auf Android gibt es einen Marathon."
       ],
       "alt": "Eine gelbe Linie verläuft über zwei Ankern.",
-      "caption": "Gehe nach oben, zur Seite und zum anderen Anker hinunter."
+      "caption": "Gehe nach oben, zur Seite und zum anderen Anker hinunter.",
+      "title": "Onet Paradise – Welcher Spielmodus passt zu dir? | Potato Jam",
+      "description": "Verbinde die Anker über den Spielfeldrand. Vergleiche die drei Modi auf Poki und entscheide, ob du in Ruhe oder gegen die Uhr spielen möchtest."
     },
     "monster-duo": {
       "genre": "Waldmonster",
@@ -263,7 +287,9 @@
         "Die lila Monster mit drei Augen erreichst du in drei Abschnitten durch die Mitte. Die orangefarbenen Nachbarn rechts verbindest du direkt."
       ],
       "alt": "Zwei Monstergruppen mit einer Lücke in der Mitte.",
-      "caption": "Suche nach jedem Paar nach neuen Wegen."
+      "caption": "Suche nach jedem Paar nach neuen Wegen.",
+      "title": "Monster Duo – Monsterpaare online finden | Potato Jam",
+      "description": "Zähle die Augen und finde die passenden Waldgeister. Entdecke den freien Weg durch die Mitte und verbinde die Paare mit höchstens zwei Knicken."
     }
   }
 }

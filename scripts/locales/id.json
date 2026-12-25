@@ -58,7 +58,9 @@
         "Berikan burger dan minuman kepada wisatawan berkacamata. Kamu mendapat 60 koin dan dua petak kosong."
       ],
       "alt": "Burger dan minuman dengan tanda centang hijau.",
-      "caption": "Simpan pelampung flamingo untuk pesanan di kiri."
+      "caption": "Simpan pelampung flamingo untuk pesanan di kiri.",
+      "title": "Travel Merge – Gabungkan bahan dan layani wisatawan | Potato Jam",
+      "description": "Buka keranjang piknik dan siapkan pesanan. Lihat kapan sebaiknya menyajikan burger dan minuman untuk mendapat 60 koin dan mengosongkan dua petak."
     },
     "merge-summer": {
       "genre": "Kafe tepi pantai",
@@ -76,7 +78,9 @@
         "Kamu punya 145 koin. Pesanan di kanan memberi 12 koin lagi. Dengan 157 koin kamu bisa membuka petak di atas seharga 150."
       ],
       "alt": "Pesanan senilai 12 koin dan petak terkunci seharga 150.",
-      "caption": "Petak di kiri hanya butuh 15 koin."
+      "caption": "Petak di kiri hanya butuh 15 koin.",
+      "title": "Merge Summer – Cara meracik hidangan penutup di kafe | Potato Jam",
+      "description": "Gabungkan dua wafel menjadi hidangan baru. Pelajari pesanan mana yang perlu disajikan lebih dulu agar bisa membuka petak di kafe tepi pantai."
     },
     "king-of-mahjong": {
       "genre": "Mahjong permata",
@@ -94,7 +98,9 @@
         "Dari permata merah di atas, turun, belok kiri, lalu turun lagi ke permata kedua."
       ],
       "alt": "Jejak bintang menghubungkan dua permata merah.",
-      "caption": "Pasangan yang dekat bisa membuka jalur panjang."
+      "caption": "Pasangan yang dekat bisa membuka jalur panjang.",
+      "title": "King of Mahjong – Pasangkan ubin dan raih bintang | Potato Jam",
+      "description": "Hubungkan dua permata merah dengan paling banyak dua belokan. Cari tahu mengapa jalur yang lebih panjang bisa menghasilkan lebih banyak bintang."
     },
     "market-sort": {
       "genre": "Game menyortir barang",
@@ -112,7 +118,9 @@
         "Pindahkan tiga stroberi ke tempat satu stroberi. Kotak itu penuh dan kotak kosong masih bisa dipakai untuk langkah berikutnya."
       ],
       "alt": "Tiga stroberi menuju rak berisi satu stroberi.",
-      "caption": "Geser jeruk agar kiwi bisa diambil."
+      "caption": "Geser jeruk agar kiwi bisa diambil.",
+      "title": "Market Sort – Sortir barang gratis tanpa unduh | Potato Jam",
+      "description": "Main langsung di Poki lewat peramban atau unduh versi Android. Satukan stroberi dalam satu kotak dan sisakan kotak kosong untuk langkah berikutnya."
     },
     "bring-me-cakes": {
       "genre": "Labirin dongeng",
@@ -132,7 +140,9 @@
         "Telusuri jalan mundur dari kue. Cari pohon yang bisa menghentikan si Kerudung Merah tepat di tempat ia harus berbelok."
       ],
       "alt": "Si Kerudung Merah di kiri, tiga serigala dan dua kue di labirin.",
-      "caption": "Pastikan penghalang tidak lagi diperlukan sebelum memakai dinamit."
+      "caption": "Pastikan penghalang tidak lagi diperlukan sebelum memakai dinamit.",
+      "title": "Bring Me Cakes – Video panduan level 1–11 | Potato Jam",
+      "description": "Ikuti perjalanan si Kerudung Merah melewati labirin hutan. Lihat cara berhenti di dekat pohon, berbelok, mengumpulkan kue, dan menghindari serigala."
     },
     "onet-master": {
       "genre": "Game onet online",
@@ -147,7 +157,9 @@
         "Dari satu stroberi, bergerak ke kanan, turun, lalu ke kiri. Ada tiga ruas dan hanya dua belokan."
       ],
       "alt": "Garis kuning menghubungkan dua stroberi.",
-      "caption": "Jika butuh belokan ketiga, singkirkan pasangan lain dulu."
+      "caption": "Jika butuh belokan ketiga, singkirkan pasangan lain dulu.",
+      "title": "Onet Master – Cari pasangan dengan dua belokan | Potato Jam",
+      "description": "Mengapa dua gambar yang sama kadang tidak bisa dihubungkan? Ikuti jalur di antara kedua stroberi dan hitung belokannya sebelum bermain di Poki."
     },
     "1010-color-match": {
       "genre": "Blok warna 10×10",
@@ -165,7 +177,9 @@
         "Taruh persegi biru di atas salah satu dari dua blok biru berisi permata ungu. Tiga blok itu akan melepaskan kedua permata."
       ],
       "alt": "Dua blok biru berisi permata di tengah papan.",
-      "caption": "Blok yang hanya bersentuhan di sudut tidak dihitung."
+      "caption": "Blok yang hanya bersentuhan di sudut tidak dihitung.",
+      "title": "1010 Color Match – Kombo balok warna di papan 10×10 | Potato Jam",
+      "description": "Susun tiga balok sewarna agar sisinya bersentuhan. Temukan tempat untuk satu kotak biru yang bisa mengambil dua permata sekaligus."
     },
     "domino-merge": {
       "genre": "Gabungkan dadu",
@@ -183,7 +197,9 @@
         "Taruh angka empat di antara dua angka empat lainnya. Jika ada lima di atas dan bawah, lima yang baru langsung menjadi enam."
       ],
       "alt": "Dadu biru bermata empat masuk ke celah di baris tengah.",
-      "caption": "Perkirakan letak dadu baru sebelum bermain."
+      "caption": "Perkirakan letak dadu baru sebelum bermain.",
+      "title": "Domino Merge! – Cara memicu reaksi berantai | Potato Jam",
+      "description": "Putar keping domino dan satukan tiga dadu bermata empat. Lihat cara menggabungkan dadu baru bermata lima dengan dua dadu lain hingga menjadi enam."
     },
     "solitaire-klondike": {
       "genre": "Solitaire Klondike tanpa iklan",
@@ -201,7 +217,9 @@
         "Letakkan tiga wajik di atas empat sekop di kolom kedua. Empat wajik juga merah sehingga tidak cocok."
       ],
       "alt": "Tiga wajik di kolom ketiga dan dua kartu empat yang terbuka.",
-      "caption": "Coba buka kartu tertutup sebelum mengambil kartu baru."
+      "caption": "Coba buka kartu tertutup sebelum mengambil kartu baru.",
+      "title": "Classic Solitaire Klondike – Solitaire tanpa iklan | Potato Jam",
+      "description": "Main gratis tanpa internet di Android dan iPhone dengan aplikasi ringan. Pelajari cara menyusun kartu dan pilih untuk membuka satu atau tiga kartu sekaligus."
     },
     "color-merge-lines": {
       "genre": "Gabungkan titik warna",
@@ -216,7 +234,9 @@
         "Geser 1 merah ke celah di kanan. Jika tengah tetap kosong, pindahkan 2 kuning dari kiri bawah ke sana. Tiga angka 2 menjadi 3 biru."
       ],
       "alt": "Angka 1 merah di kanan dan dua angka 2 kuning.",
-      "caption": "Perhatikan letak titik baru."
+      "caption": "Perhatikan letak titik baru.",
+      "title": "Color Merge Lines – Cara menggabungkan titik bernomor | Potato Jam",
+      "description": "Sisakan jalur ke tengah dan gabungkan tiga titik merah bernomor 1. Ikuti dua langkah untuk membuat angka 2 kuning lalu angka 3 biru."
     },
     "numbers": {
       "genre": "Pasangan angka",
@@ -234,7 +254,9 @@
         "Di Android, dua angka 2 kuning dapat dipasangkan secara diagonal. Di kedua versi, periksa akhir baris dan awal baris berikutnya."
       ],
       "alt": "Dua angka 5 vertikal dan dua angka 2 diagonal.",
-      "caption": "Bandingkan juga angka pertama dan terakhir di papan."
+      "caption": "Bandingkan juga angka pertama dan terakhir di papan.",
+      "title": "Numbers – Cari angka yang sama atau berjumlah 10 | Potato Jam",
+      "description": "Coret sepasang angka 5 atau pasangkan 4 dengan 6. Pelajari cara melewati petak kosong dan menemukan pasangan diagonal di Android."
     },
     "onet-paradise": {
       "genre": "Onet tropis",
@@ -249,7 +271,9 @@
         "Di Poki, Normal terdiri dari beberapa level, Leisure berlanjut selama masih ada langkah, dan Time dimulai dengan 60 detik. Di Android, coba maraton."
       ],
       "alt": "Garis kuning melintas di atas dua jangkar.",
-      "caption": "Naik, geser ke samping, lalu turun ke jangkar kedua."
+      "caption": "Naik, geser ke samping, lalu turun ke jangkar kedua.",
+      "title": "Onet Paradise – Cara memilih mode permainan | Potato Jam",
+      "description": "Hubungkan dua jangkar lewat tepi papan. Bandingkan tiga mode di Poki untuk bermain santai, menyelesaikan level, atau berpacu dengan waktu."
     },
     "monster-duo": {
       "genre": "Monster hutan",
@@ -264,7 +288,9 @@
         "Monster ungu bermata tiga bisa dihubungkan lewat celah tengah dengan tiga ruas garis. Monster oranye di kanan berdampingan sehingga cukup dihubungkan dengan garis lurus."
       ],
       "alt": "Dua kelompok monster dipisahkan jalur kosong.",
-      "caption": "Cari jalur baru setiap kali satu pasangan hilang."
+      "caption": "Cari jalur baru setiap kali satu pasangan hilang.",
+      "title": "Monster Duo – Cari pasangan monster di hutan | Potato Jam",
+      "description": "Hitung mata monster untuk menemukan kembarannya. Lihat pasangan mana yang berdampingan dan cara menghubungkan monster ungu lewat celah di tengah."
     }
   }
 }

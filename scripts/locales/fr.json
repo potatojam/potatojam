@@ -58,7 +58,9 @@
         "Donnez le hamburger et la boisson à la voyageuse à lunettes. Vous gagnez 60 pièces et libérez deux cases."
       ],
       "alt": "Deux coches vertes à côté du hamburger et de la boisson.",
-      "caption": "Gardez la bouée flamant rose pour la commande de gauche."
+      "caption": "Gardez la bouée flamant rose pour la commande de gauche.",
+      "title": "Travel Merge – Combinez les ingrédients du pique-nique | Potato Jam",
+      "description": "Ouvrez le panier et préparez les commandes des voyageurs. Découvrez quand servir le burger et la boisson pour gagner 60 pièces et libérer deux cases."
     },
     "merge-summer": {
       "genre": "Café en bord de mer",
@@ -76,7 +78,9 @@
         "Vous avez 145 pièces. La commande de droite en rapporte 12. Avec 157 pièces, vous pouvez ouvrir la case du haut à 150."
       ],
       "alt": "Une commande de 12 pièces et une case bloquée à 150.",
-      "caption": "À gauche, une case ne coûte que 15 pièces."
+      "caption": "À gauche, une case ne coûte que 15 pièces.",
+      "title": "Merge Summer – Fusionnez les desserts du café | Potato Jam",
+      "description": "Assemblez deux gaufres pour créer un nouveau dessert. Quelle commande servir en premier pour débloquer une case dans votre café en bord de mer ?"
     },
     "king-of-mahjong": {
       "genre": "Mah-jong de pierres précieuses",
@@ -94,7 +98,9 @@
         "Depuis le joyau rouge du haut, descendez, tournez à gauche puis redescendez vers le second."
       ],
       "alt": "Une traînée d’étoiles relie deux joyaux rouges.",
-      "caption": "Une paire rapprochée peut dégager un long passage."
+      "caption": "Une paire rapprochée peut dégager un long passage.",
+      "title": "King of Mahjong – Reliez les tuiles pour des étoiles | Potato Jam",
+      "description": "Reliez les deux gemmes rouges en deux virages au maximum. Découvrez comment un trajet plus long peut vous rapporter davantage d’étoiles."
     },
     "market-sort": {
       "genre": "Jeu de tri de produits",
@@ -112,7 +118,9 @@
         "Rapprochez les trois fraises de la fraise isolée. Vous remplissez une caisse tout en gardant la caisse vide pour le coup suivant."
       ],
       "alt": "Trois fraises rejoignent une fraise sur une étagère.",
-      "caption": "Écartez l’orange pour atteindre le kiwi."
+      "caption": "Écartez l’orange pour atteindre le kiwi.",
+      "title": "Market Sort – Jeu de tri gratuit sans installation | Potato Jam",
+      "description": "Jouez sur Poki dans votre navigateur ou téléchargez la version Android. Rangez les fraises ensemble pour garder une caisse vide au prochain coup."
     },
     "bring-me-cakes": {
       "genre": "Labyrinthe de conte de fées",
@@ -131,7 +139,9 @@
         "Remontez le chemin à partir du gâteau. Cherchez l’arbre qui arrête le Petit Chaperon rouge juste où il faut pour tourner."
       ],
       "alt": "Le Petit Chaperon rouge à gauche, trois loups et deux gâteaux dans le labyrinthe.",
-      "caption": "Avant d’utiliser la dynamite, vérifiez si l’obstacle peut vous aider à freiner."
+      "caption": "Avant d’utiliser la dynamite, vérifiez si l’obstacle peut vous aider à freiner.",
+      "title": "Bring Me Cakes – Solution vidéo des niveaux 1 à 11 | Potato Jam",
+      "description": "Suivez le Petit Chaperon rouge dans le labyrinthe. Voyez où vous arrêter pour tourner, ramasser les gâteaux et éviter les loups dans les 11 premiers niveaux."
     },
     "onet-master": {
       "genre": "Jeu de paires en ligne",
@@ -146,7 +156,9 @@
         "Partez de la fraise vers la droite, descendez puis tournez à gauche. Cela fait trois segments et seulement deux virages."
       ],
       "alt": "Une ligne jaune relie deux fraises.",
-      "caption": "S’il faut un troisième virage, retirez d’abord une autre paire."
+      "caption": "S’il faut un troisième virage, retirez d’abord une autre paire.",
+      "title": "Onet Master – Comment relier deux tuiles identiques ? | Potato Jam",
+      "description": "Deux fruits identiques restent bloqués ? Suivez le tracé entre les fraises et comptez les virages pour découvrir quelles paires retirer sur Poki."
     },
     "1010-color-match": {
       "genre": "Blocs de couleur 10×10",
@@ -164,7 +176,9 @@
         "Placez le carré bleu au-dessus de l’un des deux blocs bleus contenant des gemmes violettes. Le trio libère les deux gemmes."
       ],
       "alt": "Deux blocs bleus avec des gemmes au centre de la grille.",
-      "caption": "Les contacts par les coins ne comptent pas."
+      "caption": "Les contacts par les coins ne comptent pas.",
+      "title": "1010 Color Match – Combos de blocs sur grille 10×10 | Potato Jam",
+      "description": "Faites se toucher par les côtés trois blocs de même couleur. Voyez où poser un seul carré bleu pour récupérer les deux gemmes violettes."
     },
     "domino-merge": {
       "genre": "Fusion de dés",
@@ -182,7 +196,9 @@
         "Placez un quatre entre les deux autres. S’il y a un cinq au-dessus et un autre en dessous, le nouveau cinq se transforme aussitôt en six."
       ],
       "alt": "Un quatre bleu se glisse entre deux autres quatre.",
-      "caption": "Prévoyez où le nouveau dé va apparaître."
+      "caption": "Prévoyez où le nouveau dé va apparaître.",
+      "title": "Domino Merge! – Déclencher une réaction en chaîne | Potato Jam",
+      "description": "Faites pivoter le domino avant de le poser. Alignez trois dés de valeur 4 pour obtenir un 5, puis un 6 dans la foulée."
     },
     "solitaire-klondike": {
       "genre": "Solitaire Klondike sans publicité",
@@ -200,7 +216,9 @@
         "Posez le trois de carreau sur le quatre de pique de la deuxième colonne. Le quatre de carreau est également rouge, il ne convient donc pas."
       ],
       "alt": "Le trois de carreau dans la troisième colonne et deux quatre visibles.",
-      "caption": "Essayez de révéler une carte avant de piocher."
+      "caption": "Essayez de révéler une carte avant de piocher.",
+      "title": "Classic Solitaire Klondike – Solitaire sans publicité | Potato Jam",
+      "description": "Jouez gratuitement sur Android ou iPhone avec une appli légère, sans publicité. Découvrez les règles du Klondike et la pioche à une ou trois cartes."
     },
     "color-merge-lines": {
       "genre": "Fusion de points colorés",
@@ -215,7 +233,9 @@
         "Glissez le 1 rouge dans l’espace à droite. Si le centre reste libre, déplacez-y le 2 jaune en bas à gauche. Les trois 2 forment un 3 bleu."
       ],
       "alt": "Des 1 rouges à droite et deux 2 jaunes.",
-      "caption": "Surveillez les nouveaux points qui apparaissent."
+      "caption": "Surveillez les nouveaux points qui apparaissent.",
+      "title": "Color Merge Lines – Fusionner les points numérotés | Potato Jam",
+      "description": "Gardez le passage vers le centre ouvert et réunissez trois points rouges portant le chiffre 1. Deux coups suffisent pour obtenir un 3 bleu."
     },
     "numbers": {
       "genre": "Paires de chiffres",
@@ -233,7 +253,9 @@
         "Sur Android, les deux 2 jaunes se relient en diagonale. Dans les deux versions, vérifiez la fin d’une ligne et le début de la suivante."
       ],
       "alt": "Deux 5 à la verticale et deux 2 en diagonale.",
-      "caption": "Comparez aussi le premier et le dernier chiffre de la grille."
+      "caption": "Comparez aussi le premier et le dernier chiffre de la grille.",
+      "title": "Numbers – Paires de nombres et sommes de 10 | Potato Jam",
+      "description": "Barrez deux nombres identiques ou deux nombres dont la somme vaut 10. Repérez les paires séparées par des cases vides et les diagonales sur Android."
     },
     "onet-paradise": {
       "genre": "Paires tropicales",
@@ -248,7 +270,9 @@
         "Sur Poki, Normal propose des niveaux, Leisure continue tant qu’il reste des coups et Time démarre à 60 secondes. Sur Android, essayez le marathon."
       ],
       "alt": "Une ligne jaune passe au-dessus de deux ancres.",
-      "caption": "Montez, tournez sur le côté puis redescendez vers l’autre ancre."
+      "caption": "Montez, tournez sur le côté puis redescendez vers l’autre ancre.",
+      "title": "Onet Paradise – Quel mode de jeu de paires choisir ? | Potato Jam",
+      "description": "Reliez les ancres en passant par le bord du plateau. Comparez les trois modes sur Poki pour jouer à votre rythme ou contre la montre."
     },
     "monster-duo": {
       "genre": "Monstres de la forêt",
@@ -263,7 +287,9 @@
         "Les monstres violets à trois yeux se rejoignent en trois segments par le passage central. Les deux orange à droite se touchent et se relient en ligne droite."
       ],
       "alt": "Deux groupes de monstres séparés par un couloir.",
-      "caption": "Cherchez de nouveaux passages après chaque paire."
+      "caption": "Cherchez de nouveaux passages après chaque paire.",
+      "title": "Monster Duo – Reliez les monstres par paires | Potato Jam",
+      "description": "Comptez les yeux des créatures de la forêt pour retrouver les jumeaux. Suivez le chemin entre les monstres violets en deux virages."
     }
   }
 }

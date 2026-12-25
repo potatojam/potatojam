@@ -129,7 +129,9 @@ Each language in `scripts/locales` has a complete catalog. The filename supplies
 
 The renderer builds the JSON-LD from the same content as the visible pages. Each catalog is a `CollectionPage` whose `ItemList` follows the game cards in display order. Each list item links to the localized guide and its `#game` identifier. Each guide is a `WebPage` that references its game and breadcrumb. The game's `ImageObject` uses the screenshot dimensions and the translated figure caption. The page language describes the guide and makes no claim about which languages the game supports.
 
-Game links use the game name, the localized `card` copy and the 384 × 384 WebP icon from `img/icons/` for compact Open Graph and X previews. Set `shareDescription` on a localized game when its catalog copy wraps beyond two lines in a compact preview. Keep the more detailed search title, page description and structured data separate.
+Write a `title` and `description` for every guide in each locale. Identify the game and a specific reason to visit, such as a level range, a move shown on the board or the difference between app and browser editions. The renderer uses these fields for the HTML head and the corresponding `WebPage` in JSON-LD.
+
+Game links use the game name, the localized `card` copy and the 384 × 384 WebP icon from `img/icons/` for compact Open Graph and X previews. Set `shareDescription` on a localized game when its catalog copy wraps beyond two lines in a compact preview.
 
 The renderer also creates one English press kit per game at `/press/<slug>.zip`. Check the play links, contact information and images in the ZIP after changing the English copy or artwork. Translated guides label these downloads as English.
 

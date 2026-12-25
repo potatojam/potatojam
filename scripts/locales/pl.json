@@ -58,7 +58,9 @@
         "Daj podróżniczce w okularach burgera i napój. Dostaniesz 60 monet i zwolnisz dwa pola."
       ],
       "alt": "Zielone znaczniki przy burgerze i napoju.",
-      "caption": "Zachowaj dmuchanego flaminga do zamówienia po lewej."
+      "caption": "Zachowaj dmuchanego flaminga do zamówienia po lewej.",
+      "title": "Travel Merge – Łącz składniki i obsługuj turystów | Potato Jam",
+      "description": "Wyjmuj produkty z kosza i łącz je w przekąski. Sprawdź, kiedy warto podać burgera z napojem, żeby zdobyć 60 monet i zwolnić dwa pola."
     },
     "merge-summer": {
       "genre": "Kawiarnia nad morzem",
@@ -76,7 +78,9 @@
         "Masz 145 monet. Za zamówienie po prawej dostaniesz jeszcze 12. Mając 157 monet, możesz odblokować górne pole za 150."
       ],
       "alt": "Gotowe zamówienie za 12 monet i zablokowane pole za 150.",
-      "caption": "Po lewej jest też tańsze pole za 15 monet."
+      "caption": "Po lewej jest też tańsze pole za 15 monet.",
+      "title": "Merge Summer – Łączenie deserów w nadmorskiej kawiarni | Potato Jam",
+      "description": "Połącz dwa gofry i przygotuj deser na zamówienie. Zobacz, którego klienta obsłużyć najpierw, by odblokować kolejne pole za 150 monet."
     },
     "king-of-mahjong": {
       "genre": "Mahjong z klejnotami",
@@ -94,7 +98,9 @@
         "Od górnego czerwonego klejnotu idź w dół, w lewo i ponownie w dół do drugiego."
       ],
       "alt": "Ślad gwiazdek łączy dwa czerwone klejnoty.",
-      "caption": "Bliska para może otworzyć długą drogę."
+      "caption": "Bliska para może otworzyć długą drogę.",
+      "title": "King of Mahjong – Łączenie płytek i zbieranie gwiazdek | Potato Jam",
+      "description": "Znajdź drogę między czerwonymi klejnotami, skręcając najwyżej dwa razy. Dowiedz się, dlaczego dłuższe połączenie daje więcej gwiazdek."
     },
     "market-sort": {
       "genre": "Sortowanie zakupów",
@@ -112,7 +118,9 @@
         "Przenieś trzy truskawki do czwartej. Wypełnisz skrzynkę, a pustą zachowasz na następny ruch."
       ],
       "alt": "Trzy truskawki przesuwają się na półkę z jedną truskawką.",
-      "caption": "Przełóż pomarańczę, żeby dostać się do kiwi."
+      "caption": "Przełóż pomarańczę, żeby dostać się do kiwi.",
+      "title": "Market Sort – Sortowanie towarów bez instalacji | Potato Jam",
+      "description": "Graj w przeglądarce na Poki lub pobierz grę na Androida. Ułóż truskawki w jednym pudełku i zachowaj puste na kolejny ruch."
     },
     "bring-me-cakes": {
       "genre": "Bajkowy labirynt",
@@ -131,7 +139,9 @@
         "Zaplanuj drogę od końca, zaczynając od ciastka. Znajdź drzewo, które zatrzyma bohaterkę w miejscu skrętu."
       ],
       "alt": "Czerwony Kapturek po lewej, trzy wilki i dwa ciastka w labiryncie.",
-      "caption": "Przed użyciem dynamitu sprawdź, czy przeszkoda przyda się do hamowania."
+      "caption": "Przed użyciem dynamitu sprawdź, czy przeszkoda przyda się do hamowania.",
+      "title": "Bring Me Cakes – Poradnik wideo do poziomów 1–11 | Potato Jam",
+      "description": "Obejrzyj rozwiązania pierwszych 11 poziomów. Sprawdź, jak zatrzymać Czerwonego Kapturka przy drzewie, zebrać ciastka i ominąć wilki."
     },
     "onet-master": {
       "genre": "Łączenie par online",
@@ -146,7 +156,9 @@
         "Od truskawki idź w prawo, w dół i w lewo. To trzy odcinki i tylko dwa zakręty."
       ],
       "alt": "Żółta linia łączy dwie truskawki.",
-      "caption": "Jeśli potrzeba trzeciego zakrętu, usuń najpierw inną parę."
+      "caption": "Jeśli potrzeba trzeciego zakrętu, usuń najpierw inną parę.",
+      "title": "Onet Master – Jak połączyć parę w dwóch zakrętach | Potato Jam",
+      "description": "Dwie identyczne płytki nie chcą się połączyć? Prześledź trasę między truskawkami i zobacz, kiedy warto najpierw usunąć inną parę."
     },
     "1010-color-match": {
       "genre": "Kolorowe klocki 10×10",
@@ -164,7 +176,9 @@
         "Umieść niebieski kwadrat nad jednym z dwóch niebieskich klocków z fioletowymi klejnotami. Grupa trzech uwolni oba klejnoty."
       ],
       "alt": "Dwa niebieskie klocki z klejnotami pośrodku planszy.",
-      "caption": "Zetknięcie rogami nie wystarczy."
+      "caption": "Zetknięcie rogami nie wystarczy.",
+      "title": "1010 Color Match – Kolorowe klocki na planszy 10×10 | Potato Jam",
+      "description": "Łącz bokami co najmniej trzy klocki w tym samym kolorze. Sprawdź, gdzie położyć niebieski kwadrat, aby zebrać dwa klejnoty naraz."
     },
     "domino-merge": {
       "genre": "Łączenie kostek",
@@ -182,7 +196,9 @@
         "Połóż czwórkę między dwiema pozostałymi. Jeśli u góry i na dole są piątki, nowa piątka od razu zmieni się w szóstkę."
       ],
       "alt": "Niebieska czwórka trafia w lukę między dwiema czwórkami.",
-      "caption": "Zaplanuj, gdzie zostanie nowa kostka."
+      "caption": "Zaplanuj, gdzie zostanie nowa kostka.",
+      "title": "Domino Merge! – Jak wywołać reakcję łańcuchową | Potato Jam",
+      "description": "Obróć domino i ustaw trzy kostki z czwórkami obok siebie. Zobacz, jak powstała piątka może od razu połączyć się z dwiema kolejnymi."
     },
     "solitaire-klondike": {
       "genre": "Pasjans Klondike bez reklam",
@@ -200,7 +216,9 @@
         "Połóż trójkę karo na czwórce pik w drugiej kolumnie. Czwórka karo też jest czerwona, więc nie pasuje."
       ],
       "alt": "Trójka karo w trzeciej kolumnie i dwie odkryte czwórki.",
-      "caption": "Spróbuj odsłonić kartę, zanim dobierzesz następną."
+      "caption": "Spróbuj odsłonić kartę, zanim dobierzesz następną.",
+      "title": "Classic Solitaire Klondike – Pasjans bez reklam | Potato Jam",
+      "description": "Zagraj za darmo w pasjansa na Androidzie lub iPhonie. Mała aplikacja działa offline. Poznaj zasady i wybierz dobieranie jednej lub trzech kart."
     },
     "color-merge-lines": {
       "genre": "Łączenie kolorowych kropek",
@@ -215,7 +233,9 @@
         "Wsuń czerwoną jedynkę w lukę po prawej. Jeśli środek pozostanie pusty, przesuń tam żółtą dwójkę z lewego dolnego rogu. Trzy dwójki dadzą niebieską trójkę."
       ],
       "alt": "Czerwone jedynki po prawej i dwie żółte dwójki.",
-      "caption": "Zwracaj uwagę na nowe kropki."
+      "caption": "Zwracaj uwagę na nowe kropki.",
+      "title": "Color Merge Lines – Jak łączyć kropki z liczbami | Potato Jam",
+      "description": "Zostaw wolną drogę do środka i połącz trzy czerwone jedynki. Zobacz, jak w dwóch ruchach uzyskać niebieską trójkę."
     },
     "numbers": {
       "genre": "Pary liczb",
@@ -233,7 +253,9 @@
         "Na Androidzie połączysz żółte dwójki po przekątnej. W obu wersjach sprawdź koniec wiersza i początek następnego."
       ],
       "alt": "Dwie piątki w pionie i dwie dwójki po przekątnej.",
-      "caption": "Porównaj też pierwszą i ostatnią liczbę na planszy."
+      "caption": "Porównaj też pierwszą i ostatnią liczbę na planszy.",
+      "title": "Numbers – Znajdź pary liczb o sumie 10 | Potato Jam",
+      "description": "Skreślaj równe liczby lub pary takie jak 4 i 6. Dowiedz się, kiedy można łączyć liczby przez puste pola i po skosie w wersji na Androida."
     },
     "onet-paradise": {
       "genre": "Tropikalne pary",
@@ -248,7 +270,9 @@
         "Na Poki tryb Normal ma poziomy, w Leisure grasz do wyczerpania ruchów, a Time zaczynasz z 60 sekundami. Na Androidzie spróbuj maratonu."
       ],
       "alt": "Żółta linia biegnie nad dwiema kotwicami.",
-      "caption": "Idź w górę, w bok i w dół do drugiej kotwicy."
+      "caption": "Idź w górę, w bok i w dół do drugiej kotwicy.",
+      "title": "Onet Paradise – Jak wybrać tryb gry w łączenie par | Potato Jam",
+      "description": "Połącz kotwice drogą poza planszą. Porównaj trzy tryby na Poki i zdecyduj, czy wolisz grę na czas, czy spokojne szukanie par."
     },
     "monster-duo": {
       "genre": "Leśne stworki",
@@ -263,7 +287,9 @@
         "Fioletowe stworki z trojgiem oczu połączysz trzema odcinkami przez środek. Pomarańczowe po prawej są obok siebie, więc wystarczy prosta linia."
       ],
       "alt": "Dwie grupy stworków rozdzielone pustym pasem.",
-      "caption": "Po każdej parze poszukaj nowych dróg."
+      "caption": "Po każdej parze poszukaj nowych dróg.",
+      "title": "Monster Duo – Dopasuj pary leśnych stworków | Potato Jam",
+      "description": "Policz oczy stworków i znajdź identyczne pary. Zobacz, jak poprowadzić linię przez środek planszy, skręcając najwyżej dwa razy."
     }
   }
 }
