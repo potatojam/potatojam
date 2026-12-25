@@ -48,17 +48,17 @@
     "travel-merge": {
       "walkthrough": {
         "title": "¿Cómo preparo los pedidos?",
-        "intro": "Busca el dibujo del pedido en los grupos. Los números indican las etapas de cada fila. Combina dos objetos iguales para obtener el siguiente.",
+        "intro": "Busca el dibujo del pedido en los grupos de abajo. Los números indican las etapas de cada fila. Combina dos objetos iguales para obtener el siguiente.",
         "foodTitle": "Bebidas y sándwiches",
-        "food": "Toca la cesta de etapa 4 para conseguir vasos e iniciar la fila de bebidas frías. Al desbloquear los sándwiches, la cesta de etapa 5 también puede dar perritos calientes. Dos bocadillos de etapa 4 dan una hamburguesa.",
+        "food": "Toca la cesta de la etapa 4 para conseguir vasos, el primer objeto de la fila de bebidas frías. Al desbloquear los sándwiches, la cesta de la etapa 5 también puede darte perritos calientes. Combina dos bocadillos de la etapa 4 para hacer una hamburguesa.",
         "bagsTitle": "Bolsos e hinchables",
-        "bags": "Toca la moto de etapa 4 para obtener bolsos. Dos motos forman un coche azul. Al tocarlo puede salir un pato amarillo, el primer hinchable. Dos salvavidas rojos y blancos forman un flamenco.",
+        "bags": "Toca la moto de la etapa 4 para conseguir bolsos. Combina dos motos para crear un coche azul. Al tocarlo puede salir un pato amarillo, el primer hinchable. Dos salvavidas rojos y blancos forman un flamenco.",
         "beachTitle": "Cubos y castillos de arena",
-        "beach": "Toca la sombrilla roja con pie de etapa 4 para obtener piezas. Combínalas hasta conseguir un cubo con pala de etapa 5. Tócalo para sacar arena para los castillos. Desaparece tras el último uso.",
+        "beach": "Toca la sombrilla roja con pie de la etapa 4 para obtener piezas de cubo. Combínalas hasta conseguir el cubo con pala de la etapa 5. Tócalo para sacar arena para los castillos. El cubo desaparece tras el último uso.",
         "shellsTitle": "Conchas y joyas de perlas",
-        "shells": "Deja un hueco junto a una concha de etapa 4 o superior. Las perlas aparecen solas mientras queden cargas. Si el tablero está lleno, despeja primero ese hueco.",
+        "shells": "Deja un hueco junto a una concha de la etapa 4 o superior. Las perlas aparecen solas mientras a la concha le queden cargas. Si el tablero está lleno, haz sitio primero.",
         "fridgeTitle": "Tarta de queso, helados y batidos",
-        "fridge": "Toca la nevera de etapa 2 para obtener tarta de queso. La de etapa 4 también puede dar leche. Combina envases hasta formar una jarra de etapa 8. Cada toque da helado o un batido. Tras el último uso vuelve a ser un cartón de etapa 5.",
+        "fridge": "Toca la nevera de la etapa 2 para conseguir tarta de queso. La de la etapa 4 también puede darte leche. Combina los envases hasta obtener la jarra de la etapa 8. Cada toque te da un helado o un batido. Tras el último uso, la jarra vuelve a ser un cartón de la etapa 5.",
         "tipTitle": "¿Te falta espacio?",
         "tip": "Completa un pedido cada vez. Si te piden una hamburguesa y un bocadillo, guarda uno y haz otros dos para la hamburguesa.",
         "stages": "Etapas · {name}",
@@ -288,24 +288,26 @@
         "Entrega cada pedido en cuanto esté completo."
       ],
       "example": [
-        "Dale la hamburguesa y la bebida a la viajera con gafas. Ganarás 60 monedas y liberarás dos casillas."
+        "Dale la hamburguesa y la bebida a la viajera con gafas. Ganarás 60 monedas y liberarás dos casillas.",
+        "Al viajero de la izquierda todavía le falta el bolso. Guarda el flamenco hinchable y concéntrate en el equipaje."
       ],
       "alt": "El pedido de hamburguesa y bebida tiene dos marcas verdes.",
-      "caption": "Guarda el flamenco inflable para el pedido de la izquierda.",
+      "caption": "Las marcas verdes indican lo que ya tienes. El pedido del centro está listo.",
       "title": "Travel Merge – Combina comida y sirve pedidos | Potato Jam",
-      "description": "Abre la cesta de pícnic y combina los ingredientes. Descubre cuándo servir una hamburguesa y una bebida para ganar 60 monedas y liberar dos casillas."
+      "description": "Abre la cesta de pícnic y combina los ingredientes. Descubre cuándo servir una hamburguesa y una bebida para ganar 60 monedas y liberar dos casillas.",
+      "question": "¿Sirvo la hamburguesa o la combino?"
     },
     "merge-summer": {
       "walkthrough": {
         "title": "Recetas y combinaciones de la cafetería",
-        "intro": "Busca el dibujo del pedido. Cada fila muestra cómo cambia un producto al combinar dos iguales.",
+        "intro": "Busca en la tabla el dibujo del pedido. Cada fila muestra cómo cambia un producto al combinar dos iguales.",
         "stage": "Gofres · Etapa 4",
         "question": "¿Cuántos gofres necesito?",
-        "recipe": "Dos gofres de plátano dan uno rosa. Combina ocho sencillos para obtener cuatro con mermelada. Con ellos haz dos de plátano y júntalos.",
+        "recipe": "Dos gofres de plátano hacen uno rosa. Si empiezas con ocho gofres sencillos, combínalos de dos en dos para obtener cuatro con mermelada. Con ellos haz dos de plátano y júntalos.",
         "extras": "Flores, monedas y entradas",
         "gifts": "Abre regalos para conseguir flores. Las monedas y las entradas tienen cadenas más cortas.",
         "tipTitle": "¿Qué botón toco?",
-        "tip": "En la cafetería normal, la cafetera da gofres y café, el expositor da pasteles y helados, y el sándwich da sándwiches y cócteles. Al avanzar desbloqueas más ingredientes.",
+        "tip": "En la cafetería normal, toca la cafetera para conseguir gofres y café, el expositor para pasteles y helados, y el botón del sándwich para sándwiches y cócteles. Al avanzar desbloquearás más ingredientes.",
         "stages": "Etapas · {name}",
         "chains": {
           "A": {
@@ -435,12 +437,14 @@
         "Entrega los postres y usa las monedas para despejar la zona."
       ],
       "example": [
-        "Tienes 145 monedas y el pedido de la derecha vale 12. Con 157 puedes abrir la casilla de arriba que cuesta 150."
+        "Tienes 145 monedas y el pedido de la derecha vale 12. Con 157 puedes abrir la casilla de arriba que cuesta 150.",
+        "Ya puedes pagar las 15 monedas de la casilla de la izquierda. Si aparece un objeto bloqueado, arrastra otro idéntico sobre él para desbloquearlo."
       ],
       "alt": "Un pedido de 12 monedas junto a una casilla de 150.",
-      "caption": "Hay una casilla más barata a la izquierda por 15 monedas.",
+      "caption": "Compara el precio de cada casilla verde con las monedas que tienes.",
       "title": "Merge Summer – Cómo combinar postres en la cafetería | Potato Jam",
-      "description": "Junta dos gofres y prepara un nuevo postre. Mira qué pedido conviene servir primero para desbloquear otra casilla en tu cafetería junto al mar."
+      "description": "Junta dos gofres y prepara un nuevo postre. Mira qué pedido conviene servir primero para desbloquear otra casilla en tu cafetería junto al mar.",
+      "question": "¿Qué casilla puedo abrir antes?"
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -456,7 +460,7 @@
         "gapText": "El hueco suma una estrella. Busca esta conexión cuando quites una pareja cercana.",
         "longScore": "7 estrellas",
         "longTitle": "Dos giros",
-        "longAlt": "De arriba a la izquierda a abajo a la derecha, dos a la derecha, dos abajo y dos a la derecha.",
+        "longAlt": "Desde la joya de arriba a la izquierda, avanza dos casillas a la derecha, dos hacia abajo y dos a la derecha hasta la joya inferior derecha.",
         "longText": "Desde la joya roja avanza dos a la derecha, dos abajo y dos a la derecha. Son cinco huecos y dos joyas.",
         "tipTitle": "¿Qué pareja elijo primero?",
         "tip": "Si una pareja cercana abre un pasillo, quítala. Luego busca joyas iguales en extremos opuestos. En Maratón las rutas largas también llenan la barra de vida extra."
@@ -473,12 +477,14 @@
         "Elimina todas las parejas."
       ],
       "example": [
-        "Desde la joya roja superior, baja, gira a la izquierda y vuelve a bajar hasta la otra joya."
+        "Desde la joya roja superior, baja, gira a la izquierda y vuelve a bajar hasta la otra joya.",
+        "Antes de elegir la pareja más cercana, mira al otro lado del tablero. Si una pareja cercana despeja una fila larga, quítala primero. Podrás aprovechar ese paso para varias conexiones."
       ],
       "alt": "Una estela de estrellas une dos joyas rojas.",
-      "caption": "Una pareja cercana puede abrir un camino largo.",
+      "caption": "La fila central despejada permite un recorrido largo con solo dos giros.",
       "title": "King of Mahjong – Une fichas y consigue más estrellas | Potato Jam",
-      "description": "Traza una ruta entre dos gemas rojas con un máximo de dos giros. Aprende a ganar más estrellas con recorridos largos y prueba el reto diario."
+      "description": "Traza una ruta entre dos gemas rojas con un máximo de dos giros. Aprende a ganar más estrellas con recorridos largos y prueba el reto diario.",
+      "question": "¿Cómo consigo más estrellas?"
     },
     "market-sort": {
       "walkthrough": {
@@ -487,10 +493,10 @@
         "kiwiTitle": "Prepara la siguiente pareja",
         "kiwi": "Si dos cajas tienen kiwis delante, mira qué hay detrás. Mueve el que deje a la vista un producto que puedas emparejar enseguida.",
         "plumTitle": "Cuenta los huecos",
-        "plum": "Si dos ciruelas tapan una fresa, en un hueco solo cabe una. Busca una caja vacía o con una ciruela delante y sitio para las dos.",
+        "plum": "Si dos ciruelas tapan una fresa y solo queda un hueco, solo podrás mover una ciruela. Busca una caja vacía o una que tenga una ciruela delante y sitio para las dos.",
         "orangeTitle": "Libera una caja entera",
         "orange": "Si dos cajas de cuatro solo contienen dos naranjas cada una, junta ambas parejas. Llenarás una caja y dejarás la otra libre.",
-        "undoTitle": "¿Deshacer vuelve a ocultar un producto?",
+        "undoTitle": "¿Se vuelve a ocultar el producto al deshacer el movimiento?",
         "undo": "No. En los pedidos especiales de Android, mueve el grupo delantero para ver qué hay detrás. Si te atascas, pulsa Deshacer. El grupo vuelve y el producto descubierto sigue visible."
       },
       "genre": "Ordenar productos",
@@ -505,17 +511,19 @@
         "Reúne todos los artículos de cada tipo en una caja del tamaño justo. Las cajas que sobren pueden quedar vacías."
       ],
       "example": [
-        "Mueve las tres fresas junto a la cuarta. Así completas una caja y conservas la vacía para la próxima jugada."
+        "Mueve las tres fresas junto a la cuarta. Así completas una caja y conservas la vacía para la próxima jugada.",
+        "Reserva esa caja para una fila con productos distintos. Si necesitas el kiwi que hay detrás de una naranja, deja allí la naranja, mueve el kiwi y busca dónde colocar la naranja definitivamente."
       ],
       "alt": "Tres fresas se mueven hacia un estante con una sola fresa.",
-      "caption": "Aparta la naranja para llegar al kiwi.",
+      "caption": "Las cuatro fresas caben juntas y la caja de abajo queda libre.",
       "title": "Market Sort – Ordena productos sin instalar nada | Potato Jam",
-      "description": "Juega en Poki desde el navegador o descarga la versión para Android. Agrupa las fresas en una caja y reserva la caja vacía para el próximo movimiento."
+      "description": "Juega en Poki desde el navegador o descarga la versión para Android. Agrupa las fresas en una caja y reserva la caja vacía para el próximo movimiento.",
+      "question": "¿Cuándo conviene usar la caja vacía?"
     },
     "bring-me-cakes": {
       "walkthrough": {
         "title": "Pistas y soluciones de los niveles 1 al 11",
-        "intro": "Empieza el nivel del capítulo 1 desde el principio. Desliza una vez por flecha y espera a que Caperucita se detenga. Si el tablero es más ancho que alto, marca {landscape} para girar los mapas y las flechas.",
+        "intro": "Empieza cada nivel del capítulo 1 desde cero. Desliza el dedo una vez por cada flecha y espera a que Caperucita se detenga. Si el tablero es más ancho que alto, marca «{landscape}» para girar los mapas y las flechas.",
         "landscape": "Tablero horizontal",
         "mobile": "Móvil",
         "level": "Nivel {n}",
@@ -524,9 +532,9 @@
         "up": "arriba",
         "left": "la izquierda",
         "down": "abajo",
-        "three": "En tres movimientos llegas a la salida.",
+        "three": "Con tres deslizamientos, Caperucita llega a la salida.",
         "question": "¿Solo quieres el primer movimiento?",
-        "help": "Abre un nivel para ver la ruta completa. Del 6 al 11, sigue la ruta normal si elegiste el botón marrón del mapa o la difícil si elegiste el rojo con huesos.",
+        "help": "Abre tu nivel para ver el recorrido completo. En los niveles del 6 al 11, elige la ruta normal si pulsaste el botón marrón del mapa y la difícil si pulsaste el rojo con huesos.",
         "regular": "Normal",
         "hard": "Difícil",
         "start": "Inicio",
@@ -545,12 +553,14 @@
         "Llega a la salida. Puedes deshacer un movimiento o pedir una pista a la abuela."
       ],
       "example": [
-        "Traza la ruta al revés desde el pastel. Busca un árbol que detenga a Caperucita justo donde necesita girar."
+        "Traza la ruta al revés desde el pastel. Busca un árbol que detenga a Caperucita justo donde necesita girar.",
+        "Si te pasas del cruce, prueba a llegar desde el otro lado antes de usar la dinamita. Quizá necesites ese obstáculo para frenar."
       ],
       "alt": "Caperucita a la izquierda, tres lobos y dos pasteles en el laberinto.",
-      "caption": "Antes de usar la dinamita, comprueba si necesitas el obstáculo para frenar.",
+      "caption": "Localiza los dos pasteles y traza el camino de vuelta hasta Caperucita.",
       "title": "Bring Me Cakes – Guía en vídeo de los niveles 1 al 11 | Potato Jam",
-      "description": "Sigue a Caperucita Roja en los primeros 11 niveles. Aprende a usar los árboles para frenar, recoger los pasteles y esquivar a los lobos."
+      "description": "Sigue a Caperucita Roja en los primeros 11 niveles. Aprende a usar los árboles para frenar, recoger los pasteles y esquivar a los lobos.",
+      "question": "¿Cómo hago que Caperucita gire?"
     },
     "onet-master": {
       "walkthrough": {
@@ -563,13 +573,13 @@
         "clearLabel": "Pareja válida",
         "clearTitle": "Tres tramos y dos giros",
         "clearAlt": "Camino libre entre las fresas hacia la derecha, abajo y a la derecha.",
-        "clearText": "Toca las dos fresas. Desde la superior avanza una casilla a la derecha, dos hacia abajo y dos a la derecha. Ambos giros quedan en huecos.",
+        "clearText": "Selecciona las dos fresas. Desde la de arriba, la línea avanza una casilla a la derecha, baja dos y sigue dos a la derecha. Los dos giros quedan en casillas vacías.",
         "blockedLabel": "Todavía no",
         "blockedTitle": "Las manzanas bloquean el paso",
         "blockedAlt": "Una cruz roja marca la manzana superior de las dos que bloquean el camino.",
         "blockedText": "Une la manzana marcada con la de justo debajo. Ahora puedes conectar las fresas con dos giros.",
         "longLabel": "Sobra un giro",
-        "longTitle": "Un camino libre puede fallar",
+        "longTitle": "No basta con que el camino esté libre",
         "longAlt": "Derecha, abajo, derecha y abajo requieren tres giros.",
         "longText": "La línea discontinua gira tres veces. Une primero los dos aguacates de la fila central. Podrás conectar las fresas bajando, girando a la derecha y bajando otra vez.",
         "tipTitle": "Piensa desde el final.",
@@ -584,12 +594,14 @@
         "Despeja el tablero. Las fichas pueden cambiar de sitio tras cada jugada."
       ],
       "example": [
-        "Desde una fresa, ve a la derecha, baja y gira a la izquierda. Son tres tramos y solo dos giros."
+        "Desde una fresa, ve a la derecha, baja y gira a la izquierda. Son tres tramos y solo dos giros.",
+        "Si hasta el camino libre más corto necesita un tercer giro, quita primero una pareja que estorbe. Puedes pedir una pista para encontrarla."
       ],
       "alt": "Una línea amarilla une dos fresas.",
-      "caption": "Si necesitas otro giro, elimina antes una pareja que bloquee el paso.",
+      "caption": "Sigue la línea amarilla desde la fresa de arriba. Los dos giros quedan en casillas libres.",
       "title": "Onet Master – Cómo unir parejas con dos giros | Potato Jam",
-      "description": "¿Por qué no se unen dos fichas iguales? Sigue el camino entre las fresas y aprende a contar los giros antes de jugar en Poki."
+      "description": "¿Por qué no se unen dos fichas iguales? Sigue el camino entre las fresas y aprende a contar los giros antes de jugar en Poki.",
+      "question": "¿Por qué no se conectan mis fichas?"
     },
     "1010-color-match": {
       "genre": "Bloques de colores 10×10",
@@ -614,15 +626,15 @@
     "domino-merge": {
       "walkthrough": {
         "title": "Cómo crear una reacción en cadena",
-        "intro": "Busca un hueco donde un movimiento provoque dos fusiones. Imagina un cinco encima y otro debajo del hueco entre los cuatros azules de la imagen.",
+        "intro": "Busca un hueco donde una sola jugada pueda desencadenar dos fusiones. En la imagen hay dos dados azules con un 4. Imagina que encima del hueco que los separa hay un 5 y debajo hay otro.",
         "dropLabel": "Tu jugada",
         "dropTitle": "Llena el hueco",
-        "dropAlt": "Un cuatro entre dos cuatros, con un cinco arriba y otro abajo.",
-        "dropText": "Coloca un cuatro entre los dos azules. El dado marcado completa una fila de tres cuatros que vale 12 puntos.",
+        "dropAlt": "Un dado con un 4 cae entre otros dos del mismo valor. Hay un 5 encima y otro debajo.",
+        "dropText": "Coloca un dado con un 4 entre los dos azules. El dado resaltado completa una fila de tres dados con el mismo valor y te da 12 puntos.",
         "firstLabel": "Primera fusión",
-        "firstTitle": "Se alinean los cincos",
-        "firstAlt": "Tres cincos en columna con el nuevo en el centro.",
-        "firstText": "Los cuatros forman un cinco donde soltaste el dado. Los tres cincos se fusionan solos y suman otros 15 puntos.",
+        "firstTitle": "Se alinean los dados con un 5",
+        "firstAlt": "Tres dados con un 5 en la misma columna. El nuevo está en el centro.",
+        "firstText": "Aparece un 5 donde soltaste el dado. Los tres dados de la columna se fusionan automáticamente y sumas 15 puntos más.",
         "lastLabel": "Segunda fusión",
         "lastTitle": "Queda un seis",
         "lastAlt": "Un seis central rodeado de ocho huecos.",
@@ -642,12 +654,14 @@
         "Combina tres dados especiales para despejar las casillas vecinas."
       ],
       "example": [
-        "Pon un cuatro entre los otros dos. Si hay un cinco arriba y otro abajo, el nuevo cinco se convertirá en un seis."
+        "En la imagen, coloca el 4 azul entre los otros dos. Los tres se fusionan y forman un 5 en el centro. Como las casillas de arriba y abajo están vacías, la jugada termina ahí.",
+        "Cuando tengas una ficha de dos dados, tócala dos veces para intercambiar sus posiciones. Así eliges qué dado va en el hueco sin cambiar las dos casillas que ocupará la ficha."
       ],
       "alt": "Un cuatro azul se mueve entre otros dos cuatros.",
-      "caption": "Planea dónde quedará el nuevo dado.",
+      "caption": "La casilla central permite unir los dos dados azules en una sola jugada.",
       "title": "Domino Merge! – Cómo encadenar fusiones de dados | Potato Jam",
-      "description": "Gira la ficha antes de colocarla. Aprende a juntar tres cuatros para crear un cinco y preparar una reacción en cadena que termine en un seis."
+      "description": "Gira la ficha antes de colocarla. Aprende a juntar tres cuatros para crear un cinco y preparar una reacción en cadena que termine en un seis.",
+      "question": "¿Dónde coloco el dado?"
     },
     "solitaire-klondike": {
       "genre": "Solitario Klondike sin anuncios",
@@ -708,7 +722,7 @@
     },
     "numbers": {
       "walkthrough": {
-        "title": "Cómo encontrar parejas entre huecos y filas",
+        "title": "Cómo encontrar parejas entre filas y a través de huecos",
         "intro": "Une números iguales o que sumen 10. Si otro número bloquea el paso, emparéjalo primero. Prueba a vaciar esta fila en tres movimientos.",
         "gap": "hueco",
         "selected": "{n} seleccionado",
@@ -719,7 +733,7 @@
         "across": "Las cruces marcan casillas vacías. Ahora el 4 y el 6 pueden unirse porque suman 10.",
         "equalTitle": "Une números iguales",
         "equal": "Los dos ochos son iguales. Únelos para vaciar la fila.",
-        "otherTitle": "Dos parejas fáciles de pasar por alto",
+        "otherTitle": "Dos parejas que suelen pasar desapercibidas",
         "breakTitle": "Entre filas.",
         "break": "Lee de izquierda a derecha. El 2 al final de una fila y el 8 al inicio de la siguiente son vecinos y suman 10.",
         "endsTitle": "En los extremos.",
@@ -739,12 +753,14 @@
         "Despeja el tablero. En Android puedes añadir copias de los números restantes."
       ],
       "example": [
-        "En Android puedes unir los doses amarillos en diagonal. En ambas versiones, comprueba el final de una fila y el inicio de la siguiente."
+        "En Android, sí. Los dos números 2 amarillos se tocan por una esquina. También puedes unir los dos cincos de la misma columna y el 4 con el 6 de al lado.",
+        "Tanto en Android como en Poki, el último número de una fila es vecino del primero de la siguiente. También puedes unir el primer y el último número que quedan en el tablero si son iguales o suman 10."
       ],
       "alt": "Dos cincos en vertical y dos doses en diagonal.",
-      "caption": "Compara también el primer y el último número del tablero.",
+      "caption": "Los dos cincos cumplen las dos condiciones. Son iguales y suman 10.",
       "title": "Numbers – Empareja números iguales o que sumen 10 | Potato Jam",
-      "description": "Busca dos cincos o un cuatro y un seis. Aprende a unir números separados por huecos y a reconocer parejas en diagonal en Android."
+      "description": "Busca dos cincos o un cuatro y un seis. Aprende a unir números separados por huecos y a reconocer parejas en diagonal en Android.",
+      "question": "¿Puedo unir números en diagonal?"
     },
     "onet-paradise": {
       "genre": "Parejas tropicales",
