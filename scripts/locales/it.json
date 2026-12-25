@@ -47,16 +47,16 @@
   "games": {
     "travel-merge": {
       "walkthrough": {
-        "title": "Come preparo gli articoli degli ordini?",
+        "title": "Come preparo i prodotti richiesti?",
         "intro": "Cerca l’immagine dell’ordine nei gruppi. I numeri indicano le fasi di ogni riga. Unisci due oggetti uguali per ottenere il successivo.",
         "foodTitle": "Bevande e panini",
-        "food": "Tocca il cestino di livello 4 per ottenere bicchieri e iniziare la serie delle bevande fredde. Sbloccati i panini, il cestino di livello 5 può dare anche hot dog. Due panini lunghi di livello 4 formano un hamburger.",
+        "food": "Tocca il cestino di livello 4 per ottenere i bicchieri, il primo elemento della serie delle bevande fredde. Quando sblocchi i panini, il cestino di livello 5 può darti anche degli hot dog. Unisci due panini lunghi di livello 4 per fare un hamburger.",
         "bagsTitle": "Borse e gonfiabili",
         "bags": "Tocca la moto di livello 4 per ottenere borse. Unisci due moto per creare un’auto blu. Toccala e potresti ottenere la papera gialla, il primo gonfiabile. Due salvagenti bianchi e rossi formano un fenicottero.",
         "beachTitle": "Secchielli e castelli di sabbia",
-        "beach": "Tocca l’ombrellone rosso con base di livello 4. Unisci i pezzi fino al secchiello con paletta di livello 5. Toccalo per avere sabbia per i castelli. Scompare dopo l’ultimo uso.",
+        "beach": "Tocca l’ombrellone rosso con base di livello 4 per ottenere i pezzi del secchiello. Uniscili fino a creare il secchiello con paletta di livello 5. Toccalo per ricavare la sabbia per i castelli. Il secchiello scompare dopo l’ultimo uso.",
         "shellsTitle": "Conchiglie e gioielli di perle",
-        "shells": "Lascia libera una casella accanto a una conchiglia di livello 4 o superiore. Le perle appaiono da sole finché restano cariche. Se la griglia è piena, prima fai spazio.",
+        "shells": "Lascia libera una casella accanto a una conchiglia di livello 4 o superiore. Finché la conchiglia ha cariche, le perle compaiono da sole. Se la griglia è piena, prima fai spazio.",
         "fridgeTitle": "Cheesecake, gelati e frappè",
         "fridge": "Tocca il frigo di livello 2 per la cheesecake. Quello di livello 4 può dare anche latte. Unisci le confezioni fino alla caraffa di livello 8. Ogni tocco dà un gelato o un frappè. Dopo l’ultimo uso torna un cartone di livello 5.",
         "tipTitle": "Poco spazio?",
@@ -288,12 +288,14 @@
         "Consegna l’ordine appena è pronto."
       ],
       "example": [
-        "Dai l’hamburger e la bibita alla viaggiatrice con gli occhiali. Guadagni 60 monete e liberi due caselle."
+        "Dai l’hamburger e la bibita alla viaggiatrice con gli occhiali. Guadagni 60 monete e liberi due caselle.",
+        "Il fenicottero gonfiabile del viaggiatore a sinistra è pronto, ma manca ancora la borsa. Tieni da parte il fenicottero e prepara i bagagli."
       ],
       "alt": "Due spunte verdi accanto all’hamburger e alla bibita.",
-      "caption": "Conserva il fenicottero gonfiabile per l’ordine a sinistra.",
+      "caption": "I segni di spunta verdi indicano gli oggetti già pronti. Puoi servire l’ordine al centro.",
       "title": "Travel Merge – Unisci gli ingredienti per il picnic | Potato Jam",
-      "description": "Apri il cestino e prepara gli ordini dei viaggiatori. Scopri quando servire il panino e la bibita per ottenere 60 monete e liberare due caselle."
+      "description": "Apri il cestino e prepara gli ordini dei viaggiatori. Scopri quando servire il panino e la bibita per ottenere 60 monete e liberare due caselle.",
+      "question": "Servo l’hamburger o lo unisco a un altro?"
     },
     "merge-summer": {
       "walkthrough": {
@@ -305,7 +307,7 @@
         "extras": "Fiori, monete e biglietti",
         "gifts": "Apri i regali per iniziare la serie dei fiori. Monete e biglietti hanno serie più brevi.",
         "tipTitle": "Quale pulsante tocco?",
-        "tip": "Nel bar normale usa la caffettiera per waffle e caffè, l’alzata per torte e gelati e il panino per panini e cocktail. Giocando sblocchi altri ingredienti.",
+        "tip": "Nel bar normale tocca la caffettiera per ottenere waffle e caffè, l’alzata per torte e gelati e l’icona del panino per panini e cocktail. Man mano che giochi sblocchi nuovi ingredienti.",
         "stages": "{name} · Fasi",
         "chains": {
           "A": {
@@ -435,12 +437,14 @@
         "Servi i dolci e usa le monete per rimuovere le piante."
       ],
       "example": [
-        "Hai 145 monete. L’ordine a destra ne vale altre 12. Con 157 puoi sbloccare la casella in alto da 150."
+        "Hai 145 monete. L’ordine a destra ne vale altre 12. Con 157 puoi sbloccare la casella in alto da 150.",
+        "Puoi già aprire la casella da 15 monete a sinistra. Se trovi un oggetto bloccato, trascinane uno identico sopra per sbloccarlo."
       ],
       "alt": "Un ordine da 12 monete e una casella bloccata da 150.",
-      "caption": "A sinistra trovi una casella da sole 15 monete.",
+      "caption": "Confronta il prezzo delle caselle verdi con il saldo sopra il bancone.",
       "title": "Merge Summer – Come unire i dolci nel bar sul mare | Potato Jam",
-      "description": "Abbina due waffle per creare un nuovo dolce. Scopri quale ordine servire per primo per sbloccare una casella e fare spazio ad altri ingredienti."
+      "description": "Abbina due waffle per creare un nuovo dolce. Scopri quale ordine servire per primo per sbloccare una casella e fare spazio ad altri ingredienti.",
+      "question": "Come posso liberare subito una casella?"
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -456,7 +460,7 @@
         "gapText": "Lo spazio aggiunge una stella. Cerca questo collegamento quando togli una coppia vicina.",
         "longScore": "7 stelle",
         "longTitle": "Due angoli",
-        "longAlt": "Dall’alto a sinistra, due a destra, due in basso e due a destra fino all’altra gemma.",
+        "longAlt": "Dalla gemma in alto a sinistra, vai due caselle a destra, due in basso e due a destra fino alla gemma in basso a destra.",
         "longText": "Dalla gemma rossa vai due caselle a destra, due in basso e due a destra. Sono cinque spazi vuoti e due gemme.",
         "tipTitle": "Quale coppia scegliere?",
         "tip": "Se una coppia vicina apre un corridoio, toglila. Poi cerca gemme uguali sui lati opposti. In Maratona i percorsi lunghi riempiono anche la barra della vita extra."
@@ -473,24 +477,26 @@
         "Rimuovi tutte le coppie."
       ],
       "example": [
-        "Dalla gemma rossa in alto scendi, gira a sinistra e scendi di nuovo fino alla seconda gemma."
+        "Dalla gemma rossa in alto scendi, gira a sinistra e scendi di nuovo fino alla seconda gemma.",
+        "Prima di scegliere la coppia più vicina, guarda il lato opposto. Se una coppia vicina libera una fila lunga, eliminala per prima. Potrai sfruttare il passaggio per più collegamenti."
       ],
       "alt": "Una scia di stelle unisce due gemme rosse.",
-      "caption": "Una coppia vicina può aprire un percorso lungo.",
+      "caption": "La fila libera al centro permette un percorso lungo con due sole svolte.",
       "title": "King of Mahjong – Come ottenere più stelle | Potato Jam",
-      "description": "Unisci le gemme rosse con un percorso che cambia direzione al massimo due volte. Scopri come ottenere più stelle scegliendo una strada più lunga."
+      "description": "Unisci le gemme rosse con un percorso che cambia direzione al massimo due volte. Scopri come ottenere più stelle scegliendo una strada più lunga.",
+      "question": "Come guadagno più stelle?"
     },
     "market-sort": {
       "walkthrough": {
         "title": "Consigli per una griglia piena",
         "intro": "Prima di spostare un gruppo, controlla quanto spazio serve e cosa scoprirai. Prova questi tre trucchi.",
         "kiwiTitle": "Prepara la prossima coppia",
-        "kiwi": "Se due cassette hanno kiwi davanti, guarda dietro ciascuno. Sposta quello che rivela un prodotto che puoi abbinare subito.",
+        "kiwi": "Se in due cassette c’è un kiwi davanti, guarda cosa c’è dietro ciascuno. Sposta il kiwi che scopre un prodotto che puoi abbinare subito.",
         "plumTitle": "Conta i posti liberi",
         "plum": "Se due prugne coprono una fragola, in un posto entra una sola prugna. Cerca una cassetta vuota o con una prugna davanti e posto per entrambe.",
         "orangeTitle": "Libera una cassetta",
         "orange": "Se due cassette da quattro contengono solo due arance ciascuna, unisci le coppie. Una cassetta sarà piena e l’altra libera.",
-        "undoTitle": "Annulla nasconde di nuovo un prodotto?",
+        "undoTitle": "Se annullo la mossa, il prodotto si nasconde di nuovo?",
         "undo": "No. Negli ordini speciali su Android sposta il gruppo davanti per vedere cosa c’è dietro. Se ti blocchi, tocca Annulla. Il gruppo torna indietro e il prodotto scoperto resta visibile."
       },
       "genre": "Metti in ordine la spesa",
@@ -505,17 +511,19 @@
         "Riunisci tutti i prodotti dello stesso tipo in una cassetta della misura giusta. Le cassette in più possono restare vuote."
       ],
       "example": [
-        "Sposta le tre fragole accanto alla quarta. Completi la cassetta e tieni quella vuota per la prossima mossa."
+        "Sposta le tre fragole accanto alla quarta. Completi la cassetta e tieni quella vuota per la prossima mossa.",
+        "Tienila libera per separare i prodotti misti. Se un’arancia copre un kiwi, metti l’arancia nella cassetta vuota, sposta il kiwi e poi sistema l’arancia con le altre."
       ],
       "alt": "Tre fragole si spostano verso una fragola sul ripiano.",
-      "caption": "Sposta l’arancia per raggiungere il kiwi.",
+      "caption": "Le quattro fragole entrano nella stessa cassetta. Quella sotto rimane libera.",
       "title": "Market Sort – Riordina i prodotti senza download | Potato Jam",
-      "description": "Gioca gratis su Poki dal browser o scarica il gioco per Android. Metti le fragole nella stessa cassetta e tienine una vuota per la prossima mossa."
+      "description": "Gioca gratis su Poki dal browser o scarica il gioco per Android. Metti le fragole nella stessa cassetta e tienine una vuota per la prossima mossa.",
+      "question": "Quando conviene usare la cassetta vuota?"
     },
     "bring-me-cakes": {
       "walkthrough": {
         "title": "Suggerimenti e soluzioni per i livelli 1–11",
-        "intro": "Inizia il livello del capitolo 1 da capo. Scorri una volta per freccia e aspetta che Cappuccetto Rosso si fermi. Se la griglia è più larga che alta, seleziona {landscape} per ruotare mappe e frecce.",
+        "intro": "Ricomincia il livello del capitolo 1. Scorri una volta per ogni freccia e aspetta che Cappuccetto Rosso si fermi. Se la griglia è più larga che alta, seleziona «{landscape}» per ruotare le mappe e le frecce.",
         "landscape": "Griglia orizzontale",
         "mobile": "Cellulare",
         "level": "Livello {n}",
@@ -526,7 +534,7 @@
         "down": "in basso",
         "three": "Bastano tre mosse per arrivare all’uscita.",
         "question": "Vuoi solo la prima mossa?",
-        "help": "Apri il livello per vedere tutto il percorso. Dal 6 all’11, segui il percorso normale se sulla mappa hai scelto il pulsante marrone o quello difficile se hai scelto il rosso con le ossa.",
+        "help": "Apri il livello per vedere tutto il percorso. Per i livelli dal 6 all’11, segui il percorso normale se sulla mappa hai scelto il pulsante marrone o quello difficile se hai scelto il pulsante rosso con le ossa.",
         "regular": "Normale",
         "hard": "Difficile",
         "start": "Inizio",
@@ -545,12 +553,14 @@
         "Raggiungi l’uscita. Puoi annullare una mossa o chiedere un indizio alla nonna."
       ],
       "example": [
-        "Ripercorri la strada a ritroso dal dolcetto. Cerca l’albero che ferma Cappuccetto nel punto in cui deve girare."
+        "Ripercorri la strada a ritroso dal dolcetto. Cerca l’albero che ferma Cappuccetto nel punto in cui deve girare.",
+        "Se superi sempre la svolta, prova ad arrivare dal lato opposto prima di usare la dinamite. L’ostacolo che volevi far saltare potrebbe servirti per fermarti."
       ],
       "alt": "Cappuccetto a sinistra, tre lupi e due dolcetti nel labirinto.",
-      "caption": "Prima di usare la dinamite, valuta se l’ostacolo ti serve per fermarti.",
+      "caption": "Individua i due dolcetti, poi ripercorri la strada a ritroso fino a Cappuccetto.",
       "title": "Bring Me Cakes – Soluzione video dei livelli 1–11 | Potato Jam",
-      "description": "Segui Cappuccetto Rosso nei primi 11 livelli. Scopri come usare gli alberi per fermarti al punto giusto, prendere le torte ed evitare i lupi."
+      "description": "Segui Cappuccetto Rosso nei primi 11 livelli. Scopri come usare gli alberi per fermarti al punto giusto, prendere le torte ed evitare i lupi.",
+      "question": "Come faccio a svoltare?"
     },
     "onet-master": {
       "walkthrough": {
@@ -567,10 +577,10 @@
         "blockedLabel": "Non ancora",
         "blockedTitle": "Le mele bloccano la strada",
         "blockedAlt": "Una croce rossa indica la mela superiore delle due che bloccano il percorso.",
-        "blockedText": "Abbina la mela segnata a quella subito sotto. Ora puoi unire le fragole con due svolte.",
+        "blockedText": "La linea si ferma sulla mela con la croce. Abbinala a quella subito sotto. Ora puoi collegare le fragole con due svolte.",
         "longLabel": "Una svolta di troppo",
         "longTitle": "Un percorso libero può non bastare",
-        "longAlt": "Destra, giù, destra e giù richiede tre svolte.",
+        "longAlt": "Il percorso va a destra, in basso, a destra e di nuovo in basso. Servono tre svolte.",
         "longText": "Il tratteggio gira tre volte. Abbina prima i due avocado della riga centrale. Ora collega le fragole scendendo, andando a destra e scendendo ancora.",
         "tipTitle": "Ragiona a ritroso.",
         "tip": "Cerca una riga o colonna libera che entrambe le tessere raggiungano in linea retta. Unisci lì i due estremi."
@@ -584,12 +594,14 @@
         "Svuota il tabellone. Le tessere possono spostarsi dopo ogni mossa."
       ],
       "example": [
-        "Dalla fragola vai a destra, scendi e gira a sinistra. Sono tre tratti ma solo due svolte."
+        "Dalla fragola vai a destra, scendi e gira a sinistra. Sono tre tratti ma solo due svolte.",
+        "Se anche il percorso libero più breve richiede una terza svolta, elimina prima una coppia che blocca il passaggio. Un suggerimento può aiutarti a trovarla."
       ],
       "alt": "Una linea gialla collega due fragole.",
-      "caption": "Se serve una terza svolta, elimina prima un’altra coppia.",
+      "caption": "Segui la linea gialla dalla fragola in alto. Entrambe le svolte sono su caselle vuote.",
       "title": "Onet Master – Come collegare le coppie di tessere | Potato Jam",
-      "description": "Perché due tessere uguali a volte non si collegano? Segui il percorso tra le fragole e impara a contare le svolte prima di giocare su Poki."
+      "description": "Perché due tessere uguali a volte non si collegano? Segui il percorso tra le fragole e impara a contare le svolte prima di giocare su Poki.",
+      "question": "Perché le tessere non si collegano?"
     },
     "1010-color-match": {
       "genre": "Blocchi colorati 10×10",
@@ -614,15 +626,15 @@
     "domino-merge": {
       "walkthrough": {
         "title": "Come creare una reazione a catena",
-        "intro": "Cerca uno spazio dove una mossa possa provocare due fusioni. Immagina un cinque sopra e uno sotto lo spazio tra i quattro azzurri della figura.",
+        "intro": "Cerca uno spazio dove una sola mossa possa innescare due fusioni. Immagina un 5 sopra e uno sotto la casella vuota tra i due dadi azzurri della figura.",
         "dropLabel": "La tua mossa",
         "dropTitle": "Riempi lo spazio",
-        "dropAlt": "Un quattro tra due quattro con un cinque sopra e uno sotto.",
-        "dropText": "Metti un quattro tra i due azzurri. Il dado evidenziato completa una fila di tre quattro da 12 punti.",
+        "dropAlt": "Un dado da 4 tra altri due dello stesso valore, con un 5 sopra e uno sotto.",
+        "dropText": "Metti un 4 fra i due dadi azzurri. Il dado evidenziato completa una fila di tre dadi da 4 che vale 12 punti.",
         "firstLabel": "Prima fusione",
-        "firstTitle": "I cinque si allineano",
-        "firstAlt": "Tre cinque in colonna con quello nuovo al centro.",
-        "firstText": "Al posto del dado appena posato compare un cinque. I tre cinque si fondono automaticamente per altri 15 punti.",
+        "firstTitle": "Tre dadi da 5 in fila",
+        "firstAlt": "Tre dadi da 5 in colonna, con quello nuovo al centro.",
+        "firstText": "I dadi da 4 si fondono in un 5 nella casella che hai appena occupato. I tre dadi da 5 si fondono automaticamente e ti danno altri 15 punti.",
         "lastLabel": "Seconda fusione",
         "lastTitle": "Resta un sei",
         "lastAlt": "Un sei centrale con otto spazi vuoti intorno.",
@@ -642,12 +654,14 @@
         "Combina tre dadi bonus per liberare le caselle vicine."
       ],
       "example": [
-        "Metti un quattro tra gli altri due. Se sopra e sotto c’è già un cinque, il nuovo cinque diventa subito un sei."
+        "Nella figura, metti il 4 azzurro tra gli altri due. I tre dadi si fondono in un 5 al centro. Le caselle sopra e sotto sono vuote, quindi la fusione finisce qui.",
+        "Se hai una tessera con due dadi, toccala due volte per scambiarli di posto. Così scegli quale dado mettere nello spazio libero senza cambiare le due caselle occupate."
       ],
       "alt": "Un quattro blu entra nello spazio tra altri due quattro.",
-      "caption": "Pensa a dove finirà il nuovo dado.",
+      "caption": "La casella centrale collega entrambi i dadi azzurri in una sola mossa.",
       "title": "Domino Merge! – Come creare una reazione a catena | Potato Jam",
-      "description": "Ruota la tessera e affianca tre dadi con quattro punti per ottenere un cinque. Guarda come sfruttare i dadi vicini per arrivare subito a sei."
+      "description": "Ruota la tessera e affianca tre dadi con quattro punti per ottenere un cinque. Guarda come sfruttare i dadi vicini per arrivare subito a sei.",
+      "question": "Dove metto il dado?"
     },
     "solitaire-klondike": {
       "genre": "Solitario Klondike senza pubblicità",
@@ -719,11 +733,11 @@
         "across": "Le croci indicano le caselle vuote. Ora puoi unire il 4 e il 6 perché fanno 10.",
         "equalTitle": "Abbina numeri uguali",
         "equal": "I due 8 sono uguali. Abbinali per svuotare la riga.",
-        "otherTitle": "Due coppie facili da ignorare",
+        "otherTitle": "Due coppie che possono sfuggire",
         "breakTitle": "A cavallo di due righe.",
         "break": "Leggi da sinistra a destra. Il 2 a fine riga e l’8 all’inizio della successiva sono vicini e fanno 10.",
         "endsTitle": "Alle estremità.",
-        "ends": "Il 7 e il 3 sono il primo e l’ultimo numero rimasti. Puoi abbinarli anche se in mezzo ci sono altri numeri.",
+        "ends": "Il 7 è il primo numero rimasto e il 3 è l’ultimo. Puoi abbinarli anche se in mezzo ci sono altri numeri.",
         "tipTitle": "Prima di aggiungere numeri,",
         "tip": "cerca coppie sopra e sotto ogni nuovo spazio. Su Android controlla anche le diagonali."
       },
@@ -739,12 +753,14 @@
         "Svuota la griglia. Su Android puoi aggiungere copie dei numeri rimasti."
       ],
       "example": [
-        "Su Android puoi unire i due 2 gialli in diagonale. In entrambe le versioni confronta la fine di una riga e l’inizio della successiva."
+        "Su Android sì. I due 2 evidenziati in giallo si toccano in un angolo. Puoi abbinare anche i due 5 nella stessa colonna e il 4 con il 6 accanto.",
+        "Sia su Android sia su Poki, l’ultimo numero di una riga è vicino al primo della successiva. Puoi abbinare anche il primo e l’ultimo numero rimasti sulla griglia se sono uguali o se la loro somma è 10."
       ],
       "alt": "Due 5 in verticale e due 2 in diagonale.",
-      "caption": "Confronta anche il primo e l’ultimo numero rimasto.",
+      "caption": "I due 5 rispettano entrambe le regole. Sono uguali e insieme fanno 10.",
       "title": "Numbers – Coppie di numeri uguali o con somma 10 | Potato Jam",
-      "description": "Cancella due cinque oppure un quattro e un sei. Impara a collegare i numeri attraverso le caselle vuote e a trovare coppie in diagonale su Android."
+      "description": "Cancella due cinque oppure un quattro e un sei. Impara a collegare i numeri attraverso le caselle vuote e a trovare coppie in diagonale su Android.",
+      "question": "Posso abbinare i numeri in diagonale?"
     },
     "onet-paradise": {
       "genre": "Coppie tropicali",
