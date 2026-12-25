@@ -50,11 +50,11 @@
         "title": "Bagaimana cara membuat barang pesanan?",
         "intro": "Cari gambar pesanan di kelompok berikut. Angka menunjukkan tahap di setiap baris. Gabungkan dua barang yang sama untuk membuat barang berikutnya.",
         "foodTitle": "Minuman dan roti lapis",
-        "food": "Ketuk keranjang tahap 4 untuk mendapatkan gelas, awal rangkaian minuman dingin. Setelah roti lapis terbuka, keranjang tahap 5 juga bisa memberi hot dog. Dua roti lapis panjang tahap 4 menjadi burger.",
+        "food": "Ketuk keranjang tahap 4 untuk mendapatkan gelas. Gelas adalah bahan awal untuk membuat minuman dingin. Setelah kamu membuka menu roti lapis, keranjang tahap 5 juga bisa menghasilkan hot dog. Gabungkan dua roti lapis panjang tahap 4 untuk membuat burger.",
         "bagsTitle": "Tas dan pelampung",
-        "bags": "Ketuk motor tahap 4 untuk mendapatkan tas. Dua motor menjadi mobil biru. Ketuk mobil untuk peluang mendapat bebek kuning, pelampung pertama. Dua pelampung merah putih menjadi flamingo.",
+        "bags": "Ketuk motor tahap 4 untuk mendapatkan tas. Gabungkan dua motor menjadi mobil biru. Saat kamu mengetuk mobil, kamu bisa mendapatkan bebek kuning, pelampung pertama dalam rangkaian ini. Gabungkan dua pelampung merah putih untuk membuat flamingo.",
         "beachTitle": "Ember dan istana pasir",
-        "beach": "Ketuk payung merah berkaki tahap 4 untuk mendapat potongan ember. Gabungkan hingga menjadi ember dengan sekop tahap 5. Ketuk ember untuk mendapat pasir bagi istana. Ember hilang setelah pemakaian terakhir.",
+        "beach": "Ketuk payung merah berkaki pada tahap 4 untuk mendapatkan potongan ember. Gabungkan potongan itu sampai kamu punya ember dengan sekop pada tahap 5. Ketuk ember untuk mendapatkan pasir yang kamu butuhkan untuk membangun istana. Ember akan hilang setelah pemakaian terakhir.",
         "shellsTitle": "Kerang dan perhiasan mutiara",
         "shells": "Kosongkan satu petak di samping kerang tahap 4 atau lebih tinggi. Mutiara muncul sendiri selama kerang masih punya energi. Jika papan penuh, buat ruang dulu.",
         "fridgeTitle": "Kue keju, es krim, dan susu kocok",
@@ -85,8 +85,8 @@
               "Air lemon",
               "Jus jeruk",
               "Jus semangka",
-              "Stroberi dengan payung merah muda",
-              "Beri dengan irisan jeruk",
+              "Minuman stroberi dengan payung merah muda",
+              "Minuman beri dengan irisan jeruk",
               "Minuman merah dengan bunga ungu",
               "Jeruk dan nanas",
               "Minuman hijau dengan irisan jeruk",
@@ -207,7 +207,7 @@
             "name": "Mutiara",
             "items": [
               "Mutiara",
-              "Cincin",
+              "Cincin mutiara",
               "Anting tusuk",
               "Anting gantung",
               "Gelang emas dengan tiga mutiara",
@@ -288,12 +288,14 @@
         "Serahkan pesanan saat semuanya siap."
       ],
       "example": [
-        "Berikan burger dan minuman kepada wisatawan berkacamata. Kamu mendapat 60 koin dan dua petak kosong."
+        "Lihat wisatawan yang memakai kacamata hitam. Burger dan minuman buahnya sudah bertanda centang. Serahkan pesanannya sekarang untuk mendapatkan 60 koin dan mengosongkan dua petak.",
+        "Pelampung flamingo untuk wisatawan di kiri sudah siap, tetapi tasnya belum ada. Sisihkan pelampung itu sambil membuat tas."
       ],
       "alt": "Burger dan minuman dengan tanda centang hijau.",
-      "caption": "Simpan pelampung flamingo untuk pesanan di kiri.",
+      "caption": "Tanda centang hijau menunjukkan barang yang sudah kamu punya. Pesanan di tengah siap diserahkan.",
       "title": "Travel Merge – Gabungkan bahan dan layani wisatawan | Potato Jam",
-      "description": "Buka keranjang piknik dan siapkan pesanan. Lihat kapan sebaiknya menyajikan burger dan minuman untuk mendapat 60 koin dan mengosongkan dua petak."
+      "description": "Buka keranjang piknik dan siapkan pesanan. Lihat kapan sebaiknya menyajikan burger dan minuman untuk mendapat 60 koin dan mengosongkan dua petak.",
+      "question": "Burgernya sebaiknya disajikan atau digabungkan?"
     },
     "merge-summer": {
       "walkthrough": {
@@ -305,7 +307,7 @@
         "extras": "Bunga, koin, dan tiket",
         "gifts": "Buka hadiah untuk memulai rangkaian bunga. Rangkaian koin dan tiket lebih pendek.",
         "tipTitle": "Tombol mana yang harus diketuk?",
-        "tip": "Di kafe biasa, ketuk teko kopi untuk wafel dan kopi, tatakan kue untuk kue dan es krim, serta roti lapis untuk roti lapis dan koktail. Bahan lain terbuka seiring permainan.",
+        "tip": "Di kafe biasa, ketuk teko kopi untuk mendapatkan wafel dan kopi, tatakan kue untuk kue dan es krim, serta ikon roti lapis untuk roti lapis dan koktail. Makin jauh kamu bermain, makin banyak bahan yang tersedia.",
         "stages": "Tahapan {name}",
         "chains": {
           "A": {
@@ -318,7 +320,7 @@
               "Krim cokelat",
               "Tumpukan dengan karamel",
               "Tumpukan dengan kiwi",
-              "Kiwi dan krim",
+              "Tumpukan wafel dengan kiwi dan krim",
               "Tumpukan bersaus cokelat",
               "Tumpukan dengan buah beri",
               "Menara wafel dengan es krim"
@@ -344,7 +346,7 @@
               "Es lilin berpilin",
               "Es stik vanila",
               "Es stik berlapis cokelat",
-              "Es krim kerucut saus cokelat",
+              "Es krim dalam cone dengan saus cokelat",
               "Saus buah beri",
               "Stroberi dan wafer",
               "Meses dan permen lolipop"
@@ -435,17 +437,19 @@
         "Sajikan pesanan lalu gunakan koin untuk menyingkirkan tanaman."
       ],
       "example": [
-        "Kamu punya 145 koin. Pesanan di kanan memberi 12 koin lagi. Dengan 157 koin kamu bisa membuka petak di atas seharga 150."
+        "Kamu punya 145 koin, sedangkan petak di atas harganya 150 koin. Layani pelanggan di kanan dulu. Dia akan membayar 12 koin sehingga kamu punya 157 koin, cukup untuk membuka petak itu.",
+        "Petak di kiri seharga 15 koin sudah bisa kamu buka sekarang. Jika ada barang yang terkunci di dalamnya, seret barang yang sama ke atasnya untuk membuka kuncinya."
       ],
       "alt": "Pesanan senilai 12 koin dan petak terkunci seharga 150.",
-      "caption": "Petak di kiri hanya butuh 15 koin.",
+      "caption": "Bandingkan harga di tiap petak hijau dengan jumlah koin di atas meja kasir.",
       "title": "Merge Summer – Cara meracik hidangan penutup di kafe | Potato Jam",
-      "description": "Gabungkan dua wafel menjadi hidangan baru. Pelajari pesanan mana yang perlu disajikan lebih dulu agar bisa membuka petak di kafe tepi pantai."
+      "description": "Gabungkan dua wafel menjadi hidangan baru. Pelajari pesanan mana yang perlu disajikan lebih dulu agar bisa membuka petak di kafe tepi pantai.",
+      "question": "Bagaimana cara membuka petak lebih cepat?"
     },
     "king-of-mahjong": {
       "walkthrough": {
         "title": "Cara mendapat lebih banyak bintang per pasangan",
-        "intro": "Di papan kalender, pasangan biasa memberi satu bintang per petak jalur. Hitung kedua permata dan petak kosong. Hitung tiap sudut sekali saja.",
+        "intro": "Di mode kalender, setiap petak yang dilalui saat menghubungkan pasangan biasa bernilai satu bintang. Hitung kedua permata dan semua petak kosong di antaranya. Hitung tiap sudut sekali saja.",
         "nearScore": "2 bintang",
         "nearTitle": "Berdampingan",
         "nearAlt": "Dua permata merah berdampingan di baris tengah.",
@@ -456,7 +460,7 @@
         "gapText": "Celah memberi satu bintang tambahan. Cari jalur ini setelah menghapus pasangan di dekatnya.",
         "longScore": "7 bintang",
         "longTitle": "Dua sudut",
-        "longAlt": "Dari kiri atas, dua ke kanan, dua ke bawah dan dua ke kanan hingga kanan bawah.",
+        "longAlt": "Dari permata di kiri atas, bergerak dua petak ke kanan, dua ke bawah, lalu dua ke kanan hingga mencapai permata di kanan bawah.",
         "longText": "Dari permata merah, maju dua petak ke kanan, dua ke bawah dan dua ke kanan. Ada lima petak kosong dan dua permata.",
         "tipTitle": "Pasangan mana dulu?",
         "tip": "Jika pasangan dekat membuka jalan, ambil dulu. Cari permata sama di sisi berlawanan. Di Maraton, jalur panjang juga mengisi bilah nyawa ekstra."
@@ -473,24 +477,26 @@
         "Singkirkan semua pasangan."
       ],
       "example": [
-        "Dari permata merah di atas, turun, belok kiri, lalu turun lagi ke permata kedua."
+        "Lihat juga sisi lain papan sebelum memilih pasangan terdekat. Dari permata merah di atas, turun lewat kolom kosong, belok ke kiri menyusuri baris kosong, lalu turun lagi.",
+        "Jika ada beberapa pilihan, singkirkan dulu dua permata yang berdekatan agar satu baris panjang terbuka. Sering kali kamu bisa memakai jalur yang sama untuk menghubungkan beberapa pasangan dan meraih banyak bintang."
       ],
       "alt": "Jejak bintang menghubungkan dua permata merah.",
-      "caption": "Pasangan yang dekat bisa membuka jalur panjang.",
+      "caption": "Berkat baris kosong di tengah, jalur panjang ini hanya membutuhkan dua belokan.",
       "title": "King of Mahjong – Pasangkan ubin dan raih bintang | Potato Jam",
-      "description": "Hubungkan dua permata merah dengan paling banyak dua belokan. Cari tahu mengapa jalur yang lebih panjang bisa menghasilkan lebih banyak bintang."
+      "description": "Hubungkan dua permata merah dengan paling banyak dua belokan. Cari tahu mengapa jalur yang lebih panjang bisa menghasilkan lebih banyak bintang.",
+      "question": "Bagaimana cara mendapatkan lebih banyak bintang?"
     },
     "market-sort": {
       "walkthrough": {
         "title": "Kiat saat papan penuh",
         "intro": "Sebelum memindahkan kelompok, periksa ruang yang dibutuhkan dan barang yang akan terlihat. Coba tiga kiat ini.",
         "kiwiTitle": "Siapkan pasangan berikutnya",
-        "kiwi": "Jika dua kotak berisi kiwi di depan, lihat di belakangnya. Pindahkan kiwi yang membuka barang yang bisa langsung dipasangkan.",
+        "kiwi": "Jika ada dua kotak dengan kiwi di bagian depan, lihat buah di belakang masing-masing kiwi. Pindahkan kiwi yang membuatmu bisa langsung memasangkan buah di belakangnya.",
         "plumTitle": "Hitung tempat kosong",
         "plum": "Jika dua plum menutupi stroberi, satu tempat hanya cukup untuk satu plum. Cari kotak kosong atau kotak dengan plum di depan dan ruang untuk keduanya.",
         "orangeTitle": "Kosongkan satu kotak",
-        "orange": "Jika dua kotak berkapasitas empat masing-masing berisi dua jeruk, gabungkan kedua pasangan. Satu kotak penuh dan satu lagi kosong.",
-        "undoTitle": "Apakah membatalkan langkah menyembunyikan barang lagi?",
+        "orange": "Jika dua kotak masing-masing muat empat buah dan baru berisi dua jeruk, pindahkan kedua jeruk dari satu kotak ke kotak lainnya. Satu kotak jadi penuh dan yang satu lagi bisa diisi buah apa saja.",
+        "undoTitle": "Kalau langkah dibatalkan, apakah barangnya tersembunyi lagi?",
         "undo": "Tidak. Dalam pesanan khusus di Android, pindahkan kelompok depan untuk melihat barang di belakang. Jika buntu, batalkan langkah. Kelompok kembali tetapi barang yang terungkap tetap terlihat."
       },
       "genre": "Game menyortir barang",
@@ -505,21 +511,23 @@
         "Kumpulkan semua barang sejenis dalam satu kotak yang ukurannya pas. Kotak yang tersisa boleh kosong."
       ],
       "example": [
-        "Pindahkan tiga stroberi ke tempat satu stroberi. Kotak itu penuh dan kotak kosong masih bisa dipakai untuk langkah berikutnya."
+        "Pindahkan tiga stroberi ke kotak yang berisi satu stroberi. Kotak itu pun penuh dan kotak kosong masih bisa kamu gunakan untuk langkah berikutnya.",
+        "Simpan kotak kosong untuk baris yang berisi berbagai jenis buah. Jika kamu butuh kiwi di belakang jeruk, taruh jeruk di kotak kosong untuk sementara. Pindahkan kiwi, lalu coba cari tempat tetap untuk jeruk tadi."
       ],
       "alt": "Tiga stroberi menuju rak berisi satu stroberi.",
-      "caption": "Geser jeruk agar kiwi bisa diambil.",
+      "caption": "Keempat stroberi muat dalam satu kotak. Kotak kosong di bawahnya masih bisa dipakai untuk langkah berikutnya.",
       "title": "Market Sort – Sortir barang gratis tanpa unduh | Potato Jam",
-      "description": "Main langsung di Poki lewat peramban atau unduh versi Android. Satukan stroberi dalam satu kotak dan sisakan kotak kosong untuk langkah berikutnya."
+      "description": "Main langsung di Poki lewat peramban atau unduh versi Android. Satukan stroberi dalam satu kotak dan sisakan kotak kosong untuk langkah berikutnya.",
+      "question": "Kapan sebaiknya memakai kotak kosong?"
     },
     "bring-me-cakes": {
       "walkthrough": {
         "title": "Petunjuk dan solusi level 1–11",
-        "intro": "Mulai level di Bab 1 dari awal. Geser sekali untuk setiap panah dan tunggu sampai Si Kerudung Merah berhenti. Jika papan lebih lebar daripada tinggi, centang {landscape} untuk memutar peta dan panah.",
+        "intro": "Mulai ulang level di Bab 1. Usap layar sekali untuk setiap panah, lalu tunggu sampai Si Kerudung Merah berhenti. Jika papanmu melebar ke samping, centang {landscape} untuk memutar peta dan panah.",
         "landscape": "Papan mendatar",
         "mobile": "Ponsel",
         "level": "Level {n}",
-        "first": "Geser {dir} dulu",
+        "first": "Usap {dir} dulu",
         "right": "ke kanan",
         "up": "ke atas",
         "left": "ke kiri",
@@ -530,7 +538,7 @@
         "regular": "Normal",
         "hard": "Sulit",
         "start": "Mulai",
-        "swipes": "{n} geseran"
+        "swipes": "{n} usapan"
       },
       "genre": "Labirin dongeng",
       "card": "Bantu si Kerudung Merah menghindari serigala dan menemui Nenek.",
@@ -546,12 +554,14 @@
         "Capai pintu keluar. Batalkan langkah atau minta petunjuk dari Nenek jika perlu."
       ],
       "example": [
-        "Telusuri jalan mundur dari kue. Cari pohon yang bisa menghentikan si Kerudung Merah tepat di tempat ia harus berbelok."
+        "Mulailah dari kue dan telusuri jalurnya ke arah sebaliknya. Di mana Si Kerudung Merah harus berhenti agar bisa meluncur lurus ke arah kue? Pohon di seberang jalan bisa menghentikannya tepat di sana.",
+        "Sering melewati belokan? Coba datang dari arah sebaliknya sebelum memakai dinamit. Bisa jadi penghalang yang hendak kamu ledakkan justru membantumu berbelok."
       ],
       "alt": "Si Kerudung Merah di kiri, tiga serigala dan dua kue di labirin.",
-      "caption": "Pastikan penghalang tidak lagi diperlukan sebelum memakai dinamit.",
+      "caption": "Cari kedua kue terlebih dahulu, lalu telusuri jalur dari sana ke arah Si Kerudung Merah.",
       "title": "Bring Me Cakes – Video panduan level 1–11 | Potato Jam",
-      "description": "Ikuti perjalanan si Kerudung Merah melewati labirin hutan. Lihat cara berhenti di dekat pohon, berbelok, mengumpulkan kue, dan menghindari serigala."
+      "description": "Ikuti perjalanan si Kerudung Merah melewati labirin hutan. Lihat cara berhenti di dekat pohon, berbelok, mengumpulkan kue, dan menghindari serigala.",
+      "question": "Bagaimana caranya berbelok di tempat yang tepat?"
     },
     "onet-master": {
       "walkthrough": {
@@ -567,13 +577,13 @@
         "clearText": "Pilih kedua stroberi. Dari yang atas, maju satu petak ke kanan, dua ke bawah dan dua ke kanan. Kedua belokan ada di petak kosong.",
         "blockedLabel": "Belum bisa",
         "blockedTitle": "Apel menghalangi jalan",
-        "blockedAlt": "Tanda silang merah pada apel atas dari dua apel penghalang.",
+        "blockedAlt": "Dua apel menghalangi jalur di antara kedua stroberi. Apel yang di atas ditandai dengan tanda silang merah.",
         "blockedText": "Pasangkan apel bertanda silang dengan apel tepat di bawahnya. Kini stroberi bisa dihubungkan dengan dua belokan.",
         "longLabel": "Kelebihan satu belokan",
         "longTitle": "Jalur kosong belum tentu sah",
         "longAlt": "Kanan, bawah, kanan, bawah memerlukan tiga belokan.",
-        "longText": "Garis putus-putus berbelok tiga kali. Pasangkan dulu alpukat di baris tengah. Kini hubungkan stroberi lewat bawah, kanan, lalu bawah.",
-        "tipTitle": "Coba pikirkan dari akhir.",
+        "longText": "Garis putus-putus berbelok tiga kali. Pasangkan dulu kedua alpukat di baris tengah. Sekarang kamu bisa menghubungkan kedua stroberi dengan bergerak ke bawah, ke kanan, lalu ke bawah lagi.",
+        "tipTitle": "Coba mulai dari ujung jalur.",
         "tip": "Cari baris atau kolom kosong yang bisa dicapai kedua ubin lewat garis lurus. Hubungkan kedua ujungnya di sana."
       },
       "genre": "Game onet online",
@@ -585,12 +595,14 @@
         "Kosongkan papan. Ubin bisa bergeser setelah dipasangkan."
       ],
       "example": [
-        "Dari satu stroberi, bergerak ke kanan, turun, lalu ke kiri. Ada tiga ruas dan hanya dua belokan."
+        "Hitung belokannya. Garis yang menghubungkan kedua stroberi bergerak ke kanan, turun, lalu ke kiri. Ada tiga ruas garis lurus dan hanya dua belokan, jadi pasangan ini bisa dihubungkan.",
+        "Jika jalur terpendek yang bebas masih butuh tiga belokan, singkirkan dulu sepasang ubin yang menghalangi jalan. Gunakan petunjuk untuk menemukan pasangan yang mungkin terlewat."
       ],
       "alt": "Garis kuning menghubungkan dua stroberi.",
-      "caption": "Jika butuh belokan ketiga, singkirkan pasangan lain dulu.",
+      "caption": "Ikuti garis kuning dari stroberi di atas. Kedua belokan berada di petak kosong.",
       "title": "Onet Master – Cari pasangan dengan dua belokan | Potato Jam",
-      "description": "Mengapa dua gambar yang sama kadang tidak bisa dihubungkan? Ikuti jalur di antara kedua stroberi dan hitung belokannya sebelum bermain di Poki."
+      "description": "Mengapa dua gambar yang sama kadang tidak bisa dihubungkan? Ikuti jalur di antara kedua stroberi dan hitung belokannya sebelum bermain di Poki.",
+      "question": "Mengapa kedua ubin ini tidak bisa dihubungkan?"
     },
     "1010-color-match": {
       "genre": "Blok warna 10×10",
@@ -615,19 +627,19 @@
     "domino-merge": {
       "walkthrough": {
         "title": "Cara memicu reaksi berantai",
-        "intro": "Cari celah tempat satu langkah memicu dua penggabungan. Bayangkan ada dadu lima di atas dan di bawah celah antara dua dadu empat biru pada gambar.",
+        "intro": "Cari celah tempat kamu bisa memicu dua penggabungan dalam satu langkah. Lihat celah di antara kedua dadu biru bermata empat pada gambar. Bayangkan ada satu dadu bermata lima di atas celah dan satu lagi di bawahnya.",
         "dropLabel": "Giliranmu",
         "dropTitle": "Isi celah",
-        "dropAlt": "Dadu empat di antara dua dadu empat dengan lima di atas dan bawah.",
-        "dropText": "Letakkan dadu empat di antara kedua dadu biru. Dadu yang disorot melengkapi tiga angka empat senilai 12 poin.",
+        "dropAlt": "Dadu bermata empat di antara dua dadu bermata empat lainnya. Di atas dan di bawahnya ada dadu bermata lima.",
+        "dropText": "Taruh dadu bermata empat di antara kedua dadu biru. Dadu yang disorot melengkapi deretan tiga dadu bermata empat dan memberimu 12 poin.",
         "firstLabel": "Gabungan pertama",
-        "firstTitle": "Tiga lima sejajar",
-        "firstAlt": "Tiga dadu lima dalam kolom dengan dadu baru di tengah.",
-        "firstText": "Dadu yang kamu letakkan berubah menjadi lima. Ketiga dadu lima menyatu otomatis dan memberi 15 poin lagi.",
+        "firstTitle": "Tiga dadu bermata lima dalam satu kolom",
+        "firstAlt": "Tiga dadu bermata lima tersusun vertikal. Dadu baru ada di tengah.",
+        "firstText": "Ketiga dadu menyatu menjadi satu dadu bermata lima di tempat kamu meletakkan dadu tadi. Ketiga dadu bermata lima di kolom itu otomatis menyatu dan memberimu 15 poin lagi.",
         "lastLabel": "Gabungan kedua",
-        "lastTitle": "Tersisa satu enam",
-        "lastAlt": "Dadu enam di tengah delapan petak kosong.",
-        "lastText": "Dadu enam tetap di tengah. Kamu meraih 27 poin dan punya tiga petak kosong lebih banyak daripada sebelum melangkah.",
+        "lastTitle": "Tersisa satu dadu bermata enam",
+        "lastAlt": "Satu dadu bermata enam di tengah, dikelilingi delapan petak kosong.",
+        "lastText": "Dadu bermata enam tetap di tengah. Kamu meraih 27 poin dan kini punya tiga petak kosong lebih banyak daripada sebelum meletakkan dadu bermata empat.",
         "tipTitle": "Harus lurus?",
         "tip": "Bentuk L juga bisa. Tiap dadu harus berbagi sisi dengan dadu lain dalam kelompok. Bersentuhan di sudut saja tidak cukup."
       },
@@ -643,12 +655,14 @@
         "Gabungkan tiga dadu bonus untuk membersihkan petak sekitar."
       ],
       "example": [
-        "Taruh angka empat di antara dua angka empat lainnya. Jika ada lima di atas dan bawah, lima yang baru langsung menjadi enam."
+        "Letakkan dadu biru bermata empat di antara dua dadu bermata empat lainnya seperti pada gambar. Ketiganya menyatu menjadi satu dadu bermata lima di tengah. Petak di atas dan di bawahnya kosong, jadi langkahmu berakhir di sini.",
+        "Ketuk keping domino dua kali untuk menukar posisi kedua dadunya. Kamu bisa memilih dadu mana yang masuk ke celah tanpa mengubah dua petak yang ditempati."
       ],
       "alt": "Dadu biru bermata empat masuk ke celah di baris tengah.",
-      "caption": "Perkirakan letak dadu baru sebelum bermain.",
+      "caption": "Dengan menaruh dadu di petak tengah, kamu bisa menghubungkan kedua dadu biru sekaligus.",
       "title": "Domino Merge! – Cara memicu reaksi berantai | Potato Jam",
-      "description": "Putar keping domino dan satukan tiga dadu bermata empat. Lihat cara menggabungkan dadu baru bermata lima dengan dua dadu lain hingga menjadi enam."
+      "description": "Putar keping domino dan satukan tiga dadu bermata empat. Lihat cara menggabungkan dadu baru bermata lima dengan dua dadu lain hingga menjadi enam.",
+      "question": "Di mana sebaiknya aku meletakkan dadu?"
     },
     "solitaire-klondike": {
       "genre": "Solitaire Klondike tanpa iklan",
@@ -709,7 +723,7 @@
     },
     "numbers": {
       "walkthrough": {
-        "title": "Mencari pasangan di antara celah dan baris",
+        "title": "Cara menemukan pasangan yang terpisah petak kosong atau pergantian baris",
         "intro": "Cari angka yang sama atau berjumlah 10. Jika ada angka yang menghalangi, pasangkan dulu. Kosongkan baris ini dalam tiga langkah.",
         "gap": "kosong",
         "selected": "{n} dipilih",
@@ -718,7 +732,7 @@
         "clearText": "3 dan 7 berdampingan dan berjumlah 10. Pasangkan keduanya untuk membuka jalan antara 4 dan 6.",
         "gapTitle": "Lewati celah",
         "across": "Tanda silang menunjukkan petak kosong. Kini 4 dan 6 bisa dipasangkan melewati celah karena jumlahnya 10.",
-        "equalTitle": "Pasangkan angka sama",
+        "equalTitle": "Pasangkan angka yang sama",
         "equal": "Kedua angka 8 sama. Pasangkan untuk mengosongkan baris.",
         "otherTitle": "Dua pasangan yang mudah terlewat",
         "breakTitle": "Pergantian baris.",
@@ -740,12 +754,14 @@
         "Kosongkan papan. Di Android kamu bisa menambah salinan angka yang tersisa."
       ],
       "example": [
-        "Di Android, dua angka 2 kuning dapat dipasangkan secara diagonal. Di kedua versi, periksa akhir baris dan awal baris berikutnya."
+        "Bisa, di Android. Kedua angka 2 yang disorot kuning bersentuhan di sudut. Di papan yang sama ada dua angka 5 dalam satu kolom dan angka 4 di sebelah angka 6. Ketiga pasangan itu bisa kamu singkirkan.",
+        "Di Android maupun Poki, angka terakhir di satu baris dianggap bersebelahan dengan angka pertama di baris berikutnya. Bahkan angka pertama dan terakhir yang tersisa di papan bisa dipasangkan jika nilainya sama atau jumlahnya 10."
       ],
       "alt": "Dua angka 5 vertikal dan dua angka 2 diagonal.",
-      "caption": "Bandingkan juga angka pertama dan terakhir di papan.",
+      "caption": "Kedua angka 5 memenuhi dua syarat sekaligus. Nilainya sama dan jumlahnya 10.",
       "title": "Numbers – Cari angka yang sama atau berjumlah 10 | Potato Jam",
-      "description": "Coret sepasang angka 5 atau pasangkan 4 dengan 6. Pelajari cara melewati petak kosong dan menemukan pasangan diagonal di Android."
+      "description": "Coret sepasang angka 5 atau pasangkan 4 dengan 6. Pelajari cara melewati petak kosong dan menemukan pasangan diagonal di Android.",
+      "question": "Bisakah angka dipasangkan secara diagonal?"
     },
     "onet-paradise": {
       "genre": "Onet tropis",
