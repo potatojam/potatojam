@@ -48,20 +48,20 @@
     "travel-merge": {
       "walkthrough": {
         "title": "Jak zdobyć przedmioty do zamówień?",
-        "intro": "Znajdź obrazek z zamówienia w jednej z grup. Liczby wskazują etapy w każdym rzędzie. Połącz dwa identyczne przedmioty, by zdobyć następny.",
+        "intro": "Odszukaj przedmiot z zamówienia w jednej z grup poniżej. Liczby w każdym rzędzie oznaczają poziomy przedmiotów. Połącz dwa identyczne przedmioty, żeby otrzymać kolejny.",
         "foodTitle": "Napoje i kanapki",
         "food": "Dotknij koszyka na poziomie 4, by zdobyć szklanki do zimnych napojów. Po odblokowaniu kanapek koszyk na poziomie 5 może też dać hot dogi. Dwie bagietki z poziomu 4 dają burgera.",
         "bagsTitle": "Torby i dmuchańce",
         "bags": "Dotknij motocykla na poziomie 4, by dostać torby. Dwa motocykle tworzą niebieskie auto. Dotknij go, a możesz dostać żółtą kaczkę, pierwszą zabawkę do wody. Dwa biało-czerwone koła ratunkowe dają flaminga.",
         "beachTitle": "Wiaderka i zamki z piasku",
-        "beach": "Dotknij czerwonego parasola z podstawą na poziomie 4. Łącz części aż do wiaderka z łopatką na poziomie 5. Dotykaj go, żeby zbierać piasek na zamki. Po ostatnim użyciu wiaderko znika.",
+        "beach": "Dotknij czerwonego parasola z podstawą na poziomie 4, żeby zdobyć części wiaderka. Łącz je, aż powstanie wiaderko z łopatką na poziomie 5. Dotykaj wiaderka, żeby zbierać piasek na zamki. Po ostatnim użyciu wiaderko znika.",
         "shellsTitle": "Muszle i biżuteria z pereł",
         "shells": "Zostaw wolne pole obok muszli na poziomie 4 lub wyższym. Dopóki ma ładunki, perły pojawiają się same. Na pełnej planszy najpierw zrób miejsce.",
         "fridgeTitle": "Serniki, lody i koktajle mleczne",
-        "fridge": "Dotknij lodówki na poziomie 2, by dostać sernik. Na poziomie 4 może też dać mleko. Łącz opakowania aż do dzbanka na poziomie 8. Każde dotknięcie daje lody lub koktajl. Po ostatnim użyciu dzbanek wraca do postaci kartonu z poziomu 5.",
+        "fridge": "Dotknij lodówki na poziomie 2, żeby dostać sernik. Na poziomie 4 możesz też dostać mleko. Łącz opakowania mleka, aż powstanie dzbanek na poziomie 8. Za każdym razem, gdy go dotkniesz, dostaniesz lody lub koktajl mleczny. Po ostatnim użyciu dzbanek znów zmieni się w karton mleka z poziomu 5.",
         "tipTitle": "Mało miejsca?",
         "tip": "Realizuj po jednym zamówieniu. Jeśli potrzebujesz burgera i bagietki, odłóż jedną bagietkę i zrób dwie kolejne na burgera.",
-        "stages": "{name} · Etapy",
+        "stages": "{name} · Poziomy",
         "chains": {
           "GA": {
             "name": "Koszyki",
@@ -207,7 +207,7 @@
             "name": "Perły",
             "items": [
               "Perła",
-              "Pierścionek",
+              "Pierścionek z perłą",
               "Kolczyki na sztyft",
               "Wiszące kolczyki",
               "Złota bransoletka z trzema perłami",
@@ -288,12 +288,14 @@
         "Oddaj zamówienie, gdy wszystko będzie gotowe."
       ],
       "example": [
-        "Daj podróżniczce w okularach burgera i napój. Dostaniesz 60 monet i zwolnisz dwa pola."
+        "Spójrz na podróżniczkę w okularach przeciwsłonecznych. Przy burgerze i napoju owocowym są już zielone znaczniki. Podaj jej zamówienie, a dostaniesz 60 monet i zwolnisz dwa pola.",
+        "Podróżnemu po lewej brakuje jeszcze torby. Dmuchany flaming jest już gotowy, więc odłóż go i zajmij się torbą."
       ],
       "alt": "Zielone znaczniki przy burgerze i napoju.",
-      "caption": "Zachowaj dmuchanego flaminga do zamówienia po lewej.",
+      "caption": "Zielone znaczniki pokazują, które rzeczy już masz. Możesz od razu zrealizować środkowe zamówienie.",
       "title": "Travel Merge – Łącz składniki i obsługuj turystów | Potato Jam",
-      "description": "Wyjmuj produkty z kosza i łącz je w przekąski. Sprawdź, kiedy warto podać burgera z napojem, żeby zdobyć 60 monet i zwolnić dwa pola."
+      "description": "Wyjmuj produkty z kosza i łącz je w przekąski. Sprawdź, kiedy warto podać burgera z napojem, żeby zdobyć 60 monet i zwolnić dwa pola.",
+      "question": "Podać burgera czy połączyć go z drugim?"
     },
     "merge-summer": {
       "walkthrough": {
@@ -301,11 +303,11 @@
         "intro": "Odszukaj obrazek z zamówienia. Każdy rząd pokazuje, jak zmienia się produkt. Połącz dwa identyczne, by przejść do następnego etapu.",
         "stage": "Gofry · Etap 4",
         "question": "Ile gofrów potrzeba?",
-        "recipe": "Dwa gofry z bananem dają jeden różowy. Z ośmiu zwykłych zrób cztery z dżemem, z nich dwa z bananem i połącz je.",
+        "recipe": "Połącz dwa gofry z bananem, żeby uzyskać jeden z różowym kremem. Jeśli zaczynasz od zwykłych gofrów, potrzebujesz ośmiu. Połącz je w pary, żeby zrobić cztery gofry z dżemem. Z nich zrób dwa z bananem i połącz je ze sobą.",
         "extras": "Kwiaty, monety i bilety",
         "gifts": "Otwieraj prezenty, by zacząć zbierać kwiaty. Monety i bilety mają krótsze serie.",
         "tipTitle": "Który przycisk wybrać?",
-        "tip": "W zwykłej kawiarni dzbanek daje gofry i kawę, patera ciasta i lody, a kanapka kanapki i koktajle. W trakcie gry odblokujesz kolejne składniki.",
+        "tip": "W zwykłej kawiarni dotknij dzbanka, żeby dostać gofry i kawę. Wybierz paterę, jeśli potrzebujesz ciast i lodów, a ikonę kanapki, jeśli szukasz kanapek i koktajli. W trakcie gry odblokujesz kolejne składniki.",
         "stages": "{name} · Etapy",
         "chains": {
           "A": {
@@ -382,7 +384,7 @@
               "Cytryna",
               "Lemoniada",
               "Napój pomarańczowy",
-              "Cytrusy z ciemnymi kulkami",
+              "Napój cytrusowy z ciemnymi kulkami",
               "Limonka, wiśnia i czekolada",
               "Koktajl tropikalny",
               "Różowy koktajl"
@@ -435,17 +437,19 @@
         "Podaj deser i wydaj monety na usunięcie roślin."
       ],
       "example": [
-        "Masz 145 monet. Za zamówienie po prawej dostaniesz jeszcze 12. Mając 157 monet, możesz odblokować górne pole za 150."
+        "Masz 145 monet. Za zamówienie po prawej dostaniesz jeszcze 12. Mając 157 monet, możesz odblokować górne pole za 150.",
+        "Na pole za 15 monet po lewej już cię stać. Jeśli odkryjesz zablokowany przedmiot, przeciągnij na niego taki sam, żeby go odblokować."
       ],
       "alt": "Gotowe zamówienie za 12 monet i zablokowane pole za 150.",
-      "caption": "Po lewej jest też tańsze pole za 15 monet.",
+      "caption": "Porównaj ceny na zielonych polach z liczbą monet nad ladą.",
       "title": "Merge Summer – Łączenie deserów w nadmorskiej kawiarni | Potato Jam",
-      "description": "Połącz dwa gofry i przygotuj deser na zamówienie. Zobacz, którego klienta obsłużyć najpierw, by odblokować kolejne pole za 150 monet."
+      "description": "Połącz dwa gofry i przygotuj deser na zamówienie. Zobacz, którego klienta obsłużyć najpierw, by odblokować kolejne pole za 150 monet.",
+      "question": "Jak szybciej odblokować pole?"
     },
     "king-of-mahjong": {
       "walkthrough": {
         "title": "Jak zdobyć więcej gwiazdek za parę",
-        "intro": "W kalendarzu zwykła para daje gwiazdkę za każde pole drogi. Policz oba klejnoty i puste pola. Każdy zakręt licz tylko raz.",
+        "intro": "Na planszy z kalendarza za zwykłą parę dostajesz po jednej gwiazdce za każde pole na trasie. Policz oba klejnoty i puste pola między nimi. Każdy zakręt licz tylko raz.",
         "nearScore": "2 gwiazdki",
         "nearTitle": "Obok siebie",
         "nearAlt": "Dwa sąsiednie czerwone klejnoty w środkowym rzędzie.",
@@ -473,23 +477,25 @@
         "Usuń wszystkie pary."
       ],
       "example": [
-        "Od górnego czerwonego klejnotu idź w dół, w lewo i ponownie w dół do drugiego."
+        "Zanim wybierzesz najbliższą parę, spójrz na drugi koniec planszy. Od górnego czerwonego klejnotu idź w dół pustą kolumną, skręć w lewo w wolny rząd i jeszcze raz w dół.",
+        "Jeśli masz kilka par do wyboru, usuń najpierw dwa pobliskie klejnoty, które otworzą przejście przez długi rząd. Często da się tędy połączyć kilka par i za każdą zdobyć dużo gwiazdek."
       ],
       "alt": "Ślad gwiazdek łączy dwa czerwone klejnoty.",
-      "caption": "Bliska para może otworzyć długą drogę.",
+      "caption": "Dzięki pustemu rzędowi na środku planszy możesz pokonać długą trasę z zaledwie dwoma skrętami.",
       "title": "King of Mahjong – Łączenie płytek i zbieranie gwiazdek | Potato Jam",
-      "description": "Znajdź drogę między czerwonymi klejnotami, skręcając najwyżej dwa razy. Dowiedz się, dlaczego dłuższe połączenie daje więcej gwiazdek."
+      "description": "Znajdź drogę między czerwonymi klejnotami, skręcając najwyżej dwa razy. Dowiedz się, dlaczego dłuższe połączenie daje więcej gwiazdek.",
+      "question": "Jak zdobyć więcej gwiazdek?"
     },
     "market-sort": {
       "walkthrough": {
         "title": "Sposoby na pełną planszę",
         "intro": "Przed ruchem sprawdź, ile miejsca potrzebuje grupa i co odsłoni. Wypróbuj trzy sposoby.",
         "kiwiTitle": "Przygotuj następną parę",
-        "kiwi": "Jeśli w dwóch skrzynkach z przodu są kiwi, zajrzyj za nie. Przenieś to, które odsłoni produkt z gotową parą.",
+        "kiwi": "W dwóch skrzynkach na samym przodzie leży kiwi? Sprawdź, co jest za każdym z nich. Przenieś to kiwi, które odsłoni owoc, dla którego masz już parę.",
         "plumTitle": "Policz wolne miejsca",
         "plum": "Jeśli dwie śliwki zasłaniają truskawkę, jedno miejsce pomieści tylko jedną. Poszukaj pustej skrzynki lub takiej ze śliwką z przodu i miejscem na obie.",
         "orangeTitle": "Zwolnij całą skrzynkę",
-        "orange": "Jeśli dwie skrzynki na cztery sztuki mają po dwie pomarańcze, złóż pary razem. Jedna skrzynka będzie pełna, druga wolna.",
+        "orange": "W dwóch skrzynkach z czterema miejscami są po dwie pomarańcze? Przełóż jedną parę do drugiej. Jedna skrzynka będzie pełna, a do drugiej możesz włożyć dowolny owoc.",
         "undoTitle": "Czy cofnięcie ruchu znów ukrywa produkt?",
         "undo": "Nie. W zamówieniach specjalnych na Androidzie przesuń przednią grupę, by zajrzeć za nią. Jeśli utkniesz, cofnij ruch. Grupa wróci, ale odkryty produkt pozostanie widoczny."
       },
@@ -505,28 +511,30 @@
         "Zbierz wszystkie produkty jednego rodzaju w skrzynce, którą zapełnią w całości. Dodatkowe skrzynki mogą zostać puste."
       ],
       "example": [
-        "Przenieś trzy truskawki do czwartej. Wypełnisz skrzynkę, a pustą zachowasz na następny ruch."
+        "Przenieś trzy truskawki do czwartej. Wypełnisz skrzynkę, a pustą zachowasz na następny ruch.",
+        "Zachowaj pustą skrzynkę na wypadek, gdy w jednym rzędzie leżą różne owoce. Jeśli potrzebujesz kiwi schowanego za pomarańczą, odłóż pomarańczę do pustej skrzynki. Przenieś kiwi, a potem poszukaj stałego miejsca dla pomarańczy."
       ],
       "alt": "Trzy truskawki przesuwają się na półkę z jedną truskawką.",
-      "caption": "Przełóż pomarańczę, żeby dostać się do kiwi.",
+      "caption": "Wszystkie cztery truskawki mieszczą się razem. Pusta skrzynka poniżej przyda się w następnym ruchu.",
       "title": "Market Sort – Sortowanie towarów bez instalacji | Potato Jam",
-      "description": "Graj w przeglądarce na Poki lub pobierz grę na Androida. Ułóż truskawki w jednym pudełku i zachowaj puste na kolejny ruch."
+      "description": "Graj w przeglądarce na Poki lub pobierz grę na Androida. Ułóż truskawki w jednym pudełku i zachowaj puste na kolejny ruch.",
+      "question": "Kiedy skorzystać z pustej skrzynki?"
     },
     "bring-me-cakes": {
       "walkthrough": {
         "title": "Wskazówki i rozwiązania poziomów 1–11",
-        "intro": "Zacznij poziom w rozdziale 1 od początku. Przesuń palcem raz na każdą strzałkę i poczekaj, aż Czerwony Kapturek się zatrzyma. Jeśli plansza jest szersza niż wyższa, zaznacz „{landscape}”, aby obrócić mapy i strzałki.",
+        "intro": "Uruchom ponownie poziom z rozdziału 1. Przesuń palcem w kierunku wskazanym przez każdą strzałkę. Po każdym ruchu poczekaj, aż Czerwony Kapturek się zatrzyma. Jeśli grasz na poziomej planszy, zaznacz „{landscape}”, żeby obrócić mapy i strzałki.",
         "landscape": "Układ poziomy",
         "mobile": "Telefon",
         "level": "Poziom {n}",
-        "first": "Najpierw przesuń {dir}",
+        "first": "Najpierw przesuń palcem {dir}",
         "right": "w prawo",
         "up": "w górę",
         "left": "w lewo",
         "down": "w dół",
         "three": "Do wyjścia wystarczą trzy ruchy.",
         "question": "Chcesz poznać tylko pierwszy ruch?",
-        "help": "Rozwiń poziom, aby zobaczyć całą trasę. Na poziomach 6–11 brązowy przycisk na mapie oznacza wariant zwykły, a czerwony z kostkami — trudny.",
+        "help": "Rozwiń poziom, żeby zobaczyć całą trasę. Na poziomach 6–11 brązowy przycisk na mapie oznacza wariant zwykły, a czerwony z kośćmi oznacza wariant trudny.",
         "regular": "Zwykły",
         "hard": "Trudny",
         "start": "Start",
@@ -545,17 +553,19 @@
         "Dotrzyj do wyjścia. Możesz cofnąć ruch lub poprosić babcię o podpowiedź."
       ],
       "example": [
-        "Zaplanuj drogę od końca, zaczynając od ciastka. Znajdź drzewo, które zatrzyma bohaterkę w miejscu skrętu."
+        "Zacznij od ciastka i prześledź trasę wstecz. Gdzie musi się zatrzymać Czerwony Kapturek, żeby dotrzeć do ciastka w linii prostej? Drzewo po drugiej stronie ścieżki może go zatrzymać dokładnie w tym miejscu.",
+        "Wciąż mijasz zakręt? Zanim użyjesz dynamitu, spróbuj podjechać z drugiej strony. Może się okazać, że to właśnie przeszkoda, którą chcesz wysadzić, pozwoli ci skręcić."
       ],
       "alt": "Czerwony Kapturek po lewej, trzy wilki i dwa ciastka w labiryncie.",
-      "caption": "Przed użyciem dynamitu sprawdź, czy przeszkoda przyda się do hamowania.",
+      "caption": "Najpierw znajdź oba ciastka, a potem prześledź drogę od nich do Czerwonego Kapturka.",
       "title": "Bring Me Cakes – Poradnik wideo do poziomów 1–11 | Potato Jam",
-      "description": "Obejrzyj rozwiązania pierwszych 11 poziomów. Sprawdź, jak zatrzymać Czerwonego Kapturka przy drzewie, zebrać ciastka i ominąć wilki."
+      "description": "Obejrzyj rozwiązania pierwszych 11 poziomów. Sprawdź, jak zatrzymać Czerwonego Kapturka przy drzewie, zebrać ciastka i ominąć wilki.",
+      "question": "Jak skręcić we właściwym miejscu?"
     },
     "onet-master": {
       "walkthrough": {
         "title": "Które przedmioty można połączyć?",
-        "intro": "Łącz identyczne przedmioty wolną drogą z najwyżej dwoma skrętami pod kątem prostym. Tu pozostałe płytki się nie ruszają. Czy połączysz zaznaczone truskawki?",
+        "intro": "Możesz połączyć dwa identyczne przedmioty, jeśli droga między nimi jest wolna i skręca najwyżej dwa razy pod kątem prostym. Na tych planszach pozostałe płytki zostają na swoich miejscach. Czy uda ci się połączyć zaznaczone truskawki?",
         "picker": "Przykłady połączeń",
         "two": "Dwa skręty",
         "blocked": "Droga zajęta",
@@ -567,11 +577,11 @@
         "blockedLabel": "Jeszcze nie",
         "blockedTitle": "Jabłka blokują drogę",
         "blockedAlt": "Czerwony krzyżyk oznacza górne z dwóch jabłek na drodze.",
-        "blockedText": "Połącz zaznaczone jabłko z tym tuż pod nim. Teraz między truskawkami wystarczą dwa skręty.",
+        "blockedText": "Drogę blokuje jabłko z krzyżykiem. Połącz je z jabłkiem tuż pod nim. Teraz możesz połączyć truskawki w dwóch skrętach.",
         "longLabel": "O skręt za dużo",
         "longTitle": "Wolna droga nie zawsze wystarczy",
         "longAlt": "W prawo, w dół, w prawo i w dół to trzy skręty.",
-        "longText": "Przerywana linia skręca trzy razy. Połącz najpierw oba awokado w środkowym rzędzie. Teraz przejdź między truskawkami w dół, w prawo i w dół.",
+        "longText": "Przerywana linia skręca trzy razy. Najpierw połącz dwa awokado w środkowym rzędzie. Teraz od jednej truskawki do drugiej możesz przejść w dół, w prawo i znów w dół.",
         "tipTitle": "Zacznij od końca.",
         "tip": "Znajdź wolny rząd lub kolumnę, do której obie płytki mają prostą drogę. Tam połącz końce."
       },
@@ -584,12 +594,14 @@
         "Oczyść planszę. Po ruchu płytki mogą się przesunąć."
       ],
       "example": [
-        "Od truskawki idź w prawo, w dół i w lewo. To trzy odcinki i tylko dwa zakręty."
+        "Policz skręty. Linia między truskawkami biegnie w prawo, w dół i w lewo. To trzy proste odcinki i tylko dwa skręty, więc tę parę można połączyć.",
+        "Jeśli nawet najkrótsza wolna droga wymaga trzech skrętów, najpierw usuń parę, która blokuje przejście. Podpowiedź może ci wskazać przeoczoną parę."
       ],
       "alt": "Żółta linia łączy dwie truskawki.",
-      "caption": "Jeśli potrzeba trzeciego zakrętu, usuń najpierw inną parę.",
+      "caption": "Prześledź żółtą linię od górnej truskawki. Oba skręty wypadają na pustych polach.",
       "title": "Onet Master – Jak połączyć parę w dwóch zakrętach | Potato Jam",
-      "description": "Dwie identyczne płytki nie chcą się połączyć? Prześledź trasę między truskawkami i zobacz, kiedy warto najpierw usunąć inną parę."
+      "description": "Dwie identyczne płytki nie chcą się połączyć? Prześledź trasę między truskawkami i zobacz, kiedy warto najpierw usunąć inną parę.",
+      "question": "Dlaczego nie mogę połączyć płytek?"
     },
     "1010-color-match": {
       "genre": "Kolorowe klocki 10×10",
@@ -618,9 +630,9 @@
         "dropLabel": "Twój ruch",
         "dropTitle": "Wypełnij lukę",
         "dropAlt": "Czwórka między dwiema czwórkami, nad nią i pod nią piątki.",
-        "dropText": "Wstaw czwórkę między niebieskie kości. Wyróżniona kość domyka rząd trzech czwórek za 12 punktów.",
+        "dropText": "Połóż czwórkę między dwiema niebieskimi czwórkami. Zaznaczona kostka uzupełni rząd trzech czwórek i zdobędziesz 12 punktów.",
         "firstLabel": "Pierwsze połączenie",
-        "firstTitle": "Trzy piątki",
+        "firstTitle": "Trzy piątki w jednej kolumnie",
         "firstAlt": "Trzy piątki w kolumnie, nowa pośrodku.",
         "firstText": "W miejscu ruchu powstaje piątka. Trzy piątki łączą się same za kolejne 15 punktów.",
         "lastLabel": "Drugie połączenie",
@@ -628,7 +640,7 @@
         "lastAlt": "Szóstka otoczona ośmioma pustymi polami.",
         "lastText": "Szóstka zostaje pośrodku. Zyskujesz 27 punktów i masz o trzy wolne pola więcej niż przed ruchem.",
         "tipTitle": "Czy potrzebna jest prosta linia?",
-        "tip": "Pasuje też litera L. Każda kość musi mieć wspólny bok z inną z grupy. Sam róg nie wystarczy."
+        "tip": "Kostki mogą też tworzyć literę L. Każda musi stykać się bokiem z co najmniej jedną inną kostką w grupie. Samo zetknięcie rogami nie wystarczy."
       },
       "genre": "Łączenie kostek",
       "card": "Obracaj pary kostek i wywołuj reakcje łańcuchowe.",
@@ -642,12 +654,14 @@
         "Połącz trzy kostki bonusowe, żeby oczyścić sąsiednie pola."
       ],
       "example": [
-        "Połóż czwórkę między dwiema pozostałymi. Jeśli u góry i na dole są piątki, nowa piątka od razu zmieni się w szóstkę."
+        "Na obrazku połóż niebieską czwórkę między dwiema pozostałymi czwórkami. Wszystkie trzy połączą się w piątkę na środkowym polu. Pola nad nią i pod nią są puste, więc na tym ruch się kończy.",
+        "Dotknij dwukrotnie pary kostek, żeby zamienić je miejscami. Zajmiesz te same dwa pola i zdecydujesz, która kostka trafi w lukę."
       ],
       "alt": "Niebieska czwórka trafia w lukę między dwiema czwórkami.",
-      "caption": "Zaplanuj, gdzie zostanie nowa kostka.",
+      "caption": "Na środkowym polu połączysz obie niebieskie kostki jednym ruchem.",
       "title": "Domino Merge! – Jak wywołać reakcję łańcuchową | Potato Jam",
-      "description": "Obróć domino i ustaw trzy kostki z czwórkami obok siebie. Zobacz, jak powstała piątka może od razu połączyć się z dwiema kolejnymi."
+      "description": "Obróć domino i ustaw trzy kostki z czwórkami obok siebie. Zobacz, jak powstała piątka może od razu połączyć się z dwiema kolejnymi.",
+      "question": "Gdzie położyć kostkę?"
     },
     "solitaire-klondike": {
       "genre": "Pasjans Klondike bez reklam",
@@ -708,8 +722,8 @@
     },
     "numbers": {
       "walkthrough": {
-        "title": "Jak znaleźć pary przez luki i między rzędami",
-        "intro": "Szukaj równych liczb lub dwóch o sumie 10. Jeśli coś przeszkadza, najpierw znajdź parę dla tej liczby. Opróżnij rząd w trzech ruchach.",
+        "title": "Jak znaleźć pary rozdzielone pustymi polami lub końcem rzędu",
+        "intro": "Szukaj dwóch takich samych liczb lub dwóch liczb, które w sumie dają 10. Jeśli drogę blokuje inna liczba, najpierw znajdź dla niej parę. Zobacz, jak usunąć cały rząd w trzech ruchach.",
         "gap": "puste pole",
         "selected": "wybrano {n}",
         "move": "Ruch {n}",
@@ -723,7 +737,7 @@
         "breakTitle": "Między rzędami.",
         "break": "Czytaj od lewej. 2 na końcu rzędu i 8 na początku następnego sąsiadują i dają 10.",
         "endsTitle": "Na krańcach.",
-        "ends": "7 i 3 to pierwsza i ostatnia pozostała liczba. Możesz je połączyć mimo innych liczb pomiędzy nimi.",
+        "ends": "Na planszy pierwsza jest teraz 7, a ostatnia 3. Możesz je połączyć, choć między nimi są jeszcze inne liczby.",
         "tipTitle": "Zanim dodasz liczby,",
         "tip": "poszukaj par nad i pod każdą nową luką. Na Androidzie sprawdź też przekątne."
       },
@@ -739,12 +753,14 @@
         "Oczyść planszę. Na Androidzie możesz dodać kopie pozostałych liczb."
       ],
       "example": [
-        "Na Androidzie połączysz żółte dwójki po przekątnej. W obu wersjach sprawdź koniec wiersza i początek następnego."
+        "Na Androidzie tak. Zaznaczone na żółto dwójki stykają się rogami. Na tej samej planszy widać dwie piątki w jednej kolumnie i czwórkę obok szóstki. Możesz usunąć wszystkie trzy pary.",
+        "Zarówno na Androidzie, jak i na Poki ostatnia liczba w rzędzie sąsiaduje z pierwszą w następnym. Możesz nawet połączyć pierwszą i ostatnią z liczb pozostałych na planszy, jeśli są równe lub dają w sumie 10."
       ],
       "alt": "Dwie piątki w pionie i dwie dwójki po przekątnej.",
-      "caption": "Porównaj też pierwszą i ostatnią liczbę na planszy.",
+      "caption": "Piątki spełniają oba warunki. Są równe i dają w sumie 10.",
       "title": "Numbers – Znajdź pary liczb o sumie 10 | Potato Jam",
-      "description": "Skreślaj równe liczby lub pary takie jak 4 i 6. Dowiedz się, kiedy można łączyć liczby przez puste pola i po skosie w wersji na Androida."
+      "description": "Skreślaj równe liczby lub pary takie jak 4 i 6. Dowiedz się, kiedy można łączyć liczby przez puste pola i po skosie w wersji na Androida.",
+      "question": "Czy można łączyć liczby po przekątnej?"
     },
     "onet-paradise": {
       "genre": "Tropikalne pary",
