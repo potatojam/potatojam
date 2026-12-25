@@ -10,19 +10,19 @@
     <div class="walk-panel">
         <p class="walk-label">Move 1</p>
         <h3>Clear the blockers</h3>
-        {{ row('437688', [2,3]) }}
+        {{ row('-437688--', [3,4]) }}
         <p>The 3 and 7 are neighbors and add up to 10. Match them to open a path between the 4 and 6.</p>
     </div>
     <div class="walk-panel">
         <p class="walk-label">Move 2</p>
         <h3>Reach across the gap</h3>
-        {{ row('4--688', [1,4]) }}
-        <p>Now the 4 and 6 can see each other. Empty spaces don’t block a match.</p>
+        {{ row('-4--688--', [2,5]) }}
+        <p>The crosses mark cleared spaces. You can now pair the 4 and 6 across the gap because they add up to 10.</p>
     </div>
     <div class="walk-panel">
         <p class="walk-label">Move 3</p>
         <h3>Match equal numbers</h3>
-        {{ row('----88', [5,6]) }}
+        {{ row('-----88--', [6,7]) }}
         <p>The two eights make a pair because they’re equal. Match them to clear the row.</p>
     </div>
 </div>
@@ -30,17 +30,17 @@
 <div class="walk-grid">
     <div class="number-trick">
         <div>
-            {{ row('9352', [4]) }}
-            {{ row('8416', [1]) }}
+            {{ row('-93-5-1-2', [9]) }}
+            {{ row('8-416--2-', [1]) }}
         </div>
         <p><strong>Across a row break.</strong> Read left to right. The 2 ends one row and the 8 starts the next. They’re neighbors and add up to 10.</p>
     </div>
     <div class="number-trick">
         <div>
-            {{ row('7184', [1]) }}
-            {{ row('953-', [3]) }}
+            {{ row('7--1-84--', [1]) }}
+            {{ row('--95--3--', [7]) }}
         </div>
         <p><strong>Around the board.</strong> The 7 and 3 are the first and last numbers left. They can pair even though other numbers sit between them.</p>
     </div>
 </div>
-<p class="walk-note"><strong>Before adding more numbers,</strong> check the column above and below each new gap. On Android, check diagonals too.</p>
+<p class="walk-note"><strong>Before adding more numbers,</strong> look above and below each new gap for a match. On Android, check diagonals too.</p>

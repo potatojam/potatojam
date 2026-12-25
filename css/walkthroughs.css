@@ -328,8 +328,9 @@
 .number-steps .walk-panel { background: #e8effa; }
 
 .number-row {
-    display: flex;
-    gap: 5px;
+    display: grid;
+    grid-template-columns: repeat(9, minmax(0, 1fr));
+    gap: 3px;
 }
 
 .number-steps .number-row {
@@ -340,19 +341,22 @@
 .number-row b {
     display: grid;
     place-items: center;
-    flex: 1;
     aspect-ratio: 1;
-    font: bold clamp(18px, 2.1vw, 25px)/1 system-ui, sans-serif;
+    font: bold clamp(16px, 1.8vw, 21px)/1 system-ui, sans-serif;
     color: #23395e;
     background: white;
-    border-radius: 9px;
+    border-radius: 5px;
     box-shadow: 0 3px #cfdbee;
 }
 
 .number-row b:empty {
-    background: transparent;
-    border: 2px dashed #afbed5;
+    background: #d3deef;
     box-shadow: none;
+}
+
+.number-row b:empty::before {
+    content: "×";
+    color: #7889a1;
 }
 
 .number-row .number-pair {
@@ -368,7 +372,8 @@
 }
 
 .number-trick > div {
-    width: 178px;
+    flex: 1 1 268px;
+    max-width: 334px;
     padding: 12px 12px 15px;
     background: #e8effa;
     border-radius: 16px;
