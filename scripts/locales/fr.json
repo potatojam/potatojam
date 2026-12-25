@@ -13,13 +13,13 @@
     "heading": "Jeux de logique|et de cartes",
     "intro": "Associez des tuiles, créez des desserts ou faites une partie de solitaire. Jouez sur Poki ou téléchargez un jeu sur votre téléphone.",
     "explore": "Découvrir les jeux",
-    "pick": "Une petite aventure",
+    "pick": "Choisissez votre prochaine aventure",
     "all": "Nos jeux",
     "breakTime": "Une partie pour la pause",
     "feature": "Un conte bien connu",
     "tagline": "Un petit studio plein d’imagination",
     "made": "Les jeux de Potato Jam",
-    "studio": "Nous créons des jeux de réflexion et de cartes pour navigateur, Android et iPhone. Jouez au solitaire ou guidez le Petit Chaperon rouge dans la forêt.",
+    "studio": "Notre petit studio crée des jeux de réflexion et de cartes pour navigateur, Android et iPhone. Faites une partie de solitaire ou guidez le Petit Chaperon rouge à travers un labyrinthe, une glissade à la fois.",
     "wolf": "Loup de conte de fées à lunettes",
     "defold": "Créé avec Defold",
     "contact": "Nous contacter",
@@ -42,8 +42,8 @@
     "walkthrough": "Solution des niveaux 1 à 11",
     "youtube": "Voir sur YouTube"
   },
-  "title": "Potato Jam | Jeux de logique et de cartes",
-  "description": "Associez des tuiles, créez des desserts ou faites une partie de solitaire. Jouez sur Poki ou téléchargez un jeu sur votre téléphone.",
+  "title": "Potato Jam | Jeux de réflexion et de cartes sur mobile et en ligne",
+  "description": "Découvrez Onet Master, Bring Me Cakes et Classic Solitaire Klondike de Potato Jam. Jouez sur Poki ou retrouvez nos jeux sur Android et iPhone.",
   "games": {
     "travel-merge": {
       "walkthrough": {
@@ -280,12 +280,12 @@
         }
       },
       "genre": "Pique-nique sur une île",
-      "card": "Assemblez les goûters et aménagez l’île.",
-      "summary": "Préparez des repas et des accessoires de plage pour les voyageurs. Chaque commande rapporte des pièces.",
+      "card": "Préparez le pique-nique et dépensez vos gains pour explorer l’île.",
+      "summary": "Préparez des en-cas et des accessoires de plage pour les voyageurs. Avec les pièces que rapporte chaque commande, partez à la découverte de l’île.",
       "steps": [
-        "Touchez le panier et consultez les commandes.",
-        "Faites glisser un objet sur un autre identique pour en créer un nouveau.",
-        "Livrez la commande dès qu’elle est prête."
+        "Touchez le panier de pique-nique pour en sortir des provisions. Regardez les commandes au-dessus du plateau.",
+        "Faites glisser un objet sur un autre identique. Avant de fusionner le résultat à son tour, vérifiez si un client le demande.",
+        "Livrez la commande dès que tout est prêt. Les objets disparaissent du plateau et libèrent de la place pour la suite."
       ],
       "example": [
         "Donnez le hamburger et la boisson à la voyageuse à lunettes. Vous gagnez 60 pièces et libérez deux cases.",
@@ -295,7 +295,8 @@
       "caption": "Les coches vertes indiquent les articles déjà prêts. Vous pouvez servir la commande du milieu.",
       "title": "Travel Merge – Combinez les ingrédients du pique-nique | Potato Jam",
       "description": "Ouvrez le panier et préparez les commandes des voyageurs. Découvrez quand servir le burger et la boisson pour gagner 60 pièces et libérer deux cases.",
-      "question": "Faut-il servir le burger ou le fusionner ?"
+      "question": "Faut-il servir le burger ou le fusionner ?",
+      "teaser": "Préparez des pique-niques et explorez l’île."
     },
     "merge-summer": {
       "walkthrough": {
@@ -427,14 +428,14 @@
       },
       "genre": "Café en bord de mer",
       "card": "Servez des gaufres et des glaces aux clients.",
-      "summary": "Fusionnez les desserts du café d’été pour faire de la place aux nouvelles recettes.",
+      "summary": "Deux gaufres nature donnent une gaufre à la confiture. Fusionnez-en deux pour obtenir une gaufre à la banane. Servez vos clients pour agrandir votre café en bord de mer.",
       "videoDescriptions": {
         "u_74sMBdtQw": "Dans Merge Summer, deux gaufres à la confiture donnent une gaufre à la banane. Fusionnez des desserts identiques, servez vos clients et dépensez vos pièces pour agrandir votre café en bord de mer."
       },
       "steps": [
-        "Regardez les commandes au comptoir.",
-        "Fusionnez deux gaufres à la confiture pour obtenir une gaufre à la banane.",
-        "Servez les desserts et dépensez vos pièces pour enlever les plantes."
+        "Les dessins au-dessus du comptoir indiquent les desserts et les boissons que chaque client souhaite commander.",
+        "Faites glisser deux produits identiques l’un sur l’autre pour découvrir une recette. Arrêtez dès que vous obtenez le produit demandé.",
+        "Servez la commande et utilisez les pièces gagnées pour dégager les cases couvertes de végétation."
       ],
       "example": [
         "Vous avez 145 pièces. La commande de droite en rapporte 12. Avec 157 pièces, vous pouvez ouvrir la case du haut à 150.",
@@ -444,7 +445,8 @@
       "caption": "Comparez le prix des cases vertes au nombre de pièces affiché au-dessus du comptoir.",
       "title": "Merge Summer – Fusionnez les desserts du café | Potato Jam",
       "description": "Assemblez deux gaufres pour créer un nouveau dessert. Quelle commande servir en premier pour débloquer une case dans votre café en bord de mer ?",
-      "question": "Comment libérer une case plus vite ?"
+      "question": "Comment libérer une case plus vite ?",
+      "teaser": "Servez des desserts au bord de la mer."
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -466,15 +468,15 @@
         "tip": "Si une paire proche ouvre un passage, retirez-la puis cherchez des joyaux identiques de part et d’autre. En Marathon, les longs trajets remplissent aussi la jauge de vie supplémentaire."
       },
       "genre": "Mah-jong de pierres précieuses",
-      "card": "Reliez les joyaux identiques pour gagner des étoiles.",
+      "card": "Reliez les joyaux identiques par de longs chemins pour gagner plus d’étoiles.",
       "summary": "Plus le chemin entre deux joyaux est long, plus vous gagnez d’étoiles. Essayez le défi quotidien du calendrier ou le marathon.",
       "videoDescriptions": {
         "kkb_c6ugJWs": "Pouvez-vous relier deux tuiles identiques avec une ligne qui change de direction deux fois au maximum ? Dans King of Mahjong, les longs trajets rapportent plus d’étoiles. La paire la plus proche n’est donc pas toujours le meilleur choix."
       },
       "steps": [
-        "Choisissez deux joyaux identiques.",
-        "Reliez-les sans traverser de tuile et avec deux virages à angle droit au maximum.",
-        "Retirez toutes les paires."
+        "Choisissez deux joyaux identiques. Suivez les cases vides entre eux à l’horizontale ou à la verticale.",
+        "Le chemin peut faire deux angles droits au maximum. Si un joyau bloque le passage, essayez de l’associer à son double d’abord.",
+        "Éliminez toutes les paires. Le calendrier propose un plateau par jour. En marathon, essayez d’en terminer le plus possible à la suite."
       ],
       "example": [
         "Depuis le joyau rouge du haut, descendez, tournez à gauche puis redescendez vers le second.",
@@ -482,9 +484,11 @@
       ],
       "alt": "Une traînée d’étoiles relie deux joyaux rouges.",
       "caption": "La rangée vide au milieu permet un long trajet avec seulement deux virages.",
-      "title": "King of Mahjong – Reliez les tuiles pour des étoiles | Potato Jam",
+      "title": "King of Mahjong – Reliez les tuiles et gagnez des étoiles | Potato Jam",
       "description": "Reliez les deux gemmes rouges en deux virages au maximum. Découvrez comment un trajet plus long peut vous rapporter davantage d’étoiles.",
-      "question": "Comment gagner plus d’étoiles ?"
+      "question": "Comment gagner plus d’étoiles ?",
+      "teaser": "Allongez vos trajets pour gagner des étoiles.",
+      "shareDescription": "Allongez vos trajets pour gagner des étoiles."
     },
     "market-sort": {
       "walkthrough": {
@@ -500,15 +504,15 @@
         "undo": "Non. Dans les commandes spéciales sur Android, déplacez le groupe de devant pour voir derrière. Si vous êtes bloqué, touchez Annuler. Le groupe revient et l’article découvert reste visible."
       },
       "genre": "Jeu de tri de produits",
-      "card": "Rangez chaque sorte de fruit dans sa caisse.",
+      "card": "Triez les courses en rangeant un seul type de produit par caisse.",
       "summary": "Triez les courses dans votre navigateur sur Poki sans installation ou téléchargez le jeu sur Android.",
       "videoDescriptions": {
         "wMdCfC7zNIc": "Pouvez-vous ranger toutes les courses dans Market Sort sans manquer de place ? Mettez un seul type de produit par caisse et choisissez le bon moment pour utiliser la dernière caisse vide."
       },
       "steps": [
-        "Sélectionnez le groupe à l’avant d’une caisse.",
+        "Sélectionnez le groupe à l’avant d’une caisse. Pour atteindre les produits du fond, vous devez d’abord libérer le passage.",
         "Choisissez une caisse vide ou une caisse avec le même produit à l’avant. Seuls les articles qui tiennent dans la caisse sont déplacés.",
-        "Regroupez tous les articles d’un même type dans une caisse de la bonne taille. Les caisses en trop peuvent rester vides."
+        "Rangez tous les produits d’un même type dans une caisse à leur taille. Les caisses en trop peuvent rester vides. Dans les commandes spéciales sur Android, déplacez les produits de devant pour dévoiler les autres."
       ],
       "example": [
         "Rapprochez les trois fraises de la fraise isolée. Vous remplissez une caisse tout en gardant la caisse vide pour le coup suivant.",
@@ -518,7 +522,8 @@
       "caption": "Les quatre fraises tiennent ensemble. La caisse du dessous reste libre.",
       "title": "Market Sort – Jeu de tri gratuit sans installation | Potato Jam",
       "description": "Jouez sur Poki dans votre navigateur ou téléchargez la version Android. Rangez les fraises ensemble pour garder une caisse vide au prochain coup.",
-      "question": "Quand utiliser la caisse vide ?"
+      "question": "Quand utiliser la caisse vide ?",
+      "teaser": "Triez vos courses, un produit par caisse."
     },
     "bring-me-cakes": {
       "walkthrough": {
@@ -541,16 +546,16 @@
         "swipes": "Gestes · {n}"
       },
       "genre": "Labyrinthe de conte de fées",
-      "card": "Aidez le Petit Chaperon rouge à éviter les loups.",
-      "summary": "Ramassez les gâteaux de grand-mère dans la forêt. Retrouvez la solution des niveaux 1 à 11 en vidéo.",
+      "card": "Évitez les loups et apportez les gâteaux à Grand-mère.",
+      "summary": "Grand-mère attend ses gâteaux. Le Petit Chaperon rouge glisse tout droit jusqu’à ce qu’un obstacle l’arrête. Saurez-vous lui faire éviter les loups ?",
       "videoDescriptions": {
         "KaEW52ApZgs": "Le Petit Chaperon rouge glisse jusqu’à ce qu’un obstacle l’arrête. Dans Bring Me Cakes, servez-vous des arbres et des rochers pour tourner au bon endroit, évitez les loups et apportez les gâteaux à Grand-mère.",
         "xci9liX4SRY": "Vous bloquez dans Bring Me Cakes ? Suivez cette solution des niveaux 1 à 11. Repérez où le Petit Chaperon rouge s’arrête après chaque glissade pour préparer le prochain virage et ramasser les gâteaux."
       },
       "steps": [
-        "Balayez dans l’une des quatre directions. L’héroïne glisse jusqu’au prochain obstacle.",
-        "Passez sur les gâteaux et surveillez les loups.",
-        "Rejoignez la sortie. Vous pouvez annuler un coup ou demander un indice à grand-mère."
+        "Balayez l’écran vers le haut, le bas, la gauche ou la droite. Repérez l’arbre ou le rocher qui arrêtera le Petit Chaperon rouge.",
+        "Passez sur les gâteaux pour les ramasser. Après chaque coup, vérifiez où les loups se sont déplacés.",
+        "Rejoignez la sortie avec les gâteaux. Vous pouvez annuler un coup, demander un indice à Grand-mère ou faire sauter un obstacle à la dynamite."
       ],
       "example": [
         "Remontez le chemin à partir du gâteau. Cherchez l’arbre qui arrête le Petit Chaperon rouge juste où il faut pour tourner.",
@@ -560,7 +565,8 @@
       "caption": "Repérez les deux gâteaux, puis remontez le chemin jusqu’au Petit Chaperon rouge.",
       "title": "Bring Me Cakes – Solution vidéo des niveaux 1 à 11 | Potato Jam",
       "description": "Suivez le Petit Chaperon rouge dans le labyrinthe. Voyez où vous arrêter pour tourner, ramasser les gâteaux et éviter les loups dans les 11 premiers niveaux.",
-      "question": "Comment prendre un virage ?"
+      "question": "Comment prendre un virage ?",
+      "teaser": "Trouvez votre chemin dans un labyrinthe enchanté."
     },
     "onet-master": {
       "walkthrough": {
@@ -587,11 +593,11 @@
       },
       "genre": "Jeu de paires en ligne",
       "card": "Reliez les images identiques en deux virages maximum.",
-      "summary": "Sur Poki, retrouvez les paires de fruits, de friandises et de pierres précieuses.",
+      "summary": "Sur Poki, retrouvez les paires de fruits, de friandises et de pierres précieuses. Voyez-vous comment relier les deux fraises de l’image ?",
       "steps": [
-        "Touchez deux images identiques.",
+        "Touchez une tuile, puis une autre qui porte le même dessin. Il suffit de choisir les deux extrémités.",
         "Cherchez un chemin libre avec au plus deux angles droits.",
-        "Videz le plateau. Les tuiles peuvent glisser après chaque coup."
+        "Retirez toutes les paires. Sur certains plateaux, les tuiles glissent après chaque coup. Repérez les nouveaux passages avant de rejouer."
       ],
       "example": [
         "Partez de la fraise vers la droite, descendez puis tournez à gauche. Cela fait trois segments et seulement deux virages.",
@@ -601,7 +607,8 @@
       "caption": "Suivez le trait jaune depuis la fraise du haut. Les deux virages se trouvent sur des cases libres.",
       "title": "Onet Master – Comment relier deux tuiles identiques ? | Potato Jam",
       "description": "Deux fruits identiques restent bloqués ? Suivez le tracé entre les fraises et comptez les virages pour découvrir quelles paires retirer sur Poki.",
-      "question": "Pourquoi mes tuiles ne se relient-elles pas ?"
+      "question": "Pourquoi mes tuiles ne se relient-elles pas ?",
+      "teaser": "Reliez les tuiles en deux virages maximum."
     },
     "1010-color-match": {
       "genre": "Blocs de couleur 10×10",
@@ -611,17 +618,20 @@
         "XbF5cL9NNI8": "Placez des formes sur la grille de 10×10 de 1010 Color Match. Reliez par les côtés au moins trois blocs de même couleur pour les effacer. Pouvez-vous éliminer deux couleurs en un coup ?"
       },
       "steps": [
-        "Faites glisser une forme sur les cases libres.",
-        "Trois blocs ou plus de même couleur qui se touchent par les côtés disparaissent.",
-        "Essayez d’éliminer deux couleurs à la fois."
+        "Faites glisser une forme sur la grille de 10×10. Il faut une case libre pour chacun de ses blocs.",
+        "Au moins trois blocs de même couleur qui se touchent par les côtés disparaissent, même si le groupe forme un coude. Les contacts par les coins ne comptent pas.",
+        "Complétez deux groupes de couleurs différentes avec une seule pièce pour faire un combo et dégager de la place."
       ],
       "example": [
-        "Placez le carré bleu au-dessus de l’un des deux blocs bleus contenant des gemmes violettes. Le trio libère les deux gemmes."
+        "Près du centre, deux blocs bleus contenant des gemmes violettes se touchent. Posez le carré bleu juste au-dessus de l’un d’eux. Le groupe de trois disparaît et vous récupérez les deux gemmes.",
+        "Un carré seul se glisse dans les espaces étroits. Avant de l’utiliser dans une grande zone libre, cherchez une paire qu’une pièce plus large ne pourrait pas atteindre."
       ],
-      "alt": "Deux blocs bleus avec des gemmes au centre de la grille.",
-      "caption": "Les contacts par les coins ne comptent pas.",
+      "alt": "Grille de 10×10 avec deux blocs bleus contenant des gemmes au centre et un carré bleu sous la grille.",
+      "caption": "Les compteurs au-dessus du plateau indiquent qu’il faut récupérer six caisses et huit gemmes dans cet événement sur Android.",
       "title": "1010 Color Match – Combos de blocs sur grille 10×10 | Potato Jam",
-      "description": "Faites se toucher par les côtés trois blocs de même couleur. Voyez où poser un seul carré bleu pour récupérer les deux gemmes violettes."
+      "description": "Faites se toucher par les côtés trois blocs de même couleur. Voyez où poser un seul carré bleu pour récupérer les deux gemmes violettes.",
+      "teaser": "Emboîtez des formes colorées sur une grille.",
+      "question": "Où placer le carré bleu isolé ?"
     },
     "domino-merge": {
       "walkthrough": {
@@ -649,9 +659,9 @@
         "b4sczb-Lhhg": "Dans Domino Merge!, trois 4 fusionnent pour former un 5. Si ce dé touche deux autres 5, vous pouvez obtenir un 6 dans le même coup. Faites pivoter le domino avant de le poser pour préparer une réaction en chaîne."
       },
       "steps": [
-        "Touchez la paire pour la faire pivoter avant de la poser.",
-        "Au moins trois dés identiques côte à côte donnent un dé avec un point de plus.",
-        "Trois dés bonus libèrent les cases voisines."
+        "Faites glisser un dé ou un domino sur la grille. Touchez le domino avant de le poser pour le faire pivoter.",
+        "Au moins trois dés identiques qui se touchent fusionnent en un dé avec un point de plus. Les autres cases se libèrent.",
+        "Préparez une nouvelle combinaison autour de ce dé. Réunissez trois dés bonus pour dégager les cases voisines."
       ],
       "example": [
         "Sur l’image, glissez le 4 bleu entre les deux autres. Les trois dés fusionnent en un 5 au centre. Les cases au-dessus et en dessous sont vides, donc la fusion s’arrête là.",
@@ -660,8 +670,9 @@
       "alt": "Un quatre bleu se glisse entre deux autres quatre.",
       "caption": "La case centrale permet de relier les deux dés bleus en un seul coup.",
       "title": "Domino Merge! – Déclencher une réaction en chaîne | Potato Jam",
-      "description": "Faites pivoter le domino avant de le poser. Alignez trois dés de valeur 4 pour obtenir un 5, puis un 6 dans la foulée.",
-      "question": "Où poser le dé ?"
+      "description": "Faites pivoter le domino avant de le poser. Alignez trois 4 pour former un 5 et voyez comment le placer entre deux autres 5 pour obtenir un 6.",
+      "question": "Où poser le dé ?",
+      "teaser": "Faites pivoter les dés pour enchaîner les fusions."
     },
     "solitaire-klondike": {
       "genre": "Solitaire Klondike sans publicité",
@@ -671,15 +682,16 @@
         "7wReXN7ZBpI": "Jouez à Classic Solitaire Klondike hors ligne et sans publicité sur Android et iPhone. Ce jeu de cartes gratuit prend peu de place. Piochez une ou trois cartes et rangez chaque couleur de l’as au roi."
       },
       "steps": [
-        "Dans les sept colonnes, alternez rouge et noir en ordre décroissant.",
-        "Retournez les cartes cachées et piochez. Seul un roi peut commencer une colonne vide.",
-        "Formez quatre piles de l’as au roi, une par famille."
+        "Dans les sept colonnes, posez chaque carte sur une carte de la valeur juste au-dessus, en alternant rouge et noir. Vous pouvez déplacer une suite entière déjà ordonnée.",
+        "Retournez les cartes découvertes et piochez au besoin. Une colonne vide ne peut accueillir qu’un roi ou une suite commençant par un roi.",
+        "Posez chaque as sur une pile distincte. Ajoutez le deux de la même famille (pique, cœur, carreau ou trèfle), puis le trois et ainsi de suite jusqu’à ce que les quatre rois soient en haut des piles."
       ],
       "example": [
-        "Posez le trois de carreau sur le quatre de pique de la deuxième colonne. Le quatre de carreau est également rouge, il ne convient donc pas."
+        "Deux quatre sont visibles. Posez le trois de carreau sur le quatre de pique de la deuxième colonne. Le quatre de carreau est rouge comme le trois, il ne peut donc pas le recevoir.",
+        "Ce coup dévoile une carte face cachée. Retournez-la avant de piocher. Si vous aimez prévoir plusieurs coups, essayez la pioche à trois cartes sur mobile."
       ],
-      "alt": "Le trois de carreau dans la troisième colonne et deux quatre visibles.",
-      "caption": "Essayez de révéler une carte avant de piocher.",
+      "alt": "Le quatre de pique est dans la deuxième colonne, le trois de carreau dans la troisième et un autre quatre dans la sixième.",
+      "caption": "Pour choisir entre les deux quatre, vérifiez la valeur des cartes et alternez rouge et noir.",
       "title": "Classic Solitaire Klondike – Solitaire sans publicité | Potato Jam",
       "description": "Jouez gratuitement sur Android ou iPhone avec une appli légère, sans publicité. Découvrez les règles du Klondike et la pioche à une ou trois cartes.",
       "question": "Sur quel quatre poser le trois de carreau ?",
@@ -691,7 +703,7 @@
         },
         "king": {
           "question": "Quel roi placer dans la colonne vide ?",
-          "answer": "Essayez le roi de pique de la cinquième colonne. Vous pourrez alors retourner la carte du dessous. Le roi de carreau de la défausse convient aussi, mais cette carte restera cachée."
+          "answer": "Les deux conviennent. Déplacez d’abord le roi de pique de la cinquième colonne pour retourner la carte qu’il recouvre. Vous garderez le roi de carreau pour une autre colonne vide."
         },
         "draw": {
           "question": "Faut-il piocher une ou trois cartes ?",
@@ -701,24 +713,28 @@
           "question": "Peut-on jouer gratuitement hors ligne et sans publicité ?",
           "answer": "Oui. L’application pour Android et iPhone prend peu de place. Une fois installée, elle permet de jouer avec les deux types de pioche hors ligne et sans publicité. Avec une connexion, jouez à Solitaire Klondike 2.0 sur Poki dans votre navigateur, sans installation."
         }
-      }
+      },
+      "teaser": "Jouez hors ligne et sans pub dans une appli légère."
     },
     "color-merge-lines": {
       "genre": "Fusion de points colorés",
       "card": "Alignez les mêmes chiffres ou formez un L.",
       "summary": "Déplacez les points par les cases libres. Le nouveau chiffre reste sur la case d’arrivée.",
       "steps": [
-        "Sélectionnez un point puis une case vide accessible.",
-        "Reliez au moins trois points identiques par les côtés.",
-        "Ils fusionnent en un seul point portant le chiffre suivant."
+        "Choisissez un point et une case vide. Le trajet entre les deux doit être libre.",
+        "Réunissez par les côtés au moins trois points de même couleur portant le même numéro. Ils peuvent former une ligne ou un L.",
+        "Le point de valeur supérieure apparaît sur la case d’arrivée. Essayez de le placer à côté d’autres points de sa nouvelle couleur."
       ],
       "example": [
-        "Glissez le 1 rouge dans l’espace à droite. Si le centre reste libre, déplacez-y le 2 jaune en bas à gauche. Les trois 2 forment un 3 bleu."
+        "Faites glisser le 1 rouge dans l’espace à droite. Les trois points rouges fusionnent en un 2 jaune.",
+        "Si le centre reste libre, glissez-y le 2 jaune du coin inférieur gauche. Il touche le 2 du haut et le nouveau 2 à droite. Les trois points forment un L et fusionnent en un 3 bleu au centre."
       ],
-      "alt": "Des 1 rouges à droite et deux 2 jaunes.",
-      "caption": "Surveillez les nouveaux points qui apparaissent.",
+      "alt": "Un 1 rouge glisse entre deux autres à droite. Les deux 2 jaunes se trouvent en haut au centre et en bas à gauche.",
+      "caption": "Avant de compter sur la case centrale, vérifiez où les prochains points apparaîtront.",
       "title": "Color Merge Lines – Fusionner les points numérotés | Potato Jam",
-      "description": "Gardez le passage vers le centre ouvert et réunissez trois points rouges portant le chiffre 1. Deux coups suffisent pour obtenir un 3 bleu."
+      "description": "Gardez le passage vers le centre ouvert et réunissez trois points rouges portant le chiffre 1. Deux coups suffisent pour obtenir un 3 bleu.",
+      "teaser": "Faites glisser les points de même valeur pour les réunir.",
+      "question": "Comment obtenir un 3 bleu en deux coups ?"
     },
     "numbers": {
       "walkthrough": {
@@ -741,16 +757,16 @@
         "tipTitle": "Avant d’ajouter des nombres,",
         "tip": "cherchez une paire au-dessus et au-dessous de chaque nouveau vide. Sur Android, vérifiez aussi les diagonales."
       },
-      "genre": "Paires de chiffres",
+      "genre": "Paires de nombres",
       "card": "Trouvez des chiffres identiques ou dont la somme fait dix.",
-      "summary": "Retirez deux 5 ou un 4 et un 6. Quelle paire vous permettra de continuer ?",
+      "summary": "Associez un 6 à un autre 6 ou à un 4. Quel choix vous ouvre la voie vers la prochaine paire ?",
       "videoDescriptions": {
         "w70mSlYvPuw": "Avec quel chiffre associeriez-vous un 6, un autre 6 ou un 4 ? Dans Numbers, les deux fonctionnent. Reliez deux nombres identiques ou deux nombres dont la somme fait 10. Cherchez aussi des paires de part et d’autre des cases vides."
       },
       "steps": [
-        "Cherchez sur la même ligne ou dans la même colonne.",
-        "Seules des cases vides peuvent séparer les chiffres.",
-        "Videz la grille. Sur Android, vous pouvez ajouter une copie des chiffres restants."
+        "Cherchez deux nombres identiques ou dont la somme vaut 10. Commencez par les voisins sur une ligne ou une colonne.",
+        "Vous pouvez aussi associer deux nombres séparés uniquement par des cases vides.",
+        "Videz la grille. Sur Android, à court de paires, vous pouvez ajouter une copie de chaque nombre restant."
       ],
       "example": [
         "Oui, sur Android. Les deux 2 surlignés en jaune se touchent par un coin. Vous pouvez aussi associer les deux 5 de la même colonne, ainsi que le 4 et le 6 côte à côte.",
@@ -760,41 +776,48 @@
       "caption": "Les deux 5 remplissent les deux conditions. Ils sont égaux et leur somme vaut 10.",
       "title": "Numbers – Paires de nombres et sommes de 10 | Potato Jam",
       "description": "Barrez deux nombres identiques ou deux nombres dont la somme vaut 10. Repérez les paires séparées par des cases vides et les diagonales sur Android.",
-      "question": "Peut-on associer des nombres en diagonale ?"
+      "question": "Peut-on associer des nombres en diagonale ?",
+      "teaser": "Associez des nombres égaux ou faites dix."
     },
     "onet-paradise": {
       "genre": "Paires tropicales",
       "card": "Trouvez les paires à votre rythme ou contre la montre.",
       "summary": "Reliez des motifs de plage sur Poki. La version Android est éditée par ProGamesLab.",
       "steps": [
-        "Choisissez deux tuiles identiques.",
-        "Tracez un chemin libre avec deux virages maximum, même à l’extérieur du plateau.",
-        "Retirez toutes les paires pour terminer le niveau."
+        "Choisissez deux tuiles identiques, par exemple deux coquillages côte à côte.",
+        "Trouvez un chemin libre avec deux angles droits maximum. Vous pouvez longer la bordure vide autour des tuiles.",
+        "Retirez toutes les paires pour terminer le niveau. Chaque paire éliminée ouvre de nouveaux passages au centre."
       ],
       "example": [
-        "Sur Poki, Normal propose des niveaux, Leisure continue tant qu’il reste des coups et Time démarre à 60 secondes. Sur Android, essayez le marathon."
+        "Sur Poki, avancez de niveau en niveau en mode Normal. En mode Leisure, enchaînez les plateaux tant qu’il reste des coups. En mode Time, vous commencez avec 60 secondes et chaque paire vous fait gagner du temps.",
+        "Sur Android, choisissez entre Levels, Marathon et Time. En mode Marathon, le temps est illimité et vous gagnez une vie en remplissant la jauge de points."
       ],
-      "alt": "Une ligne jaune passe au-dessus de deux ancres.",
-      "caption": "Montez, tournez sur le côté puis redescendez vers l’autre ancre.",
-      "title": "Onet Paradise – Quel mode de jeu de paires choisir ? | Potato Jam",
-      "description": "Reliez les ancres en passant par le bord du plateau. Comparez les trois modes sur Poki pour jouer à votre rythme ou contre la montre."
+      "alt": "Une ligne jaune relie deux ancres en passant par la rangée vide du haut.",
+      "caption": "Montez, longez la rangée du haut puis redescendez vers l’autre ancre sans traverser de tuile.",
+      "title": "Onet Paradise – Quel mode de jeu choisir ? | Potato Jam",
+      "description": "Reliez les ancres en passant par le bord du plateau. Comparez les trois modes sur Poki pour jouer à votre rythme ou contre la montre.",
+      "teaser": "Trouvez les paires tropicales contre la montre.",
+      "question": "Quel mode de jeu choisir ?"
     },
     "monster-duo": {
       "genre": "Monstres de la forêt",
       "card": "Retrouvez les jumeaux pour redonner vie à la forêt.",
-      "summary": "Sur Poki, aidez chaque esprit de la forêt à trouver son double.",
+      "summary": "Chaque petit monstre est un esprit de la forêt. Retrouvez son double pour redonner vie aux bois, une paire à la fois.",
       "steps": [
-        "Comparez les couleurs et comptez les yeux.",
-        "Reliez la paire par un chemin libre avec deux virages maximum.",
-        "Videz le plateau pour découvrir de nouveaux esprits."
+        "Choisissez un monstre et cherchez le même visage sur le plateau. Si deux créatures se ressemblent, comptez leurs yeux.",
+        "Reliez les deux monstres par un chemin libre avec deux virages maximum. Un passage entre les groupes peut vous aider à traverser le plateau.",
+        "Videz le plateau et terminez d’autres niveaux pour découvrir les esprits de la forêt."
       ],
       "example": [
-        "Les monstres violets à trois yeux se rejoignent en trois segments par le passage central. Les deux orange à droite se touchent et se relient en ligne droite."
+        "Repérez les deux monstres violets à trois yeux. Le passage entre les groupes permet de les relier en trois segments de droite.",
+        "À droite, les deux monstres orange se touchent. Reliez-les en ligne droite, puis cherchez un nouveau passage par les cases libérées."
       ],
-      "alt": "Deux groupes de monstres séparés par un couloir.",
-      "caption": "Cherchez de nouveaux passages après chaque paire.",
+      "alt": "Une ligne relie les monstres violets par le passage central. Deux monstres orange se touchent à droite.",
+      "caption": "Le couloir étroit du milieu permet de relier des monstres situés de part et d’autre du plateau.",
       "title": "Monster Duo – Reliez les monstres par paires | Potato Jam",
-      "description": "Comptez les yeux des créatures de la forêt pour retrouver les jumeaux. Suivez le chemin entre les monstres violets en deux virages."
+      "description": "Comptez les yeux des créatures de la forêt pour retrouver les jumeaux. Suivez le chemin entre les monstres violets en deux virages.",
+      "teaser": "Réunissez les monstres pour sauver la forêt.",
+      "question": "Quelle paire retirer en premier ?"
     }
   }
 }
