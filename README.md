@@ -162,7 +162,7 @@ The examples use the English Google Play listings reviewed on 24 December 2026 a
 | King of Mahjong | [Onet Puzzle](https://play.google.com/store/apps/details?id=com.potatojam.onet.mahjong.king) | 2 |
 | Market Sort | [Goods Match](https://play.google.com/store/apps/details?id=com.potatojam.market.sort) | 1 |
 | Bring Me Cakes | [Fairy Maze](https://play.google.com/store/apps/details?id=com.bringmecakes) | 1 |
-| Onet Master | Studio project `onet-master/store-listings/google-play/onet-master.json` | `02-match-pairs.png` |
+| Onet Master | [Tile Match Puzzle](https://play.google.com/store/apps/details?id=com.potatojam.onetmaster) (verified 25 December 2026) | `02-match-pairs.png` |
 | 1010 Color Match | [Block Puzzle](https://play.google.com/store/apps/details?id=com.potatojam.colormatch1010) | 2 |
 | Domino Merge! | [Dice Puzzle](https://play.google.com/store/apps/details?id=com.potatojam.dominomerge) | 1 |
 | Classic Solitaire Klondike | [Classic Solitaire Klondike](https://play.google.com/store/apps/details?id=com.potatojam.classic.solitaire.klondike) | 1 |
@@ -171,7 +171,7 @@ The examples use the English Google Play listings reviewed on 24 December 2026 a
 | Onet Paradise | [Connect 2 Tiles](https://play.google.com/store/apps/details?id=com.potatojam.onet_paradise.match_two_tiles) | 2 |
 | Monster Duo | [Onet Monster Duo](https://play.google.com/store/apps/details?id=com.potatojam.onet.monster.duo) | 2 |
 
-ProGamesLab publishes the last two Android listings. Onet Paradise retains its existing Android link with a publisher credit. Monster Duo links to the web game. Travel Merge and Onet Master use studio materials and link to Poki until their public mobile listings can be verified.
+ProGamesLab publishes the last two Android listings. Onet Paradise retains its existing Android link with a publisher credit. Monster Duo links to the web game. Travel Merge uses studio materials and links to Poki until its public mobile listing can be verified.
 
 ## Legal pages
 

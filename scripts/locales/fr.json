@@ -591,9 +591,9 @@
         "tipTitle": "Partez de la fin.",
         "tip": "Cherchez une ligne ou colonne libre que les deux tuiles peuvent atteindre en ligne droite. Reliez les extrémités à cet endroit."
       },
-      "genre": "Jeu de paires en ligne",
+      "genre": "Jeu de paires",
       "card": "Reliez les images identiques en deux virages maximum.",
-      "summary": "Sur Poki, retrouvez les paires de fruits, de friandises et de pierres précieuses. Voyez-vous comment relier les deux fraises de l’image ?",
+      "summary": "Téléchargez Onet Master sur Android ou jouez en ligne sur Poki. Reliez les tuiles identiques pour vider le plateau. La ligne peut faire deux virages au maximum.",
       "steps": [
         "Touchez une tuile, puis une autre qui porte le même dessin. Il suffit de choisir les deux extrémités.",
         "Cherchez un chemin libre avec au plus deux angles droits.",
@@ -606,7 +606,7 @@
       "alt": "Une ligne jaune relie deux fraises.",
       "caption": "Suivez le trait jaune depuis la fraise du haut. Les deux virages se trouvent sur des cases libres.",
       "title": "Onet Master – Comment relier deux tuiles identiques ? | Potato Jam",
-      "description": "Deux fruits identiques restent bloqués ? Suivez le tracé entre les fraises et comptez les virages pour découvrir quelles paires retirer sur Poki.",
+      "description": "Jouez à Onet Master sur Android ou sur Poki. Découvrez comment relier deux tuiles en deux virages maximum et dégager le passage pour la paire suivante.",
       "question": "Pourquoi mes tuiles ne se relient-elles pas ?",
       "teaser": "Reliez les tuiles en deux virages maximum."
     },

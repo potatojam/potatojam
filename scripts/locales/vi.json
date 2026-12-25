@@ -591,9 +591,9 @@
         "tipTitle": "Thử tìm từ cuối đường.",
         "tip": "Tìm hàng hoặc cột trống mà cả hai ô đều có thể đi thẳng tới. Nối hai đầu tại đó."
       },
-      "genre": "Game nối hình trực tuyến",
+      "genre": "Game nối hình",
       "card": "Nối hai hình giống nhau với tối đa hai lần rẽ.",
-      "summary": "Chơi Onet Master trên Poki. Nối từng cặp trái cây, bánh kẹo và đá quý để dọn hết bàn chơi. Bạn có thấy đường nối hai quả dâu tây trong hình không?",
+      "summary": "Tải Onet Master cho Android hoặc chơi trên trình duyệt tại Poki. Nối các ô giống nhau để dọn hết bàn chơi. Đường nối chỉ được rẽ tối đa hai lần.",
       "steps": [
         "Chạm vào một ô rồi chạm vào ô khác có cùng hình. Bạn chỉ cần chọn điểm đầu và điểm cuối.",
         "Đường nối không được đi xuyên qua ô có hình khác. Đường có thể đi thẳng hoặc rẽ vuông góc một hay hai lần.",
@@ -606,7 +606,7 @@
       "alt": "Đường màu vàng nối hai quả dâu.",
       "caption": "Lần theo đường màu vàng từ quả dâu phía trên. Cả hai chỗ rẽ đều nằm trong ô trống.",
       "title": "Onet Master – Cách nối cặp hình với tối đa hai lần rẽ | Potato Jam",
-      "description": "Vì sao hai ô giống nhau lại không nối được? Lần theo đường nối hai quả dâu tây và đếm số lần rẽ trước khi chơi trên Poki.",
+      "description": "Chơi Onet Master trên Android hoặc Poki. Xem cách nối hai ô với tối đa hai lần rẽ và cách loại bỏ một cặp để mở đường cho cặp tiếp theo.",
       "question": "Vì sao không nối được hai hình giống nhau?",
       "teaser": "Nối hai hình giống nhau với tối đa hai lần rẽ."
     },

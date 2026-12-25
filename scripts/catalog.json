@@ -89,6 +89,7 @@
     "name": "Onet Master",
     "path": "/onet-master.html",
     "stores": {
+      "google-play": "https://play.google.com/store/apps/details?id=com.potatojam.onetmaster&referrer=utm_source%3Dpotatojam",
       "poki-light": "https://poki.com/en/g/onet-master"
     },
     "related": [
