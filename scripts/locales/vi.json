@@ -50,15 +50,15 @@
         "title": "Làm sao tạo các món trong đơn hàng?",
         "intro": "Tìm hình món cần giao trong các nhóm dưới đây. Số trong mỗi hàng chỉ bậc của món. Ghép hai món giống nhau để tạo món kế tiếp.",
         "foodTitle": "Đồ uống và bánh mì kẹp",
-        "food": "Chạm giỏ bậc 4 để lấy ly, món đầu tiên của hàng đồ uống lạnh. Sau khi mở khóa bánh mì kẹp, giỏ bậc 5 cũng có thể cho bánh mì xúc xích. Hai bánh mì kẹp dài bậc 4 tạo thành một bánh burger.",
+        "food": "Chạm vào giỏ bậc 4 để lấy ly. Đây là món đầu tiên trong dãy đồ uống lạnh. Sau khi mở khóa bánh mì kẹp, bạn còn có thể lấy bánh mì xúc xích từ giỏ bậc 5. Ghép hai chiếc bánh mì kẹp dài bậc 4 để làm burger.",
         "bagsTitle": "Túi và phao bơi",
-        "bags": "Chạm xe máy bậc 4 để lấy túi. Ghép hai xe máy thành ô tô xanh. Chạm ô tô để có cơ hội nhận vịt vàng, chiếc phao đầu tiên. Hai phao cứu sinh đỏ trắng tạo thành hồng hạc.",
+        "bags": "Chạm vào xe máy bậc 4 để lấy túi. Ghép hai xe máy thành ô tô màu xanh dương. Khi chạm vào ô tô, bạn có thể nhận được phao vịt vàng, món đầu tiên trong dãy phao bơi. Ghép hai phao cứu sinh đỏ trắng để có phao hồng hạc.",
         "beachTitle": "Xô và lâu đài cát",
-        "beach": "Chạm ô đỏ có đế bậc 4 để lấy các mảnh xô. Ghép dần đến khi có xô kèm xẻng bậc 5. Chạm xô để lấy cát xây lâu đài. Xô biến mất sau lần dùng cuối.",
+        "beach": "Chạm vào dù che nắng màu đỏ có đế ở bậc 4 để lấy các mảnh xô. Ghép các mảnh lại cho đến khi có xô kèm xẻng bậc 5. Chạm vào xô để lấy cát xây lâu đài. Xô sẽ biến mất sau lần dùng cuối.",
         "shellsTitle": "Vỏ sò và trang sức ngọc trai",
         "shells": "Để trống một ô cạnh vỏ sò từ bậc 4 trở lên. Ngọc trai tự xuất hiện khi vỏ sò còn lượt tạo ngọc. Nếu bàn đầy, hãy dọn chỗ trước.",
         "fridgeTitle": "Bánh phô mai, kem và sữa lắc",
-        "fridge": "Chạm tủ lạnh bậc 2 để lấy bánh phô mai. Tủ bậc 4 còn có thể cho sữa. Ghép các gói sữa thành bình bậc 8. Mỗi lần chạm sẽ cho kem hoặc sữa lắc. Sau lần cuối, bình trở lại thành hộp sữa bậc 5.",
+        "fridge": "Chạm vào tủ lạnh bậc 2 để lấy bánh phô mai. Từ tủ lạnh bậc 4, bạn còn có thể lấy sữa. Ghép các gói sữa cho đến khi có bình sữa bậc 8. Mỗi lần chạm vào bình, bạn sẽ nhận được kem hoặc sữa lắc. Sau lần dùng cuối, bình sẽ trở lại thành hộp sữa bậc 5.",
         "tipTitle": "Thiếu chỗ?",
         "tip": "Làm từng đơn một. Nếu cần cả burger và bánh mì kẹp dài, để riêng một bánh mì kẹp rồi làm thêm hai chiếc để ghép burger.",
         "stages": "{name} · Các bậc",
@@ -153,10 +153,10 @@
           "GC": {
             "name": "Đồ đi biển",
             "items": [
-              "Ô hỏng",
-              "Ô đi biển",
-              "Ô vàng tròn",
-              "Ô đỏ có đế",
+              "Dù bị hỏng",
+              "Dù đi biển",
+              "Dù tròn màu vàng",
+              "Dù che nắng màu đỏ có đế",
               "Ghế đi biển",
               "Ghế sọc",
               "Ghế ngả lưng",
@@ -207,7 +207,7 @@
             "name": "Ngọc trai",
             "items": [
               "Viên ngọc",
-              "Nhẫn",
+              "Nhẫn ngọc trai",
               "Hoa tai nụ",
               "Hoa tai dài",
               "Vòng tay vàng có ba viên ngọc",
@@ -288,12 +288,14 @@
         "Giao đơn khi đã có đủ đồ."
       ],
       "example": [
-        "Giao bánh mì kẹp và nước cho vị khách đeo kính. Bạn nhận 60 xu và có thêm hai ô trống."
+        "Nhìn vị khách đeo kính râm ở giữa. Cả burger và nước trái cây đều đã có dấu tích. Giao ngay hai món này để nhận 60 xu và có thêm hai ô trống.",
+        "Vị khách bên trái đã có phao hồng hạc nhưng còn thiếu túi. Hãy để riêng chiếc phao trong lúc làm túi cho khách."
       ],
-      "alt": "Dấu tích xanh cạnh bánh mì kẹp và đồ uống.",
-      "caption": "Giữ phao hồng hạc cho đơn bên trái.",
+      "alt": "Dấu tích xanh bên cạnh burger và nước trái cây trong đơn hàng ở giữa.",
+      "caption": "Dấu tích xanh cho biết bạn đã có những món nào. Đơn ở giữa đã sẵn sàng để giao.",
       "title": "Travel Merge – Ghép món ăn cho chuyến dã ngoại | Potato Jam",
-      "description": "Mở giỏ đồ ăn và chuẩn bị đơn cho du khách. Xem khi nào nên giao bánh mì kẹp và đồ uống để nhận 60 xu và giải phóng hai ô."
+      "description": "Mở giỏ đồ ăn và chuẩn bị đơn cho du khách. Xem khi nào nên giao bánh mì kẹp và đồ uống để nhận 60 xu và giải phóng hai ô.",
+      "question": "Nên giao burger hay ghép với một chiếc khác?"
     },
     "merge-summer": {
       "walkthrough": {
@@ -301,11 +303,11 @@
         "intro": "Tìm hình món khách gọi. Mỗi hàng cho thấy món đó thay đổi thế nào. Ghép hai món giống nhau để lên bậc tiếp theo.",
         "stage": "Bánh quế · Bậc 4",
         "question": "Cần bao nhiêu bánh quế?",
-        "recipe": "Hai bánh quế chuối tạo thành một bánh màu hồng. Ghép tám bánh thường thành bốn bánh mứt, rồi thành hai bánh chuối và ghép chúng lại.",
+        "recipe": "Ghép hai chiếc bánh quế phủ chuối để có một chiếc phủ kem hồng. Nếu bắt đầu từ bánh quế thường, hãy ghép tám chiếc thành bốn chiếc phủ mứt. Ghép tiếp thành hai chiếc phủ chuối rồi ghép chúng lại với nhau.",
         "extras": "Hoa, xu và vé",
         "gifts": "Mở quà để bắt đầu chuỗi hoa. Chuỗi xu và vé ngắn hơn.",
         "tipTitle": "Nên chạm nút nào?",
-        "tip": "Ở quán thường, chạm bình cà phê để lấy bánh quế và cà phê, kệ bánh để lấy bánh và kem, bánh mì kẹp để lấy bánh mì kẹp và cocktail. Chơi tiếp để mở thêm nguyên liệu.",
+        "tip": "Ở quán cà phê thông thường, chạm vào bình cà phê để lấy bánh quế và cà phê. Chạm vào kệ bánh để lấy bánh ngọt và kem, hoặc biểu tượng bánh mì kẹp để lấy bánh mì kẹp và cocktail. Bạn sẽ mở khóa thêm nguyên liệu khi chơi.",
         "stages": "{name} · Các bậc",
         "chains": {
           "A": {
@@ -318,7 +320,7 @@
               "Kem sô cô la",
               "Chồng bánh phủ caramel",
               "Chồng bánh với kiwi",
-              "Kiwi và kem",
+              "Chồng bánh với kiwi và kem",
               "Chồng bánh rưới sô cô la",
               "Chồng bánh với quả mọng",
               "Tháp bánh có kem"
@@ -396,8 +398,8 @@
               "Cây non",
               "Nụ hồng trong chậu vuông",
               "Nụ hồng và tím trong chậu tròn",
-              "Hoa hồng và vàng",
-              "Hoa hồng, vàng và tím",
+              "Hoa màu hồng và vàng",
+              "Hoa màu hồng, vàng và tím",
               "Chậu đỏ có hoa vàng",
               "Bó hoa lớn nhiều màu",
               "Chim trắng giữa hoa"
@@ -435,17 +437,19 @@
         "Giao món và dùng xu dọn cây."
       ],
       "example": [
-        "Bạn có 145 xu. Đơn bên phải mang lại thêm 12 xu. Với 157 xu, bạn có thể mở ô giá 150 ở phía trên."
+        "Bạn có 145 xu, còn ô phía trên có giá 150 xu. Hãy phục vụ vị khách bên phải trước. Khách sẽ trả 12 xu, nâng tổng số xu của bạn lên 157, đủ để mở ô đó.",
+        "Bạn đã có đủ 15 xu để mở ô bên trái. Nếu thấy một món đồ bị khóa, hãy kéo một món giống hệt lên đó để mở khóa."
       ],
       "alt": "Đơn hàng trị giá 12 xu và ô bị khóa giá 150 xu.",
-      "caption": "Bên trái có ô chỉ cần 15 xu.",
+      "caption": "So sánh giá ghi trên từng ô màu xanh lá với số xu hiển thị phía trên quầy.",
       "title": "Merge Summer – Ghép món tráng miệng ở quán ven biển | Potato Jam",
-      "description": "Ghép hai chiếc bánh quế để tạo món mới. Tìm hiểu nên phục vụ đơn nào trước để có đủ 150 xu mở thêm một ô trong quán."
+      "description": "Ghép hai chiếc bánh quế để tạo món mới. Tìm hiểu nên phục vụ đơn nào trước để có đủ 150 xu mở thêm một ô trong quán.",
+      "question": "Làm sao để mở ô mới nhanh hơn?"
     },
     "king-of-mahjong": {
       "walkthrough": {
         "title": "Cách nhận thêm sao cho mỗi cặp",
-        "intro": "Trên bàn lịch, cặp thông thường cho một sao mỗi ô trên đường nối. Tính cả hai viên ngọc và các ô trống. Mỗi góc chỉ tính một lần.",
+        "intro": "Ở chế độ Lịch, khi ghép một cặp thông thường, bạn nhận được một sao cho mỗi ô trên đường nối. Tính cả hai viên ngọc và các ô trống ở giữa. Mỗi ô ở chỗ rẽ chỉ tính một lần.",
         "nearScore": "2 sao",
         "nearTitle": "Nằm cạnh nhau",
         "nearAlt": "Hai viên ngọc đỏ kề nhau ở hàng giữa.",
@@ -456,10 +460,10 @@
         "gapText": "Khoảng trống thêm một sao. Tìm đường này sau khi xóa một cặp gần đó.",
         "longScore": "7 sao",
         "longTitle": "Hai góc",
-        "longAlt": "Từ góc trên trái đi phải hai ô, xuống hai ô rồi phải hai ô tới góc dưới phải.",
+        "longAlt": "Từ viên ngọc ở góc trên bên trái, đi sang phải hai ô, xuống hai ô rồi sang phải hai ô để đến viên ngọc ở góc dưới bên phải.",
         "longText": "Từ ngọc đỏ đi phải hai ô, xuống hai ô rồi phải hai ô. Tổng cộng năm ô trống và hai viên ngọc.",
         "tipTitle": "Chọn cặp nào trước?",
-        "tip": "Nếu một cặp gần mở được lối đi, hãy xóa nó. Sau đó tìm ngọc giống nhau ở hai phía. Trong Marathon, đường dài còn giúp nạp thanh mạng thưởng."
+        "tip": "Nếu ghép hai viên ngọc gần nhau có thể mở lối đi ngang qua bàn, hãy ghép chúng trước. Sau đó, tìm hai viên giống nhau ở hai đầu lối đi. Trong chế độ Marathon, đường nối dài còn giúp bạn làm đầy thanh tích lũy để nhận thêm mạng."
       },
       "genre": "Mạt chược nối đá quý",
       "card": "Nối các viên đá giống nhau để thu thập sao.",
@@ -473,25 +477,27 @@
         "Loại bỏ tất cả các cặp."
       ],
       "example": [
-        "Từ viên đá đỏ phía trên, đi xuống, rẽ trái rồi đi xuống lần nữa để tới viên còn lại."
+        "Trước khi chọn cặp gần nhất, hãy nhìn sang phía bên kia bàn chơi. Từ viên ngọc đỏ phía trên, đi xuống theo cột trống, rẽ trái theo hàng trống rồi rẽ xuống lần nữa.",
+        "Nếu có nhiều cặp để chọn, hãy ghép hai viên ngọc gần nhau trước để mở đường dọc theo cả một hàng. Bạn thường có thể dùng lại đường này để ghép thêm nhiều cặp và nhận nhiều sao mỗi lần."
       ],
       "alt": "Vệt sao nối hai viên đá đỏ.",
-      "caption": "Ghép một cặp gần nhau có thể mở ra đường dài.",
+      "caption": "Nhờ hàng trống ở giữa, đường nối dài này chỉ cần rẽ hai lần.",
       "title": "King of Mahjong – Cách nối các ô để nhận thêm sao | Potato Jam",
-      "description": "Nối hai viên ngọc đỏ bằng đường đi có tối đa hai lần rẽ. Khám phá cách kiếm thêm sao khi chọn cặp ở xa nhau và thử màn chơi hằng ngày."
+      "description": "Nối hai viên ngọc đỏ bằng đường đi có tối đa hai lần rẽ. Khám phá cách kiếm thêm sao khi chọn cặp ở xa nhau và thử màn chơi hằng ngày.",
+      "question": "Làm sao để kiếm thêm sao?"
     },
     "market-sort": {
       "walkthrough": {
         "title": "Mẹo khi bàn đầy",
         "intro": "Trước khi di chuyển một nhóm, xem cần bao nhiêu chỗ và món nào sẽ lộ ra. Thử ba mẹo sau.",
         "kiwiTitle": "Chuẩn bị cặp tiếp theo",
-        "kiwi": "Nếu hai hộp đều có kiwi phía trước, nhìn sau mỗi quả. Chuyển quả nào để lộ món có thể ghép ngay.",
+        "kiwi": "Nếu hai hộp đều có kiwi ở phía trước, hãy xem sau mỗi quả là gì. Hãy chuyển quả kiwi giúp bạn lấy được món có thể ghép ngay.",
         "plumTitle": "Đếm chỗ trống",
         "plum": "Nếu hai quả mận che một quả dâu, một chỗ chỉ đủ cho một quả mận. Tìm hộp trống hoặc hộp có mận phía trước và đủ chỗ cho cả hai.",
         "orangeTitle": "Dọn trống một hộp",
         "orange": "Nếu hai hộp chứa được bốn quả mà mỗi hộp chỉ có hai quả cam, gom chúng lại. Một hộp sẽ đầy và hộp kia trống.",
-        "undoTitle": "Hoàn tác có che món đồ lại không?",
-        "undo": "Không. Trong đơn hàng đặc biệt trên Android, chuyển nhóm trước để xem phía sau. Nếu bị kẹt, chọn Hoàn tác. Nhóm trở về chỗ cũ nhưng món vừa lộ vẫn hiện."
+        "undoTitle": "Nếu hoàn tác, món đồ có bị che lại không?",
+        "undo": "Không. Trong đơn hàng đặc biệt trên Android, hãy chuyển nhóm đồ ở phía trước để xem có gì phía sau. Nếu bị kẹt, chọn Hoàn tác. Nhóm đồ sẽ trở về chỗ cũ và bạn vẫn nhìn thấy món vừa được hé lộ."
       },
       "genre": "Game sắp xếp hàng hóa",
       "card": "Xếp riêng từng loại trái cây vào hộp.",
@@ -505,17 +511,19 @@
         "Gom tất cả các món cùng loại vào một hộp vừa đủ chứa chúng. Những hộp còn lại có thể để trống."
       ],
       "example": [
-        "Chuyển ba quả dâu đến hộp có một quả. Bạn sẽ có một hộp đầy và vẫn giữ được hộp trống cho lượt sau."
+        "Chuyển ba quả dâu đến hộp có một quả. Bạn sẽ có một hộp đầy và vẫn giữ được hộp trống cho lượt sau.",
+        "Hãy dành hộp trống cho hàng có nhiều loại trái cây. Nếu cần lấy quả kiwi nằm sau quả cam, hãy tạm chuyển quả cam sang hộp trống. Chuyển kiwi xong, hãy tìm chỗ để quả cam không phải chuyển thêm lần nữa."
       ],
       "alt": "Ba quả dâu đang chuyển đến kệ có một quả.",
-      "caption": "Tạm dời quả cam để lấy kiwi.",
+      "caption": "Cả bốn quả dâu đều vừa một hộp. Hộp trống bên dưới vẫn dùng được ở lượt sau.",
       "title": "Market Sort – Xếp hàng hóa miễn phí không cần cài đặt | Potato Jam",
-      "description": "Chơi ngay trên trình duyệt với Poki hoặc tải bản Android. Xem cách gom dâu tây vào cùng một hộp để dành hộp trống cho nước đi tiếp theo."
+      "description": "Chơi ngay trên trình duyệt với Poki hoặc tải bản Android. Xem cách gom dâu tây vào cùng một hộp để dành hộp trống cho nước đi tiếp theo.",
+      "question": "Khi nào nên dùng hộp trống?"
     },
     "bring-me-cakes": {
       "walkthrough": {
         "title": "Gợi ý và lời giải màn 1–11",
-        "intro": "Bắt đầu lại màn chơi trong chương 1. Vuốt một lần theo mỗi mũi tên và đợi Cô bé quàng khăn đỏ dừng hẳn. Nếu bàn chơi rộng hơn chiều cao, chọn {landscape} để xoay sơ đồ và mũi tên.",
+        "intro": "Chơi lại từ đầu một màn trong chương 1. Vuốt một lần theo mỗi mũi tên rồi đợi Cô bé quàng khăn đỏ dừng hẳn. Nếu bàn chơi nằm ngang, hãy chọn “{landscape}” để xoay sơ đồ và mũi tên.",
         "landscape": "Bàn chơi nằm ngang",
         "mobile": "Điện thoại",
         "level": "Màn {n}",
@@ -545,32 +553,34 @@
         "Đến lối ra. Bạn có thể đi lại một nước hoặc xin bà gợi ý."
       ],
       "example": [
-        "Lần ngược đường từ chiếc bánh. Tìm cái cây giúp cô bé dừng đúng chỗ cần rẽ."
+        "Hãy lần ngược đường từ chiếc bánh. Cô bé cần dừng ở đâu để có thể trượt thẳng đến chỗ chiếc bánh? Một cái cây bên kia lối đi có thể giúp cô bé dừng đúng chỗ.",
+        "Nếu cứ trượt quá chỗ rẽ, hãy thử đi từ hướng ngược lại trước khi dùng thuốc nổ. Biết đâu chính vật cản bạn định phá lại giúp cô bé rẽ được."
       ],
       "alt": "Cô bé ở bên trái, ba con sói và hai chiếc bánh trong mê cung.",
-      "caption": "Trước khi dùng thuốc nổ, hãy xem bạn có cần vật cản để dừng lại không.",
+      "caption": "Tìm cả hai chiếc bánh trước, rồi lần đường từ đó về phía Cô bé quàng khăn đỏ.",
       "title": "Bring Me Cakes – Video hướng dẫn vượt màn 1–11 | Potato Jam",
-      "description": "Theo chân Cô bé quàng khăn đỏ qua 11 màn đầu. Xem cách dùng thân cây để dừng đúng chỗ, đổi hướng, thu thập bánh và tránh sói."
+      "description": "Theo chân Cô bé quàng khăn đỏ qua 11 màn đầu. Xem cách dùng thân cây để dừng đúng chỗ, đổi hướng, thu thập bánh và tránh sói.",
+      "question": "Làm sao để rẽ đúng chỗ?"
     },
     "onet-master": {
       "walkthrough": {
         "title": "Có thể nối những hình nào?",
-        "intro": "Nối hai hình giống nhau theo đường trống có tối đa hai góc vuông. Các ô khác trên những bàn này đứng yên. Bạn nối được hai quả dâu tây được đánh dấu không?",
+        "intro": "Bạn có thể nối hai hình giống nhau nếu đường nối không bị chặn và chỉ rẽ vuông góc tối đa hai lần. Trong các ví dụ này, những hình còn lại đều đứng yên. Bạn có nối được hai quả dâu tây được đánh dấu không?",
         "picker": "Ví dụ đường nối",
-        "two": "Hai góc",
+        "two": "Rẽ hai lần",
         "blocked": "Bị chặn",
-        "three": "Ba góc",
+        "three": "Rẽ ba lần",
         "clearLabel": "Cặp hợp lệ",
-        "clearTitle": "Ba đoạn thẳng, hai góc",
+        "clearTitle": "Ba đoạn thẳng, hai lần rẽ",
         "clearAlt": "Đường trống sang phải, xuống rồi sang phải giữa hai quả dâu.",
         "clearText": "Chọn hai quả dâu. Từ quả trên, đi sang phải một ô, xuống hai ô rồi sang phải hai ô. Cả hai góc đều ở ô trống.",
         "blockedLabel": "Chưa nối được",
         "blockedTitle": "Táo chắn đường",
         "blockedAlt": "Dấu chéo đỏ chỉ quả trên trong hai quả táo chắn đường.",
-        "blockedText": "Ghép quả táo có dấu chéo với quả ngay bên dưới. Giờ chỉ cần hai góc để nối dâu.",
+        "blockedText": "Quả táo có dấu chéo chắn đường. Ghép nó với quả táo ngay bên dưới. Giờ bạn có thể nối hai quả dâu bằng đường chỉ rẽ hai lần.",
         "longLabel": "Thừa một góc",
         "longTitle": "Đường trống vẫn có thể sai",
-        "longAlt": "Phải, xuống, phải rồi xuống cần ba góc.",
+        "longAlt": "Đường nối đi sang phải, xuống dưới, sang phải rồi lại xuống dưới, tổng cộng ba lần rẽ.",
         "longText": "Đường đứt nét rẽ ba lần. Ghép hai quả bơ ở hàng giữa trước. Giờ nối dâu bằng cách đi xuống, sang phải rồi xuống.",
         "tipTitle": "Thử tìm từ cuối đường.",
         "tip": "Tìm hàng hoặc cột trống mà cả hai ô đều có thể đi thẳng tới. Nối hai đầu tại đó."
@@ -584,12 +594,14 @@
         "Dọn hết bàn chơi. Các ô có thể dịch chuyển sau mỗi lượt."
       ],
       "example": [
-        "Từ quả dâu, đi sang phải, đi xuống rồi sang trái. Đường có ba đoạn nhưng chỉ rẽ hai lần."
+        "Hãy đếm số lần rẽ. Đường nối hai quả dâu tây đi sang phải, xuống dưới rồi sang trái. Đường này có ba đoạn thẳng nhưng chỉ rẽ hai lần nên bạn nối được cặp này.",
+        "Nếu đường đi ngắn nhất không bị chặn vẫn phải rẽ ba lần, hãy ghép một cặp đang chắn đường trước. Bạn có thể dùng gợi ý để tìm cặp mình đã bỏ sót."
       ],
       "alt": "Đường màu vàng nối hai quả dâu.",
-      "caption": "Nếu phải rẽ lần thứ ba, hãy ghép cặp khác trước.",
+      "caption": "Lần theo đường màu vàng từ quả dâu phía trên. Cả hai chỗ rẽ đều nằm trong ô trống.",
       "title": "Onet Master – Cách nối cặp hình với tối đa hai lần rẽ | Potato Jam",
-      "description": "Vì sao hai ô giống nhau lại không nối được? Lần theo đường nối hai quả dâu tây và đếm số lần rẽ trước khi chơi trên Poki."
+      "description": "Vì sao hai ô giống nhau lại không nối được? Lần theo đường nối hai quả dâu tây và đếm số lần rẽ trước khi chơi trên Poki.",
+      "question": "Vì sao không nối được hai hình giống nhau?"
     },
     "1010-color-match": {
       "genre": "Xếp khối màu 10×10",
@@ -614,15 +626,15 @@
     "domino-merge": {
       "walkthrough": {
         "title": "Cách tạo phản ứng dây chuyền",
-        "intro": "Tìm chỗ trống để một lượt ghép được hai lần. Hãy hình dung có một viên số 5 ở trên và một viên số 5 ở dưới chỗ trống giữa hai viên số 4 màu xanh trong hình.",
+        "intro": "Tìm một ô trống để có thể ghép hai lần chỉ trong một lượt. Hãy nhìn ô trống giữa hai viên bốn chấm màu xanh trong hình. Giả sử ngay trên và dưới ô đó đều có một viên năm chấm.",
         "dropLabel": "Lượt của bạn",
         "dropTitle": "Lấp chỗ trống",
         "dropAlt": "Một viên 4 giữa hai viên 4, trên và dưới đều có viên 5.",
-        "dropText": "Đặt viên 4 giữa hai viên xanh. Viên được đánh dấu hoàn thành hàng ba viên 4, ghi 12 điểm.",
+        "dropText": "Đặt viên bốn chấm vào giữa hai viên màu xanh. Viên được đánh dấu giúp bạn xếp đủ ba viên bốn chấm thành một hàng và ghi 12 điểm.",
         "firstLabel": "Lần ghép đầu",
-        "firstTitle": "Ba viên 5 thẳng hàng",
+        "firstTitle": "Ba viên năm chấm cùng một cột",
         "firstAlt": "Ba viên 5 cùng cột, viên mới ở giữa.",
-        "firstText": "Các viên 4 tạo thành viên 5 ở chỗ vừa đặt. Ba viên 5 tự ghép, cộng thêm 15 điểm.",
+        "firstText": "Ba viên bốn chấm ghép thành một viên năm chấm ở ô bạn vừa đặt. Ba viên năm chấm trong cột tự động ghép lại, giúp bạn ghi thêm 15 điểm.",
         "lastLabel": "Lần ghép thứ hai",
         "lastTitle": "Còn một viên 6",
         "lastAlt": "Viên 6 ở giữa tám ô trống.",
@@ -642,12 +654,14 @@
         "Ghép ba viên thưởng để dọn các ô xung quanh."
       ],
       "example": [
-        "Đặt viên bốn chấm vào giữa hai viên bốn chấm khác. Nếu trên và dưới đều có viên năm chấm, viên mới sẽ ghép tiếp thành sáu chấm."
+        "Trong hình, hãy đặt viên bốn chấm màu xanh vào giữa hai viên bốn chấm còn lại. Cả ba ghép thành một viên năm chấm ở giữa. Hai ô ngay trên và dưới đều trống nên lượt đi kết thúc tại đây.",
+        "Chạm hai lần vào quân domino để đổi chỗ hai viên xúc xắc. Như vậy, bạn vẫn dùng hai ô cũ nhưng có thể chọn viên nào sẽ nằm trong ô trống."
       ],
       "alt": "Viên bốn chấm màu xanh đang vào khoảng trống ở hàng giữa.",
-      "caption": "Tính trước vị trí viên mới.",
+      "caption": "Chỉ cần đặt xúc xắc vào ô giữa là bạn có thể nối cả hai viên màu xanh trong một lượt.",
       "title": "Domino Merge! – Ghép xúc xắc tạo phản ứng dây chuyền | Potato Jam",
-      "description": "Xoay quân domino và ghép ba viên xúc xắc có bốn chấm. Xem cách dùng viên năm chấm vừa tạo để ghép tiếp thành sáu chấm ngay trong một lượt."
+      "description": "Xoay quân domino và ghép ba viên xúc xắc có bốn chấm. Xem cách dùng viên năm chấm vừa tạo để ghép tiếp thành sáu chấm ngay trong một lượt.",
+      "question": "Nên đặt xúc xắc vào đâu?"
     },
     "solitaire-klondike": {
       "genre": "Xếp bài Solitaire không quảng cáo",
@@ -715,7 +729,7 @@
         "move": "Lượt {n}",
         "clearTitle": "Mở đường",
         "clearText": "3 và 7 nằm cạnh nhau và có tổng bằng 10. Ghép chúng để mở đường giữa 4 và 6.",
-        "gapTitle": "Vượt qua ô trống",
+        "gapTitle": "Ghép hai số cách nhau bởi ô trống",
         "across": "Dấu chéo chỉ ô đã xóa. Giờ có thể ghép 4 với 6 qua khoảng trống vì tổng bằng 10.",
         "equalTitle": "Ghép số bằng nhau",
         "equal": "Hai số 8 giống nhau. Ghép chúng để xóa cả hàng.",
@@ -723,7 +737,7 @@
         "breakTitle": "Khi xuống hàng.",
         "break": "Đọc từ trái sang phải. Số 2 cuối hàng và số 8 đầu hàng sau nằm cạnh nhau và cộng lại bằng 10.",
         "endsTitle": "Hai đầu bàn.",
-        "ends": "7 và 3 là số đầu và cuối còn lại. Có thể ghép chúng dù ở giữa còn số khác.",
+        "ends": "Số 7 và số 3 là hai số đầu và cuối còn lại trên bàn. Bạn có thể ghép chúng dù ở giữa vẫn còn các số khác.",
         "tipTitle": "Trước khi thêm số,",
         "tip": "tìm cặp bên trên và dưới mỗi khoảng trống mới. Trên Android, kiểm tra cả đường chéo."
       },
@@ -739,12 +753,14 @@
         "Xóa hết các số. Trên Android bạn có thể thêm bản sao của các số còn lại."
       ],
       "example": [
-        "Trên Android có thể ghép hai số 2 vàng theo đường chéo. Ở cả hai bản, hãy kiểm tra cuối hàng và đầu hàng tiếp theo."
+        "Trên Android thì được. Hai ô chứa số 2 được tô vàng chạm nhau ở góc. Trên cùng bàn chơi, bạn còn thấy hai số 5 trong một cột và số 4 bên cạnh số 6. Cả ba cặp đều ghép được.",
+        "Trên cả Android và Poki, số cuối hàng này và số đầu hàng tiếp theo được tính là hai số liền kề. Bạn còn có thể ghép số đầu tiên và số cuối cùng còn lại trên bàn nếu chúng bằng nhau hoặc có tổng bằng 10."
       ],
       "alt": "Hai số 5 theo chiều dọc và hai số 2 theo đường chéo.",
-      "caption": "So sánh cả số đầu và cuối còn trên bàn.",
+      "caption": "Hai số 5 thỏa mãn cả hai điều kiện. Chúng bằng nhau và có tổng bằng 10.",
       "title": "Numbers – Ghép số giống nhau hoặc có tổng bằng 10 | Potato Jam",
-      "description": "Gạch hai số 5 hoặc ghép 4 với 6. Tìm hiểu cách nối các số qua ô trống và khi nào có thể ghép chéo trên Android."
+      "description": "Gạch hai số 5 hoặc ghép 4 với 6. Tìm hiểu cách nối các số qua ô trống và khi nào có thể ghép chéo trên Android.",
+      "question": "Có thể ghép hai số theo đường chéo không?"
     },
     "onet-paradise": {
       "genre": "Nối hình nhiệt đới",
