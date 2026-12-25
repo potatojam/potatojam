@@ -46,6 +46,239 @@
   "description": "Ghép cặp hình, kết hợp món tráng miệng hoặc xếp bài Solitaire. Chơi trên Poki hoặc tải game về điện thoại.",
   "games": {
     "travel-merge": {
+      "walkthrough": {
+        "title": "Làm sao tạo các món trong đơn hàng?",
+        "intro": "Tìm hình món cần giao trong các nhóm dưới đây. Số trong mỗi hàng chỉ bậc của món. Ghép hai món giống nhau để tạo món kế tiếp.",
+        "foodTitle": "Đồ uống và bánh mì kẹp",
+        "food": "Chạm giỏ bậc 4 để lấy ly, món đầu tiên của hàng đồ uống lạnh. Sau khi mở khóa bánh mì kẹp, giỏ bậc 5 cũng có thể cho bánh mì xúc xích. Hai bánh mì kẹp dài bậc 4 tạo thành một bánh burger.",
+        "bagsTitle": "Túi và phao bơi",
+        "bags": "Chạm xe máy bậc 4 để lấy túi. Ghép hai xe máy thành ô tô xanh. Chạm ô tô để có cơ hội nhận vịt vàng, chiếc phao đầu tiên. Hai phao cứu sinh đỏ trắng tạo thành hồng hạc.",
+        "beachTitle": "Xô và lâu đài cát",
+        "beach": "Chạm ô đỏ có đế bậc 4 để lấy các mảnh xô. Ghép dần đến khi có xô kèm xẻng bậc 5. Chạm xô để lấy cát xây lâu đài. Xô biến mất sau lần dùng cuối.",
+        "shellsTitle": "Vỏ sò và trang sức ngọc trai",
+        "shells": "Để trống một ô cạnh vỏ sò từ bậc 4 trở lên. Ngọc trai tự xuất hiện khi vỏ sò còn lượt tạo ngọc. Nếu bàn đầy, hãy dọn chỗ trước.",
+        "fridgeTitle": "Bánh phô mai, kem và sữa lắc",
+        "fridge": "Chạm tủ lạnh bậc 2 để lấy bánh phô mai. Tủ bậc 4 còn có thể cho sữa. Ghép các gói sữa thành bình bậc 8. Mỗi lần chạm sẽ cho kem hoặc sữa lắc. Sau lần cuối, bình trở lại thành hộp sữa bậc 5.",
+        "tipTitle": "Thiếu chỗ?",
+        "tip": "Làm từng đơn một. Nếu cần cả burger và bánh mì kẹp dài, để riêng một bánh mì kẹp rồi làm thêm hai chiếc để ghép burger.",
+        "stages": "{name} · Các bậc",
+        "chains": {
+          "GA": {
+            "name": "Giỏ",
+            "items": [
+              "Đáy đan",
+              "Giỏ có quai",
+              "Viền lượn sóng",
+              "Lót vải",
+              "Giỏ mở có nơ hồng",
+              "Có nắp và nơ hồng",
+              "Có hai chai",
+              "Có bánh mì và cam",
+              "Có burger và cuộn xanh"
+            ]
+          },
+          "AA": {
+            "name": "Đồ uống lạnh",
+            "items": [
+              "Ly",
+              "Ly đá",
+              "Nước chanh",
+              "Nước cam",
+              "Nước dưa hấu",
+              "Nước dâu có ô hồng",
+              "Nước quả mọng với lát cam",
+              "Nước đỏ có hoa tím",
+              "Cam và dứa",
+              "Nước xanh có lát cam chanh",
+              "Nước dừa",
+              "Bát dưa hấu",
+              "Nước dứa"
+            ]
+          },
+          "AB": {
+            "name": "Bánh mì kẹp",
+            "items": [
+              "Bánh mì xúc xích",
+              "Có mù tạt",
+              "Bánh mì với xà lách",
+              "Bánh mì kẹp dài",
+              "Burger",
+              "Burger và khoai tây chiên"
+            ]
+          },
+          "GB": {
+            "name": "Xe cộ",
+            "items": [
+              "Xe trượt chân",
+              "Xe đạp",
+              "Xe tay ga",
+              "Xe máy",
+              "Ô tô xanh",
+              "Ô tô kéo nhà di động",
+              "Xe buýt nhỏ cam trắng",
+              "Xe cắm trại màu cam",
+              "Xe tải đỏ có mái che"
+            ]
+          },
+          "BA": {
+            "name": "Túi",
+            "items": [
+              "Túi nhỏ xanh",
+              "Túi dây rút",
+              "Túi xách xanh",
+              "Ví có khóa gài",
+              "Túi đeo vai chần bông",
+              "Cặp sách",
+              "Túi thể thao",
+              "Túi du lịch",
+              "Vali",
+              "Vali kéo",
+              "Bộ hành lý"
+            ]
+          },
+          "BB": {
+            "name": "Phao bơi",
+            "items": [
+              "Vịt vàng",
+              "Phao tròn vàng",
+              "Phao cứu sinh đỏ trắng",
+              "Hồng hạc",
+              "Kỳ lân",
+              "Đệm hơi",
+              "Ghế nổi",
+              "Phao cam có mái che",
+              "Phao hồng có mái che"
+            ]
+          },
+          "GC": {
+            "name": "Đồ đi biển",
+            "items": [
+              "Ô hỏng",
+              "Ô đi biển",
+              "Ô vàng tròn",
+              "Ô đỏ có đế",
+              "Ghế đi biển",
+              "Ghế sọc",
+              "Ghế ngả lưng",
+              "Ghế nằm có đệm",
+              "Ghế nằm kèm đồ uống"
+            ]
+          },
+          "CG": {
+            "name": "Xô cát",
+            "items": [
+              "Mảnh xô",
+              "Xô đỏ",
+              "Có quai",
+              "Có cát",
+              "Có xẻng"
+            ]
+          },
+          "CA": {
+            "name": "Lâu đài cát",
+            "items": [
+              "Đống cát",
+              "Tháp cát",
+              "Tháp nhỏ",
+              "Lâu đài nhỏ",
+              "Tháp cao có sao biển",
+              "Hai tháp có vỏ sò và sao biển",
+              "Ba tháp có vỏ sò và sao biển",
+              "Lâu đài mái xanh",
+              "Cung điện bên biển"
+            ]
+          },
+          "GD": {
+            "name": "Vỏ sò",
+            "items": [
+              "Hóa thạch",
+              "Vỏ sò nhỏ màu xanh",
+              "Vỏ sò điệp",
+              "Vỏ sò hồng",
+              "Vỏ ốc xoắn",
+              "Vỏ ốc hồng",
+              "Vỏ ốc nhọn",
+              "Vỏ ốc gai",
+              "Hàu hé mở có ngọc",
+              "Hàu mở hẳn có ngọc"
+            ]
+          },
+          "DA": {
+            "name": "Ngọc trai",
+            "items": [
+              "Viên ngọc",
+              "Nhẫn",
+              "Hoa tai nụ",
+              "Hoa tai dài",
+              "Vòng tay vàng có ba viên ngọc",
+              "Chuỗi ngọc",
+              "Nhiều chuỗi ngọc",
+              "Vòng cổ ngọc trai",
+              "Vương miện ngọc trai"
+            ]
+          },
+          "GE": {
+            "name": "Tủ lạnh",
+            "items": [
+              "Tủ trống có mạng nhện",
+              "Cửa lỏng",
+              "Tủ nhỏ",
+              "Tủ nhỏ có huy hiệu xanh",
+              "Có ngăn đá",
+              "Hai cửa",
+              "Có vòi nước",
+              "Tủ mở",
+              "Tủ đầy"
+            ]
+          },
+          "EA": {
+            "name": "Bánh phô mai",
+            "items": [
+              "Miếng thường",
+              "Miếng nhiều lớp",
+              "Miếng việt quất",
+              "Bánh việt quất nhỏ",
+              "Bánh việt quất nhiều lớp",
+              "Bánh phô mai việt quất nguyên chiếc"
+            ]
+          },
+          "EG": {
+            "name": "Sữa",
+            "items": [
+              "Túi rách",
+              "Túi tam giác",
+              "Hộp mở",
+              "Hộp có ống hút",
+              "Hộp sữa",
+              "Chai",
+              "Hai chai",
+              "Bình"
+            ]
+          },
+          "EB": {
+            "name": "Kem",
+            "items": [
+              "Viên vani",
+              "Viên sọc",
+              "Viên có sốt",
+              "Hai viên",
+              "Ly kem anh đào",
+              "Ly kem quả mọng"
+            ]
+          },
+          "EC": {
+            "name": "Sữa lắc",
+            "items": [
+              "Ly sữa",
+              "Ly có ống hút",
+              "Ly sọc",
+              "Phủ kem tươi",
+              "Vị dâu",
+              "Kèm bánh xốp"
+            ]
+          }
+        }
+      },
       "genre": "Dã ngoại trên đảo",
       "card": "Ghép đồ ăn và chuẩn bị đảo đón khách.",
       "summary": "Kết hợp đồ ăn và vật dụng đi biển để hoàn thành đơn hàng và nhận xu.",
@@ -63,6 +296,133 @@
       "description": "Mở giỏ đồ ăn và chuẩn bị đơn cho du khách. Xem khi nào nên giao bánh mì kẹp và đồ uống để nhận 60 xu và giải phóng hai ô."
     },
     "merge-summer": {
+      "walkthrough": {
+        "title": "Công thức và cách ghép món ở quán cà phê",
+        "intro": "Tìm hình món khách gọi. Mỗi hàng cho thấy món đó thay đổi thế nào. Ghép hai món giống nhau để lên bậc tiếp theo.",
+        "stage": "Bánh quế · Bậc 4",
+        "question": "Cần bao nhiêu bánh quế?",
+        "recipe": "Hai bánh quế chuối tạo thành một bánh màu hồng. Ghép tám bánh thường thành bốn bánh mứt, rồi thành hai bánh chuối và ghép chúng lại.",
+        "extras": "Hoa, xu và vé",
+        "gifts": "Mở quà để bắt đầu chuỗi hoa. Chuỗi xu và vé ngắn hơn.",
+        "tipTitle": "Nên chạm nút nào?",
+        "tip": "Ở quán thường, chạm bình cà phê để lấy bánh quế và cà phê, kệ bánh để lấy bánh và kem, bánh mì kẹp để lấy bánh mì kẹp và cocktail. Chơi tiếp để mở thêm nguyên liệu.",
+        "stages": "{name} · Các bậc",
+        "chains": {
+          "A": {
+            "name": "Bánh quế",
+            "items": [
+              "Bánh thường",
+              "Phủ mứt",
+              "Với chuối",
+              "Kem hồng",
+              "Kem sô cô la",
+              "Chồng bánh phủ caramel",
+              "Chồng bánh với kiwi",
+              "Kiwi và kem",
+              "Chồng bánh rưới sô cô la",
+              "Chồng bánh với quả mọng",
+              "Tháp bánh có kem"
+            ]
+          },
+          "B": {
+            "name": "Cà phê",
+            "items": [
+              "Hạt cà phê",
+              "Espresso",
+              "Cà phê đen",
+              "Cà phê sữa",
+              "Có bọt",
+              "Ly cao có ống hút sọc",
+              "Kem và dâu tây",
+              "Sô cô la"
+            ]
+          },
+          "C": {
+            "name": "Kem",
+            "items": [
+              "Đá viên",
+              "Kem que xoắn",
+              "Kem que vani",
+              "Kem que bọc sô cô la",
+              "Ốc quế sốt sô cô la",
+              "Ốc quế sốt quả mọng",
+              "Ốc quế với dâu và bánh xốp",
+              "Ốc quế rắc cốm và kẹo mút"
+            ]
+          },
+          "D": {
+            "name": "Bánh ngọt",
+            "items": [
+              "Bột bánh",
+              "Chồng bánh quy",
+              "Bánh muffin",
+              "Bánh nhỏ phủ kem",
+              "Bánh dâu tây",
+              "Bánh đỏ có nến",
+              "Bánh nhiều lớp màu tím",
+              "Bánh tiệc màu hồng"
+            ]
+          },
+          "E": {
+            "name": "Bánh mì kẹp",
+            "items": [
+              "Bánh mì nướng",
+              "Với xà lách",
+              "Với cà chua",
+              "Với phô mai",
+              "Với giăm bông",
+              "Với dưa chuột",
+              "Với trứng",
+              "Bánh mì kẹp nhiều tầng"
+            ]
+          },
+          "F": {
+            "name": "Cocktail",
+            "items": [
+              "Chanh vàng",
+              "Nước chanh",
+              "Nước cam",
+              "Nước cam chanh có trân châu đen",
+              "Chanh xanh, anh đào và sốt sô cô la",
+              "Cocktail nhiệt đới",
+              "Cocktail hồng"
+            ]
+          },
+          "M": {
+            "name": "Hoa",
+            "items": [
+              "Hạt giống",
+              "Mầm",
+              "Cây non",
+              "Nụ hồng trong chậu vuông",
+              "Nụ hồng và tím trong chậu tròn",
+              "Hoa hồng và vàng",
+              "Hoa hồng, vàng và tím",
+              "Chậu đỏ có hoa vàng",
+              "Bó hoa lớn nhiều màu",
+              "Chim trắng giữa hoa"
+            ]
+          },
+          "K": {
+            "name": "Xu",
+            "items": [
+              "Một xu",
+              "Hai xu",
+              "Ba xu",
+              "Bốn xu",
+              "Đống xu"
+            ]
+          },
+          "U": {
+            "name": "Vé",
+            "items": [
+              "Mảnh vé",
+              "Vé đỏ",
+              "Vé video màu tím"
+            ]
+          }
+        }
+      },
       "genre": "Quán cà phê ven biển",
       "card": "Làm bánh quế và kem cho khách.",
       "summary": "Ghép các món ngọt trong quán mùa hè và mở thêm chỗ cho công thức mới.",
@@ -83,6 +443,24 @@
       "description": "Ghép hai chiếc bánh quế để tạo món mới. Tìm hiểu nên phục vụ đơn nào trước để có đủ 150 xu mở thêm một ô trong quán."
     },
     "king-of-mahjong": {
+      "walkthrough": {
+        "title": "Cách nhận thêm sao cho mỗi cặp",
+        "intro": "Trên bàn lịch, cặp thông thường cho một sao mỗi ô trên đường nối. Tính cả hai viên ngọc và các ô trống. Mỗi góc chỉ tính một lần.",
+        "nearScore": "2 sao",
+        "nearTitle": "Nằm cạnh nhau",
+        "nearAlt": "Hai viên ngọc đỏ kề nhau ở hàng giữa.",
+        "nearText": "Hai viên ngọc chạm nhau nên chỉ tính hai ô của chúng.",
+        "gapScore": "3 sao",
+        "gapTitle": "Một ô trống",
+        "gapAlt": "Một ô trống giữa hai viên ngọc đỏ.",
+        "gapText": "Khoảng trống thêm một sao. Tìm đường này sau khi xóa một cặp gần đó.",
+        "longScore": "7 sao",
+        "longTitle": "Hai góc",
+        "longAlt": "Từ góc trên trái đi phải hai ô, xuống hai ô rồi phải hai ô tới góc dưới phải.",
+        "longText": "Từ ngọc đỏ đi phải hai ô, xuống hai ô rồi phải hai ô. Tổng cộng năm ô trống và hai viên ngọc.",
+        "tipTitle": "Chọn cặp nào trước?",
+        "tip": "Nếu một cặp gần mở được lối đi, hãy xóa nó. Sau đó tìm ngọc giống nhau ở hai phía. Trong Marathon, đường dài còn giúp nạp thanh mạng thưởng."
+      },
       "genre": "Mạt chược nối đá quý",
       "card": "Nối các viên đá giống nhau để thu thập sao.",
       "summary": "Đường nối càng dài, bạn càng nhận được nhiều sao. Thử câu đố hằng ngày trong lịch hoặc chế độ marathon.",
@@ -103,6 +481,18 @@
       "description": "Nối hai viên ngọc đỏ bằng đường đi có tối đa hai lần rẽ. Khám phá cách kiếm thêm sao khi chọn cặp ở xa nhau và thử màn chơi hằng ngày."
     },
     "market-sort": {
+      "walkthrough": {
+        "title": "Mẹo khi bàn đầy",
+        "intro": "Trước khi di chuyển một nhóm, xem cần bao nhiêu chỗ và món nào sẽ lộ ra. Thử ba mẹo sau.",
+        "kiwiTitle": "Chuẩn bị cặp tiếp theo",
+        "kiwi": "Nếu hai hộp đều có kiwi phía trước, nhìn sau mỗi quả. Chuyển quả nào để lộ món có thể ghép ngay.",
+        "plumTitle": "Đếm chỗ trống",
+        "plum": "Nếu hai quả mận che một quả dâu, một chỗ chỉ đủ cho một quả mận. Tìm hộp trống hoặc hộp có mận phía trước và đủ chỗ cho cả hai.",
+        "orangeTitle": "Dọn trống một hộp",
+        "orange": "Nếu hai hộp chứa được bốn quả mà mỗi hộp chỉ có hai quả cam, gom chúng lại. Một hộp sẽ đầy và hộp kia trống.",
+        "undoTitle": "Hoàn tác có che món đồ lại không?",
+        "undo": "Không. Trong đơn hàng đặc biệt trên Android, chuyển nhóm trước để xem phía sau. Nếu bị kẹt, chọn Hoàn tác. Nhóm trở về chỗ cũ nhưng món vừa lộ vẫn hiện."
+      },
       "genre": "Game sắp xếp hàng hóa",
       "card": "Xếp riêng từng loại trái cây vào hộp.",
       "summary": "Chơi xếp hàng siêu thị ngay trên trình duyệt với Poki mà không cần cài đặt hoặc tải game cho Android.",
@@ -123,6 +513,25 @@
       "description": "Chơi ngay trên trình duyệt với Poki hoặc tải bản Android. Xem cách gom dâu tây vào cùng một hộp để dành hộp trống cho nước đi tiếp theo."
     },
     "bring-me-cakes": {
+      "walkthrough": {
+        "title": "Gợi ý và lời giải màn 1–11",
+        "intro": "Bắt đầu lại màn chơi trong chương 1. Vuốt một lần theo mỗi mũi tên và đợi Cô bé quàng khăn đỏ dừng hẳn. Nếu bàn chơi rộng hơn chiều cao, chọn {landscape} để xoay sơ đồ và mũi tên.",
+        "landscape": "Bàn chơi nằm ngang",
+        "mobile": "Điện thoại",
+        "level": "Màn {n}",
+        "first": "Vuốt {dir} trước",
+        "right": "sang phải",
+        "up": "lên trên",
+        "left": "sang trái",
+        "down": "xuống dưới",
+        "three": "Vuốt ba lần là đến lối ra.",
+        "question": "Chỉ muốn biết nước đi đầu tiên?",
+        "help": "Mở từng màn để xem cả đường đi. Từ màn 6 đến 11, nếu chọn nút nâu trên bản đồ, hãy theo lộ trình Thường. Nút đỏ có hình xương là lộ trình Khó.",
+        "regular": "Thường",
+        "hard": "Khó",
+        "start": "Bắt đầu",
+        "swipes": "{n} lần vuốt"
+      },
       "genre": "Mê cung cổ tích",
       "card": "Dẫn Cô bé quàng khăn đỏ tránh sói để đến nhà bà.",
       "summary": "Thu thập bánh trong mê cung giữa rừng. Xem video hướng dẫn vượt qua các màn từ 1 đến 11.",
@@ -144,6 +553,28 @@
       "description": "Theo chân Cô bé quàng khăn đỏ qua 11 màn đầu. Xem cách dùng thân cây để dừng đúng chỗ, đổi hướng, thu thập bánh và tránh sói."
     },
     "onet-master": {
+      "walkthrough": {
+        "title": "Có thể nối những hình nào?",
+        "intro": "Nối hai hình giống nhau theo đường trống có tối đa hai góc vuông. Các ô khác trên những bàn này đứng yên. Bạn nối được hai quả dâu tây được đánh dấu không?",
+        "picker": "Ví dụ đường nối",
+        "two": "Hai góc",
+        "blocked": "Bị chặn",
+        "three": "Ba góc",
+        "clearLabel": "Cặp hợp lệ",
+        "clearTitle": "Ba đoạn thẳng, hai góc",
+        "clearAlt": "Đường trống sang phải, xuống rồi sang phải giữa hai quả dâu.",
+        "clearText": "Chọn hai quả dâu. Từ quả trên, đi sang phải một ô, xuống hai ô rồi sang phải hai ô. Cả hai góc đều ở ô trống.",
+        "blockedLabel": "Chưa nối được",
+        "blockedTitle": "Táo chắn đường",
+        "blockedAlt": "Dấu chéo đỏ chỉ quả trên trong hai quả táo chắn đường.",
+        "blockedText": "Ghép quả táo có dấu chéo với quả ngay bên dưới. Giờ chỉ cần hai góc để nối dâu.",
+        "longLabel": "Thừa một góc",
+        "longTitle": "Đường trống vẫn có thể sai",
+        "longAlt": "Phải, xuống, phải rồi xuống cần ba góc.",
+        "longText": "Đường đứt nét rẽ ba lần. Ghép hai quả bơ ở hàng giữa trước. Giờ nối dâu bằng cách đi xuống, sang phải rồi xuống.",
+        "tipTitle": "Thử tìm từ cuối đường.",
+        "tip": "Tìm hàng hoặc cột trống mà cả hai ô đều có thể đi thẳng tới. Nối hai đầu tại đó."
+      },
       "genre": "Game nối hình trực tuyến",
       "card": "Nối hai hình giống nhau với tối đa hai lần rẽ.",
       "summary": "Tìm cặp trái cây, bánh kẹo và đá quý trên Poki.",
@@ -181,6 +612,24 @@
       "description": "Đặt ít nhất ba khối cùng màu chạm cạnh nhau. Xem nên đặt ô vuông xanh ở đâu để thu được cả hai viên ngọc tím cùng lúc."
     },
     "domino-merge": {
+      "walkthrough": {
+        "title": "Cách tạo phản ứng dây chuyền",
+        "intro": "Tìm chỗ trống để một lượt ghép được hai lần. Hãy hình dung có một viên số 5 ở trên và một viên số 5 ở dưới chỗ trống giữa hai viên số 4 màu xanh trong hình.",
+        "dropLabel": "Lượt của bạn",
+        "dropTitle": "Lấp chỗ trống",
+        "dropAlt": "Một viên 4 giữa hai viên 4, trên và dưới đều có viên 5.",
+        "dropText": "Đặt viên 4 giữa hai viên xanh. Viên được đánh dấu hoàn thành hàng ba viên 4, ghi 12 điểm.",
+        "firstLabel": "Lần ghép đầu",
+        "firstTitle": "Ba viên 5 thẳng hàng",
+        "firstAlt": "Ba viên 5 cùng cột, viên mới ở giữa.",
+        "firstText": "Các viên 4 tạo thành viên 5 ở chỗ vừa đặt. Ba viên 5 tự ghép, cộng thêm 15 điểm.",
+        "lastLabel": "Lần ghép thứ hai",
+        "lastTitle": "Còn một viên 6",
+        "lastAlt": "Viên 6 ở giữa tám ô trống.",
+        "lastText": "Viên 6 nằm ở giữa. Bạn được 27 điểm và có thêm ba ô trống so với trước lượt đi.",
+        "tipTitle": "Có cần thẳng hàng không?",
+        "tip": "Hình chữ L cũng được. Mỗi viên phải chung cạnh với một viên khác trong nhóm. Chạm góc thôi chưa đủ."
+      },
       "genre": "Ghép xúc xắc",
       "card": "Xoay cặp xúc xắc để tạo chuỗi kết hợp.",
       "summary": "Ghép xúc xắc cùng số trên bàn 5×5 để tăng số chấm.",
@@ -258,6 +707,26 @@
       "description": "Giữ lối vào giữa bảng khi ghép ba chấm đỏ mang số 1. Chỉ với hai bước, bạn có thể tạo số 2 màu vàng rồi đến số 3 màu xanh dương."
     },
     "numbers": {
+      "walkthrough": {
+        "title": "Tìm cặp qua ô trống và giữa các hàng",
+        "intro": "Tìm hai số bằng nhau hoặc có tổng bằng 10. Nếu một số chắn đường, hãy ghép nó trước. Thử xóa hàng này trong ba lượt.",
+        "gap": "ô trống",
+        "selected": "đã chọn {n}",
+        "move": "Lượt {n}",
+        "clearTitle": "Mở đường",
+        "clearText": "3 và 7 nằm cạnh nhau và có tổng bằng 10. Ghép chúng để mở đường giữa 4 và 6.",
+        "gapTitle": "Vượt qua ô trống",
+        "across": "Dấu chéo chỉ ô đã xóa. Giờ có thể ghép 4 với 6 qua khoảng trống vì tổng bằng 10.",
+        "equalTitle": "Ghép số bằng nhau",
+        "equal": "Hai số 8 giống nhau. Ghép chúng để xóa cả hàng.",
+        "otherTitle": "Hai cặp dễ bỏ sót",
+        "breakTitle": "Khi xuống hàng.",
+        "break": "Đọc từ trái sang phải. Số 2 cuối hàng và số 8 đầu hàng sau nằm cạnh nhau và cộng lại bằng 10.",
+        "endsTitle": "Hai đầu bàn.",
+        "ends": "7 và 3 là số đầu và cuối còn lại. Có thể ghép chúng dù ở giữa còn số khác.",
+        "tipTitle": "Trước khi thêm số,",
+        "tip": "tìm cặp bên trên và dưới mỗi khoảng trống mới. Trên Android, kiểm tra cả đường chéo."
+      },
       "genre": "Ghép cặp số",
       "card": "Tìm hai số bằng nhau hoặc có tổng bằng mười.",
       "summary": "Xóa hai số 5 hay cặp 4 và 6? Hãy chọn cặp mở đường cho lượt sau.",
