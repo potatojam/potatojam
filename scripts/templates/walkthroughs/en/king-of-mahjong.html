@@ -1,0 +1,24 @@
+{% from 'walkthroughs/path.html' import diagram with context %}
+{% set gems = {'G':'green', 'B':'blue', 'Y':'yellow', 'P':'purple', 'S':'red'} %}
+<p class="walk-lead">On a Calendar board, a regular match earns one star for each square on the path. Count both jewels and the empty squares between them. Count each corner only once.</p>
+<div class="walk-grid star-examples">
+    <div class="walk-panel">
+        <p class="star-value"><span aria-hidden="true">★</span> 2 stars</p>
+        <h3>Side by side</h3>
+        {{ diagram(gems, ['GBYPG','GSSPY','BYGY.'], 'M150 150H250', 'Two adjacent red jewels in the middle row.') }}
+        <p>The red jewels touch, so the path covers just the two squares they sit on.</p>
+    </div>
+    <div class="walk-panel">
+        <p class="star-value"><span aria-hidden="true">★</span> 3 stars</p>
+        <h3>One empty square</h3>
+        {{ diagram(gems, ['GBYPG','GS.SP','BYGYY'], 'M150 150H350', 'Two red jewels with a single gap between them.') }}
+        <p>The gap adds one star. Look for this short connection when a nearby pair leaves a space behind.</p>
+    </div>
+    <div class="walk-panel">
+        <p class="star-value"><span aria-hidden="true">★</span> 7 stars</p>
+        <h3>Two corners</h3>
+        {{ diagram(gems, ['S..PG','GY.BY','BP..S'], 'M50 50H250V250H450', 'From the top left jewel, go right two, down two and right two to the bottom right jewel.') }}
+        <p>Start on red, then go right two, down two and right two. That’s five empty squares plus two jewels.</p>
+    </div>
+</div>
+<p class="walk-note"><strong>Which pair should you take first?</strong> If a short match opens a channel across the board, take it. Then look for identical jewels on opposite sides. In Marathon, long paths also help fill the extra-life bar.</p>

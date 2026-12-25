@@ -572,3 +572,26 @@
 
 .sort-sequence input { width: 16px; height: 16px; margin: 0; accent-color: var(--green); }
 .sort-sequence :checked + span { text-decoration: line-through; color: var(--muted); }
+
+.star-examples .walk-panel { background: #f0ecfc; }
+
+.star-examples .path-board {
+    max-width: 332px;
+    margin: 20px auto;
+    background: #cdc4e7;
+    --route: #6542a4;
+}
+
+.star-value {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 750;
+    background: #fff3c6;
+    color: #70430c;
+    padding: 2px 12px;
+    margin-bottom: 12px;
+    border-radius: 20px;
+}
+
+.star-value span { color: #9c5e0d; font-size: 19px; }
