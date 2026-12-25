@@ -46,6 +46,239 @@
   "description": "Zoek paren, combineer toetjes of speel Patience. Speel op Poki of download een spel voor je telefoon.",
   "games": {
     "travel-merge": {
+      "walkthrough": {
+        "title": "Hoe maak ik producten voor bestellingen?",
+        "intro": "Zoek het plaatje van de bestelling in de groepen hieronder. De cijfers geven de stappen per rij aan. Voeg twee gelijke voorwerpen samen om het volgende te maken.",
+        "foodTitle": "Drankjes en broodjes",
+        "food": "Tik op de mand van niveau 4 voor glazen, het begin van de koude drankjes. Na het vrijspelen van broodjes kan een mand van niveau 5 ook hotdogs geven. Twee lange broodjes van niveau 4 vormen een burger.",
+        "bagsTitle": "Tassen en zwembanden",
+        "bags": "Tik voor tassen op de motor van niveau 4. Twee motoren vormen een blauwe auto. Tik erop voor kans op een gele eend, het eerste drijfspeeltje. Twee rood-witte reddingsboeien vormen een flamingo.",
+        "beachTitle": "Emmers en zandkastelen",
+        "beach": "Tik op de rode parasol met voet van niveau 4. Voeg de delen samen tot een emmer met schep van niveau 5. Tik voor zand om kastelen te bouwen. Na het laatste gebruik verdwijnt de emmer.",
+        "shellsTitle": "Schelpen en parelsieraden",
+        "shells": "Laat een vakje vrij naast een schelp van niveau 4 of hoger. Zolang de schelp ladingen heeft, verschijnen vanzelf parels. Maak eerst ruimte als het bord vol is.",
+        "fridgeTitle": "Cheesecake, ijs en milkshakes",
+        "fridge": "Tik op de koelkast van niveau 2 voor cheesecake. Die van niveau 4 kan ook melk geven. Combineer de pakken tot een kan van niveau 8. Elke tik geeft ijs of een milkshake. Na de laatste keer wordt de kan weer een pak van niveau 5.",
+        "tipTitle": "Weinig ruimte?",
+        "tip": "Werk één bestelling tegelijk af. Heb je een burger en een lang broodje nodig? Bewaar één broodje en maak er nog twee voor de burger.",
+        "stages": "{name} · Stappen",
+        "chains": {
+          "GA": {
+            "name": "Manden",
+            "items": [
+              "Gevlochten bodem",
+              "Mand met hengsel",
+              "Golvende rand",
+              "Met stoffen voering",
+              "Open met roze strik",
+              "Deksel en roze strik",
+              "Met twee flessen",
+              "Met brood en sinaasappels",
+              "Met burger en blauwe rol"
+            ]
+          },
+          "AA": {
+            "name": "Koude drankjes",
+            "items": [
+              "Glas",
+              "Glas met ijs",
+              "Citroenwater",
+              "Sinaasappelsap",
+              "Watermeloensap",
+              "Aardbei met roze parasolletje",
+              "Bessen met sinaasappelschijf",
+              "Rood drankje met paarse bloem",
+              "Sinaasappel en ananas",
+              "Groen drankje met citrusplakjes",
+              "Kokosdrank",
+              "Watermeloenkom",
+              "Ananasdrank"
+            ]
+          },
+          "AB": {
+            "name": "Broodjes",
+            "items": [
+              "Hotdog",
+              "Hotdog met mosterd",
+              "Broodje sla",
+              "Lang broodje",
+              "Burger",
+              "Burger met friet"
+            ]
+          },
+          "GB": {
+            "name": "Vervoer",
+            "items": [
+              "Step",
+              "Fiets",
+              "Scooter",
+              "Motor",
+              "Blauwe auto",
+              "Auto met caravan",
+              "Oranje-wit busje",
+              "Oranje camper",
+              "Rode bus met luifel"
+            ]
+          },
+          "BA": {
+            "name": "Tassen",
+            "items": [
+              "Blauw zakje",
+              "Trekkoordtas",
+              "Blauwe handtas",
+              "Knipbeurs",
+              "Gewatteerde schoudertas",
+              "Schooltas",
+              "Sporttas",
+              "Reistas",
+              "Koffer",
+              "Rolkoffer",
+              "Kofferset"
+            ]
+          },
+          "BB": {
+            "name": "Zwembanden",
+            "items": [
+              "Gele eend",
+              "Gele band",
+              "Rood-witte reddingsboei",
+              "Flamingo",
+              "Eenhoorn",
+              "Luchtbed",
+              "Drijvende ligstoel",
+              "Oranje band met kap",
+              "Roze band met kap"
+            ]
+          },
+          "GC": {
+            "name": "Strandspullen",
+            "items": [
+              "Kapotte parasol",
+              "Strandparasol",
+              "Ronde gele parasol",
+              "Rode parasol met voet",
+              "Strandstoel",
+              "Gestreepte stoel",
+              "Verstelbare stoel",
+              "Ligstoel met kussen",
+              "Ligstoel met drankje"
+            ]
+          },
+          "CG": {
+            "name": "Emmers",
+            "items": [
+              "Emmerdelen",
+              "Rode emmer",
+              "Met hengsel",
+              "Met zand",
+              "Met schep"
+            ]
+          },
+          "CA": {
+            "name": "Zandkastelen",
+            "items": [
+              "Hoop zand",
+              "Zandtoren",
+              "Torentje",
+              "Klein kasteel",
+              "Hoge toren met zeester",
+              "Twee torens met schelp en zeester",
+              "Drie torens met schelpen en zeester",
+              "Kasteel met blauw dak",
+              "Paleis aan zee"
+            ]
+          },
+          "GD": {
+            "name": "Schelpen",
+            "items": [
+              "Fossiel",
+              "Kleine blauwe schelp",
+              "Sint-jakobsschelp",
+              "Roze schelp",
+              "Spiraalschelp",
+              "Roze hoornschelp",
+              "Puntige schelp",
+              "Stekelige schelp",
+              "Halfopen oester met parel",
+              "Open oester met parel"
+            ]
+          },
+          "DA": {
+            "name": "Parels",
+            "items": [
+              "Parel",
+              "Parelring",
+              "Oorknopjes",
+              "Oorhangers",
+              "Gouden armband met drie parels",
+              "Parelsnoer",
+              "Meerdere snoeren",
+              "Parelketting",
+              "Parelkroon"
+            ]
+          },
+          "GE": {
+            "name": "Koelkasten",
+            "items": [
+              "Leeg met spinnenweb",
+              "Losse deur",
+              "Minikoelkast",
+              "Minikoelkast met blauw embleem",
+              "Met vriesvak",
+              "Dubbele deur",
+              "Met watertap",
+              "Open",
+              "Gevuld"
+            ]
+          },
+          "EA": {
+            "name": "Cheesecake",
+            "items": [
+              "Gewone punt",
+              "Punt met laagjes",
+              "Punt met bosbessen",
+              "Klein bosbessentaartje",
+              "Bosbessentaart met laagjes",
+              "Hele bosbessencheesecake"
+            ]
+          },
+          "EG": {
+            "name": "Melk",
+            "items": [
+              "Gescheurd zakje",
+              "Driehoekig zakje",
+              "Open pak",
+              "Pak met rietje",
+              "Melkpak",
+              "Melkfles",
+              "Twee flessen",
+              "Melkkan"
+            ]
+          },
+          "EB": {
+            "name": "IJs",
+            "items": [
+              "Bol vanille",
+              "Gestreepte bol",
+              "Bol met saus",
+              "Twee bollen",
+              "Coupe met kers",
+              "Coupe met bessen"
+            ]
+          },
+          "EC": {
+            "name": "Milkshakes",
+            "items": [
+              "Beker melk",
+              "Beker met rietje",
+              "Gestreepte beker",
+              "Met slagroom",
+              "Aardbeienshake",
+              "Met wafeltjes"
+            ]
+          }
+        }
+      },
       "genre": "Picknick op het eiland",
       "card": "Combineer snacks en richt het eiland in.",
       "summary": "Verzamel eten en strandspullen voor de reizigers. Elke bestelling levert munten op.",
@@ -63,6 +296,133 @@
       "description": "Open de picknickmand en maak de bestellingen van je gasten klaar. Wanneer levert een burger met een drankje je 60 munten en twee lege vakjes op?"
     },
     "merge-summer": {
+      "walkthrough": {
+        "title": "Recepten en combinaties in het café",
+        "intro": "Zoek het plaatje van de bestelling. Elke rij laat zien hoe een product verandert. Voeg twee gelijke producten samen voor de volgende stap.",
+        "stage": "Wafels · Stap 4",
+        "question": "Hoeveel wafels heb ik nodig?",
+        "recipe": "Twee bananenwafels worden één roze wafel. Maak van acht gewone wafels vier wafels met jam, dan twee met banaan en voeg die samen.",
+        "extras": "Bloemen, munten en kaartjes",
+        "gifts": "Open cadeaus voor de bloemenreeks. Munten en kaartjes hebben kortere reeksen.",
+        "tipTitle": "Welke knop kies ik?",
+        "tip": "In het gewone café geeft de koffiepot wafels en koffie, het taartplateau taart en ijs en de sandwich broodjes en cocktails. Je speelt steeds meer ingrediënten vrij.",
+        "stages": "{name} · Stappen",
+        "chains": {
+          "A": {
+            "name": "Wafels",
+            "items": [
+              "Gewone wafel",
+              "Met jam",
+              "Met banaan",
+              "Met roze room",
+              "Met chocoladeroom",
+              "Stapel met karamel",
+              "Stapel met kiwi",
+              "Stapel met kiwi en room",
+              "Stapel met chocoladesaus",
+              "Stapel met bessen",
+              "Toren met ijs"
+            ]
+          },
+          "B": {
+            "name": "Koffie",
+            "items": [
+              "Koffiebonen",
+              "Espresso",
+              "Zwarte koffie",
+              "Met melk",
+              "Met schuim",
+              "Hoog glas met gestreept rietje",
+              "Met room en aardbeien",
+              "Met chocolade"
+            ]
+          },
+          "C": {
+            "name": "IJs",
+            "items": [
+              "IJsblokje",
+              "Gedraaid waterijsje",
+              "Vanille-ijsje",
+              "IJsje met chocoladelaag",
+              "Hoorntje met chocoladesaus",
+              "Met bessensaus",
+              "Met aardbei en wafeltje",
+              "Met spikkels en lolly"
+            ]
+          },
+          "D": {
+            "name": "Gebak",
+            "items": [
+              "Beslag",
+              "Stapel koekjes",
+              "Muffin",
+              "Cupcake met glazuur",
+              "Aardbeientaart",
+              "Rode taart met kaarsje",
+              "Paarse laagjestaart",
+              "Roze feesttaart"
+            ]
+          },
+          "E": {
+            "name": "Broodjes",
+            "items": [
+              "Toast",
+              "Met sla",
+              "Met tomaat",
+              "Met kaas",
+              "Met ham",
+              "Met komkommer",
+              "Met ei",
+              "Clubsandwich"
+            ]
+          },
+          "F": {
+            "name": "Cocktails",
+            "items": [
+              "Citroen",
+              "Limonade",
+              "Sinaasappeldrank",
+              "Citrusdrank met donkere parels",
+              "Limoen, kers en chocoladesaus",
+              "Tropische cocktail",
+              "Roze cocktail"
+            ]
+          },
+          "M": {
+            "name": "Bloemen",
+            "items": [
+              "Zaadjes",
+              "Spruit",
+              "Zaailing",
+              "Roze knop in vierkante pot",
+              "Roze en paarse knoppen in ronde pot",
+              "Roze en gele bloemen",
+              "Roze, gele en paarse bloemen",
+              "Rode pot met gele bloemen",
+              "Groot gemengd boeket",
+              "Witte vogel tussen bloemen"
+            ]
+          },
+          "K": {
+            "name": "Munten",
+            "items": [
+              "Eén munt",
+              "Twee munten",
+              "Drie munten",
+              "Vier munten",
+              "Hoop munten"
+            ]
+          },
+          "U": {
+            "name": "Kaartjes",
+            "items": [
+              "Snippers",
+              "Rood kaartje",
+              "Paars videokaartje"
+            ]
+          }
+        }
+      },
       "genre": "Toetjes combineren in het strandcafé",
       "card": "Maak wafels en ijs voor je gasten.",
       "summary": "Combineer lekkers in het zomercafé en maak ruimte voor nieuwe recepten.",
@@ -83,6 +443,24 @@
       "description": "Combineer twee wafels tot een nieuw dessert. Bekijk welke bestelling je het beste eerst kunt serveren om ruimte te maken in je café."
     },
     "king-of-mahjong": {
+      "walkthrough": {
+        "title": "Meer sterren per paar verdienen",
+        "intro": "Op een kalenderbord krijg je bij een gewoon paar één ster per vakje op het pad. Tel beide edelstenen en de lege vakjes. Tel elke hoek maar één keer.",
+        "nearScore": "2 sterren",
+        "nearTitle": "Naast elkaar",
+        "nearAlt": "Twee rode edelstenen naast elkaar in de middelste rij.",
+        "nearText": "Ze raken elkaar. Alleen de twee vakjes met de stenen tellen mee.",
+        "gapScore": "3 sterren",
+        "gapTitle": "Eén leeg vakje",
+        "gapAlt": "Een leeg vakje tussen twee rode edelstenen.",
+        "gapText": "Het gat levert een extra ster op. Zoek zo’n pad nadat je een paar ernaast weghaalt.",
+        "longScore": "7 sterren",
+        "longTitle": "Twee hoeken",
+        "longAlt": "Van linksboven twee naar rechts, twee omlaag en twee naar rechts tot rechtsonder.",
+        "longText": "Ga vanaf rood twee naar rechts, twee omlaag en twee naar rechts. Dat zijn vijf lege vakjes en twee stenen.",
+        "tipTitle": "Welk paar eerst?",
+        "tip": "Opent een kort pad een doorgang? Gebruik het en zoek daarna gelijke stenen aan weerszijden. In Marathon vullen lange paden ook de balk voor een extra leven."
+      },
       "genre": "Mahjong met edelstenen",
       "card": "Verbind gelijke edelstenen en verzamel sterren.",
       "summary": "Hoe langer de vrije route, hoe meer sterren je krijgt. Probeer de dagelijkse kalenderpuzzel of speel een marathon.",
@@ -103,6 +481,18 @@
       "description": "Verbind de rode edelstenen met hooguit twee bochten. Ontdek hoe een langere route je extra sterren oplevert en probeer de dagelijkse puzzel."
     },
     "market-sort": {
+      "walkthrough": {
+        "title": "Tips voor een vol bord",
+        "intro": "Kijk hoeveel plek een groep nodig heeft en wat erachter zit. Met deze drie trucs maak je ruimte.",
+        "kiwiTitle": "Bereid het volgende paar voor",
+        "kiwi": "Liggen er in twee kratten kiwi’s vooraan? Kijk erachter en verplaats de kiwi die een direct bruikbaar product vrijmaakt.",
+        "plumTitle": "Tel de vrije plekken",
+        "plum": "Liggen twee pruimen voor een aardbei, dan past er maar één op één plek. Zoek een leeg krat of een krat met een pruim vooraan en plek voor beide.",
+        "orangeTitle": "Maak een krat leeg",
+        "orange": "Zitten in twee kratten van vier plekken elk twee sinaasappels, leg de paren dan bij elkaar. Eén krat is vol en het andere vrij.",
+        "undoTitle": "Verbergt Ongedaan maken het product weer?",
+        "undo": "Nee. Verplaats bij speciale bestellingen op Android de voorste groep om erachter te kijken. Zit je vast, tik dan op Ongedaan maken. De groep gaat terug en het ontdekte product blijft zichtbaar."
+      },
       "genre": "Boodschappen sorteren",
       "card": "Leg elke fruitsoort in een eigen krat.",
       "summary": "Sorteer boodschappen op Poki in je browser zonder iets te installeren of download het spel voor Android.",
@@ -123,6 +513,25 @@
       "description": "Speel in je browser op Poki of download het spel voor Android. Leg de aardbeien in één kist en houd de lege kist vrij voor je volgende zet."
     },
     "bring-me-cakes": {
+      "walkthrough": {
+        "title": "Hints en oplossingen voor level 1 t/m 11",
+        "intro": "Begin het level in hoofdstuk 1 opnieuw. Veeg één keer per pijl en wacht tot Roodkapje stilstaat. Is je bord breder dan hoog? Vink {landscape} aan om de kaarten en pijlen te draaien.",
+        "landscape": "Liggend bord",
+        "mobile": "Mobiel",
+        "level": "Level {n}",
+        "first": "Veeg eerst {dir}",
+        "right": "naar rechts",
+        "up": "omhoog",
+        "left": "naar links",
+        "down": "omlaag",
+        "three": "In drie zetten bereik je de uitgang.",
+        "question": "Alleen de eerste zet zien?",
+        "help": "Open een level voor de hele route. Bij level 6 t/m 11 hoort de bruine knop op de kaart bij Normaal en de rode met botten bij Moeilijk.",
+        "regular": "Normaal",
+        "hard": "Moeilijk",
+        "start": "Start",
+        "swipes": "Zetten · {n}"
+      },
       "genre": "Sprookjesdoolhof",
       "card": "Help Roodkapje langs de wolven naar oma.",
       "summary": "Verzamel gebakjes in het bos. In de video zie je hoe je level 1 tot en met 11 oplost.",
@@ -144,6 +553,28 @@
       "description": "Bekijk hoe Roodkapje de eerste elf levels haalt. Gebruik een boom om precies op tijd te stoppen, verzamel de taarten en ontwijk de wolven."
     },
     "onet-master": {
+      "walkthrough": {
+        "title": "Welke plaatjes kun je verbinden?",
+        "intro": "Verbind gelijke plaatjes via een vrij pad met maximaal twee haakse bochten. De andere tegels blijven hier liggen. Kun je de gemarkeerde aardbeien verbinden?",
+        "picker": "Voorbeeldroutes",
+        "two": "Twee bochten",
+        "blocked": "Pad versperd",
+        "three": "Drie bochten",
+        "clearLabel": "Geldig paar",
+        "clearTitle": "Drie stukken, twee bochten",
+        "clearAlt": "Vrij pad tussen aardbeien naar rechts, omlaag en rechts.",
+        "clearText": "Kies de aardbeien. Ga vanaf de bovenste één vakje naar rechts, twee omlaag en twee naar rechts. Beide bochten liggen in lege vakjes.",
+        "blockedLabel": "Nog geen paar",
+        "blockedTitle": "Appels in de weg",
+        "blockedAlt": "Een rood kruis markeert de bovenste van twee appels op het pad.",
+        "blockedText": "Verbind de gemarkeerde appel met die er direct onder. Nu kun je de aardbeien met twee bochten verbinden.",
+        "longLabel": "Eén bocht te veel",
+        "longTitle": "Een vrij pad is niet altijd geldig",
+        "longAlt": "Rechts, omlaag, rechts en omlaag vergt drie bochten.",
+        "longText": "De stippellijn draait drie keer. Verbind eerst de avocado’s in de middelste rij. Ga dan van de ene aardbei omlaag, naar rechts en omlaag naar de andere.",
+        "tipTitle": "Denk terug vanuit het eindpunt.",
+        "tip": "Zoek een vrije rij of kolom die beide tegels in een rechte lijn kunnen bereiken. Verbind daar de uiteinden."
+      },
       "genre": "Online paren zoeken",
       "card": "Verbind gelijke plaatjes met hoogstens twee bochten.",
       "summary": "Zoek op Poki de paren tussen fruit, snoep en edelstenen.",
@@ -181,6 +612,24 @@
       "description": "Leg drie blokjes van dezelfde kleur met de zijkanten tegen elkaar. Ontdek waar je één blauw vierkantje legt om twee paarse edelstenen te pakken."
     },
     "domino-merge": {
+      "walkthrough": {
+        "title": "Zo maak je een kettingreactie",
+        "intro": "Zoek een plek waar één zet twee combinaties oplevert. Denk boven en onder het gat tussen de blauwe vieren op de afbeelding een vijf.",
+        "dropLabel": "Jouw zet",
+        "dropTitle": "Vul het gat",
+        "dropAlt": "Een vier tussen twee vieren met erboven en eronder een vijf.",
+        "dropText": "Leg een vier tussen de twee blauwe vieren. De gemarkeerde steen maakt de rij van drie compleet voor 12 punten.",
+        "firstLabel": "Eerste combinatie",
+        "firstTitle": "Drie vijven op rij",
+        "firstAlt": "Drie vijven onder elkaar, de nieuwe in het midden.",
+        "firstText": "De vieren worden een vijf op de plek van je zet. De drie vijven smelten vanzelf samen voor nog eens 15 punten.",
+        "lastLabel": "Tweede combinatie",
+        "lastTitle": "Eén zes blijft over",
+        "lastAlt": "Een zes met acht lege vakjes eromheen.",
+        "lastText": "De zes blijft in het midden. Je verdient 27 punten en hebt drie lege vakjes meer dan voor je zet.",
+        "tipTitle": "Moet het een rechte lijn zijn?",
+        "tip": "Een L kan ook. Elke steen moet een zijde delen met een andere steen van de groep. Alleen een hoek telt niet."
+      },
       "genre": "Dobbelstenen samenvoegen",
       "card": "Draai paren en begin een kettingreactie.",
       "summary": "Combineer gelijke dobbelstenen op een bord van 5×5 om meer ogen te krijgen.",
@@ -258,6 +707,26 @@
       "description": "Houd de weg naar het midden vrij en voeg drie rode enen samen. Zo maak je via een gele twee in twee zetten een blauwe drie."
     },
     "numbers": {
+      "walkthrough": {
+        "title": "Paren vinden over lege vakjes en rijen heen",
+        "intro": "Zoek twee gelijke getallen of twee die samen 10 zijn. Speel een getal dat in de weg zit eerst weg. Zo maak je deze rij in drie zetten leeg.",
+        "gap": "leeg",
+        "selected": "{n} geselecteerd",
+        "move": "Zet {n}",
+        "clearTitle": "Maak de weg vrij",
+        "clearText": "De 3 en 7 liggen naast elkaar en zijn samen 10. Verwijder ze om de weg tussen 4 en 6 vrij te maken.",
+        "gapTitle": "Overbrug de ruimte",
+        "across": "De kruisjes zijn lege vakjes. Verbind de 4 en 6 over de lege vakjes heen. Samen zijn ze 10.",
+        "equalTitle": "Combineer gelijke getallen",
+        "equal": "De twee achten zijn gelijk. Speel ze weg om de rij leeg te maken.",
+        "otherTitle": "Twee paren die je snel mist",
+        "breakTitle": "Bij een nieuwe rij.",
+        "break": "Lees van links naar rechts. De 2 aan het einde en de 8 aan het begin van de volgende rij zijn buren en samen 10.",
+        "endsTitle": "Aan de uiteinden.",
+        "ends": "De 7 en 3 zijn het eerste en laatste overgebleven getal. Ze vormen een paar ondanks de getallen ertussen.",
+        "tipTitle": "Voor je getallen toevoegt,",
+        "tip": "zoek je boven en onder elk nieuw gat naar een paar. Kijk op Android ook schuin."
+      },
       "genre": "Getallenparen",
       "card": "Zoek gelijke getallen of paren die samen tien zijn.",
       "summary": "Speel twee vijven weg of kies vier en zes. Welk paar maakt de volgende zet mogelijk?",
