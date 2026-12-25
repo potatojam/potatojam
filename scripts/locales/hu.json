@@ -19,7 +19,7 @@
     "feature": "Egy régi kedvenc",
     "tagline": "Kis csapat, nagy képzelőerő",
     "made": "A Potato Jam játékai",
-    "studio": "Logikai játékokat és kártyajátékokat készítünk böngészőre, Androidra és iPhone-ra. Segíts Piroskának kijutni az erdőből, vagy próbáld ki a klasszikus pasziánszt!",
+    "studio": "Kis csapatunk logikai játékokat és kártyajátékokat készít böngészőre, Androidra és iPhone-ra. Ha van pár szabad perced, pasziánszozz egyet, vagy segíts Piroskának kijutni az erdei útvesztőből!",
     "wolf": "Szemüveges mesebeli farkas",
     "defold": "A Defold játékmotorral készült",
     "contact": "Kapcsolat",
@@ -35,15 +35,15 @@
     "how": "{game} – hogyan kell játszani?",
     "skipHow": "Ugrás a játékszabályokhoz",
     "help": "Segítségre van szükséged?",
-    "example": "Egy lehetséges lépés",
+    "example": "Példa",
     "playVideo": "Videó lejátszása",
     "closeVideo": "Videó bezárása",
     "trailer": "Játékelőzetes",
     "walkthrough": "Az 1–11. pálya megoldása",
     "youtube": "Megnézem a YouTube-on"
   },
-  "title": "Potato Jam | Logikai játékok és kártyajátékok",
-  "description": "Próbáld ki a Potato Jam párosító játékait, oldj meg számrejtvényeket, vagy pasziánszozz a Pokin! Androidra és iPhone-ra is találsz játékokat.",
+  "title": "Potato Jam | Logikai játékok és kártyajátékok mobilra és böngészőbe",
+  "description": "Próbáld ki az Onet Master, a Bring Me Cakes és a Classic Solitaire Klondike játékot a Potato Jam kínálatából! Játssz a Pokin, vagy tölts le játékokat Androidra és iPhone-ra.",
   "games": {
     "travel-merge": {
       "walkthrough": {
@@ -283,8 +283,8 @@
       "card": "Párosíts finomságokat, és járd be a szigetet!",
       "summary": "Állítsd össze a nyaralók rendeléseit! Kombinálj harapnivalókat és strandfelszereléseket, hogy pénzt gyűjts az utazáshoz.",
       "steps": [
-        "Koppints a piknikkosárra, és nézd meg, mit kérnek a vendégek.",
-        "Húzz egymásra két egyforma tárgyat. Mielőtt tovább kombinálnád az újat, nézd meg, kéri-e valaki.",
+        "Koppints a piknikkosárra, hogy előkerüljenek a hozzávalók. A tábla fölötti rendelésekből látod, ki mit kér.",
+        "Húzz egymásra két egyforma tárgyat. Mielőtt az újat is összevonnád egy másikkal, nézd meg, szerepel-e valamelyik rendelés képén.",
         "Ha minden megvan, add át a rendelést. A tárgyak helye felszabadul."
       ],
       "question": "Add át a hamburgert, vagy egyesítsd egy másikkal?",
@@ -295,7 +295,8 @@
       "alt": "Zöld pipa jelzi a kész hamburgert és italt a középső rendelésen.",
       "caption": "A zöld pipák jelzik, mi van már meg. A középső rendelést azonnal átadhatod.",
       "title": "Travel Merge – Piknik és rendelések a szigeten | Potato Jam",
-      "description": "Nyisd ki a piknikkosarat, és párosítsd a hozzávalókat. Nézd meg, mikor érdemes átadni a hamburgert és az italt, hogy 60 érmét és két üres mezőt nyerj."
+      "description": "Nyisd ki a piknikkosarat, és párosítsd a hozzávalókat. Nézd meg, mikor érdemes átadni a hamburgert és az italt, hogy 60 érmét és két üres mezőt nyerj.",
+      "teaser": "Teljesítsd a piknikezők rendeléseit, és fedezz fel új szigeteket!"
     },
     "merge-summer": {
       "walkthrough": {
@@ -426,15 +427,15 @@
         }
       },
       "genre": "Desszertek a tengerparti kávézóban",
-      "card": "Készíts gofrit és fagyit a vendégeidnek!",
-      "summary": "Két lekváros gofriból banános gofrit készíthetsz. Szolgáld ki a vendégeket, majd a bevételből bővítsd a kávézódat!",
+      "card": "Készíts gofrit és fagyit a tengerparti kávézó vendégeinek!",
+      "summary": "Két sima gofriból egy lekváros, két lekvárosból pedig egy banános gofri lesz. Szolgáld ki a vendégeket, majd a bevételből bővítsd a tengerparti kávézódat!",
       "videoDescriptions": {
-        "u_74sMBdtQw": "Nézd meg, hogyan lesz két lekváros gofriból banános gofri a Merge Summerben. A rendelésekért kapott érmékből több helyed lesz a desszertekhez."
+        "u_74sMBdtQw": "Nézd meg, hogyan lesz két lekváros gofriból banános gofri a Merge Summerben. Párosítsd az egyforma desszerteket, szolgáld ki a vendégeket, és a kapott érmékből bővítsd a tengerparti kávézódat!"
       },
       "steps": [
-        "A pult feletti képek mutatják, ki mit kér.",
-        "Húzz egymásra két azonos édességet. Ha elkészült a kért desszert, tedd félre.",
-        "Add át a rendelést, és költsd az érméket a növények eltávolítására."
+        "A pult feletti képek mutatják, melyik vendég milyen édességet és italt kér.",
+        "Húzz egymásra két egyforma hozzávalót, hogy új receptet fedezz fel. Ha az eredmény megegyezik a rendelésen látható képpel, ne kombináld tovább.",
+        "Add át a rendelést, majd a kapott érmékből távolítsd el a növényeket. Így több helyed lesz a hozzávalóknak."
       ],
       "question": "Hogyan szabadíthatsz fel hamarabb egy mezőt?",
       "example": [
@@ -444,7 +445,8 @@
       "alt": "A pult felett 145 érme, jobbra egy kész rendelés, felül egy 150 érmés mező látható.",
       "caption": "Hasonlítsd össze a zöld mezőkön látható árakat a pult fölött jelzett érmeszámmal.",
       "title": "Merge Summer – Desszertek a parti kávézóban | Potato Jam",
-      "description": "Egyesíts két gofrit, és készíts új édességet. Melyik rendelést érdemes előbb teljesítened, hogy legyen elég érméd még egy mezőre?"
+      "description": "Egyesíts két gofrit, és készíts új édességet. Melyik rendelést érdemes előbb teljesítened, hogy legyen elég érméd még egy mezőre?",
+      "teaser": "Készíts desszerteket a tengerparti kávézóban!"
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -466,15 +468,15 @@
         "tip": "Ha egy közeli pár utat nyit, vedd le. Utána keress egyforma köveket a két oldalon. Marathon módban a hosszú utak a pluszélet jelzőjét is töltik."
       },
       "genre": "Mahjong drágakövekkel",
-      "card": "Köss össze távoli drágaköveket több csillagért!",
-      "summary": "Keresd meg az egyforma drágaköveket! Minél hosszabb úton kötöd össze őket, annál több csillagot kapsz.",
+      "card": "Minél hosszabb úton kötöd össze az egyforma drágaköveket, annál több csillagot kapsz.",
+      "summary": "Két piros drágakő messze van egymástól? A King of Mahjongban ez jó hír! A hosszabb út több csillagot ér, ha legfeljebb kétszer kell kanyarodnod.",
       "videoDescriptions": {
         "kkb_c6ugJWs": "A King of Mahjong játékban az összekötő vonal legfeljebb kétszer fordulhat. Nézd meg, mikor érdemes a távolabbi párt választani több csillagért."
       },
       "steps": [
-        "Válassz két azonos követ, amelyek között van szabad út vízszintesen és függőlegesen.",
+        "Válassz két egyforma lapkát. Kövesd köztük az utat az üres mezőkön, vízszintesen és függőlegesen.",
         "Az út legfeljebb kétszer kanyarodhat derékszögben. Ha egy kő útban van, előbb keresd meg a párját.",
-        "Tisztítsd meg a táblát. A Calendar módban naponta új pálya vár, a Marathon módban egymás után jönnek a táblák."
+        "Tüntesd el az összes lapkát. A Calendar módban naponta új pálya vár. A Marathon módban kiderül, hány táblát tudsz egymás után kiüríteni."
       ],
       "question": "Hogyan szerezhetsz több csillagot?",
       "example": [
@@ -484,7 +486,9 @@
       "alt": "Csillagokból álló vonal vezet a jobb felső piros kőtől a bal alsóig.",
       "caption": "Az üres középső soron át hosszú utat tehetsz meg mindössze két kanyarral.",
       "title": "King of Mahjong – Kösd össze a köveket több csillagért | Potato Jam",
-      "description": "Kösd össze a piros drágaköveket legfeljebb két kanyarral. Tudd meg, miért ér több csillagot a hosszabb út, és próbáld ki a napi feladványt."
+      "description": "Kösd össze a piros drágaköveket legfeljebb két kanyarral. Tudd meg, miért ér több csillagot a hosszabb út, és próbáld ki a napi feladványt.",
+      "teaser": "Keress hosszabb utat több csillagért!",
+      "shareDescription": "Keress hosszabb utat több csillagért!"
     },
     "market-sort": {
       "walkthrough": {
@@ -499,16 +503,16 @@
         "undoTitle": "A visszavonás újra elrejti az árut?",
         "undo": "Nem. Androidon a különleges rendeléseknél tedd át a legelöl lévő csoportot, hogy lásd, mi van mögötte. Ha elakadsz, vond vissza a lépést. A csoport visszakerül a helyére, de amit felfedtél, látható marad."
       },
-      "genre": "Bevásárlós válogatójáték",
-      "card": "Válogasd szét az árut a dobozokban!",
-      "summary": "Minden dobozba csak egyféle áru kerüljön! Játssz telepítés nélkül a Pokin, vagy töltsd le a játékot Androidra.",
+      "genre": "Áruválogató játék",
+      "card": "Válogasd szét az élelmiszereket úgy, hogy minden dobozba csak egyféle kerüljön!",
+      "summary": "Egy szem eper rossz polcra került. Válogasd szét az árut, hogy minden dobozba csak egyféle kerüljön! Játssz telepítés nélkül a Pokin, vagy töltsd le a játékot Androidra.",
       "videoDescriptions": {
         "wMdCfC7zNIc": "A Market Sort játékban az utolsó üres doboz is jól jöhet. Figyeld meg, hogyan rendezheted az egyforma árukat egy helyre anélkül, hogy elfogyna a hely."
       },
       "steps": [
-        "Válassz egy csoportot a doboz elejéről. A mögötte lévő áruhoz csak ezután férsz hozzá.",
+        "Válassz egy csoportot a doboz nyitott végénél. A mögötte lévő áruhoz csak akkor férsz hozzá, ha az előtte lévőt átraktad.",
         "Válassz üres dobozt vagy olyat, amelyikben elöl ugyanaz az áru van. Csak annyi darab kerül át, amennyi befér.",
-        "Az azonos árukat gyűjtsd egy akkora dobozba, hogy éppen megtöltsék. A felesleges dobozok üresen maradhatnak."
+        "Az egyforma árukat olyan dobozba gyűjtsd, amelyet pontosan megtöltenek. A többi doboz üresen maradhat. Az androidos különleges rendeléseknél az elöl lévő áruk áthelyezésével felfedheted a mögöttük rejtőzőket."
       ],
       "question": "Mikor használd az üres dobozt?",
       "example": [
@@ -518,7 +522,9 @@
       "alt": "Három eper kerül egy negyedik mellé, alattuk üres a doboz.",
       "caption": "Mind a négy eper elfér együtt, az alsó doboz szabad marad.",
       "title": "Market Sort – Áruválogató játék letöltés nélkül | Potato Jam",
-      "description": "Játssz a Pokin böngészőből, vagy töltsd le az androidos változatot. Tedd egy dobozba az epreket, így az üres doboz megmarad a következő lépéshez."
+      "description": "Játssz a Pokin böngészőből, vagy töltsd le az androidos változatot. Tedd egy dobozba az epreket, így az üres doboz megmarad a következő lépéshez.",
+      "teaser": "Minden dobozba csak egyféle áru kerüljön!",
+      "shareDescription": "Minden dobozba csak egyféle áru kerüljön!"
     },
     "bring-me-cakes": {
       "walkthrough": {
@@ -541,16 +547,16 @@
         "swipes": "{n} lépés"
       },
       "genre": "Piroska útvesztője",
-      "card": "Vidd el a süteményeket a nagymamának!",
+      "card": "Segíts Piroskának elkerülni a farkasokat és eljuttatni a süteményeket a nagymamához!",
       "summary": "Piroska addig csúszik, amíg valami meg nem állítja. Gyűjtsd össze a süteményeket, és kerüld el a farkasokat az erdei útvesztőben!",
       "videoDescriptions": {
         "KaEW52ApZgs": "A Bring Me Cakes előzetesében Piroska fák és sziklák segítségével áll meg a kanyaroknál, hogy eljuttassa a süteményeket a nagymamához.",
-        "xci9liX4SRY": "Elakadtál a Bring Me Cakes egyik pályáján? Kövesd az 1–11. pálya megoldását, és figyeld meg, hol kell Piroskának megállnia a következő fordulóhoz."
+        "xci9liX4SRY": "Elakadtál a Bring Me Cakes egyik pályáján? Nézd meg az 1–11. pálya megoldását! Figyeld meg, hol áll meg Piroska egy-egy csúszás után, hogy megtervezhesd a következő kanyart és összegyűjthesd a süteményeket."
       },
       "steps": [
-        "Húzd az ujjad fel, le, balra vagy jobbra. Nézd meg előre, melyik fánál vagy sziklánál állsz meg.",
-        "Csússz át a süteményeken, és minden lépés után figyeld a farkasokat.",
-        "Juss el a kijárathoz. Visszavonhatsz egy lépést, kérhetsz tippet a nagymamától, vagy dinamittal eltávolíthatsz egy akadályt."
+        "Húzd az ujjad fel, le, balra vagy jobbra. Nézd meg előre, melyik fánál vagy sziklánál áll majd meg Piroska.",
+        "Csússz át a süteményeken, hogy összegyűjtsd őket. Minden lépés után nézd meg, hová kerültek a farkasok.",
+        "Juss el a süteményekkel a kijárathoz. Visszavonhatsz egy lépést, kérhetsz tippet a nagymamától, vagy dinamittal felrobbanthatsz egy akadályt."
       ],
       "question": "Mit tegyél, ha mindig túlcsúszol a kanyaron?",
       "example": [
@@ -560,7 +566,9 @@
       "alt": "Piroska az erdő bal oldalán áll, három farkas között két sütemény várja.",
       "caption": "Keresd meg a felső és a jobb alsó süteményt, majd kövesd az utat vissza Piroskáig.",
       "title": "Bring Me Cakes – Az 1–11. pálya megoldása videón | Potato Jam",
-      "description": "Kövesd Piroskát az első 11 pályán. Nézd meg, melyik fánál kell megállnod, hogy be tudj fordulni, összeszedd a süteményeket és elkerüld a farkasokat."
+      "description": "Kövesd Piroskát az első 11 pályán. Nézd meg, melyik fánál kell megállnod, hogy be tudj fordulni, összeszedd a süteményeket és elkerüld a farkasokat.",
+      "teaser": "Találd meg az utat a mesebeli labirintusban!",
+      "shareDescription": "Találd meg az utat a mesebeli labirintusban!"
     },
     "onet-master": {
       "walkthrough": {
@@ -585,12 +593,12 @@
         "tipTitle": "Gondolkodj visszafelé.",
         "tip": "Keress szabad sort vagy oszlopot, amelyet mindkét lapka egyenesen elér. Ott kösd össze a két véget."
       },
-      "genre": "Gyümölcsös párosítójáték",
-      "card": "Találd meg a gyümölcsök és édességek párját!",
+      "genre": "Lapkapárosító játék",
+      "card": "Kösd össze az egyforma lapkákat legfeljebb két kanyarral!",
       "summary": "Köss össze egyforma gyümölcsöket, édességeket és drágaköveket a Pokin. Megtalálod az utat a két eper között?",
       "steps": [
-        "Koppints egy lapkára, majd egy ugyanolyan képre.",
-        "Az összekötő vonal nem mehet át másik lapkán, és legfeljebb kétszer fordulhat.",
+        "Koppints egy lapkára, majd egy másikra, amelyiken ugyanaz a kép látható. Elég a két végpontot kijelölnöd.",
+        "A vonal nem haladhat át más lapkán. Mehet egyenesen, vagy kanyarodhat egyszer, legfeljebb kétszer derékszögben.",
         "Távolíts el minden párt. Egyes pályákon a lapkák elmozdulnak, ezért figyeld az új réseket."
       ],
       "question": "Miért nem tudom összekötni a lapkákat?",
@@ -601,28 +609,32 @@
       "alt": "Sárga vonal köti össze a két epret a gyümölcsös táblán.",
       "caption": "Kövesd a sárga vonalat a felső epertől. Mindkét kanyar üres mezőre esik.",
       "title": "Onet Master – Párosítás legfeljebb két kanyarral | Potato Jam",
-      "description": "Miért nem lehet néha összekötni két egyforma lapkát? Kövesd az eprek közötti útvonalat, számold meg a kanyarokat, majd játssz a Pokin."
+      "description": "Miért nem lehet néha összekötni két egyforma lapkát? Kövesd az eprek közötti útvonalat, számold meg a kanyarokat, majd játssz a Pokin.",
+      "teaser": "Kösd össze a párokat legfeljebb két kanyarral!"
     },
     "1010-color-match": {
       "genre": "Színes kirakó 10×10-es táblán",
-      "card": "Illessz össze legalább három azonos színű kockát!",
+      "card": "Rakj ki legalább három azonos színű négyzetből álló csoportokat a 10×10-es táblán!",
       "summary": "Rakd az alakzatokat a táblára úgy, hogy az azonos színű négyzetek összeérjenek. Vajon két színt is el tudsz tüntetni egyetlen lépéssel?",
       "videoDescriptions": {
         "XbF5cL9NNI8": "A 1010 Color Match játékban legalább három azonos színű négyzetnek kell az oldalával érintkeznie. Figyeld meg, hogyan lehet két csoportot egyszerre eltüntetni."
       },
       "steps": [
-        "Keress annyi üres mezőt a 10×10-es táblán, hogy az egész alakzat elférjen.",
-        "Legalább három egyszínű négyzet érjen össze az oldalánál. A sarkukkal érintkező négyzetek nem számítanak.",
-        "Ha egy alakzattal két különböző színű csoportot is eltüntetsz, kombót kapsz."
+        "Húzd az alakzatot a 10×10-es táblára. Minden négyzetének egy-egy szabad mezőre kell kerülnie.",
+        "Ha legalább három azonos színű négyzet az oldalával érintkezik, a csoport eltűnik, akkor is, ha kanyarodik. Nem elég, ha csak a sarkuk ér össze.",
+        "Ha egy alakzattal két különböző színű csoportot is eltüntetsz, kombót kapsz, és helyet szabadítasz fel egy nagyobb alakzatnak."
       ],
-      "question": "Hogyan gyűjtheted be mindkét lila követ?",
+      "question": "Hová tedd az egyetlen kék négyzetet?",
       "example": [
-        "A két középső kék négyzet közül bármelyik fölé tedd az egyetlen kis kéket. Így meglesz a három, és mindkét követ megkapod."
+        "Az esemény táblájának közepén két kék négyzet van egymás mellett, mindkettőn egy-egy lila drágakő. Tedd a kis kék négyzetet közvetlenül az egyik fölé. Így meglesz a hármas csoport, és mindkét drágakövet begyűjtöd.",
+        "Egyetlen négyzet szűk helyen a leghasznosabb. Mielőtt nagy, üres területre tennéd, keress olyan párt, amely mellé szélesebb alakzat már nem fér be."
       ],
-      "alt": "Két lila drágakő kék mezőkön a tábla közepén, alul egy kis kék négyzet.",
-      "caption": "Az androidos eseményen hat dobozt és nyolc drágakövet kell összegyűjteni.",
+      "alt": "A 10×10-es tábla közepén két kék négyzeten lila drágakövek láthatók. A tábla alatt egyetlen kék négyzet van.",
+      "caption": "Az androidos esemény számlálói szerint hat dobozt és nyolc drágakövet kell összegyűjtened.",
       "title": "1010 Color Match – Színes blokkok a 10×10-es táblán | Potato Jam",
-      "description": "Illessz egymáshoz legalább három azonos színű blokkot az oldaluk mentén. Nézd meg, hová tedd a kék négyzetet, hogy mindkét lila drágakövet megszerezd."
+      "description": "Illessz egymáshoz legalább három azonos színű blokkot az oldaluk mentén. Nézd meg, hová tedd a kék négyzetet, hogy mindkét lila drágakövet megszerezd.",
+      "teaser": "Illeszd a színes alakzatokat a táblára!",
+      "shareDescription": "Illeszd a színes alakzatokat a táblára!"
     },
     "domino-merge": {
       "walkthrough": {
@@ -644,14 +656,14 @@
         "tip": "Az L alak is jó. Minden kockának egy oldalával kell érintenie egy másikat a csoportból. A sarok nem elég."
       },
       "genre": "Logikai játék dobókockákkal",
-      "card": "Forgasd a dominókat, és indíts láncreakciót!",
-      "summary": "Rakj egymás mellé három azonos értékű kockát az 5×5-ös táblán. Egyetlen jól elhelyezett négyesből akár hatos is lehet.",
+      "card": "Forgasd a dominót, és vonj össze három egyforma kockát, hogy nagyobb számot kapj!",
+      "summary": "Az 5×5-ös táblán legalább három azonos értékű kockát kell összekapcsolnod. Forgasd úgy a dominót, hogy mindkét kockája láncreakciót indíthasson.",
       "videoDescriptions": {
-        "b4sczb-Lhhg": "A Domino Merge! játékban három négyesből ötös lesz. Ha az új kocka két másik ötöshöz ér, ugyanabban a lépésben máris hatost kapsz."
+        "b4sczb-Lhhg": "A Domino Merge! játékban három négyesből ötös lesz. Ha az új kocka két másik ötöshöz ér, ugyanabban a lépésben máris hatost kapsz. Lerakás előtt forgasd a dominót a megfelelő helyzetbe!"
       },
       "steps": [
         "Húzz egy kockát vagy egy dominót a táblára. A dominót lerakás előtt koppintással forgathatod el.",
-        "Legalább három szomszédos, azonos értékű kockából egyetlen, eggyel nagyobb értékű kocka lesz.",
+        "Legalább három szomszédos, azonos értékű kockából egyetlen, eggyel nagyobb értékű kocka lesz. A többi mező felszabadul.",
         "Építs új csoportot köré. Három bónuszkocka a környező mezőket is megtisztítja."
       ],
       "question": "Hová tedd a kockát?",
@@ -662,26 +674,29 @@
       "alt": "Egy kék négyes éppen a középső sor két négyese közé kerül.",
       "caption": "A középső mező mindkét kék kockával szomszédos.",
       "title": "Domino Merge! – Láncreakció dobókockákkal | Potato Jam",
-      "description": "Forgasd el a dominót, és tegyél egymás mellé három négyest. Ha jó helyen van két ötös, az új kockával rögtön hatost is készíthetsz."
+      "description": "Forgasd el a dominót, és tegyél egymás mellé három négyest. Ha jó helyen van két ötös, az új kockával rögtön hatost is készíthetsz.",
+      "teaser": "Forgasd a kockákat, és indíts láncreakciót!",
+      "shareDescription": "Forgasd a kockákat, és indíts láncreakciót!"
     },
     "solitaire-klondike": {
       "genre": "Reklámmentes pasziánsz mobilra",
-      "card": "Rakd sorba a lapokat az ásztól a királyig!",
-      "summary": "Az ingyenes androidos és iPhone-os pasziánsz kis helyet foglal, reklámmentes és offline is játszható. A Pokin a Solitaire Klondike 2.0 vár.",
+      "card": "Pasziánszozz offline, reklámok nélkül! Az ingyenes alkalmazás kis helyet foglal.",
+      "summary": "A Classic Solitaire Klondike ingyenes, és kevés helyet foglal Androidon és iPhone-on. Hármasával is húzhatsz lapokat, internet és reklámok nélkül. Böngészőben a Solitaire Klondike 2.0-val játszhatsz a Pokin.",
       "videoDescriptions": {
         "7wReXN7ZBpI": "A Classic Solitaire Klondike ingyenes mobilváltozata kis helyen elfér, és internet nélkül, reklámok nélkül is játszhatsz vele. Húzz egyesével vagy hármasával, és gyűjtsd össze mind a négy színt ásztól királyig."
       },
       "steps": [
-        "A hét oszlopban felváltva rakj piros és fekete lapokat csökkenő sorrendben. Rendezett sorozatot együtt is mozgathatsz.",
-        "Fordítsd fel a szabaddá vált lapokat, vagy húzz a pakliból. Üres oszlopba csak király vagy királlyal kezdődő sorozat kerülhet.",
-        "Az ászokra színenként növekvő sorrendben rakd a lapokat, amíg mind a négy király a helyére nem kerül."
+        "A hét oszlopban felváltva rakj piros és fekete lapokat egymásra, mindig eggyel kisebb értékűt az előzőre. A rendezett sorozatot együtt is áthelyezheted.",
+        "Fordítsd fel a szabaddá vált lapokat. Ha több lehetőségre van szükséged, húzz a pakliból. Üres oszlopba csak király vagy királlyal kezdődő sorozat kerülhet.",
+        "Minden ászt külön gyűjtőpaklira tegyél. Az ászra azonos színű kettes kerül, majd hármas, és így tovább, amíg mind a négy király a helyére nem kerül."
       ],
       "question": "Melyik négyesre kerülhet a káró hármas?",
       "example": [
-        "A harmadik oszlopból tedd a másodikban lévő fekete pikk négyesre. A káró négyes is piros, ezért arra nem teheted. Fordítsd fel a most szabaddá vált lapot."
+        "A két négyes közül a második oszlopban lévő fekete pikk négyesre tedd a piros káró hármast. A káró négyes is piros, ezért arra nem kerülhet.",
+        "A lépéssel szabaddá válik egy lefordított lap. Fordítsd fel, mielőtt újra húznál. Ha szeretsz több húzással előre tervezni, mobilon próbáld ki a háromlapos húzást."
       ],
       "alt": "Pikk négyes a második oszlopban, káró hármas a harmadikban, egy másik négyes a hatodikban.",
-      "caption": "Mobilon választhatsz, hogy egyszerre egy vagy három lapot húzol.",
+      "caption": "A két négyes közül választva figyelj a lapok értékére és arra is, hogy pirosak vagy feketék.",
       "title": "Classic Solitaire Klondike – Reklámmentes pasziánsz | Potato Jam",
       "description": "Játssz ingyen, internet nélkül Androidon és iPhone-on. Az alkalmazás kevés helyet foglal. Ismerd meg a szabályokat, és válassz egy- vagy háromlapos húzást.",
       "tips": {
@@ -692,7 +707,7 @@
         },
         "king": {
           "question": "Melyik király kerüljön az üres oszlopba?",
-          "answer": "Próbáld meg áttenni a pikk királyt az ötödik oszlopból. Így felfordíthatod az alatta lévő lapot. A pakliból húzott káró király is jó lenne, de akkor az a lap rejtve maradna."
+          "answer": "Mindkét király jó. Először tedd át a pikk királyt az ötödik oszlopból. Így felfordíthatod az alatta lévő lapot, a káró királyt pedig félreteheted a következő üres oszlophoz."
         },
         "draw": {
           "question": "Egy vagy három lapot húzzak?",
@@ -702,25 +717,29 @@
           "question": "Játszhatok ingyen, internet és reklámok nélkül?",
           "answer": "Igen. Az androidos és az iPhone-os alkalmazás kevés helyet foglal. Telepítés után mindkét húzási mód működik internet és reklámok nélkül. Ha van interneted, a Pokin a Solitaire Klondike 2.0 böngészőből is játszható, telepítés nélkül."
         }
-      }
+      },
+      "teaser": "Játssz offline, reklámok nélkül! Az app kis helyet foglal.",
+      "shareDescription": "Játssz offline, reklámok nélkül! Az app kis helyet foglal."
     },
     "color-merge-lines": {
       "genre": "Színes számkirakó",
-      "card": "Mozgasd a pöttyöket, és készíts nagyobb számokat!",
-      "summary": "Keress szabad utat az egyforma számozott pöttyök között. A következő szám ott jelenik meg, ahová a pöttyöt mozgattad.",
+      "card": "Rendezz három egyforma számozott pöttyöt egy sorba vagy L alakba!",
+      "summary": "Egy piros pötty két másik közé csúszik, és a három helyén egy sárga jelenik meg. A lépés végén elfoglalt mezőtől függ, hogy rögtön össze tudsz-e vonni egy újabb csoportot.",
       "steps": [
         "Válassz egy pöttyöt, majd egy üres mezőt, amelyhez szabad út vezet.",
-        "Kapcsolj össze legalább három azonos színű és számú pöttyöt oldalirányban. Az L alak is számít.",
-        "A célmezőn eggyel nagyobb szám jelenik meg. Próbáld rögtön egy másik csoport mellé juttatni."
+        "Legalább három azonos színű, azonos számot viselő pötty érintkezzen az oldalával. Egyenes vonal és L alak is jó.",
+        "A célmezőn egy új pötty jelenik meg eggyel nagyobb számmal. Próbáld úgy befejezni a lépést, hogy az új pötty rögtön azonos színű szomszédokat kapjon."
       ],
-      "question": "Hogyan készülhet kék hármas középen?",
+      "question": "Hogyan lesz két lépésből kék hármas?",
       "example": [
-        "Csúsztasd a piros egyest a jobb oldali résbe. A három egyesből sárga kettes lesz. Ha a közép üres marad, vidd oda a bal alsó kettest. A három kettes L alakban összeér, és kék hármassá olvad."
+        "Csúsztasd a piros egyest a kép jobb oldalán lévő résbe. A három piros egyesből egy sárga kettes lesz.",
+        "Ha a középső mező üres marad, csúsztasd oda a bal alsó sárga kettest. Így érintkezik a fölötte lévő kettessel és a jobb oldalon most megjelent kettessel. A három pötty L alakot alkot, és középen kék hármassá olvad össze."
       ],
       "alt": "Jobbra három piros egyes áll össze, középen fent és balra lent sárga kettesek látszanak.",
-      "caption": "Ellenőrizd, hová érkeznek az új pöttyök, mielőtt a középső mezővel tervezel.",
+      "caption": "Mielőtt a középső mezőre lépnél, nézd meg, hol jelennek meg a következő pöttyök.",
       "title": "Color Merge Lines – Számozott pöttyök összevonása | Potato Jam",
-      "description": "Hagyd szabadon a középre vezető utat, és vonj össze három piros egyest. Nézd meg, hogyan lesz két lépésből előbb sárga kettes, majd kék hármas."
+      "description": "Hagyd szabadon a középre vezető utat, és vonj össze három piros egyest. Nézd meg, hogyan lesz két lépésből előbb sárga kettes, majd kék hármas.",
+      "teaser": "Vonj össze egyforma pöttyöket, hogy nagyobb számot kapj!"
     },
     "numbers": {
       "walkthrough": {
@@ -745,14 +764,14 @@
       },
       "genre": "Számpárosító játék",
       "card": "Keress azonos számokat vagy tízet adó párokat!",
-      "summary": "A hatos mellé hatost vagy négyest választanál? Mindkettő jó! Tüntesd el az összes számot páronként.",
+      "summary": "A hatost egy másik hatossal vagy egy négyessel is párosíthatod. Ha a négyest választod, azzal utat nyithatsz a következő párnak. Próbáld ki Androidon vagy a Pokin böngészőből!",
       "videoDescriptions": {
-        "w70mSlYvPuw": "A Numbers játékban két azonos számot vagy két olyan számot párosíthatsz, amelyek összege tíz. Az üres helyeken át is keress új párokat."
+        "w70mSlYvPuw": "A hatost egy másik hatossal vagy egy négyessel párosítanád? A Numbers játékban mindkettő jó! Keress egyforma számokat vagy olyanokat, amelyek összege tíz. Az üres mezőkön át is találhatsz párokat."
       },
       "steps": [
-        "Keress egy sorban vagy oszlopban két egyforma számot vagy kettőt, amelyek összege tíz.",
+        "Keress két egyforma számot vagy két olyat, amelyek összege tíz. Kezdd az egy sorban vagy oszlopban egymás mellett álló számokkal.",
         "Ha nincs köztük másik szám, az üres mezőkön át is párosíthatod őket.",
-        "Ürítsd ki a táblát. Androidon, ha elfogytak a párok, újra hozzáadhatod a megmaradt számokat."
+        "Távolíts el minden párt. Ha elfogytak a lépéseid, Androidon a táblán maradt számok másolatait is hozzáadhatod."
       ],
       "question": "Átlósan is párosíthatod a számokat?",
       "example": [
@@ -762,43 +781,48 @@
       "alt": "Kék keret jelöli a négyest és a hatost, a két ötöst és a két átlós kettest.",
       "caption": "A két ötös mindkét feltételt teljesíti. Egyformák, és az összegük tíz.",
       "title": "Numbers – Egyforma számok és tízet adó párok | Potato Jam",
-      "description": "Húzz ki két ötöst vagy egy négyest és egy hatost. Nézd meg, hogyan párosíthatsz üres mezőkön át, illetve Androidon átlósan is."
+      "description": "Húzz ki két ötöst vagy egy négyest és egy hatost. Nézd meg, hogyan párosíthatsz üres mezőkön át, illetve Androidon átlósan is.",
+      "teaser": "Keress egyforma számokat vagy tízet adó párokat!"
     },
     "onet-paradise": {
       "genre": "Trópusi párosítójáték",
-      "card": "Kösd össze a kagylókat és a horgonyokat!",
-      "summary": "Használd ki a tábla szélét, hogy elérd a távoli párokat. Játssz a Pokin, vagy próbáld ki a ProGamesLab androidos kiadását.",
+      "card": "Párosíts trópusi képeket kényelmesen vagy időre!",
+      "summary": "Kagyló, banán, gyöngy és lapát állja el az utat a két horgony között. Össze tudod kötni őket két kanyarral? Játssz a Pokin, vagy próbáld ki a ProGamesLab androidos kiadását.",
       "steps": [
         "Válassz két azonos képet. Két szomszédos kagylóval könnyű kezdeni.",
         "Keress szabad utat legfeljebb két derékszögű kanyarral. A táblát körülvevő üres sávot is használhatod.",
-        "Távolíts el minden párt, hogy a következő pályára léphess."
+        "A pálya teljesítéséhez tüntesd el az összes párt. Minden eltávolított pár új utakat nyithat a tábla közepén."
       ],
       "question": "Melyik játékmódot válaszd?",
       "example": [
-        "A Pokin a Normal módban pályákat teljesítesz, a Leisure módban addig játszhatsz, amíg van lépésed. A Time módban 60 másodpercről indulsz, és minden párért pluszidőt kapsz. Androidon a Marathon módban nincs időkorlát."
+        "A Pokin a Normal módban sorra teljesítheted a pályákat. A Leisure módban addig haladhatsz tábláról táblára, amíg van lépésed. A Time módban 60 másodperccel kezdesz, és minden párért pluszidőt kapsz.",
+        "Androidon a Levels, a Marathon és a Time közül választhatsz. A Marathon módban nincs időkorlát, és ha megtelik a pontjelző sáv, kapsz egy pluszéletet."
       ],
       "alt": "A két horgonyt a felső üres soron át sárga vonal köti össze.",
       "caption": "Indulj felfelé, haladj végig a felső soron, majd fordulj lefelé a másik horgonyhoz.",
       "title": "Onet Paradise – Melyik párosító játékmódot válaszd? | Potato Jam",
-      "description": "Kösd össze a horgonyokat a tábla szélén át. Hasonlítsd össze a Poki három játékmódját, és válassz nyugodt párosítást vagy időre szóló kihívást."
+      "description": "Kösd össze a horgonyokat a tábla szélén át. Hasonlítsd össze a Poki három játékmódját, és válassz nyugodt párosítást vagy időre szóló kihívást.",
+      "teaser": "Keress trópusi párokat időre!"
     },
     "monster-duo": {
       "genre": "Szörnyecskék párban",
-      "card": "Találd meg az erdei szellemek ikertestvéreit!",
+      "card": "Párosítsd a szörnyecskéket, hogy újra életre keljen a varázserdő!",
       "summary": "Minden szörnyecske egy erdei szellem. Párosítsd őket, hogy újra életre keljen az erdő!",
       "steps": [
         "Válassz egy szörnyecskét, és keress egy ugyanolyat. Ha hasonlítanak egymásra, számold meg a szemüket.",
-        "A két szörny között legyen szabad út legfeljebb két kanyarral.",
+        "Válaszd ki a párját. A két szörnyecskét szabad út kösse össze, legfeljebb két kanyarral. A csoportok közötti résen át elérheted a túloldalt.",
         "Párosítsd az összes szörnyet, és fedezz fel új erdei szellemeket a következő pályákon."
       ],
-      "question": "Mire jó a rés középen?",
+      "question": "Melyik párral kezdjek?",
       "example": [
-        "A két lila, háromszemű szörnyet a középső sávon át kötheted össze. A jobb szélen a két narancssárga szörny egymás mellett áll, így közöttük elég egy egyenes vonal."
+        "Nézd meg a két lila, háromszemű szörnyecskét. A csoportok közötti résen át három egyenes szakasszal kötheted össze őket.",
+        "Most nézd meg a két narancssárga szörnyecskét a jobb szélen. Egymás mellett állnak, így elég egy egyenes vonal. Nézd meg, nyílt-e új út a felszabadult mezőkön át."
       ],
-      "alt": "A kijelölt lila szörnyek között rés húzódik, jobbra két narancssárga szörny ér össze.",
+      "alt": "A kijelölt lila szörnyecskéket a két csoport közötti résen át vonal köti össze. Jobbra két narancssárga szörnyecske áll egymás mellett.",
       "caption": "A középső sávon át a tábla két oldalán lévő szörnyek is találkozhatnak.",
       "title": "Monster Duo – Találd meg az erdei szörnyek párját | Potato Jam",
-      "description": "Számold meg a szörnyek szemeit, hogy felismerd a párokat. Nézd meg, melyik két szörny van egymás mellett, és hol vezet szabad út a lilák között."
+      "description": "Számold meg a szörnyek szemeit, hogy felismerd a párokat. Nézd meg, melyik két szörny van egymás mellett, és hol vezet szabad út a lilák között.",
+      "teaser": "Párosítsd a szörnyecskéket, hogy újraéledjen az erdő!"
     }
   }
 }
