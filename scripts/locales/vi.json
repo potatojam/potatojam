@@ -11,7 +11,7 @@
     "skip": "Đến danh sách trò chơi",
     "hello": "Xin chào, chúng tôi là Potato Jam",
     "heading": "Game giải đố|và xếp bài",
-    "intro": "Ghép cặp hình, kết hợp món tráng miệng hoặc xếp bài Solitaire. Chơi trên Poki hoặc tải game về điện thoại.",
+    "intro": "Nối các hình giống nhau, ghép món tráng miệng hoặc chơi một ván Klondike. Chơi ngay trên Poki hoặc tải game về điện thoại.",
     "explore": "Khám phá trò chơi",
     "pick": "Một chuyến phiêu lưu nhỏ",
     "all": "Trò chơi của chúng tôi",
@@ -19,9 +19,9 @@
     "feature": "Chuyện cổ tích quen thuộc",
     "tagline": "Một nhóm nhỏ với trí tưởng tượng phong phú",
     "made": "Trò chơi của Potato Jam",
-    "studio": "Chúng tôi làm game giải đố và xếp bài cho trình duyệt, Android và iPhone. Bạn có thể xếp bài hoặc dẫn Cô bé quàng khăn đỏ qua rừng.",
+    "studio": "Chúng tôi là một nhóm nhỏ làm game giải đố và xếp bài cho trình duyệt, Android và iPhone. Lúc rảnh, bạn có thể chơi một ván Solitaire hoặc giúp Cô bé quàng khăn đỏ tìm đường qua mê cung trong rừng.",
     "wolf": "Sói đeo kính trong truyện cổ tích",
-    "defold": "Tạo bằng Defold",
+    "defold": "Phát triển bằng Defold",
     "contact": "Liên hệ",
     "privacy": "Chính sách quyền riêng tư (EN)",
     "terms": "Điều khoản sử dụng (EN)",
@@ -35,15 +35,15 @@
     "how": "Cách chơi {game}",
     "skipHow": "Đến phần hướng dẫn",
     "help": "Bạn cần trợ giúp?",
-    "example": "Ví dụ về một nước đi",
+    "example": "Ví dụ",
     "playVideo": "Phát video",
     "closeVideo": "Đóng video",
     "trailer": "Video giới thiệu",
-    "walkthrough": "Hướng dẫn qua màn 1–11",
+    "walkthrough": "Hướng dẫn vượt 11 màn đầu",
     "youtube": "Xem trên YouTube"
   },
-  "title": "Potato Jam | Game giải đố và xếp bài",
-  "description": "Ghép cặp hình, kết hợp món tráng miệng hoặc xếp bài Solitaire. Chơi trên Poki hoặc tải game về điện thoại.",
+  "title": "Potato Jam | Game giải đố và xếp bài trên điện thoại và trình duyệt",
+  "description": "Khám phá Onet Master, Bring Me Cakes, Classic Solitaire Klondike và các trò chơi khác của Potato Jam. Chơi trên Poki hoặc tải game cho Android và iPhone.",
   "games": {
     "travel-merge": {
       "walkthrough": {
@@ -280,12 +280,12 @@
         }
       },
       "genre": "Dã ngoại trên đảo",
-      "card": "Ghép đồ ăn và chuẩn bị đảo đón khách.",
-      "summary": "Kết hợp đồ ăn và vật dụng đi biển để hoàn thành đơn hàng và nhận xu.",
+      "card": "Ghép đồ ăn cho buổi dã ngoại và dùng xu kiếm được để khám phá hòn đảo.",
+      "summary": "Một giỏ đồ ăn, vài du khách đang đói và cả một hòn đảo chờ bạn khám phá. Ghép đồ ăn nhẹ và vật dụng đi biển để giao đủ món khách cần, rồi dùng xu kiếm được để đi tiếp.",
       "steps": [
-        "Chạm vào giỏ và xem khách cần gì.",
-        "Kéo hai món giống nhau lại để tạo món mới.",
-        "Giao đơn khi đã có đủ đồ."
+        "Chạm vào giỏ dã ngoại để lấy đồ ra bàn chơi. Nhìn các đơn hàng phía trên để biết từng khách cần gì.",
+        "Kéo một món lên món giống hệt để tạo món mới. Trước khi ghép tiếp, hãy so món vừa tạo với hình trong đơn hàng.",
+        "Khi đã có đủ các món, hãy giao cho khách. Những món đó sẽ biến mất khỏi bàn chơi, nhường chỗ cho đơn tiếp theo."
       ],
       "example": [
         "Nhìn vị khách đeo kính râm ở giữa. Cả burger và nước trái cây đều đã có dấu tích. Giao ngay hai món này để nhận 60 xu và có thêm hai ô trống.",
@@ -294,8 +294,9 @@
       "alt": "Dấu tích xanh bên cạnh burger và nước trái cây trong đơn hàng ở giữa.",
       "caption": "Dấu tích xanh cho biết bạn đã có những món nào. Đơn ở giữa đã sẵn sàng để giao.",
       "title": "Travel Merge – Ghép món ăn cho chuyến dã ngoại | Potato Jam",
-      "description": "Mở giỏ đồ ăn và chuẩn bị đơn cho du khách. Xem khi nào nên giao bánh mì kẹp và đồ uống để nhận 60 xu và giải phóng hai ô.",
-      "question": "Nên giao burger hay ghép với một chiếc khác?"
+      "description": "Mở giỏ dã ngoại và chuẩn bị đơn cho du khách. Xem khi nào nên giao burger và nước trái cây để nhận 60 xu và có thêm hai ô trống.",
+      "question": "Nên giao burger hay ghép với một chiếc khác?",
+      "teaser": "Chuẩn bị đồ ăn cho khách dã ngoại và khám phá các đảo mới."
     },
     "merge-summer": {
       "walkthrough": {
@@ -426,15 +427,15 @@
         }
       },
       "genre": "Quán cà phê ven biển",
-      "card": "Làm bánh quế và kem cho khách.",
-      "summary": "Ghép các món ngọt trong quán mùa hè và mở thêm chỗ cho công thức mới.",
+      "card": "Làm bánh quế và kem theo yêu cầu của khách ở quán cà phê ven biển.",
+      "summary": "Ghép hai chiếc bánh quế thường để có một chiếc phủ mứt. Ghép hai chiếc phủ mứt để có một chiếc phủ chuối. Phục vụ khách và dùng xu kiếm được để mở rộng quán cà phê ven biển.",
       "videoDescriptions": {
-        "u_74sMBdtQw": "Ghép hai chiếc bánh quế phủ mứt thành bánh quế chuối trong Merge Summer. Ghép các món tráng miệng giống nhau, phục vụ khách và dùng tiền xu kiếm được để mở rộng quán cà phê ven biển."
+        "u_74sMBdtQw": "Ghép hai chiếc bánh quế phủ mứt thành một chiếc phủ chuối trong Merge Summer. Ghép các món tráng miệng giống nhau, phục vụ khách và dùng xu kiếm được để mở rộng quán cà phê ven biển."
       },
       "steps": [
-        "Xem món khách gọi tại quầy.",
-        "Ghép hai chiếc bánh quế phủ mứt thành bánh quế chuối.",
-        "Giao món và dùng xu dọn cây."
+        "Nhìn các hình phía trên quầy để biết từng khách gọi món ngọt và đồ uống nào.",
+        "Kéo một món lên món giống hệt để khám phá công thức mới. Dừng lại khi món vừa tạo khớp với hình trong đơn.",
+        "Giao món để nhận xu. Dùng xu dọn cây trên các ô xanh để có chỗ cho nguyên liệu mới."
       ],
       "example": [
         "Bạn có 145 xu, còn ô phía trên có giá 150 xu. Hãy phục vụ vị khách bên phải trước. Khách sẽ trả 12 xu, nâng tổng số xu của bạn lên 157, đủ để mở ô đó.",
@@ -444,7 +445,8 @@
       "caption": "So sánh giá ghi trên từng ô màu xanh lá với số xu hiển thị phía trên quầy.",
       "title": "Merge Summer – Ghép món tráng miệng ở quán ven biển | Potato Jam",
       "description": "Ghép hai chiếc bánh quế để tạo món mới. Tìm hiểu nên phục vụ đơn nào trước để có đủ 150 xu mở thêm một ô trong quán.",
-      "question": "Làm sao để mở ô mới nhanh hơn?"
+      "question": "Làm sao để mở ô mới nhanh hơn?",
+      "teaser": "Làm món tráng miệng ở quán cà phê ven biển."
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -466,15 +468,15 @@
         "tip": "Nếu ghép hai viên ngọc gần nhau có thể mở lối đi ngang qua bàn, hãy ghép chúng trước. Sau đó, tìm hai viên giống nhau ở hai đầu lối đi. Trong chế độ Marathon, đường nối dài còn giúp bạn làm đầy thanh tích lũy để nhận thêm mạng."
       },
       "genre": "Mạt chược nối đá quý",
-      "card": "Nối các viên đá giống nhau để thu thập sao.",
-      "summary": "Đường nối càng dài, bạn càng nhận được nhiều sao. Thử câu đố hằng ngày trong lịch hoặc chế độ marathon.",
+      "card": "Đường nối hai viên ngọc giống nhau càng dài, bạn càng nhận được nhiều sao.",
+      "summary": "Hai viên ngọc đỏ nằm cách xa nhau? Trong King of Mahjong, đó là lợi thế. Đường nối càng dài thì bạn càng được nhiều sao, miễn là đường đó rẽ không quá hai lần.",
       "videoDescriptions": {
         "kkb_c6ugJWs": "Bạn có thể nối hai ô giống nhau bằng một đường gấp khúc không quá hai lần không? Trong King of Mahjong, đường nối càng dài thì bạn càng được nhiều sao. Vì vậy, cặp gần nhất chưa chắc là lựa chọn tốt nhất."
       },
       "steps": [
-        "Chọn hai viên đá giống nhau.",
-        "Nối qua ô trống và rẽ vuông góc tối đa hai lần.",
-        "Loại bỏ tất cả các cặp."
+        "Chọn hai ô giống nhau. Lần theo các ô trống giữa chúng theo chiều ngang hoặc chiều dọc.",
+        "Đường nối được rẽ vuông góc tối đa hai lần. Nếu một viên ngọc chắn đường, hãy thử tìm viên giống nó để ghép trước.",
+        "Xóa hết các ô. Chọn Calendar để thử một bàn mới mỗi ngày hoặc Marathon để xem bạn có thể vượt qua bao nhiêu bàn liên tiếp."
       ],
       "example": [
         "Trước khi chọn cặp gần nhất, hãy nhìn sang phía bên kia bàn chơi. Từ viên ngọc đỏ phía trên, đi xuống theo cột trống, rẽ trái theo hàng trống rồi rẽ xuống lần nữa.",
@@ -484,7 +486,8 @@
       "caption": "Nhờ hàng trống ở giữa, đường nối dài này chỉ cần rẽ hai lần.",
       "title": "King of Mahjong – Cách nối các ô để nhận thêm sao | Potato Jam",
       "description": "Nối hai viên ngọc đỏ bằng đường đi có tối đa hai lần rẽ. Khám phá cách kiếm thêm sao khi chọn cặp ở xa nhau và thử màn chơi hằng ngày.",
-      "question": "Làm sao để kiếm thêm sao?"
+      "question": "Làm sao để kiếm thêm sao?",
+      "teaser": "Tìm đường nối dài hơn để nhận thêm sao."
     },
     "market-sort": {
       "walkthrough": {
@@ -500,15 +503,15 @@
         "undo": "Không. Trong đơn hàng đặc biệt trên Android, hãy chuyển nhóm đồ ở phía trước để xem có gì phía sau. Nếu bị kẹt, chọn Hoàn tác. Nhóm đồ sẽ trở về chỗ cũ và bạn vẫn nhìn thấy món vừa được hé lộ."
       },
       "genre": "Game sắp xếp hàng hóa",
-      "card": "Xếp riêng từng loại trái cây vào hộp.",
-      "summary": "Chơi xếp hàng siêu thị ngay trên trình duyệt với Poki mà không cần cài đặt hoặc tải game cho Android.",
+      "card": "Phân loại thực phẩm sao cho mỗi hộp chỉ chứa một loại.",
+      "summary": "Một quả dâu tây nằm nhầm kệ. Hãy xếp lại thực phẩm sao cho mỗi hộp chỉ chứa một loại. Chơi ngay trên Poki bằng trình duyệt mà không cần cài đặt hoặc tải bản Android.",
       "videoDescriptions": {
-        "wMdCfC7zNIc": "Bạn có thể phân loại hết thực phẩm trong Market Sort mà không bị thiếu chỗ không? Mỗi thùng chỉ chứa một loại hàng. Hãy chọn đúng lúc để dùng thùng trống cuối cùng."
+        "wMdCfC7zNIc": "Bạn có thể phân loại hết thực phẩm trong Market Sort mà không bị thiếu chỗ không? Mỗi hộp chỉ chứa một loại hàng. Hãy chọn đúng lúc để dùng hộp trống cuối cùng."
       },
       "steps": [
-        "Chọn nhóm hàng ở phía trước hộp.",
-        "Chọn hộp trống hoặc hộp có cùng loại hàng ở phía trước. Chỉ những món vừa chỗ trống mới được chuyển sang.",
-        "Gom tất cả các món cùng loại vào một hộp vừa đủ chứa chúng. Những hộp còn lại có thể để trống."
+        "Chọn nhóm hàng ở đầu hộp. Bạn phải chuyển nhóm này đi trước thì mới lấy được hàng phía sau.",
+        "Chọn hộp trống hoặc hộp có cùng loại hàng ở phía trước. Trò chơi sẽ chuyển sang đó số món vừa với chỗ còn trống.",
+        "Gom toàn bộ hàng cùng loại vào một hộp sao cho vừa đầy. Có thể để trống các hộp thừa. Với đơn hàng đặc biệt trên Android, hãy chuyển những món phía trước để thấy các món ẩn phía sau."
       ],
       "example": [
         "Chuyển ba quả dâu đến hộp có một quả. Bạn sẽ có một hộp đầy và vẫn giữ được hộp trống cho lượt sau.",
@@ -518,7 +521,8 @@
       "caption": "Cả bốn quả dâu đều vừa một hộp. Hộp trống bên dưới vẫn dùng được ở lượt sau.",
       "title": "Market Sort – Xếp hàng hóa miễn phí không cần cài đặt | Potato Jam",
       "description": "Chơi ngay trên trình duyệt với Poki hoặc tải bản Android. Xem cách gom dâu tây vào cùng một hộp để dành hộp trống cho nước đi tiếp theo.",
-      "question": "Khi nào nên dùng hộp trống?"
+      "question": "Khi nào nên dùng hộp trống?",
+      "teaser": "Xếp mỗi loại hàng vào một hộp riêng."
     },
     "bring-me-cakes": {
       "walkthrough": {
@@ -541,16 +545,16 @@
         "swipes": "{n} lần vuốt"
       },
       "genre": "Mê cung cổ tích",
-      "card": "Dẫn Cô bé quàng khăn đỏ tránh sói để đến nhà bà.",
-      "summary": "Thu thập bánh trong mê cung giữa rừng. Xem video hướng dẫn vượt qua các màn từ 1 đến 11.",
+      "card": "Dẫn Cô bé quàng khăn đỏ qua mê cung trong rừng, tránh sói và mang bánh đến cho bà.",
+      "summary": "Bà đang đợi bánh. Nhưng nếu không có gì cản lại, Cô bé quàng khăn đỏ sẽ trượt thẳng qua chỗ cần rẽ. Bạn có tìm được đường tránh bầy sói không?",
       "videoDescriptions": {
         "KaEW52ApZgs": "Cô bé quàng khăn đỏ trượt thẳng cho đến khi gặp vật cản. Trong Bring Me Cakes, hãy tận dụng cây và đá để rẽ đúng chỗ, tránh bầy sói và mang bánh đến cho bà.",
         "xci9liX4SRY": "Bạn đang mắc kẹt trong Bring Me Cakes? Hãy xem hướng dẫn vượt màn 1–11. Chú ý nơi Cô bé quàng khăn đỏ dừng lại sau mỗi lần trượt để tính đường rẽ tiếp theo và thu thập bánh."
       },
       "steps": [
-        "Vuốt lên, xuống, trái hoặc phải. Cô bé trượt đến khi gặp vật cản.",
-        "Trượt qua bánh để nhặt và để ý lũ sói.",
-        "Đến lối ra. Bạn có thể đi lại một nước hoặc xin bà gợi ý."
+        "Vuốt lên, xuống, sang trái hoặc sang phải. Hãy xác định trước thân cây hay tảng đá nào sẽ giúp cô bé dừng lại.",
+        "Đưa cô bé đến vị trí thẳng hàng với bánh rồi trượt qua để nhặt. Sau mỗi lượt, hãy xem bầy sói đã di chuyển đến đâu.",
+        "Mang bánh đến lối ra. Bạn có thể hoàn tác một nước đi, xin bà gợi ý hoặc dùng thuốc nổ để phá vật cản."
       ],
       "example": [
         "Hãy lần ngược đường từ chiếc bánh. Cô bé cần dừng ở đâu để có thể trượt thẳng đến chỗ chiếc bánh? Một cái cây bên kia lối đi có thể giúp cô bé dừng đúng chỗ.",
@@ -560,7 +564,9 @@
       "caption": "Tìm cả hai chiếc bánh trước, rồi lần đường từ đó về phía Cô bé quàng khăn đỏ.",
       "title": "Bring Me Cakes – Video hướng dẫn vượt màn 1–11 | Potato Jam",
       "description": "Theo chân Cô bé quàng khăn đỏ qua 11 màn đầu. Xem cách dùng thân cây để dừng đúng chỗ, đổi hướng, thu thập bánh và tránh sói.",
-      "question": "Làm sao để rẽ đúng chỗ?"
+      "question": "Làm sao để rẽ đúng chỗ?",
+      "teaser": "Tìm đường qua mê cung cổ tích.",
+      "shareDescription": "Tìm đường qua mê cung cổ tích."
     },
     "onet-master": {
       "walkthrough": {
@@ -587,11 +593,11 @@
       },
       "genre": "Game nối hình trực tuyến",
       "card": "Nối hai hình giống nhau với tối đa hai lần rẽ.",
-      "summary": "Tìm cặp trái cây, bánh kẹo và đá quý trên Poki.",
+      "summary": "Chơi Onet Master trên Poki. Nối từng cặp trái cây, bánh kẹo và đá quý để dọn hết bàn chơi. Bạn có thấy đường nối hai quả dâu tây trong hình không?",
       "steps": [
-        "Chạm vào hai hình giống nhau.",
-        "Tìm đường trống có tối đa hai góc vuông.",
-        "Dọn hết bàn chơi. Các ô có thể dịch chuyển sau mỗi lượt."
+        "Chạm vào một ô rồi chạm vào ô khác có cùng hình. Bạn chỉ cần chọn điểm đầu và điểm cuối.",
+        "Đường nối không được đi xuyên qua ô có hình khác. Đường có thể đi thẳng hoặc rẽ vuông góc một hay hai lần.",
+        "Xóa hết các cặp để qua màn. Ở một số màn, các ô sẽ dịch chuyển sau khi ghép. Hãy xem chỗ nào vừa trống trước khi chọn cặp tiếp theo."
       ],
       "example": [
         "Hãy đếm số lần rẽ. Đường nối hai quả dâu tây đi sang phải, xuống dưới rồi sang trái. Đường này có ba đoạn thẳng nhưng chỉ rẽ hai lần nên bạn nối được cặp này.",
@@ -601,27 +607,32 @@
       "caption": "Lần theo đường màu vàng từ quả dâu phía trên. Cả hai chỗ rẽ đều nằm trong ô trống.",
       "title": "Onet Master – Cách nối cặp hình với tối đa hai lần rẽ | Potato Jam",
       "description": "Vì sao hai ô giống nhau lại không nối được? Lần theo đường nối hai quả dâu tây và đếm số lần rẽ trước khi chơi trên Poki.",
-      "question": "Vì sao không nối được hai hình giống nhau?"
+      "question": "Vì sao không nối được hai hình giống nhau?",
+      "teaser": "Nối hai hình giống nhau với tối đa hai lần rẽ."
     },
     "1010-color-match": {
       "genre": "Xếp khối màu 10×10",
-      "card": "Gom ít nhất ba khối cùng màu.",
-      "summary": "Xếp hình trên lưới 10×10 và xóa nhiều nhóm trong một lượt để tạo combo.",
+      "card": "Xếp các mảnh ghép trên bàn 10×10 để xóa từng nhóm gồm ít nhất ba khối cùng màu.",
+      "summary": "Mỗi mảnh ghép là một câu đố nhỏ. Hãy đặt mảnh ghép sao cho các khối của nó chạm vào khối cùng màu trên bàn, rồi xem bạn có thêm bao nhiêu ô trống.",
       "videoDescriptions": {
         "XbF5cL9NNI8": "Đặt các mảnh ghép lên bàn 10×10 trong 1010 Color Match. Nối ít nhất ba khối cùng màu có cạnh chạm nhau để xóa chúng. Bạn có thể xóa hai màu trong một lượt không?"
       },
       "steps": [
-        "Kéo hình vào các ô trống.",
-        "Ít nhất ba khối cùng màu chung cạnh sẽ biến mất.",
-        "Thử xóa hai màu cùng lúc."
+        "Kéo mảnh ghép lên bàn 10×10. Mỗi khối trong mảnh ghép cần một ô trống.",
+        "Ít nhất ba khối cùng màu chạm cạnh nhau sẽ biến mất, kể cả khi chúng không nằm trên một đường thẳng. Chỉ chạm góc thì không tính.",
+        "Tìm chỗ để một mảnh ghép hoàn thành hai nhóm khác màu. Bạn sẽ tạo được combo và có chỗ cho mảnh ghép lớn hơn."
       ],
       "example": [
-        "Đặt ô vuông xanh dương phía trên một trong hai khối xanh dương chứa đá quý tím. Nhóm ba khối giúp bạn lấy cả hai viên đá."
+        "Gần giữa bàn chơi sự kiện có hai khối xanh dương nằm cạnh nhau, mỗi khối chứa một viên ngọc tím. Đặt ô vuông xanh dương ngay phía trên một trong hai khối. Nhóm ba khối sẽ biến mất và bạn thu được cả hai viên ngọc.",
+        "Một ô vuông đơn lẻ rất hữu ích ở chỗ hẹp. Trước khi đặt nó vào khoảng trống lớn, hãy tìm một cặp mà bên cạnh không còn đủ chỗ cho mảnh ghép rộng hơn."
       ],
-      "alt": "Hai khối xanh dương có đá quý ở giữa bàn.",
-      "caption": "Chạm nhau ở góc không được tính.",
+      "alt": "Bàn chơi sự kiện 10×10 có hai khối xanh dương chứa ngọc ở giữa và một ô vuông xanh dương bên dưới bàn.",
+      "caption": "Các bộ đếm phía trên bàn chơi sự kiện trên Android cho biết bạn cần thu thập sáu hộp và tám viên ngọc.",
       "title": "1010 Color Match – Ghép khối màu trên bảng 10×10 | Potato Jam",
-      "description": "Đặt ít nhất ba khối cùng màu chạm cạnh nhau. Xem nên đặt ô vuông xanh ở đâu để thu được cả hai viên ngọc tím cùng lúc."
+      "description": "Đặt ít nhất ba khối cùng màu chạm cạnh nhau. Xem nên đặt ô vuông xanh ở đâu để thu được cả hai viên ngọc tím cùng lúc.",
+      "teaser": "Xếp các mảnh ghép nhiều màu lên bàn chơi.",
+      "question": "Nên đặt ô vuông xanh dương vào đâu?",
+      "shareDescription": "Xếp các mảnh ghép nhiều màu lên bàn chơi."
     },
     "domino-merge": {
       "walkthrough": {
@@ -643,15 +654,15 @@
         "tip": "Hình chữ L cũng được. Mỗi viên phải chung cạnh với một viên khác trong nhóm. Chạm góc thôi chưa đủ."
       },
       "genre": "Ghép xúc xắc",
-      "card": "Xoay cặp xúc xắc để tạo chuỗi kết hợp.",
-      "summary": "Ghép xúc xắc cùng số trên bàn 5×5 để tăng số chấm.",
+      "card": "Xoay quân domino và ghép ba viên xúc xắc giống nhau để tăng số chấm.",
+      "summary": "Trên bàn 5×5, ghép ít nhất ba viên xúc xắc có cùng số chấm. Xoay quân domino sao cho mỗi viên xúc xắc đều có thể bắt đầu một chuỗi ghép.",
       "videoDescriptions": {
         "b4sczb-Lhhg": "Trong Domino Merge!, ba viên xúc xắc mặt 4 ghép thành một viên mặt 5. Nếu viên mới chạm hai viên mặt 5 khác, bạn có thể tạo ra mặt 6 ngay trong lượt đó. Xoay quân domino trước khi đặt để tạo phản ứng dây chuyền."
       },
       "steps": [
-        "Chạm vào cặp xúc xắc để xoay trước khi đặt.",
-        "Ít nhất ba viên giống nhau nằm cạnh nhau sẽ hợp thành một viên có thêm một chấm.",
-        "Ghép ba viên thưởng để dọn các ô xung quanh."
+        "Kéo một viên xúc xắc hoặc một quân domino lên bàn. Chạm vào quân domino gồm hai viên xúc xắc để xoay trước khi đặt.",
+        "Khi ít nhất ba viên có cùng số chấm nằm sát nhau, chúng hợp thành một viên có thêm một chấm. Các ô còn lại sẽ trống.",
+        "Tạo nhóm tiếp theo quanh viên vừa ghép. Ghép ba viên xúc xắc thưởng để dọn các ô xung quanh."
       ],
       "example": [
         "Trong hình, hãy đặt viên bốn chấm màu xanh vào giữa hai viên bốn chấm còn lại. Cả ba ghép thành một viên năm chấm ở giữa. Hai ô ngay trên và dưới đều trống nên lượt đi kết thúc tại đây.",
@@ -661,25 +672,27 @@
       "caption": "Chỉ cần đặt xúc xắc vào ô giữa là bạn có thể nối cả hai viên màu xanh trong một lượt.",
       "title": "Domino Merge! – Ghép xúc xắc tạo phản ứng dây chuyền | Potato Jam",
       "description": "Xoay quân domino và ghép ba viên xúc xắc có bốn chấm. Xem cách dùng viên năm chấm vừa tạo để ghép tiếp thành sáu chấm ngay trong một lượt.",
-      "question": "Nên đặt xúc xắc vào đâu?"
+      "question": "Nên đặt xúc xắc vào đâu?",
+      "teaser": "Xoay xúc xắc để tạo phản ứng dây chuyền."
     },
     "solitaire-klondike": {
       "genre": "Xếp bài Solitaire không quảng cáo",
-      "card": "Ứng dụng nhỏ gọn miễn phí, chơi ngoại tuyến không quảng cáo.",
-      "summary": "Chơi Solitaire Klondike ngoại tuyến không quảng cáo bằng ứng dụng miễn phí, nhỏ gọn cho Android và iPhone. Trên trình duyệt, thử Solitaire Klondike 2.0 trên Poki.",
+      "card": "Chơi Klondike không cần mạng và không có quảng cáo. Ứng dụng miễn phí, nhỏ gọn.",
+      "summary": "Classic Solitaire Klondike là ứng dụng miễn phí, nhỏ gọn cho Android và iPhone. Bạn có thể chơi không cần mạng và không có quảng cáo, kể cả khi rút ba lá mỗi lượt. Nếu chơi bằng trình duyệt, hãy mở Solitaire Klondike 2.0 trên Poki.",
       "videoDescriptions": {
         "7wReXN7ZBpI": "Chơi Classic Solitaire Klondike trên Android hoặc iPhone mà không cần mạng và không có quảng cáo. Trò chơi xếp bài miễn phí này chiếm ít dung lượng. Lật một hoặc ba lá mỗi lượt rồi xếp từng chất từ Át đến K."
       },
       "steps": [
-        "Xếp bảy cột giảm dần, xen kẽ đỏ và đen.",
-        "Lật bài úp và rút từ bộ bài. Chỉ quân K mới được mở đầu cột trống.",
-        "Xếp bốn chồng theo chất từ A đến K."
+        "Trong bảy cột, đặt mỗi lá lên một lá khác màu và cao hơn đúng một bậc. Bạn có thể chuyển cả dãy bài đã xếp đúng thứ tự.",
+        "Khi một lá bài úp lộ ra, hãy lật nó lên. Rút thêm bài khi cần tìm nước đi mới. Chỉ quân K hoặc dãy bài bắt đầu bằng K mới được chuyển vào cột trống.",
+        "Đặt mỗi quân Át vào một chồng riêng. Xếp tiếp quân 2 cùng chất, rồi quân 3 và cứ thế cho đến khi cả bốn quân K nằm trên cùng."
       ],
       "example": [
-        "Đặt 3 rô lên 4 bích ở cột thứ hai. Quân 4 rô cũng màu đỏ nên không phù hợp."
+        "Trong hai quân 4 đang ngửa, hãy chọn quân 4 bích màu đen ở cột thứ hai để đặt quân 3 rô lên. Quân 4 rô cũng màu đỏ nên không thể nhận thêm một lá đỏ.",
+        "Nước đi này để lộ một lá bài úp. Hãy lật lá đó trước khi rút thêm bài. Nếu thích tính trước vài lượt, bạn có thể thử rút ba lá mỗi lượt trên điện thoại."
       ],
-      "alt": "Quân 3 rô ở cột thứ ba và hai quân 4 đang mở.",
-      "caption": "Thử lật một lá bài úp trước khi rút thêm.",
+      "alt": "Quân 4 bích ở cột thứ hai, quân 3 rô ở cột thứ ba và một quân 4 nữa ở cột thứ sáu.",
+      "caption": "Khi chọn giữa hai quân 4, hãy xem cả giá trị lẫn màu của lá bài.",
       "title": "Classic Solitaire Klondike – Xếp bài không quảng cáo | Potato Jam",
       "description": "Chơi miễn phí trên Android và iPhone với ứng dụng nhẹ, không cần mạng. Tìm hiểu luật xếp bài và cách chọn rút một hoặc ba lá mỗi lượt.",
       "question": "Nên đặt quân 3 rô lên quân 4 nào?",
@@ -691,7 +704,7 @@
         },
         "king": {
           "question": "Nên chuyển quân K nào vào cột trống?",
-          "answer": "Hãy thử chuyển quân K bích ở cột thứ năm. Bạn sẽ lật được lá bài úp bên dưới. Quân K rô vừa rút cũng có thể vào cột trống, nhưng lá bài ở cột thứ năm sẽ vẫn bị che."
+          "answer": "Cả hai quân K đều được. Hãy thử chuyển quân K bích ở cột thứ năm trước. Bạn sẽ lật được lá bài bên dưới và vẫn còn quân K rô cho cột trống tiếp theo."
         },
         "draw": {
           "question": "Nên rút một hay ba lá mỗi lượt?",
@@ -701,24 +714,29 @@
           "question": "Có thể chơi miễn phí, không cần mạng và không có quảng cáo không?",
           "answer": "Có. Ứng dụng cho Android và iPhone chiếm ít dung lượng. Sau khi cài đặt, bạn có thể chơi cả hai kiểu rút bài mà không cần mạng và không có quảng cáo. Khi có mạng, bạn có thể chơi Solitaire Klondike 2.0 trên Poki bằng trình duyệt mà không cần cài đặt."
         }
-      }
+      },
+      "teaser": "Chơi không cần mạng, không quảng cáo. Ứng dụng rất nhẹ.",
+      "shareDescription": "Chơi không cần mạng, không quảng cáo. Ứng dụng rất nhẹ."
     },
     "color-merge-lines": {
       "genre": "Ghép chấm màu",
-      "card": "Xếp các số giống nhau thành hàng hoặc chữ L.",
-      "summary": "Di chuyển chấm theo đường trống. Số mới nằm ở ô đích.",
+      "card": "Ghép ba chấm mang cùng số thành đường thẳng hoặc hình chữ L.",
+      "summary": "Một chấm đỏ trượt vào giữa hai chấm đỏ khác. Cả ba hợp thành một chấm vàng. Vị trí dừng của chấm vừa di chuyển sẽ quyết định bạn có thể ghép tiếp ngay hay không.",
       "steps": [
-        "Chọn một chấm và ô trống có thể tới được.",
-        "Đặt ít nhất ba chấm giống nhau cạnh nhau theo hàng ngang hoặc dọc.",
-        "Chúng hợp thành một chấm mang số kế tiếp."
+        "Chọn một chấm rồi chọn một ô trống mà chấm đó có thể đến được. Các ô trên đường đi đều phải trống.",
+        "Ghép ít nhất ba chấm cùng màu, cùng số sao cho các ô của chúng chung cạnh. Có thể xếp thành đường thẳng hoặc hình chữ L.",
+        "Tại ô vừa đến, cả nhóm hợp thành một chấm có số lớn hơn một đơn vị. Cố gắng để chấm mới nằm cạnh các chấm cùng màu với nó."
       ],
       "example": [
-        "Đưa số 1 đỏ vào khe bên phải. Nếu giữa bàn vẫn trống, đưa số 2 vàng từ góc dưới bên trái vào đó. Ba số 2 tạo thành số 3 xanh dương."
+        "Như trong hình, hãy trượt số 1 màu đỏ vào khoảng trống bên phải. Ba chấm đỏ sẽ hợp thành số 2 màu vàng.",
+        "Nếu ô giữa vẫn trống, hãy trượt số 2 màu vàng ở góc dưới bên trái vào đó. Nó sẽ chạm số 2 phía trên và số 2 vừa tạo bên phải. Ba chấm xếp thành chữ L rồi hợp thành số 3 màu xanh dương ở giữa."
       ],
-      "alt": "Các số 1 đỏ bên phải và hai số 2 vàng.",
-      "caption": "Để ý nơi các chấm mới xuất hiện.",
+      "alt": "Một số 1 màu đỏ trượt vào giữa hai số 1 màu đỏ bên phải. Hai số 2 màu vàng nằm ở giữa hàng trên và góc dưới bên trái.",
+      "caption": "Trước khi tính đến việc dùng ô giữa, hãy xem các chấm tiếp theo sẽ xuất hiện ở đâu.",
       "title": "Color Merge Lines – Cách ghép các chấm màu có số | Potato Jam",
-      "description": "Giữ lối vào giữa bảng khi ghép ba chấm đỏ mang số 1. Chỉ với hai bước, bạn có thể tạo số 2 màu vàng rồi đến số 3 màu xanh dương."
+      "description": "Giữ lối vào giữa bảng khi ghép ba chấm đỏ mang số 1. Chỉ với hai bước, bạn có thể tạo số 2 màu vàng rồi đến số 3 màu xanh dương.",
+      "teaser": "Ghép các chấm giống nhau để tăng số.",
+      "question": "Làm sao tạo số 3 màu xanh dương sau hai lượt?"
     },
     "numbers": {
       "walkthrough": {
@@ -743,14 +761,14 @@
       },
       "genre": "Ghép cặp số",
       "card": "Tìm hai số bằng nhau hoặc có tổng bằng mười.",
-      "summary": "Xóa hai số 5 hay cặp 4 và 6? Hãy chọn cặp mở đường cho lượt sau.",
+      "summary": "Trong Numbers, bạn có thể ghép số 6 với một số 6 khác hoặc với số 4. Đôi khi chọn số 4 sẽ mở đường cho cặp tiếp theo. Chơi thử trên Android hoặc trên Poki bằng trình duyệt.",
       "videoDescriptions": {
         "w70mSlYvPuw": "Bạn sẽ ghép số 6 với một số 6 khác hay với số 4? Trong Numbers, cả hai cách đều đúng. Ghép hai số bằng nhau hoặc có tổng bằng 10, rồi nhìn qua các ô trống để tìm cặp tiếp theo."
       },
       "steps": [
-        "Tìm cặp trong cùng hàng hoặc cột.",
-        "Giữa hai số chỉ được có ô trống.",
-        "Xóa hết các số. Trên Android bạn có thể thêm bản sao của các số còn lại."
+        "Chọn hai số bằng nhau hoặc có tổng bằng 10. Bắt đầu với hai ô liền nhau trong cùng hàng hoặc cột.",
+        "Tìm cả những cặp nằm hai bên khoảng trống. Bạn vẫn ghép được nếu không có số nào khác ở giữa.",
+        "Xóa từng cặp cho đến khi hết số. Trên Android, khi hết nước đi, bạn có thể thêm bản sao của các số còn lại."
       ],
       "example": [
         "Trên Android thì được. Hai ô chứa số 2 được tô vàng chạm nhau ở góc. Trên cùng bàn chơi, bạn còn thấy hai số 5 trong một cột và số 4 bên cạnh số 6. Cả ba cặp đều ghép được.",
@@ -760,41 +778,48 @@
       "caption": "Hai số 5 thỏa mãn cả hai điều kiện. Chúng bằng nhau và có tổng bằng 10.",
       "title": "Numbers – Ghép số giống nhau hoặc có tổng bằng 10 | Potato Jam",
       "description": "Gạch hai số 5 hoặc ghép 4 với 6. Tìm hiểu cách nối các số qua ô trống và khi nào có thể ghép chéo trên Android.",
-      "question": "Có thể ghép hai số theo đường chéo không?"
+      "question": "Có thể ghép hai số theo đường chéo không?",
+      "teaser": "Ghép hai số bằng nhau hoặc có tổng bằng 10."
     },
     "onet-paradise": {
       "genre": "Nối hình nhiệt đới",
       "card": "Ghép cặp thong thả hoặc chạy đua với thời gian.",
-      "summary": "Nối hình bãi biển trên Poki. Bản Android do ProGamesLab phát hành.",
+      "summary": "Một vỏ sò, một quả chuối, một viên ngọc trai và một chiếc xẻng chắn giữa hai mỏ neo. Bạn có thể nối hai mỏ neo chỉ với hai lần rẽ không? Chơi trên Poki hoặc tải bản Android do ProGamesLab phát hành.",
       "steps": [
-        "Chọn hai ô giống nhau.",
-        "Đi theo đường trống với tối đa hai lần rẽ, có thể vòng ngoài bàn.",
-        "Xóa hết các cặp để qua màn."
+        "Chọn hai ô có hình giống nhau. Hai vỏ sò nằm cạnh nhau là một cặp dễ ghép để bắt đầu.",
+        "Tìm đường qua các ô trống, rẽ vuông góc tối đa hai lần. Bạn có thể đi theo dải ô trống bao quanh các hình.",
+        "Xóa hết các cặp để qua màn. Mỗi cặp được xóa sẽ mở thêm đường đi qua giữa bàn."
       ],
       "example": [
-        "Trên Poki, Normal có nhiều màn, Leisure chơi đến khi hết nước đi và Time bắt đầu với 60 giây. Trên Android, thử chế độ marathon."
+        "Trên Poki, chọn Normal để vượt từng màn. Với Leisure, bạn chuyển từ bàn này sang bàn khác cho đến khi hết nước đi. Ở chế độ Time, bạn bắt đầu với 60 giây và được cộng thời gian mỗi khi ghép đúng một cặp.",
+        "Bản Android có ba chế độ Levels, Marathon và Time. Marathon không giới hạn thời gian. Khi thanh điểm đầy, bạn được thêm một mạng."
       ],
-      "alt": "Đường vàng đi phía trên hai chiếc neo.",
-      "caption": "Đi lên, sang ngang rồi xuống chiếc neo còn lại.",
+      "alt": "Đường màu vàng nối hai ô có hình mỏ neo qua hàng trống trên cùng của bàn chơi chủ đề bãi biển.",
+      "caption": "Đi lên, sang ngang rồi đi xuống để nối hai mỏ neo mà không đi qua ô có hình khác.",
       "title": "Onet Paradise – Chọn chế độ chơi nối hình trên Poki | Potato Jam",
-      "description": "Nối hai chiếc mỏ neo theo mép ngoài của bảng. So sánh ba chế độ để chọn vượt từng màn, chơi thư thả hay chạy đua với thời gian."
+      "description": "Nối hai chiếc mỏ neo theo mép ngoài của bảng. So sánh ba chế độ để chọn vượt từng màn, chơi thư thả hay chạy đua với thời gian.",
+      "teaser": "Thử nối hình nhiệt đới trong thời gian giới hạn.",
+      "question": "Nên chọn chế độ nào?"
     },
     "monster-duo": {
       "genre": "Quái vật trong rừng",
-      "card": "Tìm các cặp song sinh để hồi sinh khu rừng.",
-      "summary": "Giúp các tinh linh trong rừng tìm bạn giống mình trên Poki.",
+      "card": "Ghép đôi những quái vật nhỏ để hồi sinh khu rừng phép thuật.",
+      "summary": "Mỗi quái vật nhỏ là một tinh linh của rừng. Tìm bản sao giống hệt của từng tinh linh trên bàn chơi. Cứ mỗi lần ghép được một cặp, khu rừng lại thêm sức sống.",
       "steps": [
-        "So sánh màu và đếm số mắt.",
-        "Nối cặp qua ô trống với tối đa hai lần rẽ.",
-        "Dọn bàn để gặp các tinh linh mới."
+        "Chọn một quái vật rồi tìm khuôn mặt giống hệt trên bàn. Nếu hai con trông gần giống nhau, hãy đếm số mắt.",
+        "Chọn con giống hệt nó. Đường nối phải đi qua các ô trống và được rẽ tối đa hai lần. Hãy tận dụng khe giữa hai nhóm để nối sang phía đối diện.",
+        "Ghép đôi tất cả quái vật để dọn hết bàn chơi. Vượt thêm nhiều màn để gặp các tinh linh khác trong rừng."
       ],
       "example": [
-        "Hai quái vật tím ba mắt được nối bằng ba đoạn qua khe giữa. Hai con màu cam bên phải ở cạnh nhau nên chỉ cần một đường thẳng."
+        "Nhìn hai quái vật màu tím có ba mắt. Bạn có thể nối chúng bằng ba đoạn thẳng qua khoảng trống giữa hai nhóm.",
+        "Bây giờ hãy nhìn hai quái vật màu cam ở mép phải. Chúng ở cạnh nhau nên chỉ cần một đường thẳng để nối. Kiểm tra xem các ô vừa trống có mở ra đường đi mới không."
       ],
-      "alt": "Hai nhóm quái vật ngăn cách bởi một lối trống.",
-      "caption": "Tìm đường mới sau mỗi cặp.",
+      "alt": "Hai quái vật màu tím được tô sáng nối với nhau qua khe giữa hai nhóm. Bên phải có hai quái vật màu cam cạnh nhau.",
+      "caption": "Lối hẹp ở giữa giúp bạn nối các quái vật ở hai phía đối diện.",
       "title": "Monster Duo – Tìm cặp quái vật giống nhau | Potato Jam",
-      "description": "Đếm mắt để phân biệt những quái vật trong rừng. Xem cặp nào ở cạnh nhau và cách nối hai quái vật tím qua khoảng trống giữa bảng."
+      "description": "Đếm mắt để phân biệt những quái vật trong rừng. Xem cặp nào ở cạnh nhau và cách nối hai quái vật tím qua khoảng trống giữa bảng.",
+      "teaser": "Ghép đôi quái vật để hồi sinh khu rừng.",
+      "question": "Nên ghép cặp nào trước?"
     }
   }
 }
