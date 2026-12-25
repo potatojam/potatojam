@@ -1,0 +1,17 @@
+{# Each cell is 100 SVG units. The path joins centers, behind the two selected tiles. #}
+{% macro diagram(tiles, rows, route, caption, blocked=false) -%}
+<div class="path-board" style="--columns: {{ rows[0]|length }}" role="img" aria-label="{{ caption }}">
+{% for row in rows %}
+{% for key in row %}
+    <span{% if key == 'S' %} class="path-target"{% endif %}>{% if key != '.' %}<img src="/img/guides/{{ slug }}/{{ tiles[key] }}.webp" width="72" height="72" alt="" loading="lazy" decoding="async">{% endif %}</span>
+{% endfor %}
+{% endfor %}
+    <svg viewBox="0 0 {{ 100 * rows[0]|length }} {{ 100 * rows|length }}" aria-hidden="true">
+        <path d="{{ route }}" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+{% if blocked %}
+        <path d="M225 225l50 50m0-50l-50 50" stroke="white" stroke-width="24" stroke-linecap="round"/>
+        <path d="M225 225l50 50m0-50l-50 50" stroke="currentColor" stroke-width="14" stroke-linecap="round"/>
+{% endif %}
+    </svg>
+</div>
+{%- endmacro %}

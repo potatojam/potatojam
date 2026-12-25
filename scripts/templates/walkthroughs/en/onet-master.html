@@ -1,0 +1,36 @@
+{% from 'walkthroughs/path.html' import diagram with context %}
+{% set fruit = {'A':'apple', 'C':'cherry', 'G':'avocado', 'P':'pineapple', 'H':'pear', 'S':'strawberry'} %}
+<p class="walk-lead">Pick a board and trace the line between the strawberries. It can cross empty squares and turn up to twice. Every turn has to be a right angle.</p>
+<div class="path-picker" role="group" aria-label="Connection examples">
+    <input id="two-turns" type="radio" name="route" checked>
+    <label for="two-turns">Two turns</label>
+    <input id="blocked" type="radio" name="route">
+    <label for="blocked">Blocked path</label>
+    <input id="three-turns" type="radio" name="route">
+    <label for="three-turns">Three turns</label>
+    <div class="walk-panel path-example path-clear">
+        {{ diagram(fruit, ['AAPPCG','CS.HAA','PG.HCG','PP..SC','GGHHGP'], 'M150 150H250V350H450', 'A clear path goes right, down and right between two strawberries.') }}
+        <div>
+            <p class="walk-label">Valid match</p>
+            <h3>Three straight lines, two turns</h3>
+            <p>Go right one square, down two, then right two. The first turn takes you into the empty column. The second lines you up with the other strawberry.</p>
+        </div>
+    </div>
+    <div class="walk-panel path-example path-blocked">
+        {{ diagram(fruit, ['AAPPCG','CS.HAA','PGAHCG','PPA.SC','GGHHGP'], 'M150 150H250V250', 'Two apples block the only open column between the strawberries.', true) }}
+        <div>
+            <p class="walk-label">No match yet</p>
+            <h3>The apples block the way</h3>
+            <p>The upper strawberry has just one way out. After the first turn, the line hits an apple. Match the two apples stacked below the turn to open the route.</p>
+        </div>
+    </div>
+    <div class="walk-panel path-example path-long">
+        {{ diagram(fruit, ['AAPPCG','CS.HAA','PG...G','PPHCSC','GGHHGP'], 'M150 150H250V250H450V350', 'An open route goes right, down, right and down. This needs three turns.') }}
+        <div>
+            <p class="walk-label">One turn too many</p>
+            <h3>An empty path can still fail</h3>
+            <p>Go right, down, right, then down. The last bend is the third, so this pair won’t connect. Look for another match that opens a straighter route.</p>
+        </div>
+    </div>
+</div>
+<p class="walk-note"><strong>Try working backward.</strong> Look for a clear row or column that both tiles can reach in a straight line. That gives you a place to join the two ends.</p>

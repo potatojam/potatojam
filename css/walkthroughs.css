@@ -376,3 +376,110 @@
 
 .number-trick p { flex: 1 1 210px; }
 .number-row + .number-row { margin-top: 8px; }
+
+/* Connection examples in Onet Master and King of Mahjong. */
+.path-board {
+    --route: #0c715d;
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: repeat(var(--columns), 1fr);
+    width: 100%;
+    border-radius: 12px;
+    background: #c5ded1;
+}
+
+.path-board span {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    min-width: 0;
+    border-radius: 16%;
+    border: 2px solid transparent;
+}
+
+.path-board span:not(:empty) {
+    background: #fffdf7;
+    background-clip: padding-box;
+}
+
+.path-board span.path-target {
+    background: #fff0a0;
+    border-color: #b77200;
+    z-index: 1;
+}
+
+.path-board img {
+    width: 84%;
+    aspect-ratio: 1;
+    object-fit: contain;
+}
+
+.path-board svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    color: var(--route);
+}
+
+.path-picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.path-picker input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+}
+
+.path-picker label {
+    cursor: pointer;
+    padding: 9px 18px;
+    background: white;
+    color: var(--green);
+    border: 1px solid #aac5b4;
+    font-weight: 700;
+    border-radius: 24px;
+}
+
+.path-picker label:hover { background: var(--tint); }
+.path-picker :focus-visible + label { outline: 3px solid #2666aa; outline-offset: 2px; }
+
+.path-picker input:checked + label {
+    background: var(--green);
+    color: white;
+    border-color: var(--green);
+}
+
+.path-example {
+    display: none;
+    flex-basis: 100%;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+    align-items: center;
+    gap: clamp(24px, 5vw, 72px);
+    margin-top: 12px;
+    background: #fae7dd;
+}
+
+#two-turns:checked ~ .path-clear,
+#blocked:checked ~ .path-blocked,
+#three-turns:checked ~ .path-long {
+    display: grid;
+}
+
+.path-clear { background: var(--tint); }
+.path-clear .walk-label { color: var(--green); }
+.path-example:not(.path-clear) .path-board { --route: #b22538; background: #efcfbd; }
+.path-long svg { stroke-dasharray: 14 23; }
+.path-example h3 { font-size: clamp(22px, 2.4vw, 30px); }
+.path-example p:last-child { max-width: 42ch; font-size: 17px; }
+
+@media (max-width: 740px) {
+    .path-example { grid-template-columns: minmax(0, 1fr); }
+    .path-example .path-board { max-width: 375px; justify-self: center; }
+    .path-picker label { font-size: 14px; padding: 9px 12px; }
+}
