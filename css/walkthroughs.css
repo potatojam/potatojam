@@ -1,0 +1,200 @@
+/* Worked examples on game guides. All controls work without JavaScript. */
+.walkthrough {
+    --green: #205844;
+    --tint: #eaf3e4;
+    --gap: clamp(16px, 2.2vw, 28px);
+    padding: clamp(28px, 4vw, 48px) var(--gutter);
+    border-top: 1px solid var(--line);
+    background: var(--paper);
+    overflow-wrap: anywhere;
+}
+
+.walkthrough h2, .walkthrough h3 {
+    font-weight: 750;
+    letter-spacing: -.025em;
+}
+
+.walk-head {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.walk-head img {
+    width: clamp(48px, 6vw, 66px);
+    flex: none;
+    border-radius: 22%;
+}
+
+.walk-head p, .walk-label {
+    color: var(--coral);
+    font-weight: 850;
+    font-size: 13px;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    line-height: 1.4;
+    margin-bottom: 4px;
+}
+
+.walk-lead {
+    max-width: 77ch;
+    margin: 18px 0 24px;
+    font-size: clamp(16px, 1.5vw, 18px);
+}
+
+.walk-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: var(--gap);
+}
+
+.walk-panel {
+    background: var(--tint);
+    padding: clamp(16px, 2vw, 26px);
+    border-radius: 20px;
+}
+
+.walk-panel h3 + p, .walk-panel figure + p {
+    margin-top: 10px;
+}
+
+.walk-note {
+    background: var(--cream);
+    border-left: 4px solid #efae36;
+    border-radius: 0 14px 14px 0;
+    padding: 14px 20px;
+    margin-top: 24px;
+}
+
+.walkthrough summary {
+    cursor: pointer;
+    color: var(--green);
+    font-weight: 780;
+    padding-block: 12px;
+}
+
+.walkthrough summary::marker {
+    color: var(--coral);
+}
+
+.walkthrough details {
+    border-top: 1px solid var(--line);
+}
+
+.walkthrough summary:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.walkthrough :focus-visible {
+    outline: 3px solid #2666aa;
+    outline-offset: 3px;
+}
+
+.walkthrough .orientation {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+    margin: 0 8px 0 0;
+    accent-color: var(--green);
+}
+
+.walk-lead:has(+ .orientation) {
+    margin-bottom: 6px;
+}
+
+.orientation + label {
+    cursor: pointer;
+    font-weight: 700;
+    display: inline-block;
+    vertical-align: middle;
+    padding-block: 10px;
+}
+
+.cake-boards {
+    margin: 10px 0 24px;
+}
+
+.cake-board {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+    background: #e6f2d5;
+    padding: 16px;
+}
+
+.cake-map {
+    width: 47%;
+    max-width: 210px;
+    flex-shrink: 0;
+    border-radius: 16px;
+    background: #cce698;
+}
+
+.cake-map, .cake-map image {
+    transform-origin: center;
+    transform-box: fill-box;
+}
+
+.orientation:checked ~ .cake-boards svg {
+    transform: rotate(-90deg);
+}
+
+.orientation:checked ~ .cake-boards image {
+    transform: rotate(90deg);
+}
+
+.cake-moves {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    margin: 14px 0 8px;
+}
+
+.cake-moves b {
+    font: bold 24px/1.5 system-ui, sans-serif;
+    min-width: 36px;
+    text-align: center;
+    border-radius: 10px;
+    color: white;
+    background: var(--green);
+}
+
+.cake-moves b:first-child {
+    background: var(--coral);
+}
+
+.cake-levels {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 390px), 1fr));
+    column-gap: 40px;
+    align-items: start;
+    margin-top: 16px;
+}
+
+.cake-levels summary span {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+    margin-left: 8px;
+}
+
+.cake-levels .cake-moves {
+    margin: 6px 0 16px;
+}
+
+.orientation:not(:checked) ~ * .wide-board,
+.orientation:checked ~ * .tall-board {
+    display: none;
+}
+
+@media (max-width: 1000px) {
+    .cake-board {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cake-map { width: 100%; }
+    .cake-board .cake-moves { justify-content: center; }
+}

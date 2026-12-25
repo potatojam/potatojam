@@ -1,0 +1,63 @@
+{# Chapter 1 hint sequences, regular then hard. Landscape rotates each swipe 90° counterclockwise. #}
+{% set routes = [
+    ('43412143', ''), ('2143232434121', ''), ('212341432', ''), ('1234321431', ''),
+    ('41234141432143232414321', '231413232121412341'),
+    ('23414212314', '1434324143'),
+    ('343232123214343414132341232', '1432123414123243'),
+    ('34123234124124123214', '1434212143432323414343'),
+    ('341432141431', '1232143414123412323'),
+    ('323414214234341234', '32341243212321432141')
+] %}
+{% set words = ['right','up','left','down','right'] %}
+{% set arrows = '→↑←↓→' %}
+{% macro sequence(moves) %}
+{% for offset, mode in [(0,'tall-board'), (1,'wide-board')] %}
+<div class="cake-moves {{ mode }}" role="img" aria-label="{% for digit in moves %}{{ words[digit|int - 1 + offset] }}{{ ', ' if not loop.last }}{% endfor %}">
+    {% for digit in moves %}<b>{{ arrows[digit|int - 1 + offset] }}</b>{% endfor %}
+</div>
+{% endfor %}
+{% endmacro %}
+<p class="walk-lead">Start each level from the beginning. Swipe once per arrow and wait for Red to stop. If your board is wider than it is tall, switch to landscape.</p>
+<input class="orientation" type="checkbox" id="landscape"><label for="landscape">Landscape board</label>
+<div class="walk-grid cake-boards">
+{% for edition, moves, route, start, finish, trees in [
+    ('Mobile', '341', 'M156 48 H54 V150 H156', (156,48), (156,150), [(10,4),(92,91),(158,76),(14,141)]),
+    ('Poki', '234', 'M156 150 V48 H54 V150', (156,150), (54,150), [(10,4),(88,82),(94,138),(160,2)])
+] %}
+    <div class="walk-panel cake-board">
+        <svg class="cake-map" viewBox="0 0 210 210" aria-hidden="true">
+            <path d="{{ route }}" stroke="#fff4cc" stroke-width="36" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+            <path d="{{ route }}" stroke="#c4492e" stroke-width="6" stroke-dasharray="3 11" fill="none" stroke-linecap="round"/>
+{% for x,y in trees %}
+            <image href="/img/guides/bring-me-cakes/tree.webp" x="{{ x }}" y="{{ y }}" width="36" height="48"/>
+{% endfor %}
+            <image href="/img/guides/bring-me-cakes/red.webp" x="{{ start[0]-27 }}" y="{{ start[1]-27 }}" width="54" height="54"/>
+            <image href="/img/guides/bring-me-cakes/house.webp" x="{{ finish[0]-27 }}" y="{{ finish[1]-31 }}" width="54" height="64"/>
+        </svg>
+        <div>
+            <p class="walk-label">Level 1 · {{ edition }}</p>
+            <h3 class="tall-board">Swipe {{ words[moves[0]|int - 1] }} first</h3>
+            <h3 class="wide-board">Swipe {{ words[moves[0]|int] }} first</h3>
+            {{ sequence(moves) }}
+            <p>Three swipes take Red to the exit.</p>
+        </div>
+    </div>
+{% endfor %}
+</div>
+<h3>Need just the first move?</h3>
+<p>Try the hint beside your level. Open the row for the full route. From level 6, the harder version has its own solution.</p>
+<div class="cake-levels">
+{% for regular, hard in routes %}
+    <details>
+        <summary>Level {{ loop.index + 1 }} <span class="tall-board">Start {{ words[regular[0]|int - 1] }}</span><span class="wide-board">Start {{ words[regular[0]|int] }}</span></summary>
+{% if hard %}
+        <strong>Regular · {{ regular|length }} swipes</strong>
+{% endif %}
+        {{ sequence(regular) }}
+{% if hard %}
+        <strong>Hard · {{ hard|length }} swipes</strong>
+        {{ sequence(hard) }}
+{% endif %}
+    </details>
+{% endfor %}
+</div>
