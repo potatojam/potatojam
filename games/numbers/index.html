@@ -145,6 +145,7 @@
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://potatojam.com/games/numbers/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"All games","item":"https://potatojam.com/"},{"@type":"ListItem","position":2,"name":"Numbers","item":"https://potatojam.com/games/numbers/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/games/numbers/#game","url":"https://potatojam.com/games/numbers/","name":"Numbers","description":"In Numbers, pair two equal numbers or make ten. Matching a 6 with a 4 instead of another 6 can open a path to your next pair. Try it on Android or in your browser on Poki.","genre":"Number matching puzzle","image":"https://potatojam.com/img/optimized/numbers-1200.webp","screenshot":{"@type":"ImageObject","contentUrl":"https://potatojam.com/img/guides/numbers.webp","width":540,"height":960,"caption":"The fives satisfy both rules. They’re equal and their sum is ten."},"applicationCategory":"GameApplication","gamePlatform":["Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://play.google.com/store/apps/details?id=com.potatojam.two.numbers\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/numbers"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/numbers"},"operatingSystem":["Android"],"installUrl":["https://play.google.com/store/apps/details?id=com.potatojam.two.numbers\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"Numbers: Brain Match Game - Gameplay Trailer","uploadDate":"2026-11-18T05:28:55-08:00","duration":"PT0M28S","description":"Would you pair a 6 with another 6 or with a 4? In Numbers, both moves work. Match equal numbers or make 10, then look across the gaps for your next pair.","url":"https://www.youtube.com/watch?v=w70mSlYvPuw","thumbnailUrl":"https://i.ytimg.com/vi/w70mSlYvPuw/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/w70mSlYvPuw"}]},{"@type":"WebPage","@id":"https://potatojam.com/games/numbers/#webpage","url":"https://potatojam.com/games/numbers/","name":"Numbers – Match Pairs \u0026 Make 10 on Web or Android | Potato Jam","description":"Learn which numbers pair up, how to make ten and when to look across empty spaces in Numbers. See examples for Android and the web game on Poki.","inLanguage":"en","isPartOf":{"@id":"https://potatojam.com/#website"},"mainEntity":{"@id":"https://potatojam.com/games/numbers/#game"},"breadcrumb":{"@id":"https://potatojam.com/games/numbers/#breadcrumb"}}]}</script>
     <link rel="stylesheet" href="/css/game.css">
+    <link rel="stylesheet" href="/css/walkthroughs.css">
     <style>
         .clip-icon {
             display: none;
@@ -391,6 +392,7 @@
                         <h3>Can numbers match diagonally?</h3>
                         <p>On Android, yes. The highlighted yellow twos touch at a corner. The same board also shows two fives in a column and a 4 beside a 6. All three are valid pairs.</p>
                         <p>On both Android and Poki, check across row breaks. The last number in one row and the first in the next are neighbors. You can even pair the first and last numbers left on the board if they’re equal or add up to ten.</p>
+                        <p><a href="#walkthrough">How to clear a row in three moves <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -399,6 +401,95 @@
                 </figure>
             </section>
 
+            <section id="walkthrough" class="walkthrough" aria-labelledby="walkthrough-title">
+                <header class="walk-head">
+                    <img src="/img/optimized/icon-numbers-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                    <div>
+                        <p>Numbers</p>
+                        <h2 id="walkthrough-title">How to clear a row in three moves</h2>
+                    </div>
+                </header>
+                <p class="walk-lead">Match equal numbers or a pair that adds up to 10. Here the 4 and 6 add up to 10, but two numbers block the way. Which pair will open the gap?</p>
+                <div class="walk-grid number-steps">
+                    <div class="walk-panel">
+                        <p class="walk-label">Move 1</p>
+                        <h3>Start with 3 and 7</h3>
+                        <div class="number-row" role="img" aria-label="4, 3 selected, 7 selected, 6, 8, 8">
+                    <b>4</b>
+                    <b class="number-pair">3</b>
+                    <b class="number-pair">7</b>
+                    <b>6</b>
+                    <b>8</b>
+                    <b>8</b>
+                </div>
+                        <p>These neighbors add up to 10. Remove them to open a path between the 4 and 6.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">Move 2</p>
+                        <h3>Reach across the gap</h3>
+                        <div class="number-row" role="img" aria-label="4 selected, gap, gap, 6 selected, 8, 8">
+                    <b class="number-pair">4</b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">6</b>
+                    <b>8</b>
+                    <b>8</b>
+                </div>
+                        <p>Now the 4 and 6 can see each other. Empty spaces don’t block a match.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">Move 3</p>
+                        <h3>Pair the two eights</h3>
+                        <div class="number-row" role="img" aria-label="gap, gap, gap, gap, 8 selected, 8 selected">
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">8</b>
+                    <b class="number-pair">8</b>
+                </div>
+                        <p>They add up to 16, but they’re equal. Match them to clear the row.</p>
+                    </div>
+                </div>
+                <h3 class="walk-subhead">Two pairs that are easy to miss</h3>
+                <div class="walk-grid">
+                    <div class="number-trick">
+                        <div>
+                            <div class="number-row" role="img" aria-label="9, 3, 5, 2 selected">
+                    <b>9</b>
+                    <b>3</b>
+                    <b>5</b>
+                    <b class="number-pair">2</b>
+                </div>
+                            <div class="number-row" role="img" aria-label="8 selected, 4, 1, 6">
+                    <b class="number-pair">8</b>
+                    <b>4</b>
+                    <b>1</b>
+                    <b>6</b>
+                </div>
+                        </div>
+                        <p><strong>Across a row break.</strong> Read left to right. The 2 ends one row and the 8 starts the next. They’re neighbors and add up to 10.</p>
+                    </div>
+                    <div class="number-trick">
+                        <div>
+                            <div class="number-row" role="img" aria-label="7 selected, 1, 8, 4">
+                    <b class="number-pair">7</b>
+                    <b>1</b>
+                    <b>8</b>
+                    <b>4</b>
+                </div>
+                            <div class="number-row" role="img" aria-label="9, 5, 3 selected, gap">
+                    <b>9</b>
+                    <b>5</b>
+                    <b class="number-pair">3</b>
+                    <b></b>
+                </div>
+                        </div>
+                        <p><strong>Around the board.</strong> The 7 and 3 are the first and last numbers left. They can pair even though other numbers sit between them.</p>
+                    </div>
+                </div>
+                <p class="walk-note"><strong>Before adding more numbers,</strong> check the column above and below each new gap. On Android, check diagonals too.</p>
+            </section>
             <section class="related" aria-labelledby="related-title">
                 <h2 id="related-title">More games to try</h2>
                 <div class="recommendations">
