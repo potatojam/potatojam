@@ -238,6 +238,45 @@ class CheckSEOTests(unittest.TestCase):
         self.replace("games/numbers/index.html", f'href="{NUMBERS_WEB}"', 'href="https://poki.com/en/g/onet-master"')
         self.check_site("badge")
 
+    def test_poki_paths_and_game_identifiers(self):
+        # Check actual published prefixes independently of the renderer's mapping.
+        for folder, prefix in [("de", "de"), ("pt-br", "br"), ("ja", "jp"), ("ko", "kr"),
+                               ("sv", "se"), ("uk", "ua"), ("be", "en"), ("vi", "en")]:
+            with self.subTest(folder=folder):
+                url = f"https://poki.com/{prefix}/g/solitaire-klondike-2"
+                for page in ("index.html", "games/solitaire-klondike/index.html"):
+                    html = (self.site / folder / page).read_text(encoding="utf-8")
+                    self.assertIn(f'href="{url}"', html)
+
+    def test_catalog_poki_badge_must_use_the_localized_game(self):
+        self.replace("ja/index.html", "https://poki.com/jp/g/numbers", NUMBERS_WEB)
+        self.check_site("wrong title, guide link or store badge")
+
+    def test_translated_guide_must_keep_the_game_on_poki(self):
+        self.replace("sv/games/numbers/index.html", 'href="https://poki.com/se/g/numbers"',
+                     'href="https://poki.com/se/g/onet-master"')
+        self.check_site("wrong store links")
+
+    def test_poki_fallback_must_be_an_actual_destination(self):
+        self.replace("be/onet-master.html", 'href="https://poki.com/en/g/onet-master"',
+                     'href="https://poki.com/be/g/onet-master"')
+        self.check_site("wrong store links")
+
+    def test_localized_game_metadata_must_use_visible_poki_destination(self):
+        for field in ("sameAs", "potentialAction"):
+            def change_link(graph):
+                game = next(n for n in graph if "VideoGame" in n["@type"])
+                if field == "sameAs":
+                    game[field] = [NUMBERS_WEB]
+                else:
+                    game[field]["target"] = NUMBERS_WEB
+
+            with self.subTest(field=field):
+                page = "pt-br/games/numbers/index.html"
+                self.edit_graph(page, change_link)
+                self.check_site("sameAs and PlayAction must match the Poki badge")
+                shutil.copyfile(ROOT / page, self.site / page)
+
     def test_wrong_badge_label(self):
         self.replace("index.html", "Play on Poki — Numbers", "Get it on Google Play — Numbers")
         self.check_site("badge")

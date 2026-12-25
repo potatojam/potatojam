@@ -125,6 +125,8 @@ The checker expects `robots.txt` to allow every crawler at `/` and list the cano
 
 Each badge's artwork, accessible label and destination must agree on the platform. Keep the same play URLs on the homepage and guide. Record separately published editions that appear only on a guide in `GUIDE_ONLY` in the checker, along with their publisher credit.
 
+Keep the English Poki addresses in `scripts/catalog.json`. Check the `hreflang` links on each game's Poki page before adding a language to `scripts/poki.py`. The renderer preserves the game identifier and uses the matching Poki page for badges and game metadata. Belarusian and Vietnamese currently fall back to English. The English press kits and mobile store URLs stay the same.
+
 Each language in `scripts/locales` has a complete catalog. The filename supplies the language tag, with a lowercase path on disk. English stays at the root and supplies the default alternative. The renderer links equivalent pages in the language picker and head, with a self-canonical URL per translation. Account, policy and terms pages remain at their original English URLs. No language detection or redirect is required.
 
 Illustrated guides share their boards and move sequences in `scripts/templates/walkthroughs/`. Translate the game's `walkthrough` object in each locale, including the diagram descriptions. Keep placeholders such as `{dir}` and `{n}` intact. The order of the item names in each recipe chain determines which picture gets each label. The renderer checks the fields, placeholders and stage counts against English before writing pages.

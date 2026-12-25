@@ -9,6 +9,7 @@ import sys
 from xml.sax.saxutils import escape
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
+from poki import localized_store_url
 from press import press_kit
 
 
@@ -46,6 +47,11 @@ def variants(slug, widths):
 
 def localized(lang, path):
     return ("" if lang == "en" else "/" + lang.lower()) + path
+
+
+def localized_game(lang, game):
+    stores = {key: localized_store_url(lang, url) for key, url in game["stores"].items()}
+    return {**game, "stores": stores}
 
 
 def page_data(kind, canonical, lang, title, description):
@@ -150,7 +156,7 @@ def render():
         yield "/press/" + slug + ".zip", press_kit(
             SITE, slug, game, locales["en"]["games"][slug], videos.get(slug, []))
     env.globals.update(
-        variants=variants, catalog=catalog, site=SITE,
+        variants=variants, site=SITE,
         localized=localized,
         languages={k: v["ui"]["language"] for k, v in locales.items()},
         language_css=(TEMPLATES / "languages.css").read_text(encoding="utf-8").rstrip(),
@@ -164,9 +170,10 @@ def render():
         ui, copy = content["ui"], content["games"]
         if copy.keys() != catalog.keys():
             raise ValueError(f"{lang} has mismatched games: {copy.keys() ^ catalog.keys()}")
+        games = {slug: localized_game(lang, game) for slug, game in catalog.items()}
         for slug in [None, *catalog]:
             home = slug is None
-            game = None if home else catalog[slug]
+            game = None if home else games[slug]
             text = content if home else copy[slug]
             path = "/" if home else game["path"]
             url = localized(lang, path)
@@ -185,14 +192,14 @@ def render():
             root = localized(lang, "/")
             clips = videos.get(slug, [])
             if home:
-                graph = catalog_data(page, catalog, ui)
+                graph = catalog_data(page, games, ui)
             else:
                 graph = guide_data(page, game, text, ui, SITE + root, SITE + image, clips)
             template = env.get_template("home.html" if home else "guide.html")
             yield url, template.render(
                 lang=lang, path=path, ui=ui, copy=copy, home=home, root=root,
                 prefix=localized(lang, ""), asset="" if home and lang == "en" else "/",
-                slug=slug, game=game, text=text, videos=clips,
+                catalog=games, slug=slug, game=game, text=text, videos=clips,
                 title=title, description=description, canonical=SITE + url, image=SITE + image,
                 structured_data={"@context": "https://schema.org", "@graph": graph},
             )

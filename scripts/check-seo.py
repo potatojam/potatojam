@@ -11,11 +11,13 @@ import sys
 from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
+from poki import ENGLISH_GAMES, localized_store_url
+
 
 SITE = "https://potatojam.com"
 SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 BADGES = {
-    "img/badges/poki-light.svg": ("Play on Poki", "https://poki.com/en/g/"),
+    "img/badges/poki-light.svg": ("Play on Poki", ENGLISH_GAMES),
     "img/badges/app-store.svg": ("Download on the App Store", "https://apps.apple.com/"),
     "img/badges/google-play.svg": ("Get it on Google Play", "https://play.google.com/store/apps/details?id="),
 }
@@ -314,11 +316,18 @@ def check_guide_data(path, page, graph, node):
             or games[0].get("url") != canonical or [games[0].get("name")] != page.headings):
         yield f"{path} WebPage mainEntity must reference the game on this guide"
     else:
-        image = games[0].get("screenshot")
+        game = games[0]
+        image = game.get("screenshot")
         if (not isinstance(image, dict) or image.get("@type") != "ImageObject"
                 or len(page.screenshot) != 4
                 or any(str(image.get(key)) != value for key, value in page.screenshot.items())):
             yield f"{path} structured screenshot must match the visible figure"
+        poki = [link.href for link in page.stores if link.image == "img/badges/poki-light.svg"]
+        same_as = game.get("sameAs")
+        if (len(poki) != 1 or not isinstance(same_as, list)
+                or [url for url in same_as if str(url).startswith("https://poki.com/")] != poki
+                or game.get("potentialAction") != {"@type": "PlayAction", "target": poki[0]}):
+            yield f"{path} game sameAs and PlayAction must match the Poki badge"
     breadcrumb_id = canonical + "#breadcrumb"
     crumbs = [g.get("@id") for g in graph if g.get("@type") == "BreadcrumbList"]
     if crumbs != [breadcrumb_id] or node.get("breadcrumb") != {"@id": breadcrumb_id}:
@@ -400,13 +409,15 @@ def check_languages(root, pages, guides, paths):
                 for card, original in zip(page.cards, pages["/"].cards):
                     if (len(card.links) != 1 or card.covers != 1 or card.titles != original.titles
                             or [a.href for a in card.links] != [prefix + a.href for a in original.links]
-                            or [a.href for a in card.stores] != [a.href for a in original.stores]):
+                            or [a.href for a in card.stores] != [
+                                localized_store_url(lang, a.href) for a in original.stores]):
                         yield f"{path} wrong title, guide link or store badge for {original.titles}"
             else:
                 if page.headings != pages[base].headings:
                     yield f"{path} game title differs from its catalog entry"
-                if [a.href for a in page.stores] != [a.href for a in pages[base].stores]:
-                    yield f"{path} store links differ from the English guide"
+                if [a.href for a in page.stores] != [
+                        localized_store_url(lang, a.href) for a in pages[base].stores]:
+                    yield f"{path} wrong store links for this game and language"
                 if [(a.href, a.label) for a in page.recommendations] != [
                         (prefix + a.href, a.label) for a in pages[base].recommendations]:
                     yield f"{path} incorrect localized recommendations"
