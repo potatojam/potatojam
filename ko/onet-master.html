@@ -145,6 +145,7 @@
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://potatojam.com/ko/onet-master.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"모든 게임","item":"https://potatojam.com/ko/"},{"@type":"ListItem","position":2,"name":"Onet Master","item":"https://potatojam.com/ko/onet-master.html"}]},{"@type":["VideoGame","WebApplication"],"@id":"https://potatojam.com/ko/onet-master.html#game","url":"https://potatojam.com/ko/onet-master.html","name":"Onet Master","description":"Poki에서 과일, 사탕, 보석 그림의 짝을 찾는 퍼즐을 즐기세요.","genre":"온라인 사천성","image":"https://potatojam.com/img/optimized/onet-master-1200.webp","screenshot":{"@type":"ImageObject","contentUrl":"https://potatojam.com/img/guides/onet-master.webp","width":540,"height":960,"caption":"세 번 꺾어야 한다면 다른 짝부터 없애세요."},"applicationCategory":"GameApplication","gamePlatform":["Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://poki.com/en/g/onet-master"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/onet-master"},"browserRequirements":"HTML5"},{"@type":"WebPage","@id":"https://potatojam.com/ko/onet-master.html#webpage","url":"https://potatojam.com/ko/onet-master.html","name":"Onet Master – 두 번만 꺾어 같은 그림 연결하기 | Potato Jam","description":"같은 그림인데 왜 연결이 안 될까요? 딸기 두 개를 잇는 선이 몇 번 꺾이는지 세어 보고 Poki에서 직접 짝을 찾아보세요.","inLanguage":"ko","isPartOf":{"@id":"https://potatojam.com/#website"},"mainEntity":{"@id":"https://potatojam.com/ko/onet-master.html#game"},"breadcrumb":{"@id":"https://potatojam.com/ko/onet-master.html#breadcrumb"}}]}</script>
     <link rel="stylesheet" href="/css/game.css">
+    <link rel="stylesheet" href="/css/walkthroughs.css">
 </head>
 <body>
     <a class="skip-link" href="#how-to-play">게임 방법으로 이동</a>
@@ -221,6 +222,7 @@
                     <div class="example">
                         <h3>플레이 예시</h3>
                         <p>딸기에서 오른쪽, 아래, 왼쪽으로 이동하세요. 선은 세 구간이지만 두 번만 꺾어요.</p>
+                        <p><a href="#walkthrough">어떤 그림을 연결할 수 있나요? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -229,6 +231,153 @@
                 </figure>
             </section>
 
+            <section id="walkthrough" class="walkthrough" aria-labelledby="walkthrough-title">
+                <header class="walk-head">
+                    <img src="/img/optimized/icon-onet-master-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                    <div>
+                        <p>Onet Master</p>
+                        <h2 id="walkthrough-title">어떤 그림을 연결할 수 있나요?</h2>
+                    </div>
+                </header>
+                <p class="walk-lead">같은 그림 두 개를 빈 길로 연결하세요. 직각으로 두 번까지만 꺾을 수 있어요. 여기서는 다른 타일이 움직이지 않아요. 표시된 딸기를 연결할 수 있나요?</p>
+                <div class="path-picker" role="group" aria-label="연결 예시">
+                    <input id="two-turns" type="radio" name="route" checked>
+                    <label for="two-turns">두 번 꺾기</label>
+                    <input id="blocked" type="radio" name="route">
+                    <label for="blocked">막힌 길</label>
+                    <input id="three-turns" type="radio" name="route">
+                    <label for="three-turns">세 번 꺾기</label>
+                    <div class="walk-panel path-example path-clear">
+                        <div class="path-board" style="--columns: 6" role="img" aria-label="딸기 사이로 오른쪽, 아래, 오른쪽으로 열린 길.">
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span class="path-target"><img src="/img/guides/onet-master/strawberry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span></span>
+                    <span class="path-target"><img src="/img/guides/onet-master/strawberry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <svg viewBox="0 0 600 500" aria-hidden="true">
+                        <path d="M150 150H250V350H450" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                        <div>
+                            <p class="walk-label">연결 성공</p>
+                            <h3>직선 세 개와 모퉁이 두 개</h3>
+                            <p>딸기 두 개를 고르세요. 위쪽 딸기에서 오른쪽 한 칸, 아래 두 칸, 오른쪽 두 칸이에요. 꺾이는 두 곳 모두 빈칸이에요.</p>
+                        </div>
+                    </div>
+                    <div class="walk-panel path-example path-blocked">
+                        <div class="path-board" style="--columns: 6" role="img" aria-label="길을 막는 두 사과 중 위쪽에 빨간 가위표가 있어요.">
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span class="path-target"><img src="/img/guides/onet-master/strawberry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span class="path-target"><img src="/img/guides/onet-master/strawberry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <svg viewBox="0 0 600 500" aria-hidden="true">
+                        <path d="M150 150H250V250" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+                        <path d="M225 225l50 50m0-50l-50 50" stroke="white" stroke-width="24" stroke-linecap="round"/>
+                        <path d="M225 225l50 50m0-50l-50 50" stroke="currentColor" stroke-width="14" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                        <div>
+                            <p class="walk-label">아직 연결 불가</p>
+                            <h3>사과가 길을 막아요</h3>
+                            <p>표시된 사과와 바로 아래 사과를 짝지으세요. 이제 두 번만 꺾어 딸기를 연결할 수 있어요.</p>
+                        </div>
+                    </div>
+                    <div class="walk-panel path-example path-long">
+                        <div class="path-board" style="--columns: 6" role="img" aria-label="오른쪽, 아래, 오른쪽, 아래로 가면 세 번 꺾여요.">
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span class="path-target"><img src="/img/guides/onet-master/strawberry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span class="path-target"><img src="/img/guides/onet-master/strawberry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <svg viewBox="0 0 600 500" aria-hidden="true">
+                        <path d="M150 150H250V250H450V350" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                        <div>
+                            <p class="walk-label">한 번 더 꺾였어요</p>
+                            <h3>빈 길도 안 될 때가 있어요</h3>
+                            <p>점선은 세 번 꺾여요. 가운데 줄의 아보카도부터 짝지으세요. 이제 아래, 오른쪽, 아래로 딸기를 연결할 수 있어요.</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="walk-note"><strong>거꾸로 생각해 보세요.</strong> 두 타일에서 직선으로 닿는 빈 행이나 열을 찾고 거기서 양 끝을 이으세요.</p>
+            </section>
             <section class="related" aria-labelledby="related-title">
                 <h2 id="related-title">추천 게임</h2>
                 <div class="recommendations">

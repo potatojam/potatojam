@@ -145,6 +145,7 @@
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://potatojam.com/ko/games/domino-merge/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"모든 게임","item":"https://potatojam.com/ko/"},{"@type":"ListItem","position":2,"name":"Domino Merge!","item":"https://potatojam.com/ko/games/domino-merge/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/ko/games/domino-merge/#game","url":"https://potatojam.com/ko/games/domino-merge/","name":"Domino Merge!","description":"5×5 칸에 같은 눈의 주사위를 모아 더 큰 숫자를 만드세요.","genre":"주사위 합치기","image":"https://potatojam.com/img/optimized/domino-merge-1200.webp","screenshot":{"@type":"ImageObject","contentUrl":"https://potatojam.com/img/guides/domino-merge.webp","width":540,"height":960,"caption":"새 주사위가 생길 위치를 생각하세요."},"applicationCategory":"GameApplication","gamePlatform":["Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://play.google.com/store/apps/details?id=com.potatojam.dominomerge\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/domino-merge"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/domino-merge"},"operatingSystem":["Android"],"installUrl":["https://play.google.com/store/apps/details?id=com.potatojam.dominomerge\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"Domino Merge! Dice Puzzle - Gameplay Trailer","uploadDate":"2026-11-20T10:24:47-08:00","duration":"PT0M20S","description":"Domino Merge!에서는 4가 나온 주사위 세 개를 합치면 5가 됩니다. 새로 생긴 5가 다른 5 두 개와 맞닿으면 한 번에 6까지 만들 수 있어요. 도미노를 놓기 전에 돌려서 연쇄 합체를 노려 보세요.","url":"https://www.youtube.com/watch?v=b4sczb-Lhhg","thumbnailUrl":"https://i.ytimg.com/vi/b4sczb-Lhhg/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/b4sczb-Lhhg"}]},{"@type":"WebPage","@id":"https://potatojam.com/ko/games/domino-merge/#webpage","url":"https://potatojam.com/ko/games/domino-merge/","name":"Domino Merge! – 주사위 합치기와 연쇄 반응 | Potato Jam","description":"도미노를 돌려 눈이 4인 주사위 세 개를 모으세요. 새로 생긴 5를 옆의 주사위와 합쳐 한 번에 6까지 만드는 방법을 확인하세요.","inLanguage":"ko","isPartOf":{"@id":"https://potatojam.com/#website"},"mainEntity":{"@id":"https://potatojam.com/ko/games/domino-merge/#game"},"breadcrumb":{"@id":"https://potatojam.com/ko/games/domino-merge/#breadcrumb"}}]}</script>
     <link rel="stylesheet" href="/css/game.css">
+    <link rel="stylesheet" href="/css/walkthroughs.css">
     <style>
         .clip-icon {
             display: none;
@@ -388,6 +389,7 @@
                     <div class="example">
                         <h3>플레이 예시</h3>
                         <p>4 두 개 사이에 4를 놓으세요. 위아래에 5가 있으면 새로 생긴 5가 바로 합쳐져 6이 돼요.</p>
+                        <p><a href="#walkthrough">연쇄 합성을 만드는 방법 <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -396,6 +398,155 @@
                 </figure>
             </section>
 
+            <section id="walkthrough" class="walkthrough" aria-labelledby="walkthrough-title">
+                <header class="walk-head">
+                    <img src="/img/optimized/icon-domino-merge-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                    <div>
+                        <p>Domino Merge!</p>
+                        <h2 id="walkthrough-title">연쇄 합성을 만드는 방법</h2>
+                    </div>
+                </header>
+                <p class="walk-lead">한 수로 두 번 합쳐지는 자리를 찾으세요. 그림 속 파란 4 사이 빈칸의 위아래에 5가 하나씩 있다고 생각해 보세요.</p>
+                <div class="walk-grid dice-examples">
+                    <div class="walk-panel">
+                        <p class="walk-label">내 차례</p>
+                        <h3>빈칸 채우기</h3>
+                        <div class="dice-grid" role="img" aria-label="두 4 사이에 4가 들어가고 위아래에 5가 하나씩 있어요.">
+                    <span>
+                    </span>
+                    <span class="die die-5">
+                        <svg viewBox="0 0 60 60" aria-hidden="true">
+                            <circle cx="15" cy="15" r="5"/>
+                            <circle cx="45" cy="15" r="5"/>
+                            <circle cx="15" cy="45" r="5"/>
+                            <circle cx="45" cy="45" r="5"/>
+                            <circle cx="30" cy="30" r="5"/>
+                        </svg>
+                    </span>
+                    <span>
+                    </span>
+                    <span class="die die-4">
+                        <svg viewBox="0 0 60 60" aria-hidden="true">
+                            <circle cx="15" cy="15" r="5"/>
+                            <circle cx="45" cy="15" r="5"/>
+                            <circle cx="15" cy="45" r="5"/>
+                            <circle cx="45" cy="45" r="5"/>
+                        </svg>
+                    </span>
+                    <span class="die die-4">
+                        <svg viewBox="0 0 60 60" aria-hidden="true">
+                            <circle cx="15" cy="15" r="5"/>
+                            <circle cx="45" cy="15" r="5"/>
+                            <circle cx="15" cy="45" r="5"/>
+                            <circle cx="45" cy="45" r="5"/>
+                        </svg>
+                    </span>
+                    <span class="die die-4">
+                        <svg viewBox="0 0 60 60" aria-hidden="true">
+                            <circle cx="15" cy="15" r="5"/>
+                            <circle cx="45" cy="15" r="5"/>
+                            <circle cx="15" cy="45" r="5"/>
+                            <circle cx="45" cy="45" r="5"/>
+                        </svg>
+                    </span>
+                    <span>
+                    </span>
+                    <span class="die die-5">
+                        <svg viewBox="0 0 60 60" aria-hidden="true">
+                            <circle cx="15" cy="15" r="5"/>
+                            <circle cx="45" cy="15" r="5"/>
+                            <circle cx="15" cy="45" r="5"/>
+                            <circle cx="45" cy="45" r="5"/>
+                            <circle cx="30" cy="30" r="5"/>
+                        </svg>
+                    </span>
+                    <span>
+                    </span>
+                </div>
+                        <p>파란 4 사이에 4를 놓으세요. 표시된 주사위로 4 세 개가 한 줄을 이뤄 12점을 얻어요.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">첫 합성</p>
+                        <h3>5가 나란히 모여요</h3>
+                        <div class="dice-grid" role="img" aria-label="세로로 늘어선 5 세 개 중 가운데가 새 주사위예요.">
+                    <span>
+                    </span>
+                    <span class="die die-5">
+                        <svg viewBox="0 0 60 60" aria-hidden="true">
+                            <circle cx="15" cy="15" r="5"/>
+                            <circle cx="45" cy="15" r="5"/>
+                            <circle cx="15" cy="45" r="5"/>
+                            <circle cx="45" cy="45" r="5"/>
+                            <circle cx="30" cy="30" r="5"/>
+                        </svg>
+                    </span>
+                    <span>
+                    </span>
+                    <span>
+                    </span>
+                    <span class="die die-5">
+                        <svg viewBox="0 0 60 60" aria-hidden="true">
+                            <circle cx="15" cy="15" r="5"/>
+                            <circle cx="45" cy="15" r="5"/>
+                            <circle cx="15" cy="45" r="5"/>
+                            <circle cx="45" cy="45" r="5"/>
+                            <circle cx="30" cy="30" r="5"/>
+                        </svg>
+                    </span>
+                    <span>
+                    </span>
+                    <span>
+                    </span>
+                    <span class="die die-5">
+                        <svg viewBox="0 0 60 60" aria-hidden="true">
+                            <circle cx="15" cy="15" r="5"/>
+                            <circle cx="45" cy="15" r="5"/>
+                            <circle cx="15" cy="45" r="5"/>
+                            <circle cx="45" cy="45" r="5"/>
+                            <circle cx="30" cy="30" r="5"/>
+                        </svg>
+                    </span>
+                    <span>
+                    </span>
+                </div>
+                        <p>방금 놓은 자리에 5가 생겨요. 세로로 모인 5 세 개가 자동으로 합쳐져 15점을 더 얻어요.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">두 번째 합성</p>
+                        <h3>6 하나가 남아요</h3>
+                        <div class="dice-grid" role="img" aria-label="가운데 6이 있고 주변 여덟 칸은 비어 있어요.">
+                    <span>
+                    </span>
+                    <span>
+                    </span>
+                    <span>
+                    </span>
+                    <span>
+                    </span>
+                    <span class="die die-6">
+                        <svg viewBox="0 0 60 60" aria-hidden="true">
+                            <circle cx="15" cy="15" r="5"/>
+                            <circle cx="45" cy="15" r="5"/>
+                            <circle cx="15" cy="45" r="5"/>
+                            <circle cx="45" cy="45" r="5"/>
+                            <circle cx="15" cy="30" r="5"/>
+                            <circle cx="45" cy="30" r="5"/>
+                        </svg>
+                    </span>
+                    <span>
+                    </span>
+                    <span>
+                    </span>
+                    <span>
+                    </span>
+                    <span>
+                    </span>
+                </div>
+                        <p>가운데에 6이 남아요. 총 27점을 얻고 놓기 전보다 빈칸이 세 개 늘었어요.</p>
+                    </div>
+                </div>
+                <p class="walk-note"><strong>꼭 일직선이어야 하나요?</strong> ㄴ자 모양도 돼요. 각 주사위는 같은 묶음의 다른 주사위와 한 변을 맞대야 해요. 모서리 끝만 닿으면 안 돼요.</p>
+            </section>
             <section class="related" aria-labelledby="related-title">
                 <h2 id="related-title">추천 게임</h2>
                 <div class="recommendations">
