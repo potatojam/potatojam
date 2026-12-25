@@ -145,6 +145,7 @@
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://potatojam.com/pt-br/games/numbers/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Todos os jogos","item":"https://potatojam.com/pt-br/"},{"@type":"ListItem","position":2,"name":"Numbers","item":"https://potatojam.com/pt-br/games/numbers/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/pt-br/games/numbers/#game","url":"https://potatojam.com/pt-br/games/numbers/","name":"Numbers","description":"Remova dois números 5 ou um 4 e um 6. Qual par libera a próxima jogada?","genre":"Pares de números","image":"https://potatojam.com/img/optimized/numbers-1200.webp","screenshot":{"@type":"ImageObject","contentUrl":"https://potatojam.com/img/guides/numbers.webp","width":540,"height":960,"caption":"Compare também o primeiro e o último número do tabuleiro."},"applicationCategory":"GameApplication","gamePlatform":["Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://play.google.com/store/apps/details?id=com.potatojam.two.numbers\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/numbers"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/numbers"},"operatingSystem":["Android"],"installUrl":["https://play.google.com/store/apps/details?id=com.potatojam.two.numbers\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"Numbers: Brain Match Game - Gameplay Trailer","uploadDate":"2026-11-18T05:28:55-08:00","duration":"PT0M28S","description":"Você juntaria um 6 com outro 6 ou com um 4? Em Numbers, as duas jogadas valem. Combine números iguais ou pares que somem 10. Procure o próximo par também do outro lado das casas vazias.","url":"https://www.youtube.com/watch?v=w70mSlYvPuw","thumbnailUrl":"https://i.ytimg.com/vi/w70mSlYvPuw/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/w70mSlYvPuw"}]},{"@type":"WebPage","@id":"https://potatojam.com/pt-br/games/numbers/#webpage","url":"https://potatojam.com/pt-br/games/numbers/","name":"Numbers – Combine números iguais ou que somem 10 | Potato Jam","description":"Elimine dois números iguais ou um par como 4 e 6. Aprenda a aproveitar espaços vazios e a identificar pares na diagonal no Android.","inLanguage":"pt-BR","isPartOf":{"@id":"https://potatojam.com/#website"},"mainEntity":{"@id":"https://potatojam.com/pt-br/games/numbers/#game"},"breadcrumb":{"@id":"https://potatojam.com/pt-br/games/numbers/#breadcrumb"}}]}</script>
     <link rel="stylesheet" href="/css/game.css">
+    <link rel="stylesheet" href="/css/walkthroughs.css">
     <style>
         .clip-icon {
             display: none;
@@ -388,6 +389,7 @@
                     <div class="example">
                         <h3>Exemplo de jogada</h3>
                         <p>No Android dá para juntar os dois números 2 amarelos na diagonal. Nas duas versões, confira o fim de uma linha e o começo da próxima.</p>
+                        <p><a href="#walkthrough">Como achar pares entre espaços e linhas <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -396,6 +398,124 @@
                 </figure>
             </section>
 
+            <section id="walkthrough" class="walkthrough" aria-labelledby="walkthrough-title">
+                <header class="walk-head">
+                    <img src="/img/optimized/icon-numbers-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                    <div>
+                        <p>Numbers</p>
+                        <h2 id="walkthrough-title">Como achar pares entre espaços e linhas</h2>
+                    </div>
+                </header>
+                <p class="walk-lead">Procure números iguais ou que somem 10. Se outro número bloquear o caminho, forme um par com ele primeiro. Limpe a linha em três jogadas.</p>
+                <div class="walk-grid number-steps">
+                    <div class="walk-panel">
+                        <p class="walk-label">Jogada 1</p>
+                        <h3>Abra caminho</h3>
+                        <div class="number-row" role="img" aria-label="espaço vazio, 4, 3 selecionado, 7 selecionado, 6, 8, 8, espaço vazio, espaço vazio">
+                    <b></b>
+                    <b>4</b>
+                    <b class="number-pair">3</b>
+                    <b class="number-pair">7</b>
+                    <b>6</b>
+                    <b>8</b>
+                    <b>8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>O 3 e o 7 são vizinhos e somam 10. Junte os dois para abrir caminho entre o 4 e o 6.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">Jogada 2</p>
+                        <h3>Atravesse o espaço</h3>
+                        <div class="number-row" role="img" aria-label="espaço vazio, 4 selecionado, espaço vazio, espaço vazio, 6 selecionado, 8, 8, espaço vazio, espaço vazio">
+                    <b></b>
+                    <b class="number-pair">4</b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">6</b>
+                    <b>8</b>
+                    <b>8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>As cruzes indicam casas vazias. Agora dá para unir o 4 e o 6, que somam 10.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">Jogada 3</p>
+                        <h3>Junte números iguais</h3>
+                        <div class="number-row" role="img" aria-label="espaço vazio, espaço vazio, espaço vazio, espaço vazio, espaço vazio, 8 selecionado, 8 selecionado, espaço vazio, espaço vazio">
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">8</b>
+                    <b class="number-pair">8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>Os dois oitos são iguais. Junte os dois para limpar a linha.</p>
+                    </div>
+                </div>
+                <h3 class="walk-subhead">Dois pares fáceis de perder de vista</h3>
+                <div class="walk-grid">
+                    <div class="number-trick">
+                        <div>
+                            <div class="number-row" role="img" aria-label="espaço vazio, 9, 3, espaço vazio, 5, espaço vazio, 1, espaço vazio, 2 selecionado">
+                    <b></b>
+                    <b>9</b>
+                    <b>3</b>
+                    <b></b>
+                    <b>5</b>
+                    <b></b>
+                    <b>1</b>
+                    <b></b>
+                    <b class="number-pair">2</b>
+                </div>
+                            <div class="number-row" role="img" aria-label="8 selecionado, espaço vazio, 4, 1, 6, espaço vazio, espaço vazio, 2, espaço vazio">
+                    <b class="number-pair">8</b>
+                    <b></b>
+                    <b>4</b>
+                    <b>1</b>
+                    <b>6</b>
+                    <b></b>
+                    <b></b>
+                    <b>2</b>
+                    <b></b>
+                </div>
+                        </div>
+                        <p><strong>Na mudança de linha.</strong> Leia da esquerda para a direita. O 2 no fim da linha e o 8 no início da próxima são vizinhos e somam 10.</p>
+                    </div>
+                    <div class="number-trick">
+                        <div>
+                            <div class="number-row" role="img" aria-label="7 selecionado, espaço vazio, espaço vazio, 1, espaço vazio, 8, 4, espaço vazio, espaço vazio">
+                    <b class="number-pair">7</b>
+                    <b></b>
+                    <b></b>
+                    <b>1</b>
+                    <b></b>
+                    <b>8</b>
+                    <b>4</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                            <div class="number-row" role="img" aria-label="espaço vazio, espaço vazio, 9, 5, espaço vazio, espaço vazio, 3 selecionado, espaço vazio, espaço vazio">
+                    <b></b>
+                    <b></b>
+                    <b>9</b>
+                    <b>5</b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">3</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        </div>
+                        <p><strong>Nas pontas.</strong> O 7 e o 3 são o primeiro e o último número restantes. Formam um par mesmo com outros entre eles.</p>
+                    </div>
+                </div>
+                <p class="walk-note"><strong>Antes de adicionar números,</strong> procure pares acima e abaixo de cada espaço novo. No Android, confira também as diagonais.</p>
+            </section>
             <section class="related" aria-labelledby="related-title">
                 <h2 id="related-title">Outros jogos para experimentar</h2>
                 <div class="recommendations">

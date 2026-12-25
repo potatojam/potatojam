@@ -46,6 +46,239 @@
   "description": "Forme pares, combine sobremesas ou jogue Paciência. Divirta-se na Poki ou baixe um jogo no celular.",
   "games": {
     "travel-merge": {
+      "walkthrough": {
+        "title": "Como preparar os itens dos pedidos?",
+        "intro": "Procure a figura do pedido nos grupos abaixo. Os números indicam as etapas de cada linha. Junte dois itens iguais para fazer o próximo.",
+        "foodTitle": "Bebidas e sanduíches",
+        "food": "Toque na cesta de etapa 4 para conseguir copos e começar a linha de bebidas geladas. Após liberar os sanduíches, a cesta de etapa 5 também pode dar cachorros-quentes. Dois sanduíches de etapa 4 viram um hambúrguer.",
+        "bagsTitle": "Bolsas e boias",
+        "bags": "Toque na moto de etapa 4 para ganhar bolsas. Junte duas motos para fazer um carro azul. Ao tocar nele, pode sair um pato amarelo, a primeira boia. Duas boias salva-vidas vermelhas e brancas viram um flamingo.",
+        "beachTitle": "Baldes e castelos de areia",
+        "beach": "Toque no guarda-sol vermelho com base da etapa 4. Junte as peças até formar o balde com pá da etapa 5. Toque nele para obter areia para os castelos. O balde some após o último uso.",
+        "shellsTitle": "Conchas e joias de pérolas",
+        "shells": "Deixe uma casa livre ao lado de uma concha de etapa 4 ou superior. As pérolas surgem sozinhas enquanto houver cargas. Se o tabuleiro estiver cheio, abra espaço primeiro.",
+        "fridgeTitle": "Cheesecake, sorvete e milk-shakes",
+        "fridge": "Toque na geladeira de etapa 2 para obter cheesecake. A de etapa 4 também pode dar leite. Junte as embalagens até formar a jarra de etapa 8. Cada toque dá sorvete ou milk-shake. Após o último uso, ela volta a ser uma caixa de etapa 5.",
+        "tipTitle": "Falta espaço?",
+        "tip": "Faça um pedido por vez. Se precisar de um hambúrguer e um sanduíche comprido, reserve um sanduíche e faça mais dois para o hambúrguer.",
+        "stages": "Etapas de {name}",
+        "chains": {
+          "GA": {
+            "name": "Cestas",
+            "items": [
+              "Base de vime",
+              "Cesta com alça",
+              "Borda ondulada",
+              "Forro de tecido",
+              "Cesta aberta com laço rosa",
+              "Com tampa e laço rosa",
+              "Com duas garrafas",
+              "Com pão e laranjas",
+              "Com hambúrguer e rolo azul"
+            ]
+          },
+          "AA": {
+            "name": "Bebidas geladas",
+            "items": [
+              "Copo",
+              "Copo com gelo",
+              "Água com limão",
+              "Suco de laranja",
+              "Suco de melancia",
+              "Morango com sombrinha rosa",
+              "Frutas vermelhas com laranja",
+              "Bebida vermelha com flor roxa",
+              "Laranja e abacaxi",
+              "Bebida verde com frutas cítricas",
+              "Bebida de coco",
+              "Tigela de melancia",
+              "Bebida de abacaxi"
+            ]
+          },
+          "AB": {
+            "name": "Sanduíches",
+            "items": [
+              "Cachorro-quente",
+              "Com mostarda",
+              "Pão com alface",
+              "Sanduíche comprido",
+              "Hambúrguer",
+              "Hambúrguer com fritas"
+            ]
+          },
+          "GB": {
+            "name": "Transporte",
+            "items": [
+              "Patinete",
+              "Bicicleta",
+              "Motoneta",
+              "Moto",
+              "Carro azul",
+              "Carro com trailer",
+              "Micro-ônibus laranja e branco",
+              "Motorhome laranja",
+              "Van vermelha com toldo"
+            ]
+          },
+          "BA": {
+            "name": "Bolsas",
+            "items": [
+              "Bolsinha azul",
+              "Saco com cordão",
+              "Bolsa azul",
+              "Porta-moedas",
+              "Bolsa de ombro acolchoada",
+              "Pasta",
+              "Bolsa esportiva",
+              "Bolsa de viagem",
+              "Mala",
+              "Mala com rodinhas",
+              "Conjunto de malas"
+            ]
+          },
+          "BB": {
+            "name": "Boias",
+            "items": [
+              "Pato amarelo",
+              "Boia amarela",
+              "Boia salva-vidas vermelha e branca",
+              "Flamingo",
+              "Unicórnio",
+              "Colchão inflável",
+              "Espreguiçadeira flutuante",
+              "Boia laranja com toldo",
+              "Boia rosa com toldo"
+            ]
+          },
+          "GC": {
+            "name": "Praia",
+            "items": [
+              "Guarda-sol quebrado",
+              "Guarda-sol de praia",
+              "Guarda-sol redondo amarelo",
+              "Guarda-sol vermelho com base",
+              "Cadeira de praia",
+              "Cadeira listrada",
+              "Cadeira reclinável",
+              "Espreguiçadeira acolchoada",
+              "Espreguiçadeira com bebida"
+            ]
+          },
+          "CG": {
+            "name": "Baldes",
+            "items": [
+              "Peças de balde",
+              "Balde vermelho",
+              "Com alça",
+              "Com areia",
+              "Com pá"
+            ]
+          },
+          "CA": {
+            "name": "Castelos",
+            "items": [
+              "Monte de areia",
+              "Torre de areia",
+              "Torre pequena",
+              "Castelo pequeno",
+              "Torre alta com estrela-do-mar",
+              "Duas torres com concha e estrela",
+              "Três torres com conchas e estrela",
+              "Castelo com telhado azul",
+              "Palácio à beira-mar"
+            ]
+          },
+          "GD": {
+            "name": "Conchas",
+            "items": [
+              "Fóssil",
+              "Conchinha azul",
+              "Vieira",
+              "Concha rosa",
+              "Concha em espiral",
+              "Búzio rosa",
+              "Concha pontuda",
+              "Concha com espinhos",
+              "Ostra entreaberta com pérola",
+              "Ostra aberta com pérola"
+            ]
+          },
+          "DA": {
+            "name": "Pérolas",
+            "items": [
+              "Pérola",
+              "Anel",
+              "Brincos de botão",
+              "Brincos pendentes",
+              "Pulseira de ouro com três pérolas",
+              "Fio de pérolas",
+              "Várias voltas de pérolas",
+              "Colar de pérolas",
+              "Coroa de pérolas"
+            ]
+          },
+          "GE": {
+            "name": "Geladeiras",
+            "items": [
+              "Vazia com teia de aranha",
+              "Porta solta",
+              "Frigobar",
+              "Frigobar com selo azul",
+              "Com congelador",
+              "Duas portas",
+              "Com dispenser de água",
+              "Aberta",
+              "Cheia"
+            ]
+          },
+          "EA": {
+            "name": "Cheesecake",
+            "items": [
+              "Fatia simples",
+              "Fatia em camadas",
+              "Fatia de mirtilo",
+              "Bolinho de mirtilo",
+              "Bolo de mirtilo em camadas",
+              "Cheesecake inteiro de mirtilo"
+            ]
+          },
+          "EG": {
+            "name": "Leite",
+            "items": [
+              "Saquinho rasgado",
+              "Saquinho triangular",
+              "Caixa aberta",
+              "Caixa com canudo",
+              "Caixa de leite",
+              "Garrafa",
+              "Duas garrafas",
+              "Jarra"
+            ]
+          },
+          "EB": {
+            "name": "Sorvete",
+            "items": [
+              "Bola de baunilha",
+              "Bola listrada",
+              "Com calda",
+              "Duas bolas",
+              "Sundae de cereja",
+              "Sundae de frutas vermelhas"
+            ]
+          },
+          "EC": {
+            "name": "Milk-shakes",
+            "items": [
+              "Copo de leite",
+              "Copo com canudo",
+              "Copo listrado",
+              "Com chantili",
+              "De morango",
+              "Com wafers"
+            ]
+          }
+        }
+      },
       "genre": "Piquenique na ilha",
       "card": "Combine lanches e prepare a ilha para receber os turistas.",
       "summary": "Junte itens iguais para montar pedidos de comida e acessórios de praia. Cada entrega rende moedas.",
@@ -63,6 +296,133 @@
       "description": "Abra a cesta de piquenique e junte ingredientes iguais. Veja quando servir o hambúrguer com a bebida para ganhar 60 moedas e liberar duas casas."
     },
     "merge-summer": {
+      "walkthrough": {
+        "title": "Receitas e combinações da cafeteria",
+        "intro": "Procure a figura do pedido. Cada linha mostra como os itens evoluem. Junte dois iguais para avançar uma etapa.",
+        "stage": "Waffles · Etapa 4",
+        "question": "Quantos waffles preciso fazer?",
+        "recipe": "Dois waffles de banana viram um rosa. Junte oito simples para fazer quatro com geleia. Faça dois de banana e junte os dois.",
+        "extras": "Flores, moedas e ingressos",
+        "gifts": "Abra presentes para começar a coleção de flores. Moedas e ingressos têm menos etapas.",
+        "tipTitle": "Qual botão devo tocar?",
+        "tip": "Na cafeteria normal, use a cafeteira para waffles e café, o suporte de bolos para bolos e sorvetes e o sanduíche para sanduíches e coquetéis. Você libera mais ingredientes ao jogar.",
+        "stages": "Etapas de {name}",
+        "chains": {
+          "A": {
+            "name": "Waffles",
+            "items": [
+              "Waffle simples",
+              "Com geleia",
+              "Com banana",
+              "Com creme rosa",
+              "Com creme de chocolate",
+              "Pilha com caramelo",
+              "Pilha com kiwi",
+              "Pilha com kiwi e chantili",
+              "Pilha com calda de chocolate",
+              "Pilha com frutas vermelhas",
+              "Torre com sorvete"
+            ]
+          },
+          "B": {
+            "name": "Café",
+            "items": [
+              "Grãos de café",
+              "Expresso",
+              "Café preto",
+              "Com leite",
+              "Com espuma",
+              "Copo alto com canudo listrado",
+              "Com chantili e morangos",
+              "Com chocolate"
+            ]
+          },
+          "C": {
+            "name": "Sorvetes",
+            "items": [
+              "Cubo de gelo",
+              "Picolé em espiral",
+              "Picolé de baunilha",
+              "Picolé coberto de chocolate",
+              "Casquinha com chocolate",
+              "Com calda de frutas",
+              "Com morango e wafer",
+              "Com confeitos e pirulito"
+            ]
+          },
+          "D": {
+            "name": "Bolos",
+            "items": [
+              "Massa",
+              "Pilha de biscoitos",
+              "Muffin",
+              "Cupcake com cobertura",
+              "Bolo de morango",
+              "Bolo vermelho com vela",
+              "Bolo roxo em camadas",
+              "Bolo de festa rosa"
+            ]
+          },
+          "E": {
+            "name": "Sanduíches",
+            "items": [
+              "Torrada",
+              "Com alface",
+              "Com tomate",
+              "Com queijo",
+              "Com presunto",
+              "Com pepino",
+              "Com ovo",
+              "Sanduíche de três andares"
+            ]
+          },
+          "F": {
+            "name": "Coquetéis",
+            "items": [
+              "Limão",
+              "Limonada",
+              "Bebida de laranja",
+              "Cítricos com pérolas escuras",
+              "Limão, cereja e calda de chocolate",
+              "Coquetel tropical",
+              "Coquetel rosa"
+            ]
+          },
+          "M": {
+            "name": "Flores",
+            "items": [
+              "Sementes",
+              "Broto",
+              "Muda",
+              "Botão rosa em vaso quadrado",
+              "Botões rosa e roxos em vaso redondo",
+              "Flores rosa e amarelas",
+              "Flores rosa, amarelas e roxas",
+              "Vaso vermelho com flores amarelas",
+              "Buquê grande e variado",
+              "Pássaro branco entre flores"
+            ]
+          },
+          "K": {
+            "name": "Moedas",
+            "items": [
+              "Uma moeda",
+              "Duas moedas",
+              "Três moedas",
+              "Quatro moedas",
+              "Pilha de moedas"
+            ]
+          },
+          "U": {
+            "name": "Ingressos",
+            "items": [
+              "Pedaços de ingresso",
+              "Ingresso vermelho",
+              "Ingresso roxo de vídeo"
+            ]
+          }
+        }
+      },
       "genre": "Café à beira-mar",
       "card": "Prepare waffles e sorvetes para os clientes.",
       "summary": "Combine doces no café de verão e use as moedas para abrir espaço para novas receitas.",
@@ -83,6 +443,24 @@
       "description": "Junte dois waffles para criar uma nova sobremesa. Descubra qual pedido servir primeiro para liberar espaço no seu café à beira-mar."
     },
     "king-of-mahjong": {
+      "walkthrough": {
+        "title": "Como ganhar mais estrelas por par",
+        "intro": "No calendário, um par comum rende uma estrela por casa do caminho. Conte as duas joias e as casas vazias. Cada canto conta uma vez.",
+        "nearScore": "2 estrelas",
+        "nearTitle": "Lado a lado",
+        "nearAlt": "Joias vermelhas vizinhas na linha central.",
+        "nearText": "As joias se tocam. Só as duas casas ocupadas contam.",
+        "gapScore": "3 estrelas",
+        "gapTitle": "Uma casa vazia",
+        "gapAlt": "Duas joias vermelhas separadas por uma casa.",
+        "gapText": "O espaço vale uma estrela extra. Procure essa ligação ao remover um par próximo.",
+        "longScore": "7 estrelas",
+        "longTitle": "Duas curvas",
+        "longAlt": "Do alto à esquerda, duas à direita, duas abaixo e duas à direita até a outra joia.",
+        "longText": "Da joia vermelha, siga duas casas à direita, duas para baixo e duas à direita. São cinco casas vazias e duas joias.",
+        "tipTitle": "Qual par escolher primeiro?",
+        "tip": "Se um par próximo abrir um corredor, remova-o. Depois procure joias iguais em lados opostos. Na Maratona, caminhos longos também enchem a barra de vida extra."
+      },
       "genre": "Mahjong de joias",
       "card": "Ligue joias iguais e ganhe estrelas.",
       "summary": "Quanto maior o caminho livre entre as joias, mais estrelas você ganha. Experimente o desafio diário do calendário ou a maratona.",
@@ -103,6 +481,18 @@
       "description": "Ligue as joias vermelhas com até duas curvas. Veja por que um caminho mais longo pode render mais estrelas e experimente o desafio diário."
     },
     "market-sort": {
+      "walkthrough": {
+        "title": "Dicas para um tabuleiro cheio",
+        "intro": "Antes de mover um grupo, confira o espaço necessário e o que vai aparecer. Experimente estas três dicas.",
+        "kiwiTitle": "Prepare o próximo par",
+        "kiwi": "Se duas caixas têm kiwis na frente, veja o que há atrás. Mova o que revelar um item que já tenha par.",
+        "plumTitle": "Conte os espaços",
+        "plum": "Se duas ameixas escondem um morango, uma vaga só comporta uma ameixa. Procure uma caixa vazia ou com ameixa na frente e espaço para as duas.",
+        "orangeTitle": "Esvazie uma caixa",
+        "orange": "Se duas caixas de quatro lugares têm só duas laranjas cada, junte os pares. Uma caixa fica completa e a outra fica livre.",
+        "undoTitle": "Desfazer esconde o item de novo?",
+        "undo": "Não. Nos pedidos especiais do Android, mova o grupo da frente para ver o que está atrás. Se ficar sem saída, toque em Desfazer. O grupo volta, mas o item revelado continua visível."
+      },
       "genre": "Organize o mercado",
       "card": "Separe as frutas e deixe cada caixa com um só produto.",
       "summary": "Organize as compras no navegador pela Poki sem instalar nada ou baixe o jogo para Android.",
@@ -123,6 +513,25 @@
       "description": "Jogue no navegador pelo Poki ou baixe a versão para Android. Veja como juntar os morangos em uma caixa e guardar a caixa vazia para a próxima jogada."
     },
     "bring-me-cakes": {
+      "walkthrough": {
+        "title": "Dicas e soluções das fases 1 a 11",
+        "intro": "Comece a fase do capítulo 1 do início. Deslize uma vez por seta e espere a Chapeuzinho parar. Se o tabuleiro for mais largo que alto, marque {landscape} para girar os mapas e as setas.",
+        "landscape": "Tabuleiro horizontal",
+        "mobile": "Celular",
+        "level": "Fase {n}",
+        "first": "Deslize primeiro para {dir}",
+        "right": "a direita",
+        "up": "cima",
+        "left": "a esquerda",
+        "down": "baixo",
+        "three": "Três movimentos levam à saída.",
+        "question": "Quer só a primeira jogada?",
+        "help": "Abra a fase para ver o caminho completo. Da fase 6 à 11, siga a rota normal se escolheu o botão marrom no mapa ou a difícil se escolheu o vermelho com ossos.",
+        "regular": "Normal",
+        "hard": "Difícil",
+        "start": "Início",
+        "swipes": "Movimentos · {n}"
+      },
       "genre": "Labirinto de conto de fadas",
       "card": "Leve os bolinhos até a vovó sem esbarrar nos lobos.",
       "summary": "Guie a Chapeuzinho Vermelho pela floresta. Veja no vídeo como passar pelas fases 1 a 11.",
@@ -144,6 +553,28 @@
       "description": "Veja o passo a passo das primeiras 11 fases. Use as árvores para parar a Chapeuzinho Vermelho no ponto certo, pegar os bolos e desviar dos lobos."
     },
     "onet-master": {
+      "walkthrough": {
+        "title": "Quais itens você pode ligar?",
+        "intro": "Ligue itens iguais por um caminho livre com até duas curvas de 90°. Aqui as outras peças ficam paradas. Dá para ligar os morangos destacados?",
+        "picker": "Exemplos de ligação",
+        "two": "Duas curvas",
+        "blocked": "Caminho bloqueado",
+        "three": "Três curvas",
+        "clearLabel": "Par válido",
+        "clearTitle": "Três trechos e duas curvas",
+        "clearAlt": "Caminho livre entre morangos pela direita, para baixo e à direita.",
+        "clearText": "Toque nos dois morangos. Do de cima, siga uma casa à direita, duas para baixo e duas à direita. As duas curvas ficam em casas vazias.",
+        "blockedLabel": "Ainda não dá",
+        "blockedTitle": "Maçãs no caminho",
+        "blockedAlt": "Um X vermelho marca a maçã de cima entre as duas que bloqueiam a passagem.",
+        "blockedText": "Junte a maçã marcada com a que está logo abaixo. Agora os morangos se ligam com duas curvas.",
+        "longLabel": "Uma curva a mais",
+        "longTitle": "Nem todo caminho livre vale",
+        "longAlt": "Direita, baixo, direita e baixo exigem três curvas.",
+        "longText": "O tracejado faz três curvas. Junte primeiro os abacates da linha central. Agora ligue os morangos descendo, indo à direita e descendo de novo.",
+        "tipTitle": "Pense de trás para a frente.",
+        "tip": "Procure uma linha ou coluna livre que as duas peças alcancem em linha reta. Una as pontas ali."
+      },
       "genre": "Jogo de ligar pares",
       "card": "Ligue figuras iguais com até duas curvas.",
       "summary": "Jogue na Poki e encontre pares de frutas, doces e joias antes de limpar o tabuleiro.",
@@ -181,6 +612,24 @@
       "description": "Junte pelo menos três blocos da mesma cor pelos lados. Veja onde encaixar um quadrado azul para coletar duas joias de uma vez."
     },
     "domino-merge": {
+      "walkthrough": {
+        "title": "Como criar uma reação em cadeia",
+        "intro": "Procure um espaço onde uma jogada provoque duas fusões. Imagine um cinco acima e outro abaixo do espaço entre os quatros azuis da imagem.",
+        "dropLabel": "Sua jogada",
+        "dropTitle": "Preencha o espaço",
+        "dropAlt": "Um quatro entre dois quatros, com um cinco acima e outro abaixo.",
+        "dropText": "Coloque um quatro entre os dois azuis. O dado destacado completa uma linha de três quatros que vale 12 pontos.",
+        "firstLabel": "Primeira fusão",
+        "firstTitle": "Os cincos se alinham",
+        "firstAlt": "Três cincos em coluna, com o novo no meio.",
+        "firstText": "Os quatros viram um cinco onde você soltou o dado. Os três cincos se juntam automaticamente e dão mais 15 pontos.",
+        "lastLabel": "Segunda fusão",
+        "lastTitle": "Sobra um seis",
+        "lastAlt": "Um seis no centro com oito espaços livres ao redor.",
+        "lastText": "O seis fica no centro. Você ganha 27 pontos e fica com três espaços livres a mais do que antes da jogada.",
+        "tipTitle": "Precisa ser em linha reta?",
+        "tip": "Um L também vale. Cada dado precisa encostar de lado em outro do grupo. Só pelos cantos não conta."
+      },
       "genre": "Jogo de juntar dados",
       "card": "Gire os pares de dados para criar reações em cadeia.",
       "summary": "Combine dados iguais num tabuleiro 5×5 para aumentar a pontuação de cada dado.",
@@ -258,6 +707,26 @@
       "description": "Mantenha o caminho até o centro livre e una três pontos vermelhos de valor 1. Com mais uma jogada, você pode formar um 3 azul."
     },
     "numbers": {
+      "walkthrough": {
+        "title": "Como achar pares entre espaços e linhas",
+        "intro": "Procure números iguais ou que somem 10. Se outro número bloquear o caminho, forme um par com ele primeiro. Limpe a linha em três jogadas.",
+        "gap": "espaço vazio",
+        "selected": "{n} selecionado",
+        "move": "Jogada {n}",
+        "clearTitle": "Abra caminho",
+        "clearText": "O 3 e o 7 são vizinhos e somam 10. Junte os dois para abrir caminho entre o 4 e o 6.",
+        "gapTitle": "Atravesse o espaço",
+        "across": "As cruzes indicam casas vazias. Agora dá para unir o 4 e o 6, que somam 10.",
+        "equalTitle": "Junte números iguais",
+        "equal": "Os dois oitos são iguais. Junte os dois para limpar a linha.",
+        "otherTitle": "Dois pares fáceis de perder de vista",
+        "breakTitle": "Na mudança de linha.",
+        "break": "Leia da esquerda para a direita. O 2 no fim da linha e o 8 no início da próxima são vizinhos e somam 10.",
+        "endsTitle": "Nas pontas.",
+        "ends": "O 7 e o 3 são o primeiro e o último número restantes. Formam um par mesmo com outros entre eles.",
+        "tipTitle": "Antes de adicionar números,",
+        "tip": "procure pares acima e abaixo de cada espaço novo. No Android, confira também as diagonais."
+      },
       "genre": "Pares de números",
       "card": "Encontre números iguais ou pares que somam dez.",
       "summary": "Remova dois números 5 ou um 4 e um 6. Qual par libera a próxima jogada?",
