@@ -223,9 +223,9 @@
       "question": "Kartu empat mana yang cocok untuk tiga wajik?",
       "tips": {
         "heading": "Kiat dan pilihan bermain Klondike",
-        "eight": {
-          "question": "Bolehkah angka delapan ditaruh di atas sembilan?",
-          "answer": "Delapan wajik dan sembilan hati di gambar sama-sama merah. Jika muncul sembilan hitam setelah kartu tiga dipindahkan, taruh delapan di atasnya untuk mengosongkan kolom pertama."
+        "reveal": {
+          "question": "Langkah mana yang sebaiknya saya ambil dulu?",
+          "answer": "Kalau ada pilihan, utamakan langkah yang memungkinkanmu membuka kartu tertutup. Kartu itu bisa memberi pilihan langkah baru. Menata ulang kartu yang sudah terbuka bisa menunggu."
         },
         "king": {
           "question": "Raja mana yang sebaiknya mengisi kolom kosong?",

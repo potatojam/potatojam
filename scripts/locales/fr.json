@@ -222,9 +222,9 @@
       "question": "Sur quel quatre poser le trois de carreau ?",
       "tips": {
         "heading": "Astuces et options du solitaire Klondike",
-        "eight": {
-          "question": "Le huit peut-il aller sur le neuf ?",
-          "answer": "Le huit de carreau et le neuf de cœur de l’image sont tous les deux rouges. Si vous découvrez un neuf noir sous le trois, posez le huit dessus pour libérer la première colonne."
+        "reveal": {
+          "question": "Quel coup jouer en premier ?",
+          "answer": "Si vous avez le choix, retournez une carte cachée avant de simplement réorganiser les cartes visibles. La carte que vous découvrez peut vous offrir de nouveaux coups."
         },
         "king": {
           "question": "Quel roi placer dans la colonne vide ?",

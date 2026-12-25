@@ -222,9 +222,9 @@
       "question": "Op welke vier past ruiten drie?",
       "tips": {
         "heading": "Tips en spelopties voor Klondike",
-        "eight": {
-          "question": "Mag de acht op de negen?",
-          "answer": "De ruiten acht en de harten negen op de afbeelding zijn allebei rood. Komt er onder de drie een zwarte negen tevoorschijn? Leg de acht daarop om de eerste kolom vrij te maken."
+        "reveal": {
+          "question": "Welke zet kan ik het beste eerst doen?",
+          "answer": "Kies als het kan eerst een zet waarmee je een gedekte kaart kunt omdraaien. Die kaart kan nieuwe zetten opleveren. Het verschuiven van open kaarten kan wel even wachten."
         },
         "king": {
           "question": "Welke koning leg ik in de lege kolom?",

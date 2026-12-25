@@ -230,9 +230,9 @@
       "description": "Játssz ingyen, internet nélkül Androidon és iPhone-on. Az alkalmazás kevés helyet foglal. Ismerd meg a szabályokat, és válassz egy- vagy háromlapos húzást.",
       "tips": {
         "heading": "Tippek a Klondike pasziánszhoz",
-        "eight": {
-          "question": "Rátehetem a nyolcast a kilencesre?",
-          "answer": "A képen a káró nyolcas és a kőr kilences is piros. Ha a hármas alól fekete kilences kerül elő, tedd rá a nyolcast. Így felszabadul az első oszlop."
+        "reveal": {
+          "question": "Melyik lépéssel kezdjek?",
+          "answer": "Ha választhatsz, előbb tegyél szabaddá egy lefordított lapot. Ha felfordítod, új lépésekre nyílhat lehetőséged. A már látható lapok átrendezése ráér később is."
         },
         "king": {
           "question": "Melyik király kerüljön az üres oszlopba?",

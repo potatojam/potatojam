@@ -258,12 +258,12 @@
       "teaser": "Play offline in a small, ad-free mobile app.",
       "tips": {
         "heading": "Klondike tips and playing options",
-        "eight": {
-          "question": "Can the eight go on the nine?",
-          "answer": "No. The eight of diamonds and the nine of hearts are both red. If moving the three reveals a black nine, put the eight on it to free the first column."
+        "reveal": {
+          "question": "Which move should I try first?",
+          "answer": "When you have a choice, uncover a face-down card before simply rearranging face-up cards. Turning it over can give you more moves."
         },
         "king": {
-          "question": "Which king should fill the gap?",
+          "question": "Which king should fill an empty column?",
           "answer": "Either king fits. Try the king of spades from the fifth column first. Moving it uncovers a hidden card and leaves the king of diamonds available for another empty column."
         },
         "draw": {

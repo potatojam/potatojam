@@ -222,9 +222,9 @@
       "question": "Vilken fyra passar ruter tre på?",
       "tips": {
         "heading": "Tips och spelval för Harpan",
-        "eight": {
-          "question": "Kan jag lägga åttan på nian?",
-          "answer": "Ruter åtta och hjärter nio på bilden är båda röda. Om det dyker upp en svart nia under trean kan du lägga åttan på den. Då blir den första kolumnen tom."
+        "reveal": {
+          "question": "Vilket drag ska jag göra först?",
+          "answer": "Om du har flera val, välj först ett drag som låter dig vända upp ett dolt kort. Det kan ge dig fler möjliga drag. Att bara flytta runt öppna kort kan vänta."
         },
         "king": {
           "question": "Vilken kung ska jag flytta till den tomma kolumnen?",

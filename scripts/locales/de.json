@@ -222,12 +222,12 @@
       "question": "Auf welche Vier passt die Karo-Drei?",
       "tips": {
         "heading": "Tipps und Spielvarianten für Klondike",
-        "eight": {
-          "question": "Passt die Acht auf die Neun?",
-          "answer": "Die Karo-Acht und die Herz-Neun im Bild sind beide rot. Deckst du unter der Drei eine schwarze Neun auf, kannst du die Acht darauflegen. So wird die erste Spalte frei."
+        "reveal": {
+          "question": "Welchen Zug sollte ich zuerst machen?",
+          "answer": "Wähle möglichst zuerst einen Zug, mit dem du eine Karte aufdecken kannst. So ergeben sich oft neue Züge. Das bloße Umlegen offener Karten kann warten."
         },
         "king": {
-          "question": "Welchen König soll ich in die Lücke legen?",
+          "question": "Welchen König soll ich in eine leere Spalte legen?",
           "answer": "Nimm den Pik-König aus der fünften Spalte. Dann kannst du die Karte darunter aufdecken. Der Karo-König vom Ablagestapel passt auch, lässt diese Karte aber verdeckt."
         },
         "draw": {

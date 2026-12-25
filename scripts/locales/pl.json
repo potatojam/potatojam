@@ -222,9 +222,9 @@
       "question": "Na której czwórce położyć trójkę karo?",
       "tips": {
         "heading": "Wskazówki i warianty pasjansa Klondike",
-        "eight": {
-          "question": "Czy ósemkę można położyć na dziewiątce?",
-          "answer": "Na ilustracji ósemka karo i dziewiątka kier są czerwone. Jeśli po przesunięciu trójki odsłonisz czarną dziewiątkę, przenieś na nią ósemkę. Zwolnisz pierwszą kolumnę."
+        "reveal": {
+          "question": "Który ruch wykonać najpierw?",
+          "answer": "Jeśli masz wybór, najpierw odsłoń zakrytą kartę. Może dać ci nowe możliwości ruchu. Samo przekładanie odkrytych kart może poczekać."
         },
         "king": {
           "question": "Którego króla przenieść na wolne miejsce?",

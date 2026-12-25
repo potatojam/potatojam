@@ -222,9 +222,9 @@
       "question": "Em qual quatro posso colocar o três de ouros?",
       "tips": {
         "heading": "Dicas e opções de jogo para Paciência",
-        "eight": {
-          "question": "Posso colocar o oito sobre o nove?",
-          "answer": "O oito de ouros e o nove de copas da imagem são vermelhos. Se aparecer um nove preto quando você mover o três, coloque o oito sobre ele para liberar a primeira coluna."
+        "reveal": {
+          "question": "Qual jogada devo fazer primeiro?",
+          "answer": "Se puder escolher, dê preferência a uma jogada que permita virar uma carta fechada. Ela pode abrir novas possibilidades. Deixe para depois as jogadas que só mudam as cartas abertas de lugar."
         },
         "king": {
           "question": "Qual rei devo levar para a coluna vazia?",

@@ -222,9 +222,9 @@
       "question": "Su quale quattro va il tre di quadri?",
       "tips": {
         "heading": "Consigli e opzioni per il solitario Klondike",
-        "eight": {
-          "question": "Posso mettere l’otto sul nove?",
-          "answer": "Nell’immagine l’otto di quadri e il nove di cuori sono entrambi rossi. Se spostando il tre scopri un nove nero, mettici sopra l’otto. Così liberi la prima colonna."
+        "reveal": {
+          "question": "Quale mossa conviene fare per prima?",
+          "answer": "Se puoi scegliere, dai la precedenza a una mossa che ti permette di girare una carta coperta. Potresti avere nuove mosse a disposizione. Per riordinare le carte già scoperte c’è tempo."
         },
         "king": {
           "question": "Quale re conviene spostare nella colonna vuota?",

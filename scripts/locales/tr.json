@@ -230,9 +230,9 @@
       "description": "Android ve iPhone’da az yer kaplayan ücretsiz uygulamayla reklamsız oyna. Kartları dizmeyi öğren, her seferinde bir ya da üç kart açmayı seç.",
       "tips": {
         "heading": "Klondike ipuçları ve oyun seçenekleri",
-        "eight": {
-          "question": "Sekizliyi dokuzlunun üzerine koyabilir miyim?",
-          "answer": "Resimdeki karo sekizli ve kupa dokuzlu kırmızı olduğu için üst üste gelemez. Üçlüyü taşıyınca siyah bir dokuzlu açılırsa sekizliyi onun üzerine koy. Böylece ilk sütun boşalır."
+        "reveal": {
+          "question": "Önce hangi hamleyi yapmalıyım?",
+          "answer": "Seçeneğin varsa açık kartların yerini değiştirmeden önce kapalı bir kartı açmanı sağlayan hamleyi yap. Açtığın kart sana yeni hamleler kazandırabilir."
         },
         "king": {
           "question": "Boş sütuna hangi papazı taşımalıyım?",

@@ -222,9 +222,9 @@
       "question": "Nên đặt quân 3 rô lên quân 4 nào?",
       "tips": {
         "heading": "Mẹo chơi và cách rút bài trong Klondike",
-        "eight": {
-          "question": "Có thể đặt quân 8 lên quân 9 không?",
-          "answer": "Quân 8 rô và 9 cơ trong hình đều màu đỏ nên không thể xếp chồng lên nhau. Nếu lật được quân 9 đen sau khi chuyển quân 3 đi, hãy đặt quân 8 lên đó để làm trống cột đầu tiên."
+        "reveal": {
+          "question": "Nên đi nước nào trước?",
+          "answer": "Nếu có nhiều lựa chọn, hãy ưu tiên nước đi giúp bạn lật một lá bài úp. Lá bài vừa lật có thể mở ra thêm nước đi. Việc sắp xếp lại các lá bài đã ngửa có thể để sau."
         },
         "king": {
           "question": "Nên chuyển quân K nào vào cột trống?",
