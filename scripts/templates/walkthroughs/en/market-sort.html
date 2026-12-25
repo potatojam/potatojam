@@ -1,40 +1,22 @@
-{# Number the visible boxes left to right, top to bottom. Original slot IDs are
-   5,6,1,2,3,4 in the first Special Order and 1,6,3,8,5,10 on regular board 13. #}
-{% macro boxes(short, caption) -%}
-<div class="sort-boxes" role="img" aria-label="{{ caption }}">
-{% for n in range(1,7) %}
-    <div{% if n in short %} class="sort-short"{% endif %}><b>{{ n }}</b>{% for i in range(2 if n in short else 4) %}<i></i>{% endfor %}</div>
-{% endfor %}
+<p class="walk-lead">Before you move a group, check what’s behind it. Where could that fruit go next?</p>
+<div class="walk-grid sort-tips">
+    <div class="walk-panel">
+        <img src="/img/guides/market-sort/kiwi.webp" width="56" height="56" alt="" loading="lazy" decoding="async">
+        <h3>Set up your next match</h3>
+        <p>Two boxes have kiwis at the front. Which kiwi should you move? Pick the one that uncovers a fruit you can match right away.</p>
+    </div>
+    <div class="walk-panel">
+        <img src="/img/guides/market-sort/plum.webp" width="56" height="56" alt="" loading="lazy" decoding="async">
+        <h3>Count the free spaces</h3>
+        <p>Two plums block the strawberry you need. A box with one free space takes just one plum. Find room for both to reach the strawberry in a single move.</p>
+    </div>
+    <div class="walk-panel">
+        <img src="/img/guides/market-sort/orange.webp" width="56" height="56" alt="" loading="lazy" decoding="async">
+        <h3>Free up a whole box</h3>
+        <p>Two half-full boxes of oranges can only take more oranges. Put them all in one box and the other can take any fruit.</p>
+    </div>
 </div>
-{%- endmacro %}
-{% macro checklist(moves) %}
-<details>
-    <summary>Show all {{ moves|length }} moves</summary>
-    <p>Tick each move as you go. Read across each row.</p>
-    <ol class="sort-sequence">
-{% for move in moves %}
-        <li><label><input type="checkbox" aria-label="Move {{ loop.index }}, box {{ move[0] }} to box {{ move[1] }}"><span>{{ move[0] }} → {{ move[1] }}</span></label></li>
-{% endfor %}
-    </ol>
+<details class="sort-extra">
+    <summary>Does Undo hide an item again?</summary>
+    <p>No. In Special Orders on Android, move the front group to see what’s behind it. If that move leaves you stuck, use Undo. The group goes back, but the item you uncovered stays visible.</p>
 </details>
-{% endmacro %}
-<p class="walk-lead">On Android, number the six boxes from left to right, starting at the top. Each arrow moves the exposed group from one box to another. The short boxes hold just two items.</p>
-<div class="walk-grid sort-orders">
-    <div class="walk-panel">
-        <p class="walk-label">Special Order · 14 moves</p>
-        <h3>Keep the top right box free</h3>
-        {{ boxes([1,2], 'Top row, short empty boxes 1 and 2. Middle row, 3 and 4. Bottom row, 5 and 6.') }}
-        <p class="sort-opening">4 → 1 &nbsp; · &nbsp; 5 → 1 &nbsp; · &nbsp; 6 → 5</p>
-        <p>Start by putting two matching items in box 1. That uncovers a match for the front of box 6. Move it into box 5 and save box 2 for later.</p>
-        {{ checklist('41 51 65 46 54 35 32 43 64 62 56 45 14 24'.split()) }}
-    </div>
-    <div class="walk-panel">
-        <p class="walk-label">Regular order 13 · 17 moves</p>
-        <h3>Unpack the bottom right box</h3>
-        {{ boxes([3,4], 'Top row, boxes 1 and 2. Middle row, short empty boxes 3 and 4. Bottom row, 5 and 6.') }}
-        <p class="sort-opening">6 → 4 &nbsp; · &nbsp; 6 → 3 &nbsp; · &nbsp; 5 → 3</p>
-        <p>Move the first two items from box 6 into separate short boxes. The second matches the front of box 5, so put those two together in box 3.</p>
-        {{ checklist('64 63 53 65 26 36 53 54 15 12 15 41 24 25 21 32 42'.split()) }}
-    </div>
-</div>
-<p class="walk-note"><strong>When does a Special Order appear?</strong> Look for the offer after orders 9, 19, 29 and so on. The first one you accept starts this sequence of bonus boards. Move the front items to reveal hidden goods. Restarting ends the attempt.</p>
