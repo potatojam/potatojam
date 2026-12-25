@@ -17,7 +17,7 @@
 </div>
 {% endfor %}
 {% endmacro %}
-<p class="walk-lead">Start each level from the beginning. Swipe once per arrow and wait for Red to stop. If your board is wider than it is tall, switch to landscape.</p>
+<p class="walk-lead">Start with a fresh board in Chapter 1. Swipe once per arrow and wait for Red to stop. If your board is wider than it is tall, select <strong>Landscape board</strong> to rotate the maps and arrows.</p>
 <input class="orientation" type="checkbox" id="landscape"><label for="landscape">Landscape board</label>
 <div class="walk-grid cake-boards">
 {% for edition, moves, route, start, finish, trees in [
@@ -45,7 +45,7 @@
 {% endfor %}
 </div>
 <h3>Need just the first move?</h3>
-<p>Find your level and try the first swipe shown for your board. Open the row for the full route.</p>
+<p>Open a level to see the full route. For levels 6–11, follow Regular if you picked the brown button on the map or Hard if you picked the red button with bones.</p>
 <div class="cake-levels">
 {% for regular, hard in routes %}
     <details>
