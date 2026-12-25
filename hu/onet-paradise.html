@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onet Paradise – Trópusi párosítójáték | Potato Jam</title>
+    <meta name="description" content="Onet Paradise – Használd ki a tábla szélét, hogy elérd a távoli párokat. Játssz a Pokin, vagy próbáld ki a ProGamesLab androidos kiadását.">
+    <link rel="canonical" href="https://potatojam.com/hu/onet-paradise.html">
+    <link rel="alternate" hreflang="be" href="https://potatojam.com/be/onet-paradise.html">
+    <link rel="alternate" hreflang="de" href="https://potatojam.com/de/onet-paradise.html">
+    <link rel="alternate" hreflang="en" href="https://potatojam.com/onet-paradise.html">
+    <link rel="alternate" hreflang="es" href="https://potatojam.com/es/onet-paradise.html">
+    <link rel="alternate" hreflang="fr" href="https://potatojam.com/fr/onet-paradise.html">
+    <link rel="alternate" hreflang="hu" href="https://potatojam.com/hu/onet-paradise.html">
+    <link rel="alternate" hreflang="id" href="https://potatojam.com/id/onet-paradise.html">
+    <link rel="alternate" hreflang="it" href="https://potatojam.com/it/onet-paradise.html">
+    <link rel="alternate" hreflang="ja" href="https://potatojam.com/ja/onet-paradise.html">
+    <link rel="alternate" hreflang="ko" href="https://potatojam.com/ko/onet-paradise.html">
+    <link rel="alternate" hreflang="nl" href="https://potatojam.com/nl/onet-paradise.html">
+    <link rel="alternate" hreflang="pl" href="https://potatojam.com/pl/onet-paradise.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://potatojam.com/pt-br/onet-paradise.html">
+    <link rel="alternate" hreflang="ru" href="https://potatojam.com/ru/onet-paradise.html">
+    <link rel="alternate" hreflang="sv" href="https://potatojam.com/sv/onet-paradise.html">
+    <link rel="alternate" hreflang="th" href="https://potatojam.com/th/onet-paradise.html">
+    <link rel="alternate" hreflang="uk" href="https://potatojam.com/uk/onet-paradise.html">
+    <link rel="alternate" hreflang="vi" href="https://potatojam.com/vi/onet-paradise.html">
+    <link rel="alternate" hreflang="x-default" href="https://potatojam.com/onet-paradise.html">
+    <style>
+        .languages {
+            position: relative;
+            z-index: 4;
+            font-size: 14px;
+            color: var(--ink);
+        }
+
+        .languages summary {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 44px;
+            padding: 6px 12px;
+            list-style: none;
+            cursor: pointer;
+            font-weight: 750;
+            border-radius: 24px;
+            background: #eaf0d8;
+        }
+
+        .languages summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .languages summary::after {
+            content: "";
+            width: 5px;
+            height: 5px;
+            margin: -3px 1px 0 2px;
+            border: solid currentColor;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+
+        .languages[open] summary::after {
+            transform: rotate(225deg);
+            margin-top: 3px;
+        }
+
+        .languages ul {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            width: min(328px, 100vw - 42px);
+            max-height: min(65vh, 500px);
+            overflow: auto;
+            margin: 6px 0;
+            padding: 8px;
+            list-style: none;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--paper);
+            box-shadow: 0 8px 26px rgb(61 48 30 / 18%);
+        }
+
+        .languages a {
+            display: block;
+            padding: 10px 12px;
+            min-height: 44px;
+            border-radius: 10px;
+            color: inherit;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .languages [aria-current] {
+            color: #fff;
+            background: #b8322b;
+        }
+
+        .languages a:not([aria-current]):hover,
+        .languages summary:hover {
+            background: #ffebc1;
+        }
+
+        .languages :focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: -3px;
+        }
+
+        /* Preserve the transparent padding in Google's two official badge layouts. */
+        html .store-link img.play-local {
+            width: 135px;
+            max-width: none;
+            height: auto;
+            margin: -6px 0.5px;
+        }
+
+        html[lang="be"] .store-link img.play-local {
+            width: 154px;
+            margin: -9.8px -9px;
+        }
+    </style>
+    <meta property="og:site_name" content="Potato Jam">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Onet Paradise">
+    <meta property="og:description" content="Kösd össze a kagylókat és a horgonyokat!">
+    <meta property="og:url" content="https://potatojam.com/hu/onet-paradise.html">
+    <meta property="og:image" content="https://potatojam.com/img/icons/onet-paradise.webp">
+    <meta property="og:image:alt" content="Onet Paradise">
+    <meta property="og:image:width" content="384">
+    <meta property="og:image:height" content="384">
+    <meta property="og:image:type" content="image/webp">
+    <meta name="twitter:card" content="summary">
+    <meta name="author" content="Potato Jam">
+    <meta name="twitter:title" content="Onet Paradise">
+    <meta name="twitter:description" content="Kösd össze a kagylókat és a horgonyokat!">
+    <meta name="twitter:image" content="https://potatojam.com/img/icons/onet-paradise.webp">
+    <meta name="twitter:image:alt" content="Onet Paradise">
+    <meta name="twitter:site" content="@potatojam">
+    <meta name="theme-color" content="#fff9e9">
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Összes játék","item":"https://potatojam.com/hu/"},{"@type":"ListItem","position":2,"name":"Onet Paradise","item":"https://potatojam.com/hu/onet-paradise.html"}]},{"@type":["VideoGame","WebApplication"],"@id":"https://potatojam.com/hu/onet-paradise.html#game","url":"https://potatojam.com/hu/onet-paradise.html","name":"Onet Paradise","description":"Használd ki a tábla szélét, hogy elérd a távoli párokat. Játssz a Pokin, vagy próbáld ki a ProGamesLab androidos kiadását.","genre":"Trópusi párosítójáték","image":"https://potatojam.com/img/optimized/onet-paradise-1200.webp","screenshot":"https://potatojam.com/img/guides/onet-paradise.webp","applicationCategory":"GameApplication","gamePlatform":["Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://poki.com/en/g/onet-paradise"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/onet-paradise"},"browserRequirements":"HTML5"}]}</script>
+    <link rel="stylesheet" href="/css/game.css">
+</head>
+<body>
+    <a class="skip-link" href="#how-to-play">Ugrás a játékszabályokhoz</a>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="/hu/" aria-label="A Potato Jam kezdőlapja">
+                <img src="/img/optimized/logo-300.webp" width="300" height="154" alt="Potato Jam">
+            </a>
+            <nav class="crumbs" aria-label="Összes játék">
+                <a class="all-games" href="/hu/#games">Összes játék</a>
+                <span aria-hidden="true">›</span>
+                <span aria-current="page">Onet Paradise</span>
+            </nav>
+            <nav aria-label="Főmenü">
+                <a href="#support">Segítség</a>
+            </nav>
+            <details class="languages">
+                <summary aria-label="Nyelvválasztás · Magyar (HU)">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/>
+                    </svg>
+                    HU
+                </summary>
+                <ul>
+                    <li><a href="/be/onet-paradise.html" lang="be" hreflang="be">Беларуская</a></li>
+                    <li><a href="/de/onet-paradise.html" lang="de" hreflang="de">Deutsch</a></li>
+                    <li><a href="/onet-paradise.html" lang="en" hreflang="en">English</a></li>
+                    <li><a href="/es/onet-paradise.html" lang="es" hreflang="es">Español</a></li>
+                    <li><a href="/fr/onet-paradise.html" lang="fr" hreflang="fr">Français</a></li>
+                    <li><a href="/hu/onet-paradise.html" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li>
+                    <li><a href="/id/onet-paradise.html" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+                    <li><a href="/it/onet-paradise.html" lang="it" hreflang="it">Italiano</a></li>
+                    <li><a href="/ja/onet-paradise.html" lang="ja" hreflang="ja">日本語</a></li>
+                    <li><a href="/ko/onet-paradise.html" lang="ko" hreflang="ko">한국어</a></li>
+                    <li><a href="/nl/onet-paradise.html" lang="nl" hreflang="nl">Nederlands</a></li>
+                    <li><a href="/pl/onet-paradise.html" lang="pl" hreflang="pl">Polski</a></li>
+                    <li><a href="/pt-br/onet-paradise.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+                    <li><a href="/ru/onet-paradise.html" lang="ru" hreflang="ru">Русский</a></li>
+                    <li><a href="/sv/onet-paradise.html" lang="sv" hreflang="sv">Svenska</a></li>
+                    <li><a href="/th/onet-paradise.html" lang="th" hreflang="th">ไทย</a></li>
+                    <li><a href="/uk/onet-paradise.html" lang="uk" hreflang="uk">Українська</a></li>
+                    <li><a href="/vi/onet-paradise.html" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+                </ul>
+            </details>
+        </header>
+        <main>
+            <section class="intro" aria-labelledby="game-title">
+                <div class="title">
+                    <p class="genre">Trópusi párosítójáték</p>
+                    <h1 id="game-title">Onet Paradise</h1>
+                </div>
+                <picture class="cover">
+                    <source media="(max-width: 740px)" srcset="/img/optimized/icon-onet-paradise-128.webp 128w, /img/optimized/icon-onet-paradise-240.webp 240w, /img/optimized/icon-onet-paradise-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="384" height="384">
+                    <img src="/img/optimized/onet-paradise-800.webp" srcset="/img/optimized/onet-paradise-480.webp 480w, /img/optimized/onet-paradise-800.webp 800w, /img/optimized/onet-paradise-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
+                </picture>
+                <p class="summary">Használd ki a tábla szélét, hogy elérd a távoli párokat. Játssz a Pokin, vagy próbáld ki a ProGamesLab androidos kiadását.</p>
+                <div class="game-stores">
+                    <a class="store-link" href="https://poki.com/en/g/onet-paradise" aria-label="Játék a Pokin — Onet Paradise">
+                        <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Játék a Pokin">
+                    </a>
+                    <a class="store-link" href="https://play.google.com/store/apps/details?id=com.potatojam.onet_paradise.match_two_tiles&amp;referrer=utm_source%3Dpotatojam_share" aria-label="Letöltés a Google Playről — Onet Paradise · ProGamesLab">
+                        <img class="play-local" src="/img/badges/hu/google-play.png" width="646" height="250" alt="Letöltés a Google Playről">
+                    </a>
+                </div>
+            </section>
+
+            <section class="guide" id="how-to-play" aria-labelledby="guide-title">
+                <div>
+                    <h2 id="guide-title">Onet Paradise – hogyan kell játszani?</h2>
+                    <ol>
+                        <li>Válassz két azonos képet. Két szomszédos kagylóval könnyű kezdeni.</li>
+                        <li>Keress szabad utat legfeljebb két derékszögű kanyarral. A táblát körülvevő üres sávot is használhatod.</li>
+                        <li>Távolíts el minden párt, hogy a következő pályára léphess.</li>
+                    </ol>
+                    <div class="example">
+                        <h3>Melyik játékmódot válaszd?</h3>
+                        <p>A Pokin a Normal módban pályákat teljesítesz, a Leisure módban addig játszhatsz, amíg van lépésed. A Time módban 60 másodpercről indulsz, és minden párért pluszidőt kapsz. Androidon a Marathon módban nincs időkorlát.</p>
+                    </div>
+                </div>
+                <figure>
+                    <img src="/img/guides/onet-paradise.webp" width="1052" height="592" alt="A két horgonyt a felső üres soron át sárga vonal köti össze." loading="lazy" decoding="async">
+                    <figcaption>Indulj felfelé, haladj végig a felső soron, majd fordulj lefelé a másik horgonyhoz.</figcaption>
+                </figure>
+            </section>
+
+            <section class="related" aria-labelledby="related-title">
+                <h2 id="related-title">További játékok</h2>
+                <div class="recommendations">
+                        <a href="/hu/onet-master.html">
+                            <img src="/img/optimized/icon-onet-master-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Onet Master</strong>Találd meg a gyümölcsök és édességek párját!</span>
+                        </a>
+                        <a href="/hu/games/monster-duo/">
+                            <img src="/img/optimized/icon-monster-duo-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Monster Duo</strong>Találd meg az erdei szellemek ikertestvéreit!</span>
+                        </a>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer" id="support">
+            <p>Segítségre van szükséged? <a href="mailto:support@potatojam.com">support@potatojam.com</a></p>
+            <nav aria-label="Jogi tudnivalók és segítség">
+                <a href="/press/onet-paradise.zip" download>Sajtóanyag (ZIP, EN)</a>
+                <a href="/policy.html">Adatvédelem (EN)</a>
+                <a href="/tou.html">Felhasználási feltételek (EN)</a>
+            </nav>
+            <p class="fineprint" lang="en">© Potato Jam · Google Play and the Google Play logo are trademarks of Google LLC.</p>
+        </footer>
+    </div>
+</body>
+</html>
