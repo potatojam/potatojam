@@ -1,6 +1,6 @@
 {% from 'walkthroughs/path.html' import diagram with context %}
 {% set fruit = {'A':'apple', 'C':'cherry', 'G':'avocado', 'P':'pineapple', 'H':'pear', 'S':'strawberry'} %}
-<p class="walk-lead">Pick a board and trace the line between the strawberries. It can cross empty squares and turn up to twice. Every turn has to be a right angle.</p>
+<p class="walk-lead">You can connect two matching items if the path between them is clear and makes at most two right-angle turns. Pick a board and see if the highlighted strawberries can connect.</p>
 <div class="path-picker" role="group" aria-label="Connection examples">
     <input id="two-turns" type="radio" name="route" checked>
     <label for="two-turns">Two turns</label>
