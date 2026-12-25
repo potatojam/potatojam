@@ -11,7 +11,7 @@
     "skip": "Naar de spellen",
     "hello": "Hoi, wij zijn Potato Jam",
     "heading": "Puzzels en|kaartspellen",
-    "intro": "Zoek paren, combineer toetjes of speel Patience. Speel op Poki of download een spel voor je telefoon.",
+    "intro": "Zoek bij elkaar horende tegels, combineer toetjes of speel een potje patience. Speel op Poki of kies een spel voor je telefoon.",
     "explore": "Bekijk de spellen",
     "pick": "Tijd voor een klein avontuur",
     "all": "Onze spellen",
@@ -19,7 +19,7 @@
     "feature": "Een geliefd sprookje",
     "tagline": "Een kleine studio met veel fantasie",
     "made": "Spellen van Potato Jam",
-    "studio": "We maken puzzels en kaartspellen voor de browser, Android en iPhone. Leg een potje Patience of wijs Roodkapje de weg door het bos.",
+    "studio": "We zijn een kleine studio en maken puzzels en kaartspellen voor de browser, Android en iPhone. Speel een kort potje patience of laat Roodkapje door het doolhof in het bos glijden.",
     "wolf": "Sprookjeswolf met bril",
     "defold": "Gemaakt met Defold",
     "contact": "Neem contact op",
@@ -42,8 +42,8 @@
     "walkthrough": "Oplossingen voor level 1 t/m 11",
     "youtube": "Bekijk op YouTube"
   },
-  "title": "Potato Jam | Puzzels en kaartspellen",
-  "description": "Zoek paren, combineer toetjes of speel Patience. Speel op Poki of download een spel voor je telefoon.",
+  "title": "Potato Jam | Puzzels en kaartspellen voor mobiel en browser",
+  "description": "Ontdek Onet Master, Bring Me Cakes en Classic Solitaire Klondike van Potato Jam. Speel op Poki of kies een spel voor Android of iPhone.",
   "games": {
     "travel-merge": {
       "walkthrough": {
@@ -280,12 +280,12 @@
         }
       },
       "genre": "Picknick op het eiland",
-      "card": "Combineer snacks en richt het eiland in.",
-      "summary": "Verzamel eten en strandspullen voor de reizigers. Elke bestelling levert munten op.",
+      "card": "Maak snacks en verken het eiland met de munten die je verdient.",
+      "summary": "Verzamel eten en strandspullen voor de reizigers. Met de munten die je per bestelling verdient, reis je verder over het eiland.",
       "steps": [
-        "Tik op de mand en bekijk de bestellingen.",
-        "Sleep twee gelijke voorwerpen op elkaar om iets nieuws te maken.",
-        "Lever de bestelling zodra alles klaar is."
+        "Tik op de picknickmand om spullen op het bord te leggen. Boven het bord zie je wat de gasten willen.",
+        "Sleep een voorwerp op een ander exemplaar om iets nieuws te maken. Kijk voor je het verder combineert of iemand het al heeft besteld.",
+        "Lever de bestelling af zodra je alles hebt. De voorwerpen verdwijnen van het bord en maken plek voor de volgende bestelling."
       ],
       "example": [
         "Bij de reizigster met de zonnebril zijn de burger en het fruitdrankje allebei afgevinkt. Geef ze nu aan haar. Je krijgt 60 munten en er komen twee vakjes vrij.",
@@ -295,7 +295,8 @@
       "caption": "De groene vinkjes laten zien wat je al hebt. Je kunt de middelste bestelling meteen afleveren.",
       "title": "Travel Merge – Combineer eten voor je picknick | Potato Jam",
       "description": "Open de picknickmand en maak de bestellingen van je gasten klaar. Wanneer levert een burger met een drankje je 60 munten en twee lege vakjes op?",
-      "question": "Geef ik de burger aan de klant of voeg ik hem samen met een andere?"
+      "question": "Geef ik de burger aan de klant of voeg ik hem samen met een andere?",
+      "teaser": "Maak de picknick klaar en verken het eiland."
     },
     "merge-summer": {
       "walkthrough": {
@@ -427,14 +428,14 @@
       },
       "genre": "Toetjes combineren in het strandcafé",
       "card": "Maak wafels en ijs voor je gasten.",
-      "summary": "Combineer lekkers in het zomercafé en maak ruimte voor nieuwe recepten.",
+      "summary": "Twee gewone wafels worden een wafel met jam. Combineer twee wafels met jam tot een bananenwafel. Bedien je gasten en breid met de verdiende munten je strandcafé uit.",
       "videoDescriptions": {
         "u_74sMBdtQw": "Voeg in Merge Summer twee wafels met jam samen tot een bananenwafel. Combineer dezelfde desserts, bedien je gasten en breid met de verdiende munten je café aan zee uit."
       },
       "steps": [
-        "Kijk wat de gasten bestellen.",
-        "Voeg twee wafels met jam samen tot een bananenwafel.",
-        "Serveer de bestelling en verwijder planten met je munten."
+        "Kijk op de plaatjes boven de toonbank welke toetjes en drankjes elke gast wil.",
+        "Sleep twee gelijke producten op elkaar voor een nieuw recept. Stop zodra het resultaat overeenkomt met de bestelling.",
+        "Serveer de bestelling en gebruik de munten om begroeide vakjes vrij te maken voor nieuwe ingrediënten."
       ],
       "example": [
         "Je hebt 145 munten en het vakje bovenaan kost er 150. Help eerst de klant rechts. Haar bestelling levert 12 munten op. Met 157 munten heb je genoeg om het vakje vrij te spelen.",
@@ -444,7 +445,8 @@
       "caption": "Vergelijk de prijs op elk groen vakje met het aantal munten boven de toonbank.",
       "title": "Merge Summer – Maak desserts in je strandcafé | Potato Jam",
       "description": "Combineer twee wafels tot een nieuw dessert. Bekijk welke bestelling je het beste eerst kunt serveren om ruimte te maken in je café.",
-      "question": "Hoe speel ik sneller een vakje vrij?"
+      "question": "Hoe speel ik sneller een vakje vrij?",
+      "teaser": "Maak toetjes in je strandcafé."
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -466,15 +468,15 @@
         "tip": "Opent een kort pad een doorgang? Gebruik het en zoek daarna gelijke stenen aan weerszijden. In Marathon vullen lange paden ook de balk voor een extra leven."
       },
       "genre": "Mahjong met edelstenen",
-      "card": "Verbind gelijke edelstenen en verzamel sterren.",
+      "card": "Verbind gelijke edelstenen via een langere route voor extra sterren.",
       "summary": "Hoe langer de vrije route, hoe meer sterren je krijgt. Probeer de dagelijkse kalenderpuzzel of speel een marathon.",
       "videoDescriptions": {
         "kkb_c6ugJWs": "Kun je twee gelijke stenen verbinden met een lijn die hooguit twee keer afbuigt? In King of Mahjong leveren langere routes meer sterren op. Het dichtstbijzijnde paar is dus niet altijd de beste keuze."
       },
       "steps": [
-        "Kies twee gelijke edelstenen.",
-        "Verbind ze via lege vakjes met hoogstens twee haakse bochten.",
-        "Speel alle paren weg."
+        "Kies twee gelijke edelstenen. Volg de lege vakjes ertussen horizontaal of verticaal.",
+        "Het pad mag hooguit twee haakse bochten maken. Staat er een steen in de weg? Probeer die eerst met zijn gelijke weg te spelen.",
+        "Speel alle paren weg. In de kalender staat elke dag een nieuw bord klaar. Hoeveel borden haal je achter elkaar in de marathon?"
       ],
       "example": [
         "Kijk ook aan de overkant van het bord voordat je het dichtstbijzijnde paar kiest. Volg vanaf de bovenste rode edelsteen de lege kolom omlaag, ga via de vrije rij naar links en dan weer omlaag.",
@@ -484,7 +486,8 @@
       "caption": "Dankzij de lege rij in het midden kun je met maar twee bochten een lang pad maken.",
       "title": "King of Mahjong – Stenen verbinden voor meer sterren | Potato Jam",
       "description": "Verbind de rode edelstenen met hooguit twee bochten. Ontdek hoe een langere route je extra sterren oplevert en probeer de dagelijkse puzzel.",
-      "question": "Hoe verdien ik meer sterren?"
+      "question": "Hoe verdien ik meer sterren?",
+      "teaser": "Kies langere routes voor extra sterren."
     },
     "market-sort": {
       "walkthrough": {
@@ -500,15 +503,15 @@
         "undo": "Nee. Verplaats bij speciale bestellingen op Android de voorste groep om erachter te kijken. Zit je vast, tik dan op Ongedaan maken. De groep gaat terug en het ontdekte product blijft zichtbaar."
       },
       "genre": "Boodschappen sorteren",
-      "card": "Leg elke fruitsoort in een eigen krat.",
+      "card": "Sorteer de boodschappen met één soort product per krat.",
       "summary": "Sorteer boodschappen op Poki in je browser zonder iets te installeren of download het spel voor Android.",
       "videoDescriptions": {
-        "wMdCfC7zNIc": "Kun jij in Market Sort alle boodschappen sorteren zonder ruimte tekort te komen? Doe in elke doos maar één soort product en kies het juiste moment om de laatste lege doos te gebruiken."
+        "wMdCfC7zNIc": "Kun jij in Market Sort alle boodschappen sorteren zonder ruimte tekort te komen? Doe in elk krat maar één soort product en kies het juiste moment om het laatste lege krat te gebruiken."
       },
       "steps": [
-        "Kies de groep vooraan in een krat.",
-        "Kies een leeg krat of een krat met hetzelfde product vooraan. Er gaan zoveel stuks over als er in het krat passen.",
-        "Verzamel alle producten van één soort in een krat dat er precies mee vol raakt. Extra kratten mogen leeg blijven."
+        "Kies de groep vooraan in een krat. Je kunt pas bij de spullen erachter als de voorkant vrij is.",
+        "Kies een leeg krat of een krat met hetzelfde product vooraan. Het spel verplaatst zoveel stuks als erin passen.",
+        "Verzamel alle producten van één soort in een krat dat er precies mee vol raakt. Extra kratten mogen leeg blijven. Bij speciale bestellingen op Android zie je de verborgen producten zodra je de voorste groep verplaatst."
       ],
       "example": [
         "Leg de drie aardbeien bij de vierde. Zo vul je het krat en houd je het lege krat over voor je volgende zet.",
@@ -517,8 +520,9 @@
       "alt": "Drie aardbeien gaan naar een plank met één aardbei.",
       "caption": "De vier aardbeien passen bij elkaar. Het lege krat eronder blijft vrij voor je volgende zet.",
       "title": "Market Sort – Sorteer producten zonder download | Potato Jam",
-      "description": "Speel in je browser op Poki of download het spel voor Android. Leg de aardbeien in één kist en houd de lege kist vrij voor je volgende zet.",
-      "question": "Wanneer gebruik ik het lege krat?"
+      "description": "Speel op Poki in je browser of download het spel voor Android. Leg de aardbeien in één krat en houd het lege krat vrij voor je volgende zet.",
+      "question": "Wanneer gebruik ik het lege krat?",
+      "teaser": "Pak elk krat in met één soort product."
     },
     "bring-me-cakes": {
       "walkthrough": {
@@ -541,16 +545,16 @@
         "swipes": "Zetten · {n}"
       },
       "genre": "Sprookjesdoolhof",
-      "card": "Help Roodkapje langs de wolven naar oma.",
-      "summary": "Verzamel gebakjes in het bos. In de video zie je hoe je level 1 tot en met 11 oplost.",
+      "card": "Ontwijk de wolven en breng de gebakjes naar oma.",
+      "summary": "Oma wacht op haar gebakjes. Roodkapje glijdt elke afslag voorbij tot iets haar tegenhoudt. Vind jij een veilige route langs de wolven?",
       "videoDescriptions": {
         "KaEW52ApZgs": "Roodkapje glijdt door tot iets haar tegenhoudt. Gebruik in Bring Me Cakes bomen en rotsen om op de juiste plek af te slaan, ontwijk de wolven en breng de taartjes naar oma.",
         "xci9liX4SRY": "Zit je vast in Bring Me Cakes? Bekijk de oplossing voor level 1 t/m 11. Let op waar Roodkapje na elke glijpartij stopt. Zo kun je de volgende bocht plannen en alle taartjes verzamelen."
       },
       "steps": [
-        "Veeg omhoog, omlaag of opzij. Roodkapje glijdt door tot ze iets raakt.",
-        "Glijd over de gebakjes en let op de wolven.",
-        "Bereik de uitgang. Maak een zet ongedaan of vraag oma om een hint."
+        "Veeg omhoog, omlaag, naar links of naar rechts. Kijk welke boom of rots Roodkapje tegenhoudt.",
+        "Glijd over de gebakjes om ze op te rapen. Kijk na elke zet waar de wolven staan.",
+        "Bereik de uitgang met de gebakjes. Je kunt een zet ongedaan maken, oma om een hint vragen of een obstakel opblazen met dynamiet."
       ],
       "example": [
         "Begin bij het gebakje en volg de route in gedachten terug. Waar moet Roodkapje stoppen om in één rechte lijn naar het gebakje te glijden? Een boom aan de overkant van het pad kan haar precies op de juiste plek tegenhouden.",
@@ -559,8 +563,9 @@
       "alt": "Roodkapje links, drie wolven en twee gebakjes in het doolhof.",
       "caption": "Zoek eerst de twee gebakjes en volg de route terug naar Roodkapje.",
       "title": "Bring Me Cakes – Video met oplossingen voor level 1–11 | Potato Jam",
-      "description": "Bekijk hoe Roodkapje de eerste elf levels haalt. Gebruik een boom om precies op tijd te stoppen, verzamel de taarten en ontwijk de wolven.",
-      "question": "Hoe kom ik de bocht om?"
+      "description": "Bekijk hoe Roodkapje de eerste elf levels haalt. Gebruik een boom om precies op tijd te stoppen, verzamel de gebakjes en ontwijk de wolven.",
+      "question": "Hoe kom ik de bocht om?",
+      "teaser": "Zoek je weg door een sprookjesdoolhof."
     },
     "onet-master": {
       "walkthrough": {
@@ -587,11 +592,11 @@
       },
       "genre": "Online paren zoeken",
       "card": "Verbind gelijke plaatjes met hoogstens twee bochten.",
-      "summary": "Zoek op Poki de paren tussen fruit, snoep en edelstenen.",
+      "summary": "Zoek op Poki paren van fruit, snoep en edelstenen. Zie jij hoe je de twee aardbeien op het plaatje kunt verbinden?",
       "steps": [
-        "Tik op twee gelijke plaatjes.",
+        "Tik op een tegel en daarna op een tegel met hetzelfde plaatje. Je hoeft alleen het begin- en eindpunt te kiezen.",
         "Zoek een vrije weg met maximaal twee rechte hoeken.",
-        "Maak het bord leeg. De stenen kunnen na je zet verschuiven."
+        "Speel alle paren weg. Op sommige borden verschuiven de tegels na een zet. Kijk welke vakjes nu vrij zijn."
       ],
       "example": [
         "Tel de bochten. De lijn tussen de aardbeien gaat naar rechts, omlaag en naar links. Dat zijn drie rechte stukken met maar twee bochten, dus je kunt dit paar verbinden.",
@@ -601,7 +606,8 @@
       "caption": "Volg de gele lijn vanaf de bovenste aardbei. Beide bochten liggen in lege vakjes.",
       "title": "Onet Master – Zo verbind je paren met twee bochten | Potato Jam",
       "description": "Lukt het niet om twee gelijke tegels te verbinden? Volg de lijn tussen de aardbeien en tel de bochten om te zien welke route werkt.",
-      "question": "Waarom kan ik deze tegels niet verbinden?"
+      "question": "Waarom kan ik deze tegels niet verbinden?",
+      "teaser": "Verbind tegels met hooguit twee bochten."
     },
     "1010-color-match": {
       "genre": "Gekleurde blokken 10×10",
@@ -611,17 +617,20 @@
         "XbF5cL9NNI8": "Leg vormen op het speelveld van 10×10 in 1010 Color Match. Verbind minstens drie blokjes van dezelfde kleur via de zijkanten om ze weg te spelen. Lukt dat met twee kleuren in één zet?"
       },
       "steps": [
-        "Sleep een vorm naar lege vakjes.",
-        "Minstens drie blokken van dezelfde kleur die een zijde delen verdwijnen.",
-        "Probeer twee kleuren in één zet weg te spelen."
+        "Sleep een vorm naar het bord van 10×10. Elk blokje van de vorm heeft een leeg vakje nodig.",
+        "Drie of meer blokjes van dezelfde kleur verdwijnen als ze elkaar met de zijkanten raken. De groep mag een bocht maken. Alleen hoekcontact telt niet.",
+        "Maak met één vorm twee groepen in verschillende kleuren af. Zo krijg je een combo en maak je ruimte voor een grotere vorm."
       ],
       "example": [
-        "Zet het blauwe vierkant boven een van de twee blauwe blokken met paarse edelstenen. Zo verzamel je beide stenen."
+        "In het midden liggen twee blauwe blokjes met paarse edelstenen naast elkaar. Leg het vierkantje direct boven een van beide. Je maakt een groep van drie en verzamelt beide edelstenen.",
+        "Een los vierkantje past ook in een smalle opening. Kijk voor je het op een groot leeg vlak legt of er een paar is waar je met een bredere vorm niet bij kunt."
       ],
-      "alt": "Twee blauwe blokken met edelstenen in het midden.",
-      "caption": "Alleen een hoek raken telt niet mee.",
+      "alt": "Bord van 10×10 met twee blauwe blokjes met edelstenen in het midden en een los blauw vierkantje onder het bord.",
+      "caption": "De tellers boven dit evenement op Android geven aan dat je zes dozen en acht edelstenen moet verzamelen.",
       "title": "1010 Color Match – Kleurencombo’s op een 10×10-bord | Potato Jam",
-      "description": "Leg drie blokjes van dezelfde kleur met de zijkanten tegen elkaar. Ontdek waar je één blauw vierkantje legt om twee paarse edelstenen te pakken."
+      "description": "Leg drie blokjes van dezelfde kleur met de zijkanten tegen elkaar. Ontdek waar je één blauw vierkantje legt om twee paarse edelstenen te pakken.",
+      "teaser": "Leg gekleurde vormen op het bord.",
+      "question": "Waar moet het losse blauwe vierkantje komen?"
     },
     "domino-merge": {
       "walkthrough": {
@@ -643,15 +652,15 @@
         "tip": "Een L kan ook. Elke steen moet een zijde delen met een andere steen van de groep. Alleen een hoek telt niet."
       },
       "genre": "Dobbelstenen samenvoegen",
-      "card": "Draai paren en begin een kettingreactie.",
+      "card": "Draai je dominosteen en laat drie gelijke dobbelstenen samensmelten.",
       "summary": "Combineer gelijke dobbelstenen op een bord van 5×5 om meer ogen te krijgen.",
       "videoDescriptions": {
         "b4sczb-Lhhg": "In Domino Merge! worden drie vieren samen een vijf. Raakt die nieuwe dobbelsteen twee andere vijven, dan kun je in dezelfde zet een zes maken. Draai de dominosteen voordat je hem neerlegt om een kettingreactie voor te bereiden."
       },
       "steps": [
-        "Tik op een paar om het te draaien voor je het neerlegt.",
-        "Drie of meer gelijke buren worden één steen met een oog meer.",
-        "Drie bonusstenen maken de vakjes eromheen vrij."
+        "Sleep een losse dobbelsteen of een dominosteen naar het bord. Tik op de dominosteen om hem te draaien voordat je hem neerlegt.",
+        "Drie of meer aangrenzende dobbelstenen met hetzelfde aantal ogen worden één dobbelsteen met één oog meer. De andere vakjes komen vrij.",
+        "Maak met de nieuwe dobbelsteen de volgende combinatie. Drie bonusstenen maken de vakjes eromheen vrij."
       ],
       "example": [
         "Leg de blauwe vier op de afbeelding tussen de twee andere vieren. De drie vieren worden samen één vijf in het midden. De vakjes erboven en eronder zijn leeg, dus daar eindigt je zet.",
@@ -661,28 +670,30 @@
       "caption": "Via het middelste vakje verbind je beide blauwe dobbelstenen in één zet.",
       "title": "Domino Merge! – Zo begin je een kettingreactie | Potato Jam",
       "description": "Draai je dominosteen en leg drie vieren bij elkaar. Bekijk hoe de nieuwe vijf met twee andere vijven meteen een zes kan vormen.",
-      "question": "Waar leg ik de dobbelsteen?"
+      "question": "Waar leg ik de dobbelsteen?",
+      "teaser": "Draai je dobbelstenen voor een kettingreactie."
     },
     "solitaire-klondike": {
-      "genre": "Patience zonder reclame",
+      "genre": "Klondike zonder reclame",
       "card": "Een kleine gratis app voor offline Patience zonder reclame.",
-      "summary": "Speel Klondike Patience offline en zonder reclame in een kleine gratis app voor Android en iPhone. In de browser speel je Solitaire Klondike 2.0 op Poki.",
+      "summary": "Speel gratis patience op Android en iPhone. De app neemt weinig ruimte in en werkt offline zonder reclame. In je browser kun je Solitaire Klondike 2.0 op Poki spelen.",
       "videoDescriptions": {
         "7wReXN7ZBpI": "Speel Classic Solitaire Klondike offline en zonder reclame op Android of iPhone. Dit gratis kaartspel neemt weinig ruimte in. Draai één of drie kaarten tegelijk om en leg elke soort van aas tot koning op volgorde."
       },
       "steps": [
-        "Leg kaarten in zeven kolommen van hoog naar laag en wissel rood en zwart af.",
-        "Draai dichte kaarten om en trek van de stapel. Een lege kolom begint met een koning.",
-        "Maak per soort een stapel van aas tot koning."
+        "Leg in de zeven kolommen elke kaart op een kaart van de andere kleur die één hoger is. Je kunt ook een geordende reeks in één keer verplaatsen.",
+        "Draai vrijgekomen kaarten om en trek zo nodig van de stapel. In een lege kolom mag alleen een koning of een reeks die met een koning begint.",
+        "Begin met elke aas een eigen stapel. Leg er de twee van dezelfde soort op, daarna de drie en zo verder tot op elke stapel een koning ligt."
       ],
       "example": [
-        "Leg ruiten drie op schoppen vier in de tweede kolom. Ruiten vier is ook rood en past dus niet."
+        "Leg de ruitendrie op de schoppenvier in de tweede kolom. De ruitenvier is net als de drie rood en kan er dus niet onder.",
+        "Je speelt zo een gedekte kaart vrij. Draai die om voor je een kaart trekt. Plan je graag een paar zetten vooruit? Probeer dan op je telefoon drie kaarten tegelijk om te draaien."
       ],
-      "alt": "Ruiten drie in de derde kolom en twee open vieren.",
-      "caption": "Probeer eerst een dichte kaart vrij te spelen.",
+      "alt": "De schoppenvier in de tweede kolom, de ruitendrie in de derde en nog een vier in de zesde.",
+      "caption": "Let bij je keuze tussen de twee vieren op de waarde en de kleur van de kaarten.",
       "title": "Classic Solitaire Klondike – Reclamevrij patience spelen | Potato Jam",
       "description": "Speel zonder reclame op Android en iPhone met een kleine app. Leer hoe je de kaarten neerlegt en kies of je één of drie kaarten tegelijk omdraait.",
-      "question": "Op welke vier past ruiten drie?",
+      "question": "Op welke vier kan de ruitendrie?",
       "tips": {
         "heading": "Tips en spelopties voor Klondike",
         "reveal": {
@@ -691,7 +702,7 @@
         },
         "king": {
           "question": "Welke koning leg ik in de lege kolom?",
-          "answer": "Probeer de schoppen koning uit de vijfde kolom. Dan kun je de kaart eronder omdraaien. De ruiten koning van de aflegstapel past ook, maar dan blijft die kaart gedekt."
+          "answer": "Beide koningen passen. Verplaats eerst de schoppenkoning uit de vijfde kolom. Dan kun je de kaart eronder omdraaien en de ruitenkoning bewaren voor een andere lege kolom."
         },
         "draw": {
           "question": "Eén of drie kaarten omdraaien?",
@@ -701,24 +712,28 @@
           "question": "Kan ik gratis offline spelen zonder reclame?",
           "answer": "Ja. De app voor Android en iPhone neemt weinig ruimte in. Na installatie werken beide varianten offline en zonder reclame. Met internet kun je Solitaire Klondike 2.0 op Poki in je browser spelen zonder iets te installeren."
         }
-      }
+      },
+      "teaser": "Speel offline en zonder reclame in een kleine app."
     },
     "color-merge-lines": {
       "genre": "Kleurstippen samenvoegen",
       "card": "Maak een rij of hoek van gelijke cijfers.",
       "summary": "Verplaats stippen via lege vakjes. Het nieuwe getal blijft op het eindvakje staan.",
       "steps": [
-        "Kies een stip en een bereikbaar leeg vakje.",
-        "Leg minstens drie gelijke stippen naast of boven elkaar.",
-        "Ze worden één stip met het volgende getal."
+        "Kies een stip en een leeg vakje. De route ertussen moet vrij zijn.",
+        "Leg minstens drie stippen met dezelfde kleur en hetzelfde getal tegen elkaar aan. Een rij of een L-vorm is goed. Ze moeten elkaar met de zijkanten raken.",
+        "Op het eindvakje verschijnt een stip met het volgende getal. Probeer die naast stippen van de nieuwe kleur te laten eindigen."
       ],
       "example": [
-        "Schuif de rode 1 in de opening rechts. Blijft het midden vrij, verplaats dan de gele 2 van linksonder naar het midden. Drie tweeën worden een blauwe 3."
+        "Schuif de rode 1 in de opening rechts. De drie rode stippen worden één gele 2.",
+        "Blijft het midden vrij? Schuif de gele 2 van linksonder daarheen. Hij raakt de 2 erboven en de nieuwe 2 rechts. De drie stippen vormen een L en worden een blauwe 3 in het midden."
       ],
-      "alt": "Rode enen rechts en twee gele tweeën.",
-      "caption": "Let op waar nieuwe stippen verschijnen.",
+      "alt": "Een rode 1 schuift rechts tussen twee andere enen. Boven in het midden en linksonder staat een gele 2.",
+      "caption": "Kijk waar nieuwe stippen verschijnen voordat je op het middelste vakje rekent.",
       "title": "Color Merge Lines – Gekleurde stippen samenvoegen | Potato Jam",
-      "description": "Houd de weg naar het midden vrij en voeg drie rode enen samen. Zo maak je via een gele twee in twee zetten een blauwe drie."
+      "description": "Houd de weg naar het midden vrij en voeg drie rode enen samen. Zo maak je via een gele twee in twee zetten een blauwe drie.",
+      "teaser": "Schuif gelijke stippen naar elkaar toe.",
+      "question": "Hoe maak ik in twee zetten een blauwe 3?"
     },
     "numbers": {
       "walkthrough": {
@@ -743,14 +758,14 @@
       },
       "genre": "Getallenparen",
       "card": "Zoek gelijke getallen of paren die samen tien zijn.",
-      "summary": "Speel twee vijven weg of kies vier en zes. Welk paar maakt de volgende zet mogelijk?",
+      "summary": "Combineer een 6 met een andere 6 of met een 4. Met welke zet maak je de weg vrij voor het volgende paar?",
       "videoDescriptions": {
         "w70mSlYvPuw": "Koppel je een 6 aan een andere 6 of aan een 4? In Numbers kan het allebei. Zoek twee gelijke getallen of een paar dat samen 10 vormt. Kijk ook voorbij de lege vakjes voor je volgende paar."
       },
       "steps": [
-        "Zoek in dezelfde rij of kolom.",
+        "Zoek twee gelijke getallen of twee die samen 10 zijn. Begin met buren in dezelfde rij of kolom.",
         "Er mogen alleen lege vakjes tussen de getallen zitten.",
-        "Maak het bord leeg. Op Android kun je de overgebleven getallen kopiëren en toevoegen."
+        "Speel alle paren weg. Zijn er geen zetten meer? Op Android kun je dan kopieën van de overgebleven getallen toevoegen."
       ],
       "example": [
         "Op Android kan dat. De twee gele tweeën raken elkaar op een hoek. Je ziet ook twee vijven onder elkaar en een 4 naast een 6. Alle drie de paren zijn geldig.",
@@ -760,41 +775,48 @@
       "caption": "De twee vijven voldoen aan beide regels. Ze zijn gelijk en samen zijn ze 10.",
       "title": "Numbers – Zoek gelijke getallen of maak samen 10 | Potato Jam",
       "description": "Streep twee vijven weg of combineer een vier met een zes. Ontdek hoe je lege vakjes overbrugt en op Android diagonale paren vindt.",
-      "question": "Kan ik getallen ook diagonaal verbinden?"
+      "question": "Kan ik getallen ook diagonaal verbinden?",
+      "teaser": "Zoek gelijke getallen of maak samen tien."
     },
     "onet-paradise": {
       "genre": "Tropische paren",
       "card": "Zoek paren op je gemak of tegen de klok.",
-      "summary": "Verbind strandplaatjes op Poki. ProGamesLab geeft de Androidversie uit.",
+      "summary": "Verbind strandplaatjes op Poki. Kun jij de twee ankers in twee bochten verbinden? ProGamesLab geeft de Android-versie uit.",
       "steps": [
-        "Kies twee gelijke stenen.",
-        "Zoek een vrije weg met maximaal twee bochten. Je mag buiten het bord om.",
-        "Speel alle paren weg om het level te halen."
+        "Kies twee gelijke tegels, bijvoorbeeld twee schelpen naast elkaar.",
+        "Zoek een vrije route met hooguit twee haakse bochten. Je mag de lege rand rond de tegels gebruiken.",
+        "Speel alle paren weg om het level te halen. Elk paar maakt nieuwe routes door het midden mogelijk."
       ],
       "example": [
-        "Op Poki heeft Normal levels, gaat Leisure door zolang je zetten hebt en begint Time met 60 seconden. Op Android kun je een marathon spelen."
+        "Op Poki speel je in Normal de levels een voor een. In Leisure ga je door naar het volgende bord tot je geen zetten meer hebt. In Time begin je met 60 seconden en krijg je extra tijd voor elk paar.",
+        "Op Android kies je uit Levels, Marathon en Time. Marathon heeft geen tijdslimiet. Een volle puntenbalk levert een extra leven op."
       ],
-      "alt": "Een gele lijn loopt boven twee ankers langs.",
-      "caption": "Ga omhoog, opzij en omlaag naar het andere anker.",
+      "alt": "Een gele lijn verbindt de ankers via de lege bovenste rij.",
+      "caption": "Ga omhoog, opzij en omlaag naar het andere anker zonder een tegel te kruisen.",
       "title": "Onet Paradise – Welke spelstand past bij jou? | Potato Jam",
-      "description": "Verbind de ankers via de rand van het bord. Vergelijk de drie spelstanden op Poki en kies tussen rustig paren zoeken en spelen tegen de klok."
+      "description": "Verbind de ankers via de rand van het bord. Vergelijk de drie spelstanden op Poki en kies tussen rustig paren zoeken en spelen tegen de klok.",
+      "teaser": "Zoek tropische paren tegen de klok.",
+      "question": "Welke spelstand kies ik?"
     },
     "monster-duo": {
       "genre": "Bosmonsters",
       "card": "Zoek de tweelingen en breng het bos tot leven.",
       "summary": "Help op Poki elke bosgeest zijn evenbeeld te vinden.",
       "steps": [
-        "Vergelijk de kleur en tel de ogen.",
-        "Verbind het paar via een vrije lijn met hoogstens twee bochten.",
-        "Maak het bord leeg en ontdek nieuwe geesten."
+        "Kies een monster en zoek hetzelfde gezicht. Lijken er twee op elkaar? Tel dan de ogen.",
+        "Verbind ze via een vrij pad met hooguit twee bochten. Een opening tussen de groepen kan je naar de overkant helpen.",
+        "Speel alle monsterparen weg. Haal meer levels om nieuwe bosgeesten te ontdekken."
       ],
       "example": [
-        "De paarse monsters met drie ogen verbind je in drie stukken via de opening in het midden. De oranje buren rechts liggen op één rechte lijn."
+        "Kijk naar de twee paarse monsters met drie ogen. Via de opening in het midden kun je ze met drie rechte lijnstukken verbinden.",
+        "De oranje monsters aan de rechterrand liggen naast elkaar. Verbind ze in een rechte lijn. Kijk daarna of hun lege vakjes een nieuwe route openen."
       ],
-      "alt": "Twee groepen monsters met een opening ertussen.",
-      "caption": "Zoek na elk paar naar nieuwe routes.",
+      "alt": "De paarse monsters zijn verbonden via de opening tussen twee groepen. Rechts zitten twee oranje monsters naast elkaar.",
+      "caption": "Door de smalle doorgang in het midden kun je monsters aan weerszijden van het bord verbinden.",
       "title": "Monster Duo – Vind de monsterparen op Poki | Potato Jam",
-      "description": "Tel de ogen om de juiste bosmonsters bij elkaar te zoeken. Bekijk hoe je het paarse paar via het midden met twee bochten verbindt."
+      "description": "Tel de ogen om de juiste bosmonsters bij elkaar te zoeken. Bekijk hoe je het paarse paar via het midden met twee bochten verbindt.",
+      "teaser": "Breng het bos tot leven met monsterparen.",
+      "question": "Welk paar speel ik eerst weg?"
     }
   }
 }
