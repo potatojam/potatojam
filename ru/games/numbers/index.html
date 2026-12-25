@@ -145,6 +145,7 @@
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://potatojam.com/ru/games/numbers/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Все игры","item":"https://potatojam.com/ru/"},{"@type":"ListItem","position":2,"name":"Numbers","item":"https://potatojam.com/ru/games/numbers/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/ru/games/numbers/#game","url":"https://potatojam.com/ru/games/numbers/","name":"Numbers","description":"Убрать две пятёрки или четвёрку и шестёрку? Выберите пару, которая откроет следующий ход.","genre":"Пары чисел","image":"https://potatojam.com/img/optimized/numbers-1200.webp","screenshot":{"@type":"ImageObject","contentUrl":"https://potatojam.com/img/guides/numbers.webp","width":540,"height":960,"caption":"Сравните также первое и последнее числа на поле."},"applicationCategory":"GameApplication","gamePlatform":["Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://play.google.com/store/apps/details?id=com.potatojam.two.numbers\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/numbers"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/numbers"},"operatingSystem":["Android"],"installUrl":["https://play.google.com/store/apps/details?id=com.potatojam.two.numbers\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"Numbers: Brain Match Game - Gameplay Trailer","uploadDate":"2026-11-18T05:28:55-08:00","duration":"PT0M28S","description":"Что выбрать в пару к шестёрке — ещё одну шестёрку или четвёрку? В Numbers подходят оба варианта. Соединяйте одинаковые числа или пары, которые в сумме дают 10. Ищите следующие пары и через пустые клетки.","url":"https://www.youtube.com/watch?v=w70mSlYvPuw","thumbnailUrl":"https://i.ytimg.com/vi/w70mSlYvPuw/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/w70mSlYvPuw"}]},{"@type":"WebPage","@id":"https://potatojam.com/ru/games/numbers/#webpage","url":"https://potatojam.com/ru/games/numbers/","name":"Numbers – Ищите одинаковые числа и пары с суммой 10 | Potato Jam","description":"Вычеркните две пятёрки или четвёрку и шестёрку. Узнайте, когда можно соединять числа через пустые клетки и по диагонали в игре для Android.","inLanguage":"ru","isPartOf":{"@id":"https://potatojam.com/#website"},"mainEntity":{"@id":"https://potatojam.com/ru/games/numbers/#game"},"breadcrumb":{"@id":"https://potatojam.com/ru/games/numbers/#breadcrumb"}}]}</script>
     <link rel="stylesheet" href="/css/game.css">
+    <link rel="stylesheet" href="/css/walkthroughs.css">
     <style>
         .clip-icon {
             display: none;
@@ -388,6 +389,7 @@
                     <div class="example">
                         <h3>Пример хода</h3>
                         <p>На Android можно соединить жёлтые двойки по диагонали. В обеих версиях проверяйте конец строки и начало следующей.</p>
+                        <p><a href="#walkthrough">Как находить пары через пропуски и на стыке строк <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -396,6 +398,124 @@
                 </figure>
             </section>
 
+            <section id="walkthrough" class="walkthrough" aria-labelledby="walkthrough-title">
+                <header class="walk-head">
+                    <img src="/img/optimized/icon-numbers-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                    <div>
+                        <p>Numbers</p>
+                        <h2 id="walkthrough-title">Как находить пары через пропуски и на стыке строк</h2>
+                    </div>
+                </header>
+                <p class="walk-lead">Ищите одинаковые числа или два числа с суммой 10. Если мешает другое число, сначала найдите пару ему. Вот как убрать ряд за три хода.</p>
+                <div class="walk-grid number-steps">
+                    <div class="walk-panel">
+                        <p class="walk-label">Ход 1</p>
+                        <h3>Освободите путь</h3>
+                        <div class="number-row" role="img" aria-label="пусто, 4, выбрано 3, выбрано 7, 6, 8, 8, пусто, пусто">
+                    <b></b>
+                    <b>4</b>
+                    <b class="number-pair">3</b>
+                    <b class="number-pair">7</b>
+                    <b>6</b>
+                    <b>8</b>
+                    <b>8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>Соседние 3 и 7 дают 10. Уберите их, чтобы открыть путь между 4 и 6.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">Ход 2</p>
+                        <h3>Соедините через пропуск</h3>
+                        <div class="number-row" role="img" aria-label="пусто, выбрано 4, пусто, пусто, выбрано 6, 8, 8, пусто, пусто">
+                    <b></b>
+                    <b class="number-pair">4</b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">6</b>
+                    <b>8</b>
+                    <b>8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>Крестики обозначают пустые клетки. Теперь можно соединить 4 и 6 через них, ведь их сумма равна 10.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">Ход 3</p>
+                        <h3>Найдите равные числа</h3>
+                        <div class="number-row" role="img" aria-label="пусто, пусто, пусто, пусто, пусто, выбрано 8, выбрано 8, пусто, пусто">
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">8</b>
+                    <b class="number-pair">8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>Две восьмёрки одинаковы. Соедините их, чтобы убрать ряд.</p>
+                    </div>
+                </div>
+                <h3 class="walk-subhead">Две неочевидные пары</h3>
+                <div class="walk-grid">
+                    <div class="number-trick">
+                        <div>
+                            <div class="number-row" role="img" aria-label="пусто, 9, 3, пусто, 5, пусто, 1, пусто, выбрано 2">
+                    <b></b>
+                    <b>9</b>
+                    <b>3</b>
+                    <b></b>
+                    <b>5</b>
+                    <b></b>
+                    <b>1</b>
+                    <b></b>
+                    <b class="number-pair">2</b>
+                </div>
+                            <div class="number-row" role="img" aria-label="выбрано 8, пусто, 4, 1, 6, пусто, пусто, 2, пусто">
+                    <b class="number-pair">8</b>
+                    <b></b>
+                    <b>4</b>
+                    <b>1</b>
+                    <b>6</b>
+                    <b></b>
+                    <b></b>
+                    <b>2</b>
+                    <b></b>
+                </div>
+                        </div>
+                        <p><strong>На стыке строк.</strong> Читайте слева направо. Двойка в конце строки и восьмёрка в начале следующей — соседи. Вместе они дают 10.</p>
+                    </div>
+                    <div class="number-trick">
+                        <div>
+                            <div class="number-row" role="img" aria-label="выбрано 7, пусто, пусто, 1, пусто, 8, 4, пусто, пусто">
+                    <b class="number-pair">7</b>
+                    <b></b>
+                    <b></b>
+                    <b>1</b>
+                    <b></b>
+                    <b>8</b>
+                    <b>4</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                            <div class="number-row" role="img" aria-label="пусто, пусто, 9, 5, пусто, пусто, выбрано 3, пусто, пусто">
+                    <b></b>
+                    <b></b>
+                    <b>9</b>
+                    <b>5</b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">3</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        </div>
+                        <p><strong>По краям поля.</strong> 7 и 3 — первое и последнее из оставшихся чисел. Их можно соединить, даже если между ними есть другие числа.</p>
+                    </div>
+                </div>
+                <p class="walk-note"><strong>Перед добавлением чисел</strong> поищите пары над и под каждым новым пропуском. На Android проверьте и диагонали.</p>
+            </section>
             <section class="related" aria-labelledby="related-title">
                 <h2 id="related-title">Попробуйте другие игры</h2>
                 <div class="recommendations">
