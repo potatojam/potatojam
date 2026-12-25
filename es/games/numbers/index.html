@@ -145,6 +145,7 @@
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://potatojam.com/es/games/numbers/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Todos los juegos","item":"https://potatojam.com/es/"},{"@type":"ListItem","position":2,"name":"Numbers","item":"https://potatojam.com/es/games/numbers/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/es/games/numbers/#game","url":"https://potatojam.com/es/games/numbers/","name":"Numbers","description":"Elimina dos cincos o un cuatro y un seis. ¿Qué pareja abre la siguiente jugada?","genre":"Parejas de números","image":"https://potatojam.com/img/optimized/numbers-1200.webp","screenshot":{"@type":"ImageObject","contentUrl":"https://potatojam.com/img/guides/numbers.webp","width":540,"height":960,"caption":"Compara también el primer y el último número del tablero."},"applicationCategory":"GameApplication","gamePlatform":["Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://play.google.com/store/apps/details?id=com.potatojam.two.numbers\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/numbers"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/numbers"},"operatingSystem":["Android"],"installUrl":["https://play.google.com/store/apps/details?id=com.potatojam.two.numbers\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"Numbers: Brain Match Game - Gameplay Trailer","uploadDate":"2026-11-18T05:28:55-08:00","duration":"PT0M28S","description":"¿Emparejarías un 6 con otro 6 o con un 4? En Numbers, ambas jugadas valen. Une números iguales o dos que sumen 10. Busca la siguiente pareja al otro lado de las casillas vacías.","url":"https://www.youtube.com/watch?v=w70mSlYvPuw","thumbnailUrl":"https://i.ytimg.com/vi/w70mSlYvPuw/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/w70mSlYvPuw"}]},{"@type":"WebPage","@id":"https://potatojam.com/es/games/numbers/#webpage","url":"https://potatojam.com/es/games/numbers/","name":"Numbers – Empareja números iguales o que sumen 10 | Potato Jam","description":"Busca dos cincos o un cuatro y un seis. Aprende a unir números separados por huecos y a reconocer parejas en diagonal en Android.","inLanguage":"es","isPartOf":{"@id":"https://potatojam.com/#website"},"mainEntity":{"@id":"https://potatojam.com/es/games/numbers/#game"},"breadcrumb":{"@id":"https://potatojam.com/es/games/numbers/#breadcrumb"}}]}</script>
     <link rel="stylesheet" href="/css/game.css">
+    <link rel="stylesheet" href="/css/walkthroughs.css">
     <style>
         .clip-icon {
             display: none;
@@ -388,6 +389,7 @@
                     <div class="example">
                         <h3>Ejemplo de jugada</h3>
                         <p>En Android puedes unir los doses amarillos en diagonal. En ambas versiones, comprueba el final de una fila y el inicio de la siguiente.</p>
+                        <p><a href="#walkthrough">Cómo encontrar parejas entre huecos y filas <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -396,6 +398,124 @@
                 </figure>
             </section>
 
+            <section id="walkthrough" class="walkthrough" aria-labelledby="walkthrough-title">
+                <header class="walk-head">
+                    <img src="/img/optimized/icon-numbers-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                    <div>
+                        <p>Numbers</p>
+                        <h2 id="walkthrough-title">Cómo encontrar parejas entre huecos y filas</h2>
+                    </div>
+                </header>
+                <p class="walk-lead">Une números iguales o que sumen 10. Si otro número bloquea el paso, emparéjalo primero. Prueba a vaciar esta fila en tres movimientos.</p>
+                <div class="walk-grid number-steps">
+                    <div class="walk-panel">
+                        <p class="walk-label">Movimiento 1</p>
+                        <h3>Despeja el paso</h3>
+                        <div class="number-row" role="img" aria-label="hueco, 4, 3 seleccionado, 7 seleccionado, 6, 8, 8, hueco, hueco">
+                    <b></b>
+                    <b>4</b>
+                    <b class="number-pair">3</b>
+                    <b class="number-pair">7</b>
+                    <b>6</b>
+                    <b>8</b>
+                    <b>8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>El 3 y el 7 están juntos y suman 10. Únelos para abrir paso entre el 4 y el 6.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">Movimiento 2</p>
+                        <h3>Cruza el hueco</h3>
+                        <div class="number-row" role="img" aria-label="hueco, 4 seleccionado, hueco, hueco, 6 seleccionado, 8, 8, hueco, hueco">
+                    <b></b>
+                    <b class="number-pair">4</b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">6</b>
+                    <b>8</b>
+                    <b>8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>Las cruces marcan casillas vacías. Ahora el 4 y el 6 pueden unirse porque suman 10.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">Movimiento 3</p>
+                        <h3>Une números iguales</h3>
+                        <div class="number-row" role="img" aria-label="hueco, hueco, hueco, hueco, hueco, 8 seleccionado, 8 seleccionado, hueco, hueco">
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">8</b>
+                    <b class="number-pair">8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>Los dos ochos son iguales. Únelos para vaciar la fila.</p>
+                    </div>
+                </div>
+                <h3 class="walk-subhead">Dos parejas fáciles de pasar por alto</h3>
+                <div class="walk-grid">
+                    <div class="number-trick">
+                        <div>
+                            <div class="number-row" role="img" aria-label="hueco, 9, 3, hueco, 5, hueco, 1, hueco, 2 seleccionado">
+                    <b></b>
+                    <b>9</b>
+                    <b>3</b>
+                    <b></b>
+                    <b>5</b>
+                    <b></b>
+                    <b>1</b>
+                    <b></b>
+                    <b class="number-pair">2</b>
+                </div>
+                            <div class="number-row" role="img" aria-label="8 seleccionado, hueco, 4, 1, 6, hueco, hueco, 2, hueco">
+                    <b class="number-pair">8</b>
+                    <b></b>
+                    <b>4</b>
+                    <b>1</b>
+                    <b>6</b>
+                    <b></b>
+                    <b></b>
+                    <b>2</b>
+                    <b></b>
+                </div>
+                        </div>
+                        <p><strong>Entre filas.</strong> Lee de izquierda a derecha. El 2 al final de una fila y el 8 al inicio de la siguiente son vecinos y suman 10.</p>
+                    </div>
+                    <div class="number-trick">
+                        <div>
+                            <div class="number-row" role="img" aria-label="7 seleccionado, hueco, hueco, 1, hueco, 8, 4, hueco, hueco">
+                    <b class="number-pair">7</b>
+                    <b></b>
+                    <b></b>
+                    <b>1</b>
+                    <b></b>
+                    <b>8</b>
+                    <b>4</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                            <div class="number-row" role="img" aria-label="hueco, hueco, 9, 5, hueco, hueco, 3 seleccionado, hueco, hueco">
+                    <b></b>
+                    <b></b>
+                    <b>9</b>
+                    <b>5</b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">3</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        </div>
+                        <p><strong>En los extremos.</strong> El 7 y el 3 son el primer y el último número que quedan. Se pueden unir aunque haya otros entre ellos.</p>
+                    </div>
+                </div>
+                <p class="walk-note"><strong>Antes de añadir números,</strong> busca parejas encima y debajo de cada hueco nuevo. En Android revisa también las diagonales.</p>
+            </section>
             <section class="related" aria-labelledby="related-title">
                 <h2 id="related-title">Más juegos para probar</h2>
                 <div class="recommendations">
