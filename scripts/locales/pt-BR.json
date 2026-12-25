@@ -11,15 +11,15 @@
     "skip": "Ir para os jogos",
     "hello": "Olá, somos a Potato Jam",
     "heading": "Quebra-cabeças|e jogos de cartas",
-    "intro": "Forme pares, combine sobremesas ou jogue Paciência. Divirta-se na Poki ou baixe um jogo no celular.",
+    "intro": "Forme pares, combine sobremesas ou jogue uma partida de Paciência Klondike. Divirta-se no Poki ou escolha um jogo para o celular.",
     "explore": "Explorar jogos",
     "pick": "Uma aventura rapidinha",
     "all": "Nossos jogos",
-    "breakTime": "Uma partida na hora da pausa",
+    "breakTime": "Que tal uma partida no intervalo?",
     "feature": "Um conto de fadas",
     "tagline": "Um estúdio pequeno com muita imaginação",
     "made": "Jogos da Potato Jam",
-    "studio": "Criamos jogos de raciocínio e de cartas para navegador, Android e iPhone. Que tal jogar Paciência ou guiar a Chapeuzinho Vermelho pela floresta?",
+    "studio": "Somos um pequeno estúdio de jogos de raciocínio e de cartas para navegador, Android e iPhone. Jogue uma partida rápida de Paciência ou guie a Chapeuzinho Vermelho pelo labirinto da floresta.",
     "wolf": "Lobo de óculos de um conto de fadas",
     "defold": "Feito com Defold",
     "contact": "Fale com a gente",
@@ -27,7 +27,7 @@
     "terms": "Termos de uso (EN)",
     "legal": "Termos e suporte",
     "guide": "Guia de {game}",
-    "poki": "Jogar na Poki",
+    "poki": "Jogar no Poki",
     "apple": "Baixar na App Store",
     "google": "Baixar no Google Play",
     "more": "Outros jogos para experimentar",
@@ -42,8 +42,8 @@
     "walkthrough": "Passo a passo das fases 1 a 11",
     "youtube": "Assistir no YouTube"
   },
-  "title": "Potato Jam | Quebra-cabeças e jogos de cartas",
-  "description": "Forme pares, combine sobremesas ou jogue Paciência. Divirta-se na Poki ou baixe um jogo no celular.",
+  "title": "Potato Jam | Quebra-cabeças e jogos de cartas para celular e web",
+  "description": "Conheça Onet Master, Bring Me Cakes e Classic Solitaire Klondike da Potato Jam. Jogue no Poki ou confira os jogos disponíveis para Android e iPhone.",
   "games": {
     "travel-merge": {
       "walkthrough": {
@@ -280,12 +280,12 @@
         }
       },
       "genre": "Piquenique na ilha",
-      "card": "Combine lanches e prepare a ilha para receber os turistas.",
-      "summary": "Junte itens iguais para montar pedidos de comida e acessórios de praia. Cada entrega rende moedas.",
+      "card": "Combine lanches e use as moedas que ganhar para explorar a ilha.",
+      "summary": "Prepare lanches e separe acessórios de praia para os turistas. Cada entrega rende moedas para a próxima parada na ilha.",
       "steps": [
-        "Toque na cesta e confira os pedidos.",
-        "Arraste um item até outro igual para criar um novo.",
-        "Entregue o pedido assim que estiver completo."
+        "Toque na cesta de piquenique para colocar itens no tabuleiro. Veja o que cada cliente pediu na parte de cima da tela.",
+        "Arraste um item sobre outro igual para criar um novo. Confira o pedido antes de combinar o resultado de novo.",
+        "Quando tiver tudo o que o cliente pediu, entregue o pedido. Os itens saem do tabuleiro e liberam espaço para o próximo."
       ],
       "example": [
         "A viajante de óculos já pode receber o hambúrguer e a bebida. A entrega rende 60 moedas e libera dois espaços.",
@@ -295,7 +295,8 @@
       "caption": "As marcas verdes mostram os itens que você já tem. O pedido do meio está pronto.",
       "title": "Travel Merge – Combine lanches para os turistas | Potato Jam",
       "description": "Abra a cesta de piquenique e junte ingredientes iguais. Veja quando servir o hambúrguer com a bebida para ganhar 60 moedas e liberar duas casas.",
-      "question": "Sirvo o hambúrguer ou junto com outro?"
+      "question": "Sirvo o hambúrguer ou junto com outro?",
+      "teaser": "Prepare lanches e explore a ilha."
     },
     "merge-summer": {
       "walkthrough": {
@@ -426,15 +427,15 @@
         }
       },
       "genre": "Café à beira-mar",
-      "card": "Prepare waffles e sorvetes para os clientes.",
-      "summary": "Combine doces no café de verão e use as moedas para abrir espaço para novas receitas.",
+      "card": "Combine waffles e sorvetes para atender aos clientes à beira-mar.",
+      "summary": "Junte dois waffles simples para fazer um com geleia. Dois waffles com geleia viram um de banana. Atenda aos clientes para ganhar moedas e ampliar seu café à beira-mar.",
       "videoDescriptions": {
         "u_74sMBdtQw": "Junte dois waffles com geleia para fazer um waffle de banana em Merge Summer. Combine sobremesas iguais, atenda aos clientes e use as moedas que ganhar para ampliar seu café à beira-mar."
       },
       "steps": [
-        "Confira os pedidos no balcão.",
-        "Junte dois waffles com geleia para fazer um waffle de banana.",
-        "Entregue os doces e retire as plantas com as moedas."
+        "Confira as figuras acima do balcão. Cada cliente pede uma combinação de doces e bebidas.",
+        "Arraste um item sobre outro igual para descobrir uma receita. Pare de combinar quando conseguir o que o cliente pediu.",
+        "Entregue o pedido e use as moedas para remover a vegetação e abrir espaço para mais ingredientes."
       ],
       "example": [
         "Você tem 145 moedas. O pedido da direita rende mais 12. Com 157, já dá para liberar a casa de 150 lá em cima.",
@@ -444,7 +445,8 @@
       "caption": "Compare o preço de cada casa verde com o saldo acima do balcão.",
       "title": "Merge Summer – Como combinar sobremesas no café | Potato Jam",
       "description": "Junte dois waffles para criar uma nova sobremesa. Descubra qual pedido servir primeiro para liberar espaço no seu café à beira-mar.",
-      "question": "Como liberar espaço mais rápido?"
+      "question": "Como liberar espaço mais rápido?",
+      "teaser": "Faça sobremesas em um café à beira-mar."
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -466,15 +468,15 @@
         "tip": "Se um par próximo abrir um corredor, remova-o. Depois procure joias iguais em lados opostos. Na Maratona, caminhos longos também enchem a barra de vida extra."
       },
       "genre": "Mahjong de joias",
-      "card": "Ligue joias iguais e ganhe estrelas.",
+      "card": "Ligue joias iguais por caminhos mais longos para ganhar mais estrelas.",
       "summary": "Quanto maior o caminho livre entre as joias, mais estrelas você ganha. Experimente o desafio diário do calendário ou a maratona.",
       "videoDescriptions": {
         "kkb_c6ugJWs": "Consegue ligar duas peças iguais com uma linha que muda de direção no máximo duas vezes? Em King of Mahjong, os caminhos mais longos rendem mais estrelas. Por isso, o par mais próximo nem sempre é a melhor escolha."
       },
       "steps": [
-        "Escolha duas joias iguais.",
-        "Ligue as peças sem cruzar outras e faça no máximo duas curvas de 90 graus.",
-        "Remova todos os pares."
+        "Escolha duas joias iguais. Siga pelas casas vazias na horizontal ou na vertical.",
+        "O caminho pode fazer até duas curvas de 90 graus. Se uma joia bloquear a passagem, tente formar um par com ela primeiro.",
+        "Elimine todos os pares. No calendário há um tabuleiro por dia. Na maratona, veja quantos tabuleiros consegue completar em sequência."
       ],
       "example": [
         "A partir da joia vermelha de cima, desça, vire à esquerda e desça de novo até a outra.",
@@ -484,7 +486,8 @@
       "caption": "A linha livre no meio permite fazer um caminho longo com só duas curvas.",
       "title": "King of Mahjong – Como ligar peças e ganhar estrelas | Potato Jam",
       "description": "Ligue as joias vermelhas com até duas curvas. Veja por que um caminho mais longo pode render mais estrelas e experimente o desafio diário.",
-      "question": "Como ganhar mais estrelas?"
+      "question": "Como ganhar mais estrelas?",
+      "teaser": "Ligue joias distantes e ganhe mais estrelas."
     },
     "market-sort": {
       "walkthrough": {
@@ -501,14 +504,14 @@
       },
       "genre": "Organize o mercado",
       "card": "Separe as frutas e deixe cada caixa com um só produto.",
-      "summary": "Organize as compras no navegador pela Poki sem instalar nada ou baixe o jogo para Android.",
+      "summary": "Separe os produtos por tipo, um tipo por caixa. Jogue no Poki pelo navegador sem instalar nada ou baixe o app para Android.",
       "videoDescriptions": {
         "wMdCfC7zNIc": "Você consegue organizar as compras em Market Sort sem ficar sem espaço? Coloque apenas um tipo de produto em cada caixa e decida quando usar a última caixa vazia."
       },
       "steps": [
-        "Escolha o grupo na frente da caixa.",
-        "Escolha uma caixa vazia ou com o mesmo produto na frente. Só vão passar os itens que couberem na caixa.",
-        "Reúna todos os itens de cada tipo em uma caixa do tamanho certo. As caixas que sobrarem podem ficar vazias."
+        "Escolha o grupo na frente da caixa. É preciso tirá-lo para alcançar os produtos de trás.",
+        "Escolha uma caixa vazia ou com o mesmo produto na frente. O jogo transfere apenas os itens que couberem.",
+        "Reúna os produtos de cada tipo em uma caixa do tamanho exato. As que sobrarem podem ficar vazias. Nos pedidos especiais do Android, mover os itens da frente revela os que estão escondidos."
       ],
       "example": [
         "Junte os três morangos ao que está sozinho. A caixa fica cheia e a vazia continua disponível.",
@@ -516,9 +519,10 @@
       ],
       "alt": "Três morangos a caminho da prateleira com um morango.",
       "caption": "Os quatro morangos cabem juntos. A caixa de baixo fica livre para a próxima jogada.",
-      "title": "Market Sort – Organize produtos grátis sem instalar | Potato Jam",
+      "title": "Market Sort – Jogo de organizar compras online | Potato Jam",
       "description": "Jogue no navegador pelo Poki ou baixe a versão para Android. Veja como juntar os morangos em uma caixa e guardar a caixa vazia para a próxima jogada.",
-      "question": "Quando devo usar a caixa vazia?"
+      "question": "Quando devo usar a caixa vazia?",
+      "teaser": "Junte produtos iguais na mesma caixa."
     },
     "bring-me-cakes": {
       "walkthrough": {
@@ -542,15 +546,15 @@
       },
       "genre": "Labirinto de conto de fadas",
       "card": "Leve os bolinhos até a vovó sem esbarrar nos lobos.",
-      "summary": "Guie a Chapeuzinho Vermelho pela floresta. Veja no vídeo como passar pelas fases 1 a 11.",
+      "summary": "A vovó espera pelos bolinhos, mas a Chapeuzinho Vermelho desliza em linha reta até encontrar um obstáculo. Você consegue achar um caminho seguro entre os lobos?",
       "videoDescriptions": {
-        "KaEW52ApZgs": "Chapeuzinho Vermelho desliza até encontrar um obstáculo. Em Bring Me Cakes, use as árvores e as pedras para virar no lugar certo, desvie dos lobos e leve os bolos até a vovó.",
-        "xci9liX4SRY": "Travou em Bring Me Cakes? Veja como passar das fases 1 a 11. Observe onde a Chapeuzinho Vermelho para depois de cada deslize para planejar a próxima curva e pegar os bolos."
+        "KaEW52ApZgs": "Em Bring Me Cakes, a Chapeuzinho Vermelho desliza até encontrar um obstáculo. Use árvores e pedras para fazer as curvas, desvie dos lobos e leve os bolinhos até a vovó.",
+        "xci9liX4SRY": "Travou em Bring Me Cakes? Veja como passar das fases 1 a 11. Observe onde a Chapeuzinho Vermelho para a cada movimento para planejar a próxima curva e pegar os bolinhos."
       },
       "steps": [
-        "Deslize o dedo para cima, para baixo ou para os lados. Ela só para ao encontrar um obstáculo.",
-        "Pegue os bolinhos e observe os lobos.",
-        "Chegue à saída. Se precisar, desfaça a jogada ou peça uma dica à vovó."
+        "Deslize o dedo para cima, para baixo ou para os lados. Veja qual árvore ou pedra vai fazer a menina parar.",
+        "Passe por cima dos bolinhos para pegá-los. Veja onde os lobos param depois de cada jogada.",
+        "Chegue à saída com os bolinhos. Se precisar, desfaça a jogada, peça uma dica à vovó ou use dinamite para destruir um obstáculo."
       ],
       "example": [
         "Trace o caminho de volta a partir do bolinho. Procure uma árvore que faça a menina parar no ponto certo para virar.",
@@ -558,9 +562,10 @@
       ],
       "alt": "Chapeuzinho à esquerda, três lobos e dois bolinhos no labirinto.",
       "caption": "Localize os dois bolinhos e trace o caminho de volta até a Chapeuzinho Vermelho.",
-      "title": "Bring Me Cakes – Detonado em vídeo das fases 1 a 11 | Potato Jam",
-      "description": "Veja o passo a passo das primeiras 11 fases. Use as árvores para parar a Chapeuzinho Vermelho no ponto certo, pegar os bolos e desviar dos lobos.",
-      "question": "Como faço para virar na esquina?"
+      "title": "Bring Me Cakes – Guia em vídeo das fases 1 a 11 | Potato Jam",
+      "description": "Veja como passar das fases 1 a 11. Use as árvores para parar a Chapeuzinho Vermelho no ponto certo, pegar os bolinhos e desviar dos lobos.",
+      "question": "Como faço para virar na esquina?",
+      "teaser": "Atravesse um labirinto de conto de fadas."
     },
     "onet-master": {
       "walkthrough": {
@@ -587,11 +592,11 @@
       },
       "genre": "Jogo de ligar pares",
       "card": "Ligue figuras iguais com até duas curvas.",
-      "summary": "Jogue na Poki e encontre pares de frutas, doces e joias antes de limpar o tabuleiro.",
+      "summary": "Jogue Onet Master no Poki e forme pares de frutas, doces e joias. Consegue ligar os dois morangos da imagem?",
       "steps": [
-        "Toque em duas peças iguais.",
+        "Toque em uma peça e depois em outra igual. Só precisa escolher as duas pontas do caminho.",
         "O caminho precisa estar livre e pode ter até duas curvas de 90 graus.",
-        "Elimine todos os pares. As peças podem mudar de lugar."
+        "Elimine todos os pares. Em alguns tabuleiros, as peças mudam de lugar depois de cada jogada. Procure novas passagens antes de escolher o próximo par."
       ],
       "example": [
         "Saia do morango pela direita, desça e siga para a esquerda. São três trechos e só duas curvas.",
@@ -601,7 +606,8 @@
       "caption": "Siga a linha amarela a partir do morango de cima. As duas curvas ficam em casas vazias.",
       "title": "Onet Master – Como ligar pares com até duas curvas | Potato Jam",
       "description": "Por que duas peças iguais não se conectam? Siga o caminho entre os morangos e aprenda a contar as curvas antes de jogar no Poki.",
-      "question": "Por que não consigo ligar as peças?"
+      "question": "Por que não consigo ligar as peças?",
+      "teaser": "Ligue peças iguais com até duas curvas."
     },
     "1010-color-match": {
       "genre": "Blocos coloridos 10×10",
@@ -611,17 +617,20 @@
         "XbF5cL9NNI8": "Encaixe as peças no tabuleiro 10×10 de 1010 Color Match. Junte pelas laterais três ou mais blocos da mesma cor para eliminá-los. Consegue eliminar duas cores em uma jogada?"
       },
       "steps": [
-        "Arraste a peça para casas livres.",
-        "Três ou mais blocos da mesma cor unidos pelos lados desaparecem.",
-        "Tente eliminar duas cores de uma só vez."
+        "Arraste uma peça para a grade de 10×10. Cada bloco da peça precisa de uma casa livre.",
+        "Três ou mais blocos da mesma cor ligados pelas laterais desaparecem, mesmo se o grupo formar uma curva. Encostar só pelos cantos não vale.",
+        "Tente completar dois grupos de cores diferentes com uma peça. Assim você faz um combo e abre espaço para uma peça maior."
       ],
       "example": [
-        "Ponha o quadrado azul acima de um dos dois blocos azuis com joias roxas. O trio libera as duas joias."
+        "Perto do centro há dois blocos azuis com joias roxas, lado a lado. Coloque o quadrado azul logo acima de um deles. Assim você forma um trio e coleta as duas joias.",
+        "O quadrado avulso cabe em espaços apertados. Antes de usá-lo em uma área livre, procure um par que uma peça mais larga não consiga alcançar."
       ],
-      "alt": "Dois blocos azuis com joias no centro do tabuleiro.",
-      "caption": "Encostar só as pontas não vale.",
+      "alt": "Tabuleiro de evento de 10×10 com dois blocos azuis com joias no centro e um quadrado azul abaixo da grade.",
+      "caption": "Os contadores acima do tabuleiro mostram o que falta coletar neste evento do Android. São seis caixas e oito joias.",
       "title": "1010 Color Match – Combos de blocos na grade 10×10 | Potato Jam",
-      "description": "Junte pelo menos três blocos da mesma cor pelos lados. Veja onde encaixar um quadrado azul para coletar duas joias de uma vez."
+      "description": "Junte pelo menos três blocos da mesma cor pelos lados. Veja onde encaixar um quadrado azul para coletar duas joias de uma vez.",
+      "teaser": "Encaixe peças coloridas na grade.",
+      "question": "Onde encaixar o quadrado azul avulso?"
     },
     "domino-merge": {
       "walkthrough": {
@@ -644,14 +653,14 @@
       },
       "genre": "Jogo de juntar dados",
       "card": "Gire os pares de dados para criar reações em cadeia.",
-      "summary": "Combine dados iguais num tabuleiro 5×5 para aumentar a pontuação de cada dado.",
+      "summary": "Combine três ou mais dados de mesmo valor no tabuleiro de 5×5. Gire o dominó para preparar uma reação em cadeia.",
       "videoDescriptions": {
         "b4sczb-Lhhg": "Em Domino Merge!, três dados com o número 4 se unem e formam um 5. Se ele encostar em outros dois dados com o número 5, dá para chegar ao 6 na mesma jogada. Gire a peça de dominó antes de colocá-la para preparar uma reação em cadeia."
       },
       "steps": [
-        "Toque no par para girar antes de encaixar.",
-        "Três ou mais dados iguais vizinhos viram um dado de valor maior.",
-        "Junte três dados especiais para limpar a área ao redor."
+        "Arraste um dado ou uma peça de dominó para o tabuleiro. Toque na peça de dois dados antes de soltá-la para girá-la.",
+        "Junte pelo menos três dados iguais. Eles viram um dado com um ponto a mais e liberam as outras casas.",
+        "Tente fazer outra combinação com o novo dado. Ao juntar três dados especiais, você limpa as casas ao redor."
       ],
       "example": [
         "Na imagem, encaixe o dado azul de valor 4 entre os outros dois. Eles se fundem e formam um 5 no centro. Como as casas acima e abaixo estão vazias, a jogada termina aí.",
@@ -661,27 +670,29 @@
       "caption": "O espaço central liga os dois dados azuis de uma só vez.",
       "title": "Domino Merge! – Como criar uma reação em cadeia | Potato Jam",
       "description": "Gire a peça de dominó e junte três dados de valor quatro. Veja como transformar o novo cinco em um seis na mesma jogada.",
-      "question": "Onde devo colocar o dado?"
+      "question": "Onde devo colocar o dado?",
+      "teaser": "Gire os dados e crie reações em cadeia."
     },
     "solitaire-klondike": {
       "genre": "Paciência Klondike sem anúncios",
       "card": "Um jogo leve e grátis para jogar offline no celular, sem anúncios.",
-      "summary": "Jogue Paciência offline e sem anúncios em um app leve e grátis para Android e iPhone. No navegador, experimente Solitaire Klondike 2.0 na Poki.",
+      "summary": "Jogue Paciência offline e sem anúncios com um app leve e grátis para Android e iPhone. No navegador, experimente Solitaire Klondike 2.0 no Poki.",
       "videoDescriptions": {
         "7wReXN7ZBpI": "Jogue Classic Solitaire Klondike offline e sem anúncios no Android ou iPhone. Este jogo de paciência é grátis e ocupa pouco espaço. Vire uma ou três cartas por vez e organize cada naipe do ás ao rei."
       },
       "steps": [
-        "Nas sete colunas, alterne vermelho e preto em ordem decrescente.",
-        "Vire as cartas escondidas e compre do monte. Só um rei pode iniciar uma coluna vazia.",
-        "Separe os quatro naipes do ás ao rei nas pilhas de destino."
+        "Nas sete colunas, coloque cada carta sobre outra de cor oposta e valor imediatamente superior. Você também pode mover uma sequência inteira já ordenada.",
+        "Vire as cartas que descobrir e compre do monte quando precisar. Só um rei ou uma sequência que comece com ele pode ocupar uma coluna vazia.",
+        "Comece cada pilha de destino com um ás. Ponha o dois do mesmo naipe em cima, depois o três e assim por diante até chegar aos quatro reis."
       ],
       "example": [
-        "Ponha o três de ouros sobre o quatro de espadas na segunda coluna. O quatro de ouros também é vermelho e não serve."
+        "Há duas cartas de valor quatro à vista. Mova o três de ouros para o quatro de espadas na segunda coluna. O quatro de ouros também é vermelho e não pode receber o três vermelho.",
+        "Essa jogada revela uma carta fechada. Vire-a antes de comprar do monte. Se gosta de planejar várias jogadas, tente virar três cartas por vez no celular."
       ],
-      "alt": "Três de ouros na terceira coluna e dois quatros à vista.",
-      "caption": "Tente revelar uma carta antes de comprar outra.",
+      "alt": "Quatro de espadas na segunda coluna, três de ouros na terceira e outro quatro na sexta.",
+      "caption": "Ao escolher entre os dois quatros, confira a cor e o valor das cartas.",
       "title": "Classic Solitaire Klondike – Paciência sem anúncios | Potato Jam",
-      "description": "Jogue Paciência grátis no Android ou iPhone com um app leve. Aprenda as regras e escolha entre virar uma ou três cartas por vez.",
+      "description": "Jogue Paciência grátis e sem anúncios no Android ou iPhone. O app é leve, funciona offline e permite virar uma ou três cartas por vez.",
       "question": "Em qual quatro posso colocar o três de ouros?",
       "tips": {
         "heading": "Dicas e opções de jogo para Paciência",
@@ -691,7 +702,7 @@
         },
         "king": {
           "question": "Qual rei devo levar para a coluna vazia?",
-          "answer": "Experimente mover o rei de espadas da quinta coluna. Você poderá virar a carta que estava embaixo dele. O rei de ouros do descarte também cabe, mas deixa essa carta escondida."
+          "answer": "Os dois reis servem. Experimente mover primeiro o rei de espadas da quinta coluna. Você poderá virar a carta que estava embaixo dele e guardar o rei de ouros para outra coluna vazia."
         },
         "draw": {
           "question": "É melhor virar uma ou três cartas?",
@@ -701,24 +712,28 @@
           "question": "Posso jogar de graça, sem internet e sem anúncios?",
           "answer": "Sim. O app para Android e iPhone ocupa pouco espaço. Depois de instalado, permite virar uma ou três cartas offline e sem anúncios. Com internet, você também pode jogar Solitaire Klondike 2.0 no Poki pelo navegador, sem instalar nada."
         }
-      }
+      },
+      "teaser": "Jogue offline e sem anúncios em um app leve."
     },
     "color-merge-lines": {
       "genre": "Fusão de pontos coloridos",
       "card": "Junte números iguais em linha ou em L.",
       "summary": "Leve os pontos por casas livres. O número novo fica onde o movimento termina.",
       "steps": [
-        "Escolha um ponto e uma casa vazia acessível.",
-        "Junte pelo menos três pontos iguais pelos lados.",
-        "O grupo vira um ponto com o número seguinte."
+        "Escolha um ponto e uma casa vazia. O caminho entre eles precisa estar livre.",
+        "Junte pelas laterais pelo menos três pontos da mesma cor e do mesmo número. Vale uma linha ou um L.",
+        "O grupo vira um ponto com o número seguinte na casa de destino. Tente deixá-lo perto de outros da nova cor."
       ],
       "example": [
-        "Leve o 1 vermelho ao espaço à direita. Se o centro continuar livre, mova o 2 amarelo do canto inferior esquerdo até lá. Os três formam um 3 azul."
+        "Leve o 1 vermelho até o espaço à direita. Os três pontos vermelhos se juntam e formam um 2 amarelo.",
+        "Se o centro continuar livre, leve o 2 amarelo do canto inferior esquerdo até lá. Ele toca no 2 de cima e no novo 2 à direita. Os três formam um L e viram um 3 azul no centro."
       ],
-      "alt": "Números 1 vermelhos à direita e dois números 2 amarelos.",
-      "caption": "Observe onde aparecem os novos pontos.",
+      "alt": "Um 1 vermelho se move para o espaço entre dois outros à direita. Há um 2 amarelo no alto, ao centro, e outro no canto inferior esquerdo.",
+      "caption": "Antes de contar com a casa do meio, veja onde os próximos pontos vão aparecer.",
       "title": "Color Merge Lines – Como juntar pontos numerados | Potato Jam",
-      "description": "Mantenha o caminho até o centro livre e una três pontos vermelhos de valor 1. Com mais uma jogada, você pode formar um 3 azul."
+      "description": "Mantenha o caminho até o centro livre e una três pontos vermelhos de valor 1. Com mais uma jogada, você pode formar um 3 azul.",
+      "teaser": "Junte pontos iguais para aumentar o valor deles.",
+      "question": "Como formar um 3 azul em duas jogadas?"
     },
     "numbers": {
       "walkthrough": {
@@ -743,14 +758,14 @@
       },
       "genre": "Pares de números",
       "card": "Encontre números iguais ou pares que somam dez.",
-      "summary": "Remova dois números 5 ou um 4 e um 6. Qual par libera a próxima jogada?",
+      "summary": "Junte um 6 com outro 6 ou com um 4. Qual dessas jogadas abre caminho para o próximo par?",
       "videoDescriptions": {
         "w70mSlYvPuw": "Você juntaria um 6 com outro 6 ou com um 4? Em Numbers, as duas jogadas valem. Combine números iguais ou pares que somem 10. Procure o próximo par também do outro lado das casas vazias."
       },
       "steps": [
-        "Procure pares na mesma linha ou coluna.",
+        "Procure dois números iguais ou que somem 10. Comece pelos vizinhos na mesma linha ou coluna.",
         "Só pode haver espaços vazios entre os números.",
-        "Limpe o tabuleiro. No Android, você pode adicionar cópias dos números restantes."
+        "Elimine os pares para limpar o tabuleiro. No Android, quando não houver mais pares, você pode adicionar cópias dos números que sobraram."
       ],
       "example": [
         "No Android, sim. Os dois números 2 em amarelo se tocam pelo canto. Você também pode juntar os dois números 5 na mesma coluna e o 4 com o 6 ao lado.",
@@ -760,41 +775,48 @@
       "caption": "Os dois números 5 atendem às duas regras. São iguais e somam 10.",
       "title": "Numbers – Combine números iguais ou que somem 10 | Potato Jam",
       "description": "Elimine dois números iguais ou um par como 4 e 6. Aprenda a aproveitar espaços vazios e a identificar pares na diagonal no Android.",
-      "question": "Dá para combinar números na diagonal?"
+      "question": "Dá para combinar números na diagonal?",
+      "teaser": "Combine números iguais ou que somem dez."
     },
     "onet-paradise": {
       "genre": "Pares tropicais",
       "card": "Ligue pares no seu ritmo ou contra o relógio.",
-      "summary": "Combine figuras de praia na Poki. A ProGamesLab publica a versão para Android.",
+      "summary": "Combine figuras de praia no Poki. A ProGamesLab publica a versão para Android. Consegue ligar as duas âncoras com apenas duas curvas?",
       "steps": [
-        "Escolha duas peças iguais.",
-        "Faça até duas curvas num caminho livre, inclusive por fora do tabuleiro.",
-        "Remova os pares para concluir a fase."
+        "Escolha duas peças iguais. Comece com duas conchas lado a lado.",
+        "Procure um caminho livre com até duas curvas de 90 graus. Você pode usar a borda vazia ao redor das peças.",
+        "Remova todos os pares para concluir a fase. Cada par abre novos caminhos pelo meio do tabuleiro."
       ],
       "example": [
-        "Na Poki, Normal tem fases, Leisure dura enquanto houver jogadas e Time começa com 60 segundos. No Android, experimente a maratona."
+        "No Poki, avance pelas fases em Normal. Em Leisure, passe de um tabuleiro para outro até ficar sem jogadas. Em Time, você começa com 60 segundos e ganha tempo a cada par.",
+        "No Android, escolha entre Levels, Marathon e Time. Em Marathon, não há limite de tempo e você ganha uma vida extra ao encher a barra de pontos."
       ],
-      "alt": "Uma linha amarela passa por cima das duas âncoras.",
-      "caption": "Suba, vá para o lado e desça até a outra âncora.",
-      "title": "Onet Paradise – Qual modo de combinar pares escolher? | Potato Jam",
-      "description": "Ligue as âncoras pela borda do tabuleiro. Conheça os três modos do Poki e escolha entre avançar por fases, jogar sem pressa ou correr contra o tempo."
+      "alt": "Uma linha amarela liga as duas âncoras pela fileira vazia no alto do tabuleiro.",
+      "caption": "Suba, atravesse a fileira de cima e desça até a outra âncora sem passar por nenhuma peça.",
+      "title": "Onet Paradise – Como ligar peças e escolher o modo de jogo | Potato Jam",
+      "description": "Ligue as âncoras pela borda do tabuleiro. Conheça os três modos do Poki e escolha entre avançar por fases, jogar sem pressa ou correr contra o tempo.",
+      "teaser": "Ligue figuras tropicais contra o relógio.",
+      "question": "Qual modo de jogo escolher?"
     },
     "monster-duo": {
       "genre": "Monstros da floresta",
       "card": "Encontre os gêmeos e devolva a vida à floresta.",
-      "summary": "Ajude cada espírito da floresta a encontrar seu par na Poki.",
+      "summary": "Cada monstrinho é um espírito da floresta. Encontre o par de cada um no Poki para devolver a vida à mata.",
       "steps": [
-        "Compare as cores e conte os olhos.",
-        "Trace uma linha livre com até duas curvas.",
-        "Limpe o tabuleiro para descobrir novos espíritos."
+        "Escolha um monstrinho e procure outro com o mesmo rosto. Se forem parecidos, conte os olhos.",
+        "Ligue os dois por um caminho livre com até duas curvas. Aproveite os espaços entre os grupos de peças.",
+        "Forme todos os pares para limpar o tabuleiro. Passe de fase para descobrir mais espíritos."
       ],
       "example": [
-        "Os monstros roxos de três olhos se ligam em três trechos pelo espaço central. Os laranjas à direita estão lado a lado e se ligam em linha reta."
+        "Veja os dois monstros roxos de três olhos. O espaço entre os grupos permite ligá-los com três trechos retos.",
+        "Os dois monstros laranja na borda direita estão lado a lado. Ligue-os em linha reta e procure um novo caminho pelas casas que eles deixaram livres."
       ],
-      "alt": "Dois grupos de monstros separados por uma faixa vazia.",
-      "caption": "Procure novos caminhos depois de cada par.",
+      "alt": "Dois monstros roxos ligados pelo corredor central e dois laranja lado a lado à direita.",
+      "caption": "O corredor estreito no meio do tabuleiro permite ligar monstros de lados opostos.",
       "title": "Monster Duo – Jogo de ligar pares de monstrinhos | Potato Jam",
-      "description": "Conte os olhos para achar os monstros iguais. Veja como ligar o par roxo pelo meio do tabuleiro e qual dupla você pode eliminar em linha reta."
+      "description": "Conte os olhos para achar os monstros iguais. Veja como ligar o par roxo pelo meio do tabuleiro e qual dupla você pode eliminar em linha reta.",
+      "teaser": "Reúna os monstrinhos para salvar a floresta.",
+      "question": "Qual par devo tirar primeiro?"
     }
   }
 }
