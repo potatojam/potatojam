@@ -46,6 +46,239 @@
   "description": "Associez des tuiles, créez des desserts ou faites une partie de solitaire. Jouez sur Poki ou téléchargez un jeu sur votre téléphone.",
   "games": {
     "travel-merge": {
+      "walkthrough": {
+        "title": "Comment préparer les commandes ?",
+        "intro": "Cherchez l’image de la commande dans les groupes ci-dessous. Les nombres indiquent les étapes de chaque ligne. Fusionnez deux objets identiques pour obtenir le suivant.",
+        "foodTitle": "Boissons et sandwichs",
+        "food": "Touchez le panier de niveau 4 pour obtenir des verres et commencer les boissons fraîches. Une fois les sandwichs débloqués, le panier de niveau 5 peut aussi donner des hot-dogs. Deux sandwichs longs de niveau 4 donnent un burger.",
+        "bagsTitle": "Sacs et bouées",
+        "bags": "Touchez la moto de niveau 4 pour obtenir des sacs. Deux motos donnent une voiture bleue. Touchez-la pour tenter d’obtenir un canard jaune, la première bouée. Deux bouées rouges et blanches donnent un flamant rose.",
+        "beachTitle": "Seaux et châteaux de sable",
+        "beach": "Touchez le parasol rouge sur pied de niveau 4. Assemblez les morceaux jusqu’au seau avec pelle de niveau 5. Touchez le seau pour obtenir du sable pour les châteaux. Il disparaît après la dernière utilisation.",
+        "shellsTitle": "Coquillages et bijoux en perles",
+        "shells": "Libérez une case à côté d’un coquillage de niveau 4 ou plus. Les perles apparaissent seules tant qu’il reste des charges. Si le plateau est plein, faites d’abord de la place.",
+        "fridgeTitle": "Cheesecakes, glaces et milk-shakes",
+        "fridge": "Touchez le frigo de niveau 2 pour obtenir du cheesecake. Celui de niveau 4 peut aussi donner du lait. Fusionnez les emballages jusqu’au pichet de niveau 8. Chaque pression donne une glace ou un milk-shake. Après la dernière, le pichet redevient une brique de niveau 5.",
+        "tipTitle": "Plus de place ?",
+        "tip": "Préparez une commande à la fois. Pour un burger et un sandwich long, gardez un sandwich et faites-en deux autres pour le burger.",
+        "stages": "{name} · Étapes",
+        "chains": {
+          "GA": {
+            "name": "Paniers",
+            "items": [
+              "Fond en osier",
+              "Panier à anse",
+              "Bord festonné",
+              "Doublure en tissu",
+              "Panier ouvert à nœud rose",
+              "Avec couvercle et nœud rose",
+              "Avec deux bouteilles",
+              "Avec pain et oranges",
+              "Avec burger et rouleau bleu"
+            ]
+          },
+          "AA": {
+            "name": "Boissons fraîches",
+            "items": [
+              "Verre",
+              "Verre avec glace",
+              "Eau citronnée",
+              "Jus d’orange",
+              "Jus de pastèque",
+              "Fraise avec ombrelle rose",
+              "Fruits rouges et rondelle d’orange",
+              "Boisson rouge à fleur violette",
+              "Orange et ananas",
+              "Boisson verte aux agrumes",
+              "Boisson à la noix de coco",
+              "Coupe de pastèque",
+              "Boisson à l’ananas"
+            ]
+          },
+          "AB": {
+            "name": "Sandwichs",
+            "items": [
+              "Hot-dog",
+              "Avec moutarde",
+              "Pain à la salade",
+              "Sandwich long",
+              "Burger",
+              "Burger et frites"
+            ]
+          },
+          "GB": {
+            "name": "Transport",
+            "items": [
+              "Trottinette",
+              "Vélo",
+              "Scooter",
+              "Moto",
+              "Voiture bleue",
+              "Voiture et caravane",
+              "Minibus orange et blanc",
+              "Camping-car orange",
+              "Fourgon rouge avec auvent"
+            ]
+          },
+          "BA": {
+            "name": "Sacs",
+            "items": [
+              "Pochette bleue",
+              "Sac à cordon",
+              "Sac à main bleu",
+              "Porte-monnaie à fermoir",
+              "Sac matelassé à bandoulière",
+              "Cartable",
+              "Sac de sport",
+              "Sac de voyage",
+              "Valise",
+              "Valise à roulettes",
+              "Ensemble de bagages"
+            ]
+          },
+          "BB": {
+            "name": "Bouées",
+            "items": [
+              "Canard jaune",
+              "Bouée jaune",
+              "Bouée rouge et blanche",
+              "Flamant rose",
+              "Licorne",
+              "Matelas gonflable",
+              "Transat flottant",
+              "Bouée orange à auvent",
+              "Bouée rose à auvent"
+            ]
+          },
+          "GC": {
+            "name": "Plage",
+            "items": [
+              "Parasol cassé",
+              "Parasol de plage",
+              "Parasol rond jaune",
+              "Parasol rouge sur pied",
+              "Chaise de plage",
+              "Chaise rayée",
+              "Chaise inclinable",
+              "Transat rembourré",
+              "Transat avec boisson"
+            ]
+          },
+          "CG": {
+            "name": "Seaux",
+            "items": [
+              "Morceaux de seau",
+              "Seau rouge",
+              "Avec anse",
+              "Avec sable",
+              "Avec pelle"
+            ]
+          },
+          "CA": {
+            "name": "Châteaux",
+            "items": [
+              "Tas de sable",
+              "Tour de sable",
+              "Tourelle",
+              "Petit château",
+              "Grande tour avec étoile de mer",
+              "Deux tours avec coquillage et étoile",
+              "Trois tours avec coquillages et étoile",
+              "Château au toit bleu",
+              "Palais en bord de mer"
+            ]
+          },
+          "GD": {
+            "name": "Coquillages",
+            "items": [
+              "Fossile",
+              "Petit coquillage bleu",
+              "Coquille Saint-Jacques",
+              "Coquillage rose",
+              "Coquillage en spirale",
+              "Conque rose",
+              "Coquillage pointu",
+              "Coquillage épineux",
+              "Huître entrouverte avec perle",
+              "Huître ouverte avec perle"
+            ]
+          },
+          "DA": {
+            "name": "Perles",
+            "items": [
+              "Perle",
+              "Bague",
+              "Puces d’oreilles",
+              "Boucles pendantes",
+              "Bracelet en or à trois perles",
+              "Fil de perles",
+              "Plusieurs rangs de perles",
+              "Collier de perles",
+              "Couronne de perles"
+            ]
+          },
+          "GE": {
+            "name": "Frigos",
+            "items": [
+              "Frigo vide avec toile d’araignée",
+              "Porte mal fixée",
+              "Mini-frigo",
+              "Mini-frigo à écusson bleu",
+              "Avec congélateur",
+              "Double porte",
+              "Avec distributeur d’eau",
+              "Frigo ouvert",
+              "Frigo rempli"
+            ]
+          },
+          "EA": {
+            "name": "Cheesecake",
+            "items": [
+              "Part nature",
+              "Part à étages",
+              "Part aux myrtilles",
+              "Petit gâteau aux myrtilles",
+              "Gâteau à étages aux myrtilles",
+              "Cheesecake entier aux myrtilles"
+            ]
+          },
+          "EG": {
+            "name": "Lait",
+            "items": [
+              "Sachet déchiré",
+              "Sachet triangulaire",
+              "Brique ouverte",
+              "Brique avec paille",
+              "Brique de lait",
+              "Bouteille",
+              "Deux bouteilles",
+              "Pichet"
+            ]
+          },
+          "EB": {
+            "name": "Glaces",
+            "items": [
+              "Boule vanille",
+              "Boule rayée",
+              "Boule avec coulis",
+              "Deux boules",
+              "Coupe à la cerise",
+              "Coupe aux fruits rouges"
+            ]
+          },
+          "EC": {
+            "name": "Milk-shakes",
+            "items": [
+              "Verre de lait",
+              "Gobelet avec paille",
+              "Gobelet rayé",
+              "Avec chantilly",
+              "À la fraise",
+              "Avec gaufrettes"
+            ]
+          }
+        }
+      },
       "genre": "Pique-nique sur une île",
       "card": "Assemblez les goûters et aménagez l’île.",
       "summary": "Préparez des repas et des accessoires de plage pour les voyageurs. Chaque commande rapporte des pièces.",
@@ -63,6 +296,133 @@
       "description": "Ouvrez le panier et préparez les commandes des voyageurs. Découvrez quand servir le burger et la boisson pour gagner 60 pièces et libérer deux cases."
     },
     "merge-summer": {
+      "walkthrough": {
+        "title": "Recettes et combinaisons du café",
+        "intro": "Repérez l’image de la commande. Chaque ligne montre les étapes d’une recette. Fusionnez deux produits identiques pour passer au suivant.",
+        "stage": "Gaufres · Étape 4",
+        "question": "Combien de gaufres faut-il ?",
+        "recipe": "Deux gaufres à la banane donnent une gaufre rose. Avec huit gaufres nature, faites-en quatre à la confiture, puis deux à la banane. Fusionnez ces deux dernières.",
+        "extras": "Fleurs, pièces et tickets",
+        "gifts": "Ouvrez des cadeaux pour obtenir des fleurs. Les pièces et les tickets ont des séries plus courtes.",
+        "tipTitle": "Quel bouton utiliser ?",
+        "tip": "Au café classique, la cafetière donne des gaufres et du café, le présentoir des gâteaux et des glaces, le sandwich des sandwichs et des cocktails. D’autres ingrédients se débloquent en jouant.",
+        "stages": "{name} · Étapes",
+        "chains": {
+          "A": {
+            "name": "Gaufres",
+            "items": [
+              "Gaufre nature",
+              "À la confiture",
+              "À la banane",
+              "À la crème rose",
+              "À la crème au chocolat",
+              "Pile au caramel",
+              "Pile au kiwi",
+              "Pile au kiwi et à la crème",
+              "Pile nappée de chocolat",
+              "Pile aux fruits rouges",
+              "Tour avec glace"
+            ]
+          },
+          "B": {
+            "name": "Café",
+            "items": [
+              "Grains de café",
+              "Expresso",
+              "Café noir",
+              "Au lait",
+              "Avec mousse",
+              "Grand verre avec paille rayée",
+              "À la crème et aux fraises",
+              "Au chocolat"
+            ]
+          },
+          "C": {
+            "name": "Glaces",
+            "items": [
+              "Glaçon",
+              "Bâtonnet torsadé",
+              "Bâtonnet vanille",
+              "Bâtonnet enrobé de chocolat",
+              "Cornet au chocolat",
+              "Cornet au coulis de fruits",
+              "Cornet avec fraise et gaufrette",
+              "Cornet avec vermicelles et sucette"
+            ]
+          },
+          "D": {
+            "name": "Gâteaux",
+            "items": [
+              "Pâte à gâteau",
+              "Pile de biscuits",
+              "Muffin",
+              "Cupcake glacé",
+              "Gâteau aux fraises",
+              "Glaçage rouge et bougie",
+              "Gâteau violet à étages",
+              "Gâteau de fête rose"
+            ]
+          },
+          "E": {
+            "name": "Sandwichs",
+            "items": [
+              "Toast",
+              "À la salade",
+              "À la tomate",
+              "Au fromage",
+              "Au jambon",
+              "Au concombre",
+              "À l’œuf",
+              "Club sandwich"
+            ]
+          },
+          "F": {
+            "name": "Cocktails",
+            "items": [
+              "Citron",
+              "Citronnade",
+              "Boisson à l’orange",
+              "Agrumes et perles foncées",
+              "Citron vert, cerise et filet de chocolat",
+              "Cocktail tropical",
+              "Cocktail rose"
+            ]
+          },
+          "M": {
+            "name": "Fleurs",
+            "items": [
+              "Graines",
+              "Pousse",
+              "Jeune plant",
+              "Bouton rose en pot carré",
+              "Boutons roses et violets en pot rond",
+              "Fleurs roses et jaunes",
+              "Fleurs roses, jaunes et violettes",
+              "Pot rouge à fleurs jaunes",
+              "Grand bouquet varié",
+              "Oiseau blanc parmi les fleurs"
+            ]
+          },
+          "K": {
+            "name": "Pièces",
+            "items": [
+              "Une pièce",
+              "Deux pièces",
+              "Trois pièces",
+              "Quatre pièces",
+              "Tas de pièces"
+            ]
+          },
+          "U": {
+            "name": "Tickets",
+            "items": [
+              "Fragments de ticket",
+              "Ticket rouge",
+              "Ticket vidéo violet"
+            ]
+          }
+        }
+      },
       "genre": "Café en bord de mer",
       "card": "Servez des gaufres et des glaces aux clients.",
       "summary": "Fusionnez les desserts du café d’été pour faire de la place aux nouvelles recettes.",
@@ -83,6 +443,24 @@
       "description": "Assemblez deux gaufres pour créer un nouveau dessert. Quelle commande servir en premier pour débloquer une case dans votre café en bord de mer ?"
     },
     "king-of-mahjong": {
+      "walkthrough": {
+        "title": "Gagner plus d’étoiles par paire",
+        "intro": "Dans le calendrier, une paire ordinaire rapporte une étoile par case du trajet. Comptez les deux joyaux et les cases vides. Chaque angle compte une seule fois.",
+        "nearScore": "2 étoiles",
+        "nearTitle": "Côte à côte",
+        "nearAlt": "Deux joyaux rouges voisins sur la ligne centrale.",
+        "nearText": "Ils se touchent. Seules leurs deux cases comptent.",
+        "gapScore": "3 étoiles",
+        "gapTitle": "Une case vide",
+        "gapAlt": "Une case sépare les deux joyaux rouges.",
+        "gapText": "La case libre ajoute une étoile. Cherchez ce trajet après avoir retiré une paire voisine.",
+        "longScore": "7 étoiles",
+        "longTitle": "Deux angles",
+        "longAlt": "Du haut à gauche, deux cases à droite, deux en bas et deux à droite jusqu’au joyau inférieur droit.",
+        "longText": "Du joyau rouge, avancez de deux cases à droite, deux en bas et deux à droite. Soit cinq cases vides et deux joyaux.",
+        "tipTitle": "Quelle paire choisir ?",
+        "tip": "Si une paire proche ouvre un passage, retirez-la puis cherchez des joyaux identiques de part et d’autre. En Marathon, les longs trajets remplissent aussi la jauge de vie supplémentaire."
+      },
       "genre": "Mah-jong de pierres précieuses",
       "card": "Reliez les joyaux identiques pour gagner des étoiles.",
       "summary": "Plus le chemin entre deux joyaux est long, plus vous gagnez d’étoiles. Essayez le défi quotidien du calendrier ou le marathon.",
@@ -103,6 +481,18 @@
       "description": "Reliez les deux gemmes rouges en deux virages au maximum. Découvrez comment un trajet plus long peut vous rapporter davantage d’étoiles."
     },
     "market-sort": {
+      "walkthrough": {
+        "title": "Astuces pour un plateau encombré",
+        "intro": "Avant de déplacer un groupe, regardez la place nécessaire et ce qu’il cache. Voici trois astuces pour libérer de l’espace.",
+        "kiwiTitle": "Préparez la paire suivante",
+        "kiwi": "Si deux caisses présentent des kiwis à l’avant, regardez derrière. Déplacez celui qui révèle un article à associer immédiatement.",
+        "plumTitle": "Comptez les places",
+        "plum": "Si deux prunes cachent une fraise, une seule place ne suffit que pour une prune. Cherchez une caisse vide ou une caisse avec une prune devant et deux places libres.",
+        "orangeTitle": "Libérez une caisse",
+        "orange": "Si deux caisses de quatre places contiennent chacune deux oranges, réunissez les deux paires. Une caisse sera pleine et l’autre libre.",
+        "undoTitle": "Annuler masque-t-il à nouveau l’article ?",
+        "undo": "Non. Dans les commandes spéciales sur Android, déplacez le groupe de devant pour voir derrière. Si vous êtes bloqué, touchez Annuler. Le groupe revient et l’article découvert reste visible."
+      },
       "genre": "Jeu de tri de produits",
       "card": "Rangez chaque sorte de fruit dans sa caisse.",
       "summary": "Triez les courses dans votre navigateur sur Poki sans installation ou téléchargez le jeu sur Android.",
@@ -123,6 +513,25 @@
       "description": "Jouez sur Poki dans votre navigateur ou téléchargez la version Android. Rangez les fraises ensemble pour garder une caisse vide au prochain coup."
     },
     "bring-me-cakes": {
+      "walkthrough": {
+        "title": "Indices et solutions des niveaux 1 à 11",
+        "intro": "Partez du début du niveau au chapitre 1. Faites un geste par flèche et attendez que le Petit Chaperon rouge s’arrête. Si le plateau est plus large que haut, cochez {landscape} pour faire pivoter les plans et les flèches.",
+        "landscape": "Plateau horizontal",
+        "mobile": "Mobile",
+        "level": "Niveau {n}",
+        "first": "Glissez d’abord vers {dir}",
+        "right": "la droite",
+        "up": "le haut",
+        "left": "la gauche",
+        "down": "le bas",
+        "three": "Trois gestes suffisent pour atteindre la sortie.",
+        "question": "Juste un indice pour démarrer ?",
+        "help": "Ouvrez un niveau pour voir le trajet complet. Du niveau 6 au 11, suivez le parcours normal pour le bouton marron de la carte et le difficile pour le bouton rouge avec des os.",
+        "regular": "Normal",
+        "hard": "Difficile",
+        "start": "Départ",
+        "swipes": "Gestes · {n}"
+      },
       "genre": "Labyrinthe de conte de fées",
       "card": "Aidez le Petit Chaperon rouge à éviter les loups.",
       "summary": "Ramassez les gâteaux de grand-mère dans la forêt. Retrouvez la solution des niveaux 1 à 11 en vidéo.",
@@ -144,6 +553,28 @@
       "description": "Suivez le Petit Chaperon rouge dans le labyrinthe. Voyez où vous arrêter pour tourner, ramasser les gâteaux et éviter les loups dans les 11 premiers niveaux."
     },
     "onet-master": {
+      "walkthrough": {
+        "title": "Quels objets peut-on relier ?",
+        "intro": "Reliez deux objets identiques par un chemin libre avec au plus deux angles droits. Ici les autres tuiles restent en place. Pouvez-vous relier les fraises en surbrillance ?",
+        "picker": "Exemples de trajets",
+        "two": "Deux virages",
+        "blocked": "Passage bloqué",
+        "three": "Trois virages",
+        "clearLabel": "Paire valide",
+        "clearTitle": "Trois segments, deux virages",
+        "clearAlt": "Trajet libre entre les fraises vers la droite, le bas et la droite.",
+        "clearText": "Sélectionnez les fraises. Depuis celle du haut, allez d’une case à droite, deux en bas et deux à droite. Les deux virages sont sur des cases vides.",
+        "blockedLabel": "Pas encore",
+        "blockedTitle": "Les pommes bloquent le chemin",
+        "blockedAlt": "Une croix rouge marque la plus haute des deux pommes qui gênent.",
+        "blockedText": "Associez la pomme marquée à celle juste en dessous. Deux virages suffisent alors pour relier les fraises.",
+        "longLabel": "Un virage de trop",
+        "longTitle": "Un chemin libre ne suffit pas",
+        "longAlt": "Droite, bas, droite et bas font trois virages.",
+        "longText": "Le tracé en pointillés tourne trois fois. Associez les avocats de la ligne centrale. Reliez ensuite les fraises en descendant, puis en allant à droite et de nouveau en bas.",
+        "tipTitle": "Partez de la fin.",
+        "tip": "Cherchez une ligne ou colonne libre que les deux tuiles peuvent atteindre en ligne droite. Reliez les extrémités à cet endroit."
+      },
       "genre": "Jeu de paires en ligne",
       "card": "Reliez les images identiques en deux virages maximum.",
       "summary": "Sur Poki, retrouvez les paires de fruits, de friandises et de pierres précieuses.",
@@ -181,6 +612,24 @@
       "description": "Faites se toucher par les côtés trois blocs de même couleur. Voyez où poser un seul carré bleu pour récupérer les deux gemmes violettes."
     },
     "domino-merge": {
+      "walkthrough": {
+        "title": "Créer une réaction en chaîne",
+        "intro": "Cherchez un vide où un seul coup déclenche deux fusions. Imaginez un cinq au-dessus et un autre en dessous du vide entre les quatre bleus de l’image.",
+        "dropLabel": "Votre coup",
+        "dropTitle": "Comblez le vide",
+        "dropAlt": "Un quatre entre deux quatre, avec un cinq au-dessus et un en dessous.",
+        "dropText": "Posez un quatre entre les deux bleus. Le dé en surbrillance complète une ligne de trois quatre qui vaut 12 points.",
+        "firstLabel": "Première fusion",
+        "firstTitle": "Les cinq s’alignent",
+        "firstAlt": "Trois cinq en colonne avec le nouveau au milieu.",
+        "firstText": "Les quatre donnent un cinq à l’endroit du dépôt. Les trois cinq fusionnent automatiquement pour 15 points de plus.",
+        "lastLabel": "Deuxième fusion",
+        "lastTitle": "Il reste un six",
+        "lastAlt": "Un six au centre entouré de huit cases vides.",
+        "lastText": "Le six reste au centre. Vous gagnez 27 points et avez trois cases libres de plus qu’avant le coup.",
+        "tipTitle": "Faut-il une ligne droite ?",
+        "tip": "Un L convient aussi. Chaque dé doit partager un côté avec un autre du groupe. Se toucher par un coin ne suffit pas."
+      },
       "genre": "Fusion de dés",
       "card": "Faites pivoter les paires de dés pour créer des réactions en chaîne.",
       "summary": "Fusionnez des dés identiques sur une grille de 5×5 pour obtenir des valeurs plus élevées.",
@@ -258,6 +707,26 @@
       "description": "Gardez le passage vers le centre ouvert et réunissez trois points rouges portant le chiffre 1. Deux coups suffisent pour obtenir un 3 bleu."
     },
     "numbers": {
+      "walkthrough": {
+        "title": "Repérer les paires entre les cases et les lignes",
+        "intro": "Cherchez deux nombres égaux ou dont la somme vaut 10. Si un nombre gêne, associez-le d’abord. Videz cette ligne en trois coups.",
+        "gap": "case vide",
+        "selected": "{n} sélectionné",
+        "move": "Coup {n}",
+        "clearTitle": "Dégagez le passage",
+        "clearText": "Le 3 et le 7 se touchent et font 10. Associez-les pour dégager le chemin entre le 4 et le 6.",
+        "gapTitle": "Traversez le vide",
+        "across": "Les croix indiquent les cases libres. Reliez le 4 et le 6 à travers le vide. Leur somme vaut 10.",
+        "equalTitle": "Associez les nombres égaux",
+        "equal": "Les deux 8 sont identiques. Associez-les pour vider la ligne.",
+        "otherTitle": "Deux paires faciles à manquer",
+        "breakTitle": "Entre deux lignes.",
+        "break": "Lisez de gauche à droite. Le 2 en fin de ligne et le 8 au début de la suivante sont voisins et font 10.",
+        "endsTitle": "Aux extrémités.",
+        "ends": "Le 7 et le 3 sont le premier et le dernier nombre encore présents. Ils forment une paire malgré les nombres entre eux.",
+        "tipTitle": "Avant d’ajouter des nombres,",
+        "tip": "cherchez une paire au-dessus et au-dessous de chaque nouveau vide. Sur Android, vérifiez aussi les diagonales."
+      },
       "genre": "Paires de chiffres",
       "card": "Trouvez des chiffres identiques ou dont la somme fait dix.",
       "summary": "Retirez deux 5 ou un 4 et un 6. Quelle paire vous permettra de continuer ?",
