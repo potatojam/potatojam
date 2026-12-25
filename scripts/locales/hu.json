@@ -596,6 +596,9 @@
       "genre": "Lapkapárosító játék",
       "card": "Kösd össze az egyforma lapkákat legfeljebb két kanyarral!",
       "summary": "Töltsd le az Onet Mastert Androidra, vagy játssz a böngésződben a Pokin! Kösd össze az egyforma lapkákat, hogy kiürítsd a táblát. A vonal legfeljebb kétszer fordulhat.",
+      "videoDescriptions": {
+        "PEZV0gyovEI": "Nézd meg, hogyan tüntetheted el mind a 18 párt az Onet Master első pályáján! Párosítsd a gyümölcsöket, a drágaköveket, a betűket és az édességeket, majd kösd össze a két aranycsillagot!"
+      },
       "steps": [
         "Koppints egy lapkára, majd egy másikra, amelyiken ugyanaz a kép látható. Elég a két végpontot kijelölnöd.",
         "A vonal nem haladhat át más lapkán. Mehet egyenesen, vagy kanyarodhat egyszer, legfeljebb kétszer derékszögben.",

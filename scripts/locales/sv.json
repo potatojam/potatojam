@@ -593,6 +593,9 @@
       "genre": "Para ihop brickor",
       "card": "Förbind likadana bilder med högst två svängar.",
       "summary": "Ladda ner Onet Master för Android eller spela i webbläsaren på Poki. Koppla ihop likadana brickor för att tömma spelplanen. Linjen får svänga högst två gånger.",
+      "videoDescriptions": {
+        "PEZV0gyovEI": "Se hur du tar bort alla 18 par på första nivån i Onet Master. Para ihop frukter, juveler, bokstäver och godisbitar. Avsluta med att koppla ihop de två guldstjärnorna."
+      },
       "steps": [
         "Tryck på två brickor med samma bild. Det räcker att välja linjens start- och slutpunkt.",
         "Linjen måste gå genom lediga rutor och får ha högst två räta vinklar.",

@@ -593,6 +593,9 @@
       "genre": "Jogo de ligar pares",
       "card": "Ligue figuras iguais com até duas curvas.",
       "summary": "Baixe Onet Master para Android ou jogue no navegador pelo Poki. Ligue as peças iguais para limpar o tabuleiro. A linha pode fazer no máximo duas curvas.",
+      "videoDescriptions": {
+        "PEZV0gyovEI": "Veja como eliminar os 18 pares da primeira fase de Onet Master. Forme pares de frutas, joias, letras e doces. Para terminar, ligue as duas estrelas douradas."
+      },
       "steps": [
         "Toque em uma peça e depois em outra igual. Só precisa escolher as duas pontas do caminho.",
         "O caminho precisa estar livre e pode ter até duas curvas de 90 graus.",

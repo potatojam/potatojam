@@ -593,6 +593,9 @@
       "genre": "Parejas de fichas",
       "card": "Une parejas de fichas con dos giros como máximo.",
       "summary": "Descarga Onet Master para Android o juega en Poki desde el navegador. Une las fichas iguales para despejar el tablero. La línea puede girar dos veces como máximo.",
+      "videoDescriptions": {
+        "PEZV0gyovEI": "Descubre cómo eliminar las 18 parejas del primer nivel de Onet Master. Empareja frutas, joyas, letras y dulces. Para terminar, une las dos estrellas doradas."
+      },
       "steps": [
         "Toca una ficha y luego otra con el mismo dibujo. Solo tienes que elegir los dos extremos.",
         "La línea no puede atravesar otras fichas. Puede ser recta o hacer uno o dos giros en ángulo recto.",

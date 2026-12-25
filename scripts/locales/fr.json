@@ -594,6 +594,9 @@
       "genre": "Jeu de paires",
       "card": "Reliez les images identiques en deux virages maximum.",
       "summary": "Téléchargez Onet Master sur Android ou jouez en ligne sur Poki. Reliez les tuiles identiques pour vider le plateau. La ligne peut faire deux virages au maximum.",
+      "videoDescriptions": {
+        "PEZV0gyovEI": "Découvrez comment éliminer les 18 paires du premier niveau d’Onet Master. Associez fruits, pierres précieuses, lettres et friandises, puis reliez les deux étoiles dorées pour vider le plateau."
+      },
       "steps": [
         "Touchez une tuile, puis une autre qui porte le même dessin. Il suffit de choisir les deux extrémités.",
         "Cherchez un chemin libre avec au plus deux angles droits.",

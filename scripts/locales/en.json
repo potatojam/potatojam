@@ -595,6 +595,9 @@
       "genre": "Onet tile matching",
       "card": "Connect matching tiles with a path that turns at most twice.",
       "summary": "Get Onet Master for Android or play in your browser on Poki. Connect matching tiles to clear the board. The line between them can turn at most twice.",
+      "videoDescriptions": {
+        "PEZV0gyovEI": "See how to clear all 18 pairs in level 1 of Onet Master. Match fruit, gems, letters and sweets, then connect the two gold stars to finish the board."
+      },
       "steps": [
         "Tap a tile, then tap another with the same picture. You only need to choose the endpoints.",
         "The path between them must stay clear of other tiles. It can go straight or turn a corner once or twice.",
