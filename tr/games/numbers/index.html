@@ -145,6 +145,7 @@
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://potatojam.com/tr/games/numbers/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Tüm oyunlar","item":"https://potatojam.com/tr/"},{"@type":"ListItem","position":2,"name":"Numbers","item":"https://potatojam.com/tr/games/numbers/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/tr/games/numbers/#game","url":"https://potatojam.com/tr/games/numbers/","name":"Numbers","description":"6’yı başka bir 6 ile mi, yoksa 4 ile mi eşleştirirsin? İkisi de olur. Tüm sayıları silmek için boşlukların ötesindeki çiftlere bak.","genre":"Sayı eşleştirme oyunu","image":"https://potatojam.com/img/optimized/numbers-1200.webp","screenshot":{"@type":"ImageObject","contentUrl":"https://potatojam.com/img/guides/numbers.webp","width":540,"height":960,"caption":"İki tane 5 her iki kurala da uyuyor. Hem eşitler hem de toplamları 10."},"applicationCategory":"GameApplication","gamePlatform":["Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://play.google.com/store/apps/details?id=com.potatojam.two.numbers\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/numbers"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/numbers"},"operatingSystem":["Android"],"installUrl":["https://play.google.com/store/apps/details?id=com.potatojam.two.numbers\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"Numbers: Brain Match Game - Gameplay Trailer","uploadDate":"2026-11-18T05:28:55-08:00","duration":"PT0M28S","description":"Numbers’ta aynı iki sayıyı veya toplamı 10 eden bir çifti seç. Önceki hamlelerden kalan boşlukların üzerinden yeni eşleşmeler bul.","url":"https://www.youtube.com/watch?v=w70mSlYvPuw","thumbnailUrl":"https://i.ytimg.com/vi/w70mSlYvPuw/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/w70mSlYvPuw"}]},{"@type":"WebPage","@id":"https://potatojam.com/tr/games/numbers/#webpage","url":"https://potatojam.com/tr/games/numbers/","name":"Numbers – Aynı sayıları veya toplamı 10 olanları bul | Potato Jam","description":"İki beşi ya da dört ile altıyı sil. Boş karelerin üzerinden hangi sayıları eşleştirebileceğini ve Android’de çapraz eşleşmenin nasıl çalıştığını gör.","inLanguage":"tr","isPartOf":{"@id":"https://potatojam.com/#website"},"mainEntity":{"@id":"https://potatojam.com/tr/games/numbers/#game"},"breadcrumb":{"@id":"https://potatojam.com/tr/games/numbers/#breadcrumb"}}]}</script>
     <link rel="stylesheet" href="/css/game.css">
+    <link rel="stylesheet" href="/css/walkthroughs.css">
     <style>
         .clip-icon {
             display: none;
@@ -388,6 +389,7 @@
                     <div class="example">
                         <h3>Çapraz duran iki tane 2 eşleşir mi?</h3>
                         <p>Android’de evet. Alt alta duran iki 5 ve yan yana duran 4 ile 6 da eşleşir. Hem Android’de hem Poki’de satırın son sayısıyla sonraki satırın ilk sayısı komşu sayılır.</p>
+                        <p><a href="#walkthrough">Boşluklar ve satırlar arasında çift bulma <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -396,6 +398,124 @@
                 </figure>
             </section>
 
+            <section id="walkthrough" class="walkthrough" aria-labelledby="walkthrough-title">
+                <header class="walk-head">
+                    <img src="/img/optimized/icon-numbers-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                    <div>
+                        <p>Numbers</p>
+                        <h2 id="walkthrough-title">Boşluklar ve satırlar arasında çift bulma</h2>
+                    </div>
+                </header>
+                <p class="walk-lead">Eşit veya toplamı 10 olan sayıları ara. Arada bir sayı varsa önce onu eşleştir. Bu satırı üç hamlede temizleyebilirsin.</p>
+                <div class="walk-grid number-steps">
+                    <div class="walk-panel">
+                        <p class="walk-label">1. hamle</p>
+                        <h3>Yolu aç</h3>
+                        <div class="number-row" role="img" aria-label="boş, 4, 3 seçili, 7 seçili, 6, 8, 8, boş, boş">
+                    <b></b>
+                    <b>4</b>
+                    <b class="number-pair">3</b>
+                    <b class="number-pair">7</b>
+                    <b>6</b>
+                    <b>8</b>
+                    <b>8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>3 ile 7 yan yana ve toplamları 10. Onları eşleştirip 4 ile 6 arasını aç.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">2. hamle</p>
+                        <h3>Boşluğu geç</h3>
+                        <div class="number-row" role="img" aria-label="boş, 4 seçili, boş, boş, 6 seçili, 8, 8, boş, boş">
+                    <b></b>
+                    <b class="number-pair">4</b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">6</b>
+                    <b>8</b>
+                    <b>8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>Çarpılar boş kareleri gösterir. Artık toplamı 10 olan 4 ile 6’yı boşluk üzerinden eşleştirebilirsin.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">3. hamle</p>
+                        <h3>Eşit sayıları bul</h3>
+                        <div class="number-row" role="img" aria-label="boş, boş, boş, boş, boş, 8 seçili, 8 seçili, boş, boş">
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">8</b>
+                    <b class="number-pair">8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>İki 8 eşittir. Satırı temizlemek için onları eşleştir.</p>
+                    </div>
+                </div>
+                <h3 class="walk-subhead">Gözden kaçan iki çift</h3>
+                <div class="walk-grid">
+                    <div class="number-trick">
+                        <div>
+                            <div class="number-row" role="img" aria-label="boş, 9, 3, boş, 5, boş, 1, boş, 2 seçili">
+                    <b></b>
+                    <b>9</b>
+                    <b>3</b>
+                    <b></b>
+                    <b>5</b>
+                    <b></b>
+                    <b>1</b>
+                    <b></b>
+                    <b class="number-pair">2</b>
+                </div>
+                            <div class="number-row" role="img" aria-label="8 seçili, boş, 4, 1, 6, boş, boş, 2, boş">
+                    <b class="number-pair">8</b>
+                    <b></b>
+                    <b>4</b>
+                    <b>1</b>
+                    <b>6</b>
+                    <b></b>
+                    <b></b>
+                    <b>2</b>
+                    <b></b>
+                </div>
+                        </div>
+                        <p><strong>Satır sonunda.</strong> Soldan sağa oku. Satır sonundaki 2 ile sonraki satırın başındaki 8 komşudur ve toplamları 10’dur.</p>
+                    </div>
+                    <div class="number-trick">
+                        <div>
+                            <div class="number-row" role="img" aria-label="7 seçili, boş, boş, 1, boş, 8, 4, boş, boş">
+                    <b class="number-pair">7</b>
+                    <b></b>
+                    <b></b>
+                    <b>1</b>
+                    <b></b>
+                    <b>8</b>
+                    <b>4</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                            <div class="number-row" role="img" aria-label="boş, boş, 9, 5, boş, boş, 3 seçili, boş, boş">
+                    <b></b>
+                    <b></b>
+                    <b>9</b>
+                    <b>5</b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">3</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        </div>
+                        <p><strong>İki uçta.</strong> 7 ve 3 kalan ilk ve son sayıdır. Arada başka sayılar olsa da eşleşirler.</p>
+                    </div>
+                </div>
+                <p class="walk-note"><strong>Yeni sayı eklemeden önce</strong> her yeni boşluğun üstünde ve altında çift ara. Android’de çaprazları da kontrol et.</p>
+            </section>
             <section class="related" aria-labelledby="related-title">
                 <h2 id="related-title">Diğer oyunlar</h2>
                 <div class="recommendations">

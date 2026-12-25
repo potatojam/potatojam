@@ -46,6 +46,239 @@
   "description": "Potato Jam’in eşleştirme, birleştirme ve kart oyunlarını keşfet. Poki’de tarayıcından oyna veya Android ve iPhone için oyunları incele.",
   "games": {
     "travel-merge": {
+      "walkthrough": {
+        "title": "Siparişlerdeki eşyaları nasıl yaparım?",
+        "intro": "Siparişteki resmi aşağıdaki gruplarda bul. Sayılar her sıradaki aşamaları gösterir. Sıradaki eşyayı yapmak için iki aynı eşyayı birleştir.",
+        "foodTitle": "İçecekler ve sandviçler",
+        "food": "Soğuk içeceklerin ilk adımı olan bardaklar için 4. seviye sepete dokun. Sandviçler açılınca 5. seviye sepet sosisli de verebilir. İki 4. seviye uzun sandviçten bir hamburger çıkar.",
+        "bagsTitle": "Çantalar ve şişme oyuncaklar",
+        "bags": "Çanta için 4. seviye motosiklete dokun. İki motosiklet mavi araba olur. Arabaya dokununca ilk oyuncak olan sarı ördek çıkabilir. İki kırmızı beyaz can simidi bir flamingo eder.",
+        "beachTitle": "Kovalar ve kumdan kaleler",
+        "beach": "4. seviye ayaklı kırmızı şemsiyeye dokun. Parçaları birleştirerek 5. seviye kürekli kovaya ulaş. Kale için kum almak üzere kovaya dokun. Son kullanımdan sonra kova kaybolur.",
+        "shellsTitle": "Deniz kabukları ve inci takılar",
+        "shells": "En az 4. seviye bir deniz kabuğunun yanında bir kare boş bırak. Hakkı kaldıkça inciler kendiliğinden çıkar. Tahta doluysa önce yer aç.",
+        "fridgeTitle": "Cheesecake, dondurma ve milkshake",
+        "fridge": "Cheesecake için 2. seviye buzdolabına dokun. 4. seviyede süt de verebilir. Süt paketlerini birleştirerek 8. seviye sürahi yap. Her dokunuşta dondurma veya milkshake çıkar. Sonunda sürahi yine 5. seviye süt kutusuna dönüşür.",
+        "tipTitle": "Yer mi az?",
+        "tip": "Siparişleri tek tek tamamla. Hamburger ve uzun sandviç gerekiyorsa bir sandviçi ayır, hamburger için iki tane daha yap.",
+        "stages": "{name} · Aşamalar",
+        "chains": {
+          "GA": {
+            "name": "Sepetler",
+            "items": [
+              "Hasır taban",
+              "Saplı sepet",
+              "Dalgalı kenarlı sepet",
+              "Kumaş astarlı sepet",
+              "Pembe fiyonklu açık sepet",
+              "Pembe fiyonklu kapaklı sepet",
+              "İki şişeli sepet",
+              "Ekmek ve portakallı sepet",
+              "Hamburger ve mavi rulolu sepet"
+            ]
+          },
+          "AA": {
+            "name": "Soğuk içecekler",
+            "items": [
+              "Bardak",
+              "Buzlu bardak",
+              "Limonlu su",
+              "Portakal suyu",
+              "Karpuz suyu",
+              "Pembe şemsiyeli çilekli içecek",
+              "Portakal dilimli orman meyvesi içeceği",
+              "Mor çiçekli kırmızı içecek",
+              "Portakal ve ananas",
+              "Narenciye dilimli yeşil içecek",
+              "Hindistan cevizi içeceği",
+              "Karpuz kâsesi",
+              "Ananaslı içecek"
+            ]
+          },
+          "AB": {
+            "name": "Sandviçler",
+            "items": [
+              "Sosisli",
+              "Hardallı sosisli",
+              "Marullu ekmek",
+              "Uzun sandviç",
+              "Hamburger",
+              "Patates kızartmalı hamburger"
+            ]
+          },
+          "GB": {
+            "name": "Araçlar",
+            "items": [
+              "Ayaklı scooter",
+              "Bisiklet",
+              "Motorlu scooter",
+              "Motosiklet",
+              "Mavi araba",
+              "Karavan çeken araba",
+              "Turuncu beyaz minibüs",
+              "Turuncu karavan",
+              "Tenteli kırmızı minibüs"
+            ]
+          },
+          "BA": {
+            "name": "Çantalar",
+            "items": [
+              "Mavi kese",
+              "Büzgülü çanta",
+              "Mavi el çantası",
+              "Klipsli cüzdan",
+              "Kapitone omuz çantası",
+              "Okul çantası",
+              "Spor çantası",
+              "Seyahat çantası",
+              "Valiz",
+              "Tekerlekli valiz",
+              "Valiz takımı"
+            ]
+          },
+          "BB": {
+            "name": "Şişme oyuncaklar",
+            "items": [
+              "Sarı ördek",
+              "Sarı simit",
+              "Kırmızı beyaz can simidi",
+              "Flamingo",
+              "Tek boynuzlu at",
+              "Deniz yatağı",
+              "Şişme şezlong",
+              "Tenteli turuncu simit",
+              "Tenteli pembe simit"
+            ]
+          },
+          "GC": {
+            "name": "Plaj eşyaları",
+            "items": [
+              "Kırık şemsiye",
+              "Plaj şemsiyesi",
+              "Yuvarlak sarı şemsiye",
+              "Ayaklı kırmızı şemsiye",
+              "Plaj sandalyesi",
+              "Çizgili sandalye",
+              "Yatabilen sandalye",
+              "Minderli şezlong",
+              "İçecekli şezlong"
+            ]
+          },
+          "CG": {
+            "name": "Kum kovaları",
+            "items": [
+              "Kova parçaları",
+              "Kırmızı kova",
+              "Saplı kova",
+              "Kum dolu kova",
+              "Kürekli kova"
+            ]
+          },
+          "CA": {
+            "name": "Kumdan kaleler",
+            "items": [
+              "Kum yığını",
+              "Kumdan kule",
+              "Küçük kule",
+              "Küçük kale",
+              "Denizyıldızlı yüksek kule",
+              "Kabuk ve denizyıldızlı iki kule",
+              "Kabuklar ve denizyıldızlı üç kule",
+              "Mavi çatılı kale",
+              "Sahil sarayı"
+            ]
+          },
+          "GD": {
+            "name": "Deniz kabukları",
+            "items": [
+              "Fosil",
+              "Küçük mavi kabuk",
+              "Deniz tarağı",
+              "Pembe kabuk",
+              "Spiral kabuk",
+              "Pembe deniz salyangozu",
+              "Sivri kabuk",
+              "Dikenli kabuk",
+              "İncili yarı açık istiridye",
+              "İncili açık istiridye"
+            ]
+          },
+          "DA": {
+            "name": "İnciler",
+            "items": [
+              "İnci",
+              "Yüzük",
+              "Çivili küpe",
+              "Sallantılı küpe",
+              "Üç incili altın bilezik",
+              "İnci dizisi",
+              "Kat kat inciler",
+              "İnci kolye",
+              "İnci taç"
+            ]
+          },
+          "GE": {
+            "name": "Buzdolapları",
+            "items": [
+              "Örümcek ağlı boş dolap",
+              "Kapağı gevşek dolap",
+              "Mini buzdolabı",
+              "Mavi rozetli mini dolap",
+              "Dondurucu bölmeli dolap",
+              "Çift kapılı dolap",
+              "Su sebilli dolap",
+              "Açık dolap",
+              "Dolu dolap"
+            ]
+          },
+          "EA": {
+            "name": "Cheesecake",
+            "items": [
+              "Sade dilim",
+              "Katlı dilim",
+              "Yaban mersinli dilim",
+              "Küçük yaban mersinli pasta",
+              "Katlı yaban mersinli pasta",
+              "Bütün yaban mersinli cheesecake"
+            ]
+          },
+          "EG": {
+            "name": "Süt",
+            "items": [
+              "Yırtık poşet",
+              "Üçgen poşet",
+              "Açık kutu",
+              "Pipetli kutu",
+              "Süt kutusu",
+              "Şişe",
+              "İki şişe",
+              "Sürahi"
+            ]
+          },
+          "EB": {
+            "name": "Dondurma",
+            "items": [
+              "Vanilyalı top",
+              "Çizgili top",
+              "Soslu top",
+              "İki top",
+              "Kirazlı kup",
+              "Orman meyveli kup"
+            ]
+          },
+          "EC": {
+            "name": "Milkshake",
+            "items": [
+              "Süt bardağı",
+              "Pipetli bardak",
+              "Çizgili bardak",
+              "Kremalı milkshake",
+              "Çilekli milkshake",
+              "Gofretli milkshake"
+            ]
+          }
+        }
+      },
       "genre": "Adada eşya birleştirme oyunu",
       "card": "Atıştırmalıkları birleştir, adayı keşfet.",
       "summary": "Piknik sepetini aç ve tatilcilerin siparişlerini hazırla. Yiyecekleri ve plaj eşyalarını birleştirerek bir sonraki durağın için para kazan.",
@@ -64,6 +297,133 @@
       "description": "Piknik sepetini aç ve gezginlerin siparişlerini hazırla. Hamburgerle içeceği ne zaman verirsen 60 altın kazanıp iki kareyi boşaltabileceğini gör."
     },
     "merge-summer": {
+      "walkthrough": {
+        "title": "Kafe tarifleri ve birleştirme sıraları",
+        "intro": "Siparişteki resmi bul. Her sıra bir ürünün nasıl değiştiğini gösterir. Sonraki aşamaya geçmek için aynı üründen iki tane birleştir.",
+        "stage": "Waffle · 4. aşama",
+        "question": "Kaç waffle gerekiyor?",
+        "recipe": "İki muzlu waffle bir pembe waffle eder. Sekiz sade waffle ile dört reçelli, onlarla da iki muzlu waffle yap. Son ikisini birleştir.",
+        "extras": "Çiçekler, paralar ve biletler",
+        "gifts": "Çiçeklere başlamak için hediyeleri aç. Para ve bilet sıraları daha kısadır.",
+        "tipTitle": "Hangi düğmeye dokunayım?",
+        "tip": "Normal kafede kahve demliği waffle ve kahve, pasta standı pasta ve dondurma, sandviç ise sandviç ve kokteyl verir. Oynadıkça yeni malzemeler açılır.",
+        "stages": "{name} · Aşamalar",
+        "chains": {
+          "A": {
+            "name": "Waffle",
+            "items": [
+              "Sade waffle",
+              "Reçelli",
+              "Muzlu",
+              "Pembe kremalı",
+              "Çikolatalı kremalı",
+              "Karamelli waffle yığını",
+              "Kivili waffle yığını",
+              "Kivi ve kremalı yığın",
+              "Çikolata soslu yığın",
+              "Orman meyveli yığın",
+              "Dondurmalı waffle kulesi"
+            ]
+          },
+          "B": {
+            "name": "Kahve",
+            "items": [
+              "Kahve çekirdekleri",
+              "Espresso",
+              "Sade kahve",
+              "Sütlü",
+              "Köpüklü",
+              "Çizgili pipetli uzun bardak",
+              "Kremalı ve çilekli",
+              "Çikolatalı"
+            ]
+          },
+          "C": {
+            "name": "Dondurma",
+            "items": [
+              "Buz küpü",
+              "Burgu buzlu çubuk",
+              "Çubukta vanilyalı",
+              "Çikolata kaplı çubuk",
+              "Çikolata soslu külah",
+              "Meyve soslu külah",
+              "Çilek ve gofretli külah",
+              "Şekerlemeli ve lolipoplu külah"
+            ]
+          },
+          "D": {
+            "name": "Pastalar",
+            "items": [
+              "Kek hamuru",
+              "Kurabiye yığını",
+              "Muffin",
+              "Kremalı küçük kek",
+              "Çilekli pasta",
+              "Mumlu kırmızı pasta",
+              "Mor katlı pasta",
+              "Pembe kutlama pastası"
+            ]
+          },
+          "E": {
+            "name": "Sandviçler",
+            "items": [
+              "Kızarmış ekmek",
+              "Marullu",
+              "Domatesli",
+              "Peynirli",
+              "Jambonlu",
+              "Salatalıklı",
+              "Yumurtalı",
+              "Kulüp sandviç"
+            ]
+          },
+          "F": {
+            "name": "Kokteyller",
+            "items": [
+              "Limon",
+              "Limonata",
+              "Portakallı içecek",
+              "Koyu renk incili narenciye içeceği",
+              "Misket limonu, kiraz ve çikolata sosu",
+              "Tropik kokteyl",
+              "Pembe kokteyl"
+            ]
+          },
+          "M": {
+            "name": "Çiçekler",
+            "items": [
+              "Tohumlar",
+              "Filiz",
+              "Fide",
+              "Kare saksıda pembe tomurcuk",
+              "Yuvarlak saksıda pembe ve mor tomurcuklar",
+              "Pembe ve sarı çiçekler",
+              "Pembe, sarı ve mor çiçekler",
+              "Kırmızı saksıda sarı çiçekler",
+              "Büyük karışık buket",
+              "Çiçekler arasında beyaz kuş"
+            ]
+          },
+          "K": {
+            "name": "Paralar",
+            "items": [
+              "Bir para",
+              "İki para",
+              "Üç para",
+              "Dört para",
+              "Para yığını"
+            ]
+          },
+          "U": {
+            "name": "Biletler",
+            "items": [
+              "Bilet parçaları",
+              "Kırmızı bilet",
+              "Mor video bileti"
+            ]
+          }
+        }
+      },
       "genre": "Sahil kafesinde tatlı birleştirme",
       "card": "Waffle ve dondurma yap, kafeni büyüt.",
       "summary": "İki reçelli waffle’ı birleştirip muzlu waffle yap. Müşterilerin siparişlerini tamamla, kazandığın parayla mutfakta yer aç.",
@@ -85,6 +445,24 @@
       "description": "İki waffle’ı birleştirip yeni bir tatlı hazırla. Kafede bir kare daha açmak için önce hangi siparişi tamamlaman gerektiğini öğren."
     },
     "king-of-mahjong": {
+      "walkthrough": {
+        "title": "Çift başına daha çok yıldız kazanma",
+        "intro": "Calendar modunda normal bir çift, yolun her karesi için bir yıldız verir. İki mücevheri ve boş kareleri say. Her köşeyi bir kez say.",
+        "nearScore": "2 yıldız",
+        "nearTitle": "Yan yana",
+        "nearAlt": "Orta sırada iki komşu kırmızı mücevher.",
+        "nearText": "Mücevherler birbirine değer. Yalnızca bulundukları iki kare sayılır.",
+        "gapScore": "3 yıldız",
+        "gapTitle": "Bir boş kare",
+        "gapAlt": "Kırmızı mücevherlerin arasında bir boş kare.",
+        "gapText": "Boşluk bir yıldız ekler. Yakındaki bir çifti kaldırınca böyle kısa yolları ara.",
+        "longScore": "7 yıldız",
+        "longTitle": "İki köşe",
+        "longAlt": "Sol üstten iki sağa, iki aşağı ve iki sağa giderek sağ alta ulaşılır.",
+        "longText": "Kırmızıdan iki kare sağa, iki aşağı ve iki sağa git. Beş boş kare ve iki mücevher eder.",
+        "tipTitle": "Önce hangi çift?",
+        "tip": "Yakın bir çift geçit açıyorsa onu kaldır. Sonra karşılıklı aynı mücevherleri ara. Marathon modunda uzun yollar ek can çubuğunu da doldurur."
+      },
       "genre": "Mücevher eşleştirme oyunu",
       "card": "Uzak taşları eşleştir, daha çok yıldız topla.",
       "summary": "Aynı iki mücevheri en fazla iki dönüşle birleştir. Yol ne kadar uzunsa o kadar çok yıldız kazanırsın.",
@@ -106,6 +484,18 @@
       "description": "Kırmızı mücevherleri en fazla iki dönüşle bağla. Daha uzun bir yolun nasıl fazladan yıldız kazandırdığını gör ve günlük bulmacayı dene."
     },
     "market-sort": {
+      "walkthrough": {
+        "title": "Dolu tahtada yer açma ipuçları",
+        "intro": "Grubu taşımadan önce ne kadar yer gerektiğine ve neyin açılacağına bak. Bu üç yöntemi dene.",
+        "kiwiTitle": "Sonraki çifti hazırla",
+        "kiwi": "İki kutunun önünde de kivi varsa arkalarına bak. Hemen eşleştirebileceğin bir ürünü açığa çıkaran kiviyi taşı.",
+        "plumTitle": "Boş yerleri say",
+        "plum": "İki erik çileği kapatıyorsa tek boşluğa yalnızca bir erik sığar. Boş bir kutu veya önünde erik olan ve ikisine de yer bulunan bir kutu ara.",
+        "orangeTitle": "Bir kutuyu boşalt",
+        "orange": "Dörder gözlü iki kutuda ikişer portakal varsa çiftleri birleştir. Bir kutu dolar, diğeri boşalır.",
+        "undoTitle": "Geri alırsam ürün yine gizlenir mi?",
+        "undo": "Hayır. Android’de özel siparişlerde arkayı görmek için ön grubu taşı. Sıkışırsan hamleyi geri al. Grup geri döner ama açılan ürün görünür kalır."
+      },
       "genre": "Market ürünlerini ayırma oyunu",
       "card": "Her kutuya tek çeşit ürün yerleştir.",
       "summary": "Raftaki meyveleri ve diğer ürünleri kutulara ayır. Poki’de indirmeden tarayıcında oyna veya Android uygulamasını edin.",
@@ -127,6 +517,25 @@
       "description": "Poki’de tarayıcıdan oyna veya Android sürümünü indir. Çilekleri bir kutuda toplayarak boş kutuyu bir sonraki hamleye nasıl saklayacağını öğren."
     },
     "bring-me-cakes": {
+      "walkthrough": {
+        "title": "1–11. seviyeler için ipuçları ve çözümler",
+        "intro": "1. bölümdeki seviyeyi yeniden başlat. Her ok için bir kez kaydır ve Kırmızı Başlıklı Kız’ın durmasını bekle. Tahta enine uzunsa haritaları ve okları döndürmek için {landscape} seçeneğini işaretle.",
+        "landscape": "Yatay tahta",
+        "mobile": "Mobil",
+        "level": "{n}. seviye",
+        "first": "Önce {dir} kaydır",
+        "right": "sağa",
+        "up": "yukarı",
+        "left": "sola",
+        "down": "aşağı",
+        "three": "Üç hamlede çıkışa ulaşırsın.",
+        "question": "Sadece ilk hamleyi mi görmek istiyorsun?",
+        "help": "Tüm yolu görmek için seviyeyi aç. 6–11. seviyelerde haritada kahverengi düğmeyi seçtiysen Normal, kemikli kırmızı düğmeyi seçtiysen Zor yolunu izle.",
+        "regular": "Normal",
+        "hard": "Zor",
+        "start": "Başlangıç",
+        "swipes": "{n} hamle"
+      },
       "genre": "Ormanda kaydırmalı bulmaca",
       "card": "Kurtlardan kaç, pastaları büyükanneye götür.",
       "summary": "Kırmızı Başlıklı Kız bir engele çarpana kadar kayıyor. Ormandaki pastaları toplayıp kurtlara yakalanmadan çıkışa ulaşabilir misin?",
@@ -149,6 +558,28 @@
       "description": "Kırmızı Başlıklı Kız ile ilk 11 bölümü geç. Ağaçların önünde durup yön değiştirerek pastaları nasıl toplayacağını ve kurtlardan nasıl kaçacağını izle."
     },
     "onet-master": {
+      "walkthrough": {
+        "title": "Hangi nesneleri bağlayabilirsin?",
+        "intro": "Aynı iki nesneyi en fazla iki dik açılı dönüş yapan açık bir yolla bağla. Burada diğer taşlar yerinde kalır. İşaretli çilekleri bağlayabilir misin?",
+        "picker": "Bağlantı örnekleri",
+        "two": "İki dönüş",
+        "blocked": "Yol kapalı",
+        "three": "Üç dönüş",
+        "clearLabel": "Geçerli çift",
+        "clearTitle": "Üç çizgi, iki dönüş",
+        "clearAlt": "Çilekler arasında sağa, aşağı ve sağa giden açık yol.",
+        "clearText": "İki çileği seç. Üsttekinden bir kare sağa, iki aşağı ve iki sağa git. İki dönüş de boş karelerde.",
+        "blockedLabel": "Henüz olmaz",
+        "blockedTitle": "Elmalar yolu kapatıyor",
+        "blockedAlt": "Kırmızı çarpı yolu kapatan iki elmanın üsttekini gösterir.",
+        "blockedText": "İşaretli elmayı hemen altındakiyle eşleştir. Artık çilekleri iki dönüşle bağlayabilirsin.",
+        "longLabel": "Bir dönüş fazla",
+        "longTitle": "Açık yol yetmeyebilir",
+        "longAlt": "Sağa, aşağı, sağa ve aşağı gitmek üç dönüş gerektirir.",
+        "longText": "Kesik çizgi üç kez döner. Önce orta sıradaki avokadoları eşleştir. Sonra aşağı, sağa ve aşağı giderek çilekleri bağla.",
+        "tipTitle": "Sondan başla.",
+        "tip": "İki taşın da düz bir çizgiyle ulaşabileceği boş bir satır veya sütun bul. Uçları orada birleştir."
+      },
       "genre": "Meyve ve şeker eşleştirme",
       "card": "Aynı meyveleri en fazla iki dönüşle bağla.",
       "summary": "Poki’de meyveleri, şekerleri ve mücevherleri eşleştirerek tüm taşları kaldır. İki çileğin arasındaki yolu görebiliyor musun?",
@@ -188,6 +619,24 @@
       "description": "Aynı renkte en az üç bloğu kenarları değecek şekilde yerleştir. İki mor mücevheri birden almak için mavi kareyi nereye koyacağını gör."
     },
     "domino-merge": {
+      "walkthrough": {
+        "title": "Zincirleme tepki nasıl başlatılır?",
+        "intro": "Bir hamlede iki birleşme sağlayan bir boşluk ara. Resimdeki mavi dörtlerin arasındaki boşluğun üstünde ve altında birer beş olduğunu düşün.",
+        "dropLabel": "Hamlen",
+        "dropTitle": "Boşluğu doldur",
+        "dropAlt": "İki dört arasında bir dört, üstte ve altta birer beş.",
+        "dropText": "İki mavinin arasına bir dört koy. İşaretli zar üç dörtlük sırayı tamamlar ve 12 puan kazandırır.",
+        "firstLabel": "İlk birleşme",
+        "firstTitle": "Beşler sıralanır",
+        "firstAlt": "Bir sütunda üç beş, yenisi ortada.",
+        "firstText": "Dörtler zarı bıraktığın yerde bir beşe dönüşür. Üç beş kendiliğinden birleşir ve 15 puan daha verir.",
+        "lastLabel": "İkinci birleşme",
+        "lastTitle": "Bir altı kalır",
+        "lastAlt": "Ortada bir altı ve çevresinde sekiz boş kare.",
+        "lastText": "Altı ortada kalır. 27 puan kazanırsın ve hamle öncesine göre üç boş karen daha olur.",
+        "tipTitle": "Düz sıra şart mı?",
+        "tip": "L şekli de olur. Her zar gruptaki başka bir zarla bir kenar paylaşmalı. Sadece köşeden değmek yetmez."
+      },
       "genre": "Zar birleştirme oyunu",
       "card": "Domino taşlarını döndür, zincirleme eşleşmeler yap.",
       "summary": "5×5’lik alanda aynı sayıyı gösteren zarları birleştir. İyi bir hamleyle dörtten altıya çıkabilirsin.",
@@ -267,6 +716,26 @@
       "description": "Ortaya giden yolu açık bırakıp üzerinde 1 yazan üç kırmızı noktayı birleştir. İki hamlede sarı 2 ve ardından mavi 3 oluştur."
     },
     "numbers": {
+      "walkthrough": {
+        "title": "Boşluklar ve satırlar arasında çift bulma",
+        "intro": "Eşit veya toplamı 10 olan sayıları ara. Arada bir sayı varsa önce onu eşleştir. Bu satırı üç hamlede temizleyebilirsin.",
+        "gap": "boş",
+        "selected": "{n} seçili",
+        "move": "{n}. hamle",
+        "clearTitle": "Yolu aç",
+        "clearText": "3 ile 7 yan yana ve toplamları 10. Onları eşleştirip 4 ile 6 arasını aç.",
+        "gapTitle": "Boşluğu geç",
+        "across": "Çarpılar boş kareleri gösterir. Artık toplamı 10 olan 4 ile 6’yı boşluk üzerinden eşleştirebilirsin.",
+        "equalTitle": "Eşit sayıları bul",
+        "equal": "İki 8 eşittir. Satırı temizlemek için onları eşleştir.",
+        "otherTitle": "Gözden kaçan iki çift",
+        "breakTitle": "Satır sonunda.",
+        "break": "Soldan sağa oku. Satır sonundaki 2 ile sonraki satırın başındaki 8 komşudur ve toplamları 10’dur.",
+        "endsTitle": "İki uçta.",
+        "ends": "7 ve 3 kalan ilk ve son sayıdır. Arada başka sayılar olsa da eşleşirler.",
+        "tipTitle": "Yeni sayı eklemeden önce",
+        "tip": "her yeni boşluğun üstünde ve altında çift ara. Android’de çaprazları da kontrol et."
+      },
       "genre": "Sayı eşleştirme oyunu",
       "card": "Eşit sayıları veya toplamı 10 olan çiftleri bul.",
       "summary": "6’yı başka bir 6 ile mi, yoksa 4 ile mi eşleştirirsin? İkisi de olur. Tüm sayıları silmek için boşlukların ötesindeki çiftlere bak.",
