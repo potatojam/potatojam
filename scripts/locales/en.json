@@ -83,7 +83,7 @@
       "question": "How can I open a space sooner?",
       "example": [
         "You have 145 coins and the patch at the top costs 150. The customer on the right is ready to pay 12. Serve her first and you’ll have 157 coins, enough to open that patch.",
-        "There’s also a 15-coin patch on the left. If one extra space will get the kitchen moving again, you can open that one right away."
+        "You can already afford the 15-coin patch on the left. If you uncover a locked item, drag an identical item onto it to unlock it."
       ],
       "alt": "A Merge Summer board with 145 coins, a finished order worth 12 and a locked square priced at 150.",
       "caption": "Compare the price on each green square with the coins above the counter.",
