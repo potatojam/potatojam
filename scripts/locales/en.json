@@ -211,6 +211,7 @@
       "teaser": "Fit colorful shapes together on a grid."
     },
     "domino-merge": {
+      "walkthrough": "How one four turns into a six",
       "genre": "Dice merge puzzle",
       "card": "Rotate dominoes and match three dice to make a bigger number.",
       "summary": "You have 25 spaces, two blue fours and just the die you need. Place it well and a single move can start a whole chain of merges.",
