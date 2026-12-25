@@ -214,7 +214,7 @@
       "walkthrough": "How to set up a chain reaction",
       "genre": "Dice merge puzzle",
       "card": "Rotate dominoes and match three dice to make a bigger number.",
-      "summary": "In Domino Merge!, place dice on a 5×5 board to connect groups of three or more. Plan where the next die will appear and one move can set off a chain of merges.",
+      "summary": "Place dice on a 5×5 board to connect three or more of the same number. Rotate a domino to put each die where it can start a chain of merges.",
       "videoDescriptions": {
         "b4sczb-Lhhg": "In Domino Merge!, three 4s merge into a 5. If that new die touches two more 5s, the same move can make a 6. Rotate the domino before you place it to set up a chain reaction."
       },
@@ -226,7 +226,7 @@
       "question": "Where should I place a die?",
       "example": [
         "In the picture, drop the blue four into the gap between the other two fours. All three merge into a five in the center. The squares above and below it are empty, so the move ends there.",
-        "For a domino, try both orientations before you drop it. Look for a spot where the upgraded die will touch two more dice of its new value."
+        "Tap a domino twice to swap the positions of its two dice. This lets you keep the same two squares while choosing which die goes into the gap."
       ],
       "alt": "A blue four being dragged into the gap between two other fours in the middle row of the board.",
       "caption": "The center square connects both blue dice at once.",
