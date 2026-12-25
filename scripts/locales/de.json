@@ -47,14 +47,14 @@
   "games": {
     "travel-merge": {
       "walkthrough": {
-        "title": "Wie stelle ich Artikel für Bestellungen her?",
+        "title": "Wie bekomme ich die Artikel für eine Bestellung?",
         "intro": "Suche das Bild aus der Bestellung in den Gruppen. Die Zahlen zeigen die Stufen jeder Reihe. Kombiniere zwei gleiche Artikel für die nächste Stufe.",
         "foodTitle": "Getränke und Sandwiches",
-        "food": "Tippe auf den Korb der Stufe 4 für Gläser, mit denen die Kaltgetränke beginnen. Sobald du Sandwiches freischaltest, kann der Korb der Stufe 5 auch Hotdogs liefern. Zwei Baguettes der Stufe 4 ergeben einen Burger.",
-        "bagsTitle": "Taschen und Schwimmtiere",
-        "bags": "Tippe für Taschen auf das Motorrad der Stufe 4. Zwei Motorräder ergeben ein blaues Auto. Beim Antippen kann es eine gelbe Ente liefern, das erste Schwimmtier. Zwei rot-weiße Rettungsringe ergeben einen Flamingo.",
+        "food": "Tippe auf den Korb der Stufe 4, um Gläser zu bekommen. Damit beginnt die Reihe der Kaltgetränke. Sobald du Sandwiches freigeschaltet hast, kann ein Korb der Stufe 5 auch Hotdogs liefern. Zwei belegte Baguettes der Stufe 4 ergeben einen Burger.",
+        "bagsTitle": "Taschen und Schwimmhilfen",
+        "bags": "Tippe für Taschen auf das Motorrad der Stufe 4. Kombiniere zwei Motorräder zu einem blauen Auto. Wenn du darauf tippst, bekommst du mit etwas Glück eine gelbe Ente, die erste Schwimmhilfe. Zwei rot-weiße Rettungsringe ergeben einen Flamingo.",
         "beachTitle": "Eimer und Sandburgen",
-        "beach": "Tippe auf den roten Schirm mit Ständer auf Stufe 4. Kombiniere die Teile bis zum Eimer mit Schaufel auf Stufe 5. Tippe für Sand auf den Eimer und baue Burgen. Nach dem letzten Einsatz verschwindet er.",
+        "beach": "Tippe auf den roten Sonnenschirm mit Ständer auf Stufe 4, um Eimerteile zu bekommen. Füge sie zusammen, bis du auf Stufe 5 einen Eimer mit Schaufel hast. Tippe auf den Eimer, um Sand für deine Burgen zu bekommen. Nach der letzten Nutzung verschwindet er.",
         "shellsTitle": "Muscheln und Perlenschmuck",
         "shells": "Halte neben einer Muschel ab Stufe 4 ein Feld frei. Solange sie Ladungen hat, erscheinen von selbst Perlen. Ist das Brett voll, schaffe zuerst Platz.",
         "fridgeTitle": "Käsekuchen, Eis und Milchshakes",
@@ -235,7 +235,7 @@
             "name": "Käsekuchen",
             "items": [
               "Einfaches Stück",
-              "Schichtstück",
+              "Stück mit mehreren Schichten",
               "Stück mit Blaubeeren",
               "Kleiner Blaubeerkuchen",
               "Blaubeer-Schichttorte",
@@ -288,12 +288,14 @@
         "Liefere die fertige Bestellung aus."
       ],
       "example": [
-        "Gib der Reisenden mit Brille den Burger und das Getränk. So bekommst du 60 Münzen und zwei freie Felder."
+        "Gib der Reisenden mit Brille den Burger und das Getränk. So bekommst du 60 Münzen und zwei freie Felder.",
+        "Für den Reisenden links ist der Flamingo schon da, die Tasche fehlt noch. Heb den Flamingo auf und kümmere dich zuerst um das Gepäck."
       ],
       "alt": "Burger und Getränk sind grün abgehakt.",
-      "caption": "Hebe den rosa Flamingo für den Auftrag links auf.",
+      "caption": "Die grünen Häkchen zeigen, was du schon hast. Die mittlere Bestellung ist fertig.",
       "title": "Travel Merge – Zutaten fürs Picknick kombinieren | Potato Jam",
-      "description": "Erfülle die Wünsche deiner Inselgäste auf Poki. Sieh dir an, wann dir ein Burger und ein Getränk 60 Münzen und zwei freie Felder bringen."
+      "description": "Erfülle die Wünsche deiner Inselgäste auf Poki. Sieh dir an, wann dir ein Burger und ein Getränk 60 Münzen und zwei freie Felder bringen.",
+      "question": "Soll ich den Burger servieren oder mit einem zweiten kombinieren?"
     },
     "merge-summer": {
       "walkthrough": {
@@ -305,7 +307,7 @@
         "extras": "Blumen, Münzen und Tickets",
         "gifts": "Öffne Geschenke für die Blumenreihe. Münzen und Tickets haben kürzere Reihen.",
         "tipTitle": "Welche Taste brauche ich?",
-        "tip": "Im normalen Café liefert die Kaffeekanne Waffeln und Kaffee, der Tortenständer Kuchen und Eis und das Sandwich belegte Brote und Cocktails. Beim Spielen schaltest du weitere Zutaten frei.",
+        "tip": "Im normalen Café tippst du für Waffeln und Kaffee auf die Kaffeekanne, für Kuchen und Eis auf den Tortenständer und für Sandwiches und Cocktails auf das Sandwich. Im Laufe des Spiels schaltest du weitere Zutaten frei.",
         "stages": "{name} · Stufen",
         "chains": {
           "A": {
@@ -435,12 +437,14 @@
         "Serviere die Bestellung und entferne mit den Münzen Pflanzen."
       ],
       "example": [
-        "Du hast 145 Münzen und bekommst rechts weitere 12. Mit 157 kannst du das Feld für 150 oben freischalten."
+        "Du hast 145 Münzen und bekommst rechts weitere 12. Mit 157 kannst du das Feld für 150 oben freischalten.",
+        "Das Feld links kannst du schon jetzt für 15 Münzen öffnen. Kommt ein gesperrter Gegenstand zum Vorschein, zieh einen gleichen darauf, um ihn freizuschalten."
       ],
       "alt": "Eine fertige Bestellung für 12 Münzen und ein gesperrtes Feld für 150.",
-      "caption": "Links gibt es ein günstigeres Feld für 15 Münzen.",
+      "caption": "Vergleiche die Preise auf den grünen Feldern mit dem Münzstand über der Theke.",
       "title": "Merge Summer – Mehr Platz für Desserts im Strandcafé | Potato Jam",
-      "description": "Aus zwei Waffeln wird eine neue Leckerei. Finde heraus, welche Bestellung du zuerst servieren kannst, um Platz in deinem Café zu schaffen."
+      "description": "Aus zwei Waffeln wird eine neue Leckerei. Finde heraus, welche Bestellung du zuerst servieren kannst, um Platz in deinem Café zu schaffen.",
+      "question": "Wie schaffe ich schnell Platz?"
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -453,7 +457,7 @@
         "gapScore": "3 Sterne",
         "gapTitle": "Eine Lücke",
         "gapAlt": "Ein freies Feld zwischen roten Juwelen.",
-        "gapText": "Die Lücke bringt einen Stern mehr. Achte auf solche Wege, wenn ein Paar daneben Platz schafft.",
+        "gapText": "Die Lücke bringt einen Stern mehr. Achte auf solche Verbindungen, wenn du in der Nähe ein Paar entfernt hast.",
         "longScore": "7 Sterne",
         "longTitle": "Zwei Ecken",
         "longAlt": "Von links oben zwei nach rechts, zwei nach unten und zwei nach rechts zum Juwel rechts unten.",
@@ -473,12 +477,14 @@
         "Entferne alle Paare."
       ],
       "example": [
-        "Gehe vom oberen roten Stein nach unten, nach links und wieder nach unten zum zweiten Stein."
+        "Gehe vom oberen roten Stein nach unten, nach links und wieder nach unten zum zweiten Stein.",
+        "Schau auch auf die andere Seite des Felds. Öffnet ein nahes Paar einen langen Durchgang, entferne es zuerst. Oft kannst du den freien Weg gleich mehrmals nutzen."
       ],
       "alt": "Eine Sternenspur verbindet zwei rote Edelsteine.",
-      "caption": "Ein Paar dicht beieinanderliegender Steine kann einen langen Weg öffnen.",
+      "caption": "Die freie Reihe in der Mitte macht einen langen Weg mit nur zwei Kurven möglich.",
       "title": "King of Mahjong – Steine verbinden und Sterne sammeln | Potato Jam",
-      "description": "Wie verdienst du mit einem längeren Weg mehr Sterne? Verbinde zwei rote Edelsteine mit höchstens zwei Knicken und probiere das Tagesrätsel aus."
+      "description": "Wie verdienst du mit einem längeren Weg mehr Sterne? Verbinde zwei rote Edelsteine mit höchstens zwei Knicken und probiere das Tagesrätsel aus.",
+      "question": "Wie sammle ich mehr Sterne?"
     },
     "market-sort": {
       "walkthrough": {
@@ -487,10 +493,10 @@
         "kiwiTitle": "Bereite das nächste Paar vor",
         "kiwi": "Liegen in zwei Kisten vorne Kiwis, schau dahinter. Verschiebe die Kiwi, die einen sofort passenden Artikel freilegt.",
         "plumTitle": "Zähle die freien Plätze",
-        "plum": "Vor einer Erdbeere liegen zwei Pflaumen. Auf einen freien Platz passt nur eine. Suche eine leere Kiste oder eine mit einer Pflaume vorne und Platz für beide.",
+        "plum": "Liegen zwei Pflaumen vor einer Erdbeere und ist nur ein Platz frei, kannst du nur eine Pflaume verschieben. Suche eine leere Kiste oder eine mit einer Pflaume vorn und Platz für beide.",
         "orangeTitle": "Leere eine ganze Kiste",
         "orange": "Enthalten zwei Viererkisten je zwei Orangen, lege beide Paare zusammen. Eine Kiste ist voll und die andere frei.",
-        "undoTitle": "Verdeckt Rückgängig den Artikel wieder?",
+        "undoTitle": "Wird die Ware wieder verdeckt, wenn ich den Zug rückgängig mache?",
         "undo": "Nein. Verschiebe bei Sonderaufträgen auf Android die vordere Gruppe. Kommst du nicht weiter, tippe auf Rückgängig. Die Gruppe kehrt zurück, der aufgedeckte Artikel bleibt sichtbar."
       },
       "genre": "Lebensmittel sortieren",
@@ -505,17 +511,19 @@
         "Sammle alle Artikel einer Sorte in einer Kiste der passenden Größe. Übrige Kisten können leer bleiben."
       ],
       "example": [
-        "Lege die drei Erdbeeren zur vierten. So wird die Kiste voll und die leere bleibt für den nächsten Zug frei."
+        "Lege die drei Erdbeeren zur vierten. So wird die Kiste voll und die leere bleibt für den nächsten Zug frei.",
+        "Heb sie für eine gemischte Reihe auf. Liegt eine Orange vor einer Kiwi, lege die Orange kurz in die leere Kiste. Verschiebe die Kiwi und lege die Orange dann zu den anderen Orangen."
       ],
       "alt": "Drei Erdbeeren bewegen sich zu einer einzelnen Erdbeere.",
-      "caption": "Räume die Orange zur Seite, um an die Kiwi zu kommen.",
+      "caption": "Alle vier Erdbeeren passen zusammen in eine Kiste. Die leere Kiste darunter bleibt frei.",
       "title": "Market Sort – Waren online sortieren ohne Download | Potato Jam",
-      "description": "Spiele auf Poki direkt im Browser oder hol dir die Android-App. Sortiere die Erdbeeren in eine Kiste und halte eine leere für den nächsten Zug frei."
+      "description": "Spiele auf Poki direkt im Browser oder hol dir die Android-App. Sortiere die Erdbeeren in eine Kiste und halte eine leere für den nächsten Zug frei.",
+      "question": "Wann sollte ich die leere Kiste nutzen?"
     },
     "bring-me-cakes": {
       "walkthrough": {
         "title": "Tipps und Lösungen für Level 1 bis 11",
-        "intro": "Starte das Level in Kapitel 1 von vorn. Wische einmal pro Pfeil und warte, bis Rotkäppchen stehen bleibt. Ist das Feld breiter als hoch, aktiviere {landscape}, um Karten und Pfeile zu drehen.",
+        "intro": "Beginne das Level in Kapitel 1 von vorn. Wische für jeden Pfeil einmal und warte, bis Rotkäppchen stehen bleibt. Ist das Spielfeld breiter als hoch, aktiviere „{landscape}“, damit sich die Karten und Pfeile mitdrehen.",
         "landscape": "Querformat",
         "mobile": "Handy",
         "level": "Level {n}",
@@ -526,7 +534,7 @@
         "down": "nach unten",
         "three": "Drei Züge führen zum Ausgang.",
         "question": "Nur den ersten Zug sehen?",
-        "help": "Öffne ein Level für den ganzen Weg. Bei Level 6 bis 11 gilt auf der Karte die braune Taste für Normal und die rote mit den Knochen für Schwer.",
+        "help": "Klappe ein Level auf, um den ganzen Weg zu sehen. Bei den Leveln 6 bis 11 steht die braune Taste auf der Karte für „Normal“ und die rote mit den Knochen für „Schwer“.",
         "regular": "Normal",
         "hard": "Schwer",
         "start": "Start",
@@ -545,12 +553,14 @@
         "Erreiche den Ausgang. Nimm bei Bedarf einen Zug zurück oder bitte die Großmutter um einen Tipp."
       ],
       "example": [
-        "Plane vom Kuchen aus rückwärts. Welcher Baum hält Rotkäppchen genau dort auf, wo sie abbiegen muss?"
+        "Plane vom Kuchen aus rückwärts. Welcher Baum hält Rotkäppchen genau dort auf, wo sie abbiegen muss?",
+        "Rutschst du immer an der Abzweigung vorbei, versuche es vor dem Einsatz von Dynamit erst von der anderen Seite. Vielleicht brauchst du genau dieses Hindernis zum Bremsen."
       ],
       "alt": "Rotkäppchen links, drei Wölfe und zwei Kuchen im Labyrinth.",
-      "caption": "Überlege vor dem Einsatz von Dynamit, ob du das Hindernis zum Bremsen brauchst.",
+      "caption": "Suche die beiden Kuchen und verfolge den Weg zurück zu Rotkäppchen.",
       "title": "Bring Me Cakes – Videolösung für Level 1 bis 11 | Potato Jam",
-      "description": "Sieh dir im Video an, wie Rotkäppchen alle Kuchen einsammelt. Nutze Bäume als Bremse, um richtig abzubiegen und den Wölfen auszuweichen."
+      "description": "Sieh dir im Video an, wie Rotkäppchen alle Kuchen einsammelt. Nutze Bäume als Bremse, um richtig abzubiegen und den Wölfen auszuweichen.",
+      "question": "Wie biege ich an der richtigen Stelle ab?"
     },
     "onet-master": {
       "walkthrough": {
@@ -570,8 +580,8 @@
         "blockedText": "Verbinde den markierten Apfel mit dem direkt darunter. Jetzt reichen zwei Ecken für die Erdbeeren.",
         "longLabel": "Eine Ecke zu viel",
         "longTitle": "Ein freier Weg reicht nicht immer",
-        "longAlt": "Rechts, unten, rechts und unten erfordert drei Ecken.",
-        "longText": "Die gestrichelte Linie knickt dreimal ab. Verbinde erst die Avocados in der mittleren Reihe. Die Erdbeeren erreichst du dann über unten, rechts und wieder unten.",
+        "longAlt": "Der freie Weg führt nach rechts, unten, rechts und unten. Dafür sind drei Kurven nötig.",
+        "longText": "Die gestrichelte Linie knickt dreimal ab. Verbinde zuerst die beiden Avocados in der mittleren Reihe. Dann führt der Weg von der oberen Erdbeere nach unten, nach rechts und wieder nach unten.",
         "tipTitle": "Denke rückwärts.",
         "tip": "Suche eine freie Reihe oder Spalte, die beide Steine geradeaus erreichen. Verbinde dort beide Enden."
       },
@@ -584,12 +594,14 @@
         "Räume das Feld ab. Die Steine können nachrücken."
       ],
       "example": [
-        "Gehe von der Erdbeere nach rechts, nach unten und dann nach links. Das sind drei Strecken und nur zwei Kurven."
+        "Gehe von der Erdbeere nach rechts, nach unten und dann nach links. Das sind drei Strecken und nur zwei Kurven.",
+        "Braucht selbst der kürzeste freie Weg eine dritte Kurve, entferne zuerst ein Paar, das im Weg liegt. Mit einem Hinweis findest du leichter ein passendes Paar."
       ],
       "alt": "Eine gelbe Linie verbindet zwei Erdbeeren.",
-      "caption": "Brauchst du eine dritte Kurve, entferne zuerst ein anderes Paar.",
+      "caption": "Folge der gelben Linie von der oberen Erdbeere aus. Beide Kurven liegen auf freien Feldern.",
       "title": "Onet Master – Paare mit höchstens zwei Ecken verbinden | Potato Jam",
-      "description": "Warum lassen sich zwei gleiche Früchte manchmal nicht verbinden? Verfolge den Weg zwischen den Erdbeeren und spiele Onet Master online auf Poki."
+      "description": "Warum lassen sich zwei gleiche Früchte manchmal nicht verbinden? Verfolge den Weg zwischen den Erdbeeren und spiele Onet Master online auf Poki.",
+      "question": "Warum kann ich die Steine nicht verbinden?"
     },
     "1010-color-match": {
       "genre": "Farbblöcke auf 10×10 Feldern",
@@ -614,7 +626,7 @@
     "domino-merge": {
       "walkthrough": {
         "title": "So löst du eine Kettenreaktion aus",
-        "intro": "Suche eine Lücke, in der ein Zug zwei Kombinationen auslöst. Stell dir über und unter der Lücke zwischen den blauen Vieren im Bild je eine Fünf vor.",
+        "intro": "Suche eine Lücke, in der ein Zug zwei Kombinationen auslösen kann. Stell dir vor, über der Lücke zwischen den beiden blauen Vieren im Bild liegt eine Fünf und darunter noch eine.",
         "dropLabel": "Dein Zug",
         "dropTitle": "Fülle die Lücke",
         "dropAlt": "Eine Vier zwischen zwei Vieren, darüber und darunter je eine Fünf.",
@@ -622,7 +634,7 @@
         "firstLabel": "Erste Kombination",
         "firstTitle": "Drei Fünfen",
         "firstAlt": "Drei Fünfen in einer Spalte, die neue in der Mitte.",
-        "firstText": "Die Vieren werden an der Ablagestelle zu einer Fünf. Die drei Fünfen verschmelzen automatisch für weitere 15 Punkte.",
+        "firstText": "Dort, wo du die Vier abgelegt hast, entsteht eine Fünf. Die drei Fünfen in der Spalte verschmelzen automatisch und bringen weitere 15 Punkte.",
         "lastLabel": "Zweite Kombination",
         "lastTitle": "Eine Sechs bleibt",
         "lastAlt": "Eine Sechs in der Mitte mit acht freien Feldern ringsum.",
@@ -642,12 +654,14 @@
         "Drei Bonuswürfel räumen die umliegenden Felder ab."
       ],
       "example": [
-        "Lege die Vier zwischen die beiden anderen Vieren. Liegen oben und unten schon Fünfen, wird aus der neuen Fünf gleich eine Sechs."
+        "Setze die blaue Vier in die Lücke zwischen den beiden anderen Vieren. In der Mitte entsteht eine Fünf. Im Bild sind die Felder darüber und darunter leer, deshalb endet der Zug hier.",
+        "Tippe zweimal auf einen Dominostein, um die beiden Würfel zu vertauschen. So bestimmst du, welcher Würfel in die Lücke kommt, ohne die beiden Zielfelder zu ändern."
       ],
       "alt": "Eine blaue Vier passt in die Lücke zwischen zwei Vieren.",
-      "caption": "Überlege, wo der neue Würfel landet.",
+      "caption": "Über das mittlere Feld verbindest du beide blauen Würfel auf einmal.",
       "title": "Domino Merge! – Kettenreaktionen mit Würfeln | Potato Jam",
-      "description": "Drehe den Dominostein und verbinde drei Würfel mit derselben Augenzahl. So wird aus drei Vieren eine Fünf und gleich darauf eine Sechs."
+      "description": "Drehe den Dominostein und verbinde drei Würfel mit derselben Augenzahl. So wird aus drei Vieren eine Fünf und gleich darauf eine Sechs.",
+      "question": "Wohin soll ich den Würfel legen?"
     },
     "solitaire-klondike": {
       "genre": "Klondike Solitär ohne Werbung",
@@ -708,7 +722,7 @@
     },
     "numbers": {
       "walkthrough": {
-        "title": "Paare über Lücken und Zeilen hinweg finden",
+        "title": "Paare über Lücken und Zeilenumbrüche hinweg finden",
         "intro": "Suche gleiche Zahlen oder zwei mit der Summe 10. Räume störende Zahlen zuerst paarweise ab. So leerst du die Zeile in drei Zügen.",
         "gap": "Lücke",
         "selected": "{n} ausgewählt",
@@ -721,9 +735,9 @@
         "equal": "Die beiden Achten sind gleich. Verbinde sie, um die Zeile zu leeren.",
         "otherTitle": "Zwei leicht übersehene Paare",
         "breakTitle": "Am Zeilenwechsel.",
-        "break": "Lies von links nach rechts. Die 2 am Ende und die 8 am Anfang der nächsten Zeile sind Nachbarn und ergeben 10.",
+        "break": "Lies von links nach rechts. Die 2 am Ende einer Zeile und die 8 am Anfang der nächsten sind Nachbarn und ergeben zusammen 10.",
         "endsTitle": "An den Enden.",
-        "ends": "Die 7 und die 3 sind die erste und letzte übrige Zahl. Sie passen trotz der Zahlen dazwischen zusammen.",
+        "ends": "Die 7 ist die erste Zahl, die noch auf dem Feld steht, und die 3 die letzte. Du kannst sie verbinden, selbst wenn andere Zahlen dazwischen stehen.",
         "tipTitle": "Bevor du Zahlen hinzufügst,",
         "tip": "suche über und unter jeder neuen Lücke nach Paaren. Prüfe auf Android auch die Diagonalen."
       },
@@ -739,12 +753,14 @@
         "Leere das Feld. Auf Android kannst du die übrigen Zahlen kopieren und anfügen."
       ],
       "example": [
-        "Auf Android lassen sich die gelben Zweien diagonal verbinden. Prüfe in beiden Versionen das Zeilenende und den Anfang der nächsten Zeile."
+        "Auf Android geht das. Die gelb markierten Zweien berühren sich an einer Ecke. Auch die beiden Fünfen untereinander und die 4 neben der 6 bilden jeweils ein Paar.",
+        "Auf Android und auf Poki gilt die letzte Zahl einer Zeile als Nachbarin der ersten Zahl in der nächsten Zeile. Auch die erste und die letzte verbleibende Zahl auf dem gesamten Feld bilden ein Paar, wenn sie gleich sind oder zusammen 10 ergeben."
       ],
       "alt": "Zwei Fünfen untereinander und zwei Zweien diagonal.",
-      "caption": "Vergleiche auch die erste und letzte Zahl auf dem Feld.",
+      "caption": "Die beiden Fünfen erfüllen beide Regeln. Sie sind gleich und ergeben zusammen 10.",
       "title": "Numbers – Gleiche Zahlen oder Paare mit Summe 10 | Potato Jam",
-      "description": "Streiche zwei gleiche Zahlen oder ein Paar wie 4 und 6. Prüfe, wann du Lücken überbrücken und auf Android auch diagonal spielen kannst."
+      "description": "Streiche zwei gleiche Zahlen oder ein Paar wie 4 und 6. Prüfe, wann du Lücken überbrücken und auf Android auch diagonal spielen kannst.",
+      "question": "Kann ich Zahlen diagonal verbinden?"
     },
     "onet-paradise": {
       "genre": "Tropische Paare",
