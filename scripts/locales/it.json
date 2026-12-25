@@ -46,6 +46,239 @@
   "description": "Abbina tessere, combina dolci o fai un solitario. Gioca su Poki o scarica un gioco sul telefono.",
   "games": {
     "travel-merge": {
+      "walkthrough": {
+        "title": "Come preparo gli articoli degli ordini?",
+        "intro": "Cerca l’immagine dell’ordine nei gruppi. I numeri indicano le fasi di ogni riga. Unisci due oggetti uguali per ottenere il successivo.",
+        "foodTitle": "Bevande e panini",
+        "food": "Tocca il cestino di livello 4 per ottenere bicchieri e iniziare la serie delle bevande fredde. Sbloccati i panini, il cestino di livello 5 può dare anche hot dog. Due panini lunghi di livello 4 formano un hamburger.",
+        "bagsTitle": "Borse e gonfiabili",
+        "bags": "Tocca la moto di livello 4 per ottenere borse. Unisci due moto per creare un’auto blu. Toccala e potresti ottenere la papera gialla, il primo gonfiabile. Due salvagenti bianchi e rossi formano un fenicottero.",
+        "beachTitle": "Secchielli e castelli di sabbia",
+        "beach": "Tocca l’ombrellone rosso con base di livello 4. Unisci i pezzi fino al secchiello con paletta di livello 5. Toccalo per avere sabbia per i castelli. Scompare dopo l’ultimo uso.",
+        "shellsTitle": "Conchiglie e gioielli di perle",
+        "shells": "Lascia libera una casella accanto a una conchiglia di livello 4 o superiore. Le perle appaiono da sole finché restano cariche. Se la griglia è piena, prima fai spazio.",
+        "fridgeTitle": "Cheesecake, gelati e frappè",
+        "fridge": "Tocca il frigo di livello 2 per la cheesecake. Quello di livello 4 può dare anche latte. Unisci le confezioni fino alla caraffa di livello 8. Ogni tocco dà un gelato o un frappè. Dopo l’ultimo uso torna un cartone di livello 5.",
+        "tipTitle": "Poco spazio?",
+        "tip": "Completa un ordine alla volta. Se servono un hamburger e un panino lungo, conserva un panino e fanne altri due per l’hamburger.",
+        "stages": "{name} · Fasi",
+        "chains": {
+          "GA": {
+            "name": "Cestini",
+            "items": [
+              "Base di vimini",
+              "Cestino con manico",
+              "Bordo ondulato",
+              "Rivestimento in stoffa",
+              "Aperto con fiocco rosa",
+              "Coperchio e fiocco rosa",
+              "Con due bottiglie",
+              "Con pane e arance",
+              "Con hamburger e rotolo blu"
+            ]
+          },
+          "AA": {
+            "name": "Bevande fredde",
+            "items": [
+              "Bicchiere",
+              "Con ghiaccio",
+              "Acqua e limone",
+              "Succo d’arancia",
+              "Succo d’anguria",
+              "Fragola con ombrellino rosa",
+              "Frutti di bosco con fetta d’arancia",
+              "Bibita rossa con fiore viola",
+              "Arancia e ananas",
+              "Bibita verde con agrumi",
+              "Bibita al cocco",
+              "Coppa d’anguria",
+              "Bibita all’ananas"
+            ]
+          },
+          "AB": {
+            "name": "Panini",
+            "items": [
+              "Hot dog",
+              "Con senape",
+              "Pane con lattuga",
+              "Panino lungo",
+              "Hamburger",
+              "Hamburger e patatine"
+            ]
+          },
+          "GB": {
+            "name": "Trasporti",
+            "items": [
+              "Monopattino",
+              "Bicicletta",
+              "Scooter",
+              "Moto",
+              "Auto blu",
+              "Auto con roulotte",
+              "Minibus arancione e bianco",
+              "Camper arancione",
+              "Furgone rosso con tendalino"
+            ]
+          },
+          "BA": {
+            "name": "Borse",
+            "items": [
+              "Bustina blu",
+              "Sacca con cordino",
+              "Borsa blu",
+              "Borsellino con fermaglio",
+              "Tracolla trapuntata",
+              "Cartella",
+              "Borsone sportivo",
+              "Borsa da viaggio",
+              "Valigia",
+              "Trolley",
+              "Set di valigie"
+            ]
+          },
+          "BB": {
+            "name": "Gonfiabili",
+            "items": [
+              "Papera gialla",
+              "Ciambella gialla",
+              "Salvagente bianco e rosso",
+              "Fenicottero",
+              "Unicorno",
+              "Materassino",
+              "Poltrona galleggiante",
+              "Gonfiabile arancione con tettuccio",
+              "Gonfiabile rosa con tettuccio"
+            ]
+          },
+          "GC": {
+            "name": "Spiaggia",
+            "items": [
+              "Ombrellone rotto",
+              "Ombrellone da spiaggia",
+              "Ombrellone giallo tondo",
+              "Ombrellone rosso con base",
+              "Sedia da spiaggia",
+              "Sedia a righe",
+              "Sedia reclinabile",
+              "Lettino imbottito",
+              "Lettino con bibita"
+            ]
+          },
+          "CG": {
+            "name": "Secchielli",
+            "items": [
+              "Pezzi di secchiello",
+              "Secchiello rosso",
+              "Con manico",
+              "Con sabbia",
+              "Con paletta"
+            ]
+          },
+          "CA": {
+            "name": "Castelli",
+            "items": [
+              "Mucchio di sabbia",
+              "Torre di sabbia",
+              "Torretta",
+              "Castello piccolo",
+              "Torre alta con stella marina",
+              "Due torri con conchiglia e stella",
+              "Tre torri con conchiglie e stella",
+              "Castello dal tetto blu",
+              "Palazzo sul mare"
+            ]
+          },
+          "GD": {
+            "name": "Conchiglie",
+            "items": [
+              "Fossile",
+              "Conchiglietta blu",
+              "Capesanta",
+              "Conchiglia rosa",
+              "Conchiglia a spirale",
+              "Conchiglia rosa a spirale",
+              "Conchiglia appuntita",
+              "Conchiglia spinosa",
+              "Ostrica socchiusa con perla",
+              "Ostrica aperta con perla"
+            ]
+          },
+          "DA": {
+            "name": "Perle",
+            "items": [
+              "Perla",
+              "Anello",
+              "Orecchini a bottone",
+              "Orecchini pendenti",
+              "Bracciale d’oro con tre perle",
+              "Filo di perle",
+              "Più fili di perle",
+              "Collana di perle",
+              "Corona di perle"
+            ]
+          },
+          "GE": {
+            "name": "Frigoriferi",
+            "items": [
+              "Frigo vuoto con ragnatela",
+              "Sportello allentato",
+              "Minifrigo",
+              "Minifrigo con stemma blu",
+              "Con congelatore",
+              "Doppia porta",
+              "Con erogatore d’acqua",
+              "Frigo aperto",
+              "Frigo pieno"
+            ]
+          },
+          "EA": {
+            "name": "Cheesecake",
+            "items": [
+              "Fetta semplice",
+              "Fetta a strati",
+              "Fetta ai mirtilli",
+              "Tortina ai mirtilli",
+              "Torta a strati ai mirtilli",
+              "Cheesecake intera ai mirtilli"
+            ]
+          },
+          "EG": {
+            "name": "Latte",
+            "items": [
+              "Sacchetto strappato",
+              "Sacchetto triangolare",
+              "Cartone aperto",
+              "Cartone con cannuccia",
+              "Cartone di latte",
+              "Bottiglia",
+              "Due bottiglie",
+              "Caraffa"
+            ]
+          },
+          "EB": {
+            "name": "Gelati",
+            "items": [
+              "Pallina alla vaniglia",
+              "Pallina a righe",
+              "Pallina con salsa",
+              "Due palline",
+              "Coppa alla ciliegia",
+              "Coppa ai frutti di bosco"
+            ]
+          },
+          "EC": {
+            "name": "Frappè",
+            "items": [
+              "Bicchiere di latte",
+              "Con cannuccia",
+              "Bicchiere a righe",
+              "Con panna",
+              "Alla fragola",
+              "Con cialde"
+            ]
+          }
+        }
+      },
       "genre": "Picnic sull’isola",
       "card": "Combina spuntini e prepara l’isola per i viaggiatori.",
       "summary": "Crea cibi e accessori da spiaggia per soddisfare gli ordini e guadagnare monete.",
@@ -63,6 +296,133 @@
       "description": "Apri il cestino e prepara gli ordini dei viaggiatori. Scopri quando servire il panino e la bibita per ottenere 60 monete e liberare due caselle."
     },
     "merge-summer": {
+      "walkthrough": {
+        "title": "Ricette e combinazioni del bar",
+        "intro": "Cerca l’immagine dell’ordine. Ogni riga mostra come cambia un prodotto. Unisci due prodotti identici per passare alla fase successiva.",
+        "stage": "Waffle · Fase 4",
+        "question": "Quanti waffle servono?",
+        "recipe": "Due waffle alla banana ne formano uno rosa. Da otto semplici ricava quattro waffle alla marmellata, poi due alla banana e uniscili.",
+        "extras": "Fiori, monete e biglietti",
+        "gifts": "Apri i regali per iniziare la serie dei fiori. Monete e biglietti hanno serie più brevi.",
+        "tipTitle": "Quale pulsante tocco?",
+        "tip": "Nel bar normale usa la caffettiera per waffle e caffè, l’alzata per torte e gelati e il panino per panini e cocktail. Giocando sblocchi altri ingredienti.",
+        "stages": "{name} · Fasi",
+        "chains": {
+          "A": {
+            "name": "Waffle",
+            "items": [
+              "Waffle semplice",
+              "Alla marmellata",
+              "Alla banana",
+              "Con crema rosa",
+              "Con crema al cioccolato",
+              "Pila al caramello",
+              "Pila con kiwi",
+              "Pila con kiwi e panna",
+              "Pila con cioccolato fuso",
+              "Pila con frutti di bosco",
+              "Torre con gelato"
+            ]
+          },
+          "B": {
+            "name": "Caffè",
+            "items": [
+              "Chicchi di caffè",
+              "Espresso",
+              "Caffè nero",
+              "Con latte",
+              "Con schiuma",
+              "Bicchiere alto con cannuccia a righe",
+              "Con panna e fragole",
+              "Al cioccolato"
+            ]
+          },
+          "C": {
+            "name": "Gelati",
+            "items": [
+              "Cubetto di ghiaccio",
+              "Ghiacciolo a spirale",
+              "Stecco alla vaniglia",
+              "Stecco al cioccolato",
+              "Cono con salsa al cioccolato",
+              "Cono ai frutti di bosco",
+              "Cono con fragola e cialda",
+              "Cono con zuccherini e lecca-lecca"
+            ]
+          },
+          "D": {
+            "name": "Torte",
+            "items": [
+              "Impasto",
+              "Pila di biscotti",
+              "Muffin",
+              "Cupcake glassato",
+              "Torta alle fragole",
+              "Torta rossa con candelina",
+              "Torta viola a strati",
+              "Torta rosa da festa"
+            ]
+          },
+          "E": {
+            "name": "Panini",
+            "items": [
+              "Toast",
+              "Con lattuga",
+              "Con pomodoro",
+              "Con formaggio",
+              "Con prosciutto",
+              "Con cetriolo",
+              "Con uovo",
+              "Club sandwich"
+            ]
+          },
+          "F": {
+            "name": "Cocktail",
+            "items": [
+              "Limone",
+              "Limonata",
+              "Bevanda all’arancia",
+              "Agrumi con perle scure",
+              "Lime, ciliegia e cioccolato",
+              "Cocktail tropicale",
+              "Cocktail rosa"
+            ]
+          },
+          "M": {
+            "name": "Fiori",
+            "items": [
+              "Semi",
+              "Germoglio",
+              "Piantina",
+              "Bocciolo rosa in vaso quadrato",
+              "Boccioli rosa e viola in vaso tondo",
+              "Fiori rosa e gialli",
+              "Fiori rosa, gialli e viola",
+              "Vaso rosso con fiori gialli",
+              "Grande mazzo misto",
+              "Uccellino bianco tra i fiori"
+            ]
+          },
+          "K": {
+            "name": "Monete",
+            "items": [
+              "Una moneta",
+              "Due monete",
+              "Tre monete",
+              "Quattro monete",
+              "Mucchio di monete"
+            ]
+          },
+          "U": {
+            "name": "Biglietti",
+            "items": [
+              "Frammenti",
+              "Biglietto rosso",
+              "Biglietto video viola"
+            ]
+          }
+        }
+      },
       "genre": "Caffè sul mare",
       "card": "Servi waffle e gelati ai clienti.",
       "summary": "Combina dolci nel caffè estivo e fai spazio a nuove ricette.",
@@ -83,6 +443,24 @@
       "description": "Abbina due waffle per creare un nuovo dolce. Scopri quale ordine servire per primo per sbloccare una casella e fare spazio ad altri ingredienti."
     },
     "king-of-mahjong": {
+      "walkthrough": {
+        "title": "Come ottenere più stelle per coppia",
+        "intro": "Nel calendario una coppia normale dà una stella per casella del percorso. Conta entrambe le gemme e le caselle vuote. Ogni angolo conta una volta sola.",
+        "nearScore": "2 stelle",
+        "nearTitle": "Fianco a fianco",
+        "nearAlt": "Due gemme rosse vicine nella riga centrale.",
+        "nearText": "Le gemme si toccano. Il percorso copre solo le loro due caselle.",
+        "gapScore": "3 stelle",
+        "gapTitle": "Una casella vuota",
+        "gapAlt": "Una casella separa le gemme rosse.",
+        "gapText": "Lo spazio aggiunge una stella. Cerca questo collegamento quando togli una coppia vicina.",
+        "longScore": "7 stelle",
+        "longTitle": "Due angoli",
+        "longAlt": "Dall’alto a sinistra, due a destra, due in basso e due a destra fino all’altra gemma.",
+        "longText": "Dalla gemma rossa vai due caselle a destra, due in basso e due a destra. Sono cinque spazi vuoti e due gemme.",
+        "tipTitle": "Quale coppia scegliere?",
+        "tip": "Se una coppia vicina apre un corridoio, toglila. Poi cerca gemme uguali sui lati opposti. In Maratona i percorsi lunghi riempiono anche la barra della vita extra."
+      },
       "genre": "Mahjong con le gemme",
       "card": "Collega gemme uguali e raccogli stelle.",
       "summary": "Più lungo è il percorso libero, più stelle ottieni. Prova la sfida giornaliera del calendario o la maratona.",
@@ -103,6 +481,18 @@
       "description": "Unisci le gemme rosse con un percorso che cambia direzione al massimo due volte. Scopri come ottenere più stelle scegliendo una strada più lunga."
     },
     "market-sort": {
+      "walkthrough": {
+        "title": "Consigli per una griglia piena",
+        "intro": "Prima di spostare un gruppo, controlla quanto spazio serve e cosa scoprirai. Prova questi tre trucchi.",
+        "kiwiTitle": "Prepara la prossima coppia",
+        "kiwi": "Se due cassette hanno kiwi davanti, guarda dietro ciascuno. Sposta quello che rivela un prodotto che puoi abbinare subito.",
+        "plumTitle": "Conta i posti liberi",
+        "plum": "Se due prugne coprono una fragola, in un posto entra una sola prugna. Cerca una cassetta vuota o con una prugna davanti e posto per entrambe.",
+        "orangeTitle": "Libera una cassetta",
+        "orange": "Se due cassette da quattro contengono solo due arance ciascuna, unisci le coppie. Una cassetta sarà piena e l’altra libera.",
+        "undoTitle": "Annulla nasconde di nuovo un prodotto?",
+        "undo": "No. Negli ordini speciali su Android sposta il gruppo davanti per vedere cosa c’è dietro. Se ti blocchi, tocca Annulla. Il gruppo torna indietro e il prodotto scoperto resta visibile."
+      },
       "genre": "Metti in ordine la spesa",
       "card": "Dividi la frutta per tipo nelle cassette.",
       "summary": "Ordina i prodotti del supermercato nel browser su Poki senza installare nulla o scarica il gioco per Android.",
@@ -123,6 +513,25 @@
       "description": "Gioca gratis su Poki dal browser o scarica il gioco per Android. Metti le fragole nella stessa cassetta e tienine una vuota per la prossima mossa."
     },
     "bring-me-cakes": {
+      "walkthrough": {
+        "title": "Suggerimenti e soluzioni per i livelli 1–11",
+        "intro": "Inizia il livello del capitolo 1 da capo. Scorri una volta per freccia e aspetta che Cappuccetto Rosso si fermi. Se la griglia è più larga che alta, seleziona {landscape} per ruotare mappe e frecce.",
+        "landscape": "Griglia orizzontale",
+        "mobile": "Cellulare",
+        "level": "Livello {n}",
+        "first": "Prima scorri {dir}",
+        "right": "a destra",
+        "up": "in alto",
+        "left": "a sinistra",
+        "down": "in basso",
+        "three": "Bastano tre mosse per arrivare all’uscita.",
+        "question": "Vuoi solo la prima mossa?",
+        "help": "Apri il livello per vedere tutto il percorso. Dal 6 all’11, segui il percorso normale se sulla mappa hai scelto il pulsante marrone o quello difficile se hai scelto il rosso con le ossa.",
+        "regular": "Normale",
+        "hard": "Difficile",
+        "start": "Inizio",
+        "swipes": "Mosse · {n}"
+      },
       "genre": "Labirinto delle fiabe",
       "card": "Guida Cappuccetto Rosso oltre i lupi fino alla nonna.",
       "summary": "Raccogli i dolcetti nel bosco. Il video mostra come superare i livelli da 1 a 11.",
@@ -144,6 +553,28 @@
       "description": "Segui Cappuccetto Rosso nei primi 11 livelli. Scopri come usare gli alberi per fermarti al punto giusto, prendere le torte ed evitare i lupi."
     },
     "onet-master": {
+      "walkthrough": {
+        "title": "Quali oggetti puoi collegare?",
+        "intro": "Unisci due oggetti uguali con un percorso libero che faccia al massimo due svolte ad angolo retto. Qui le altre tessere restano ferme. Puoi collegare le fragole evidenziate?",
+        "picker": "Esempi di percorsi",
+        "two": "Due svolte",
+        "blocked": "Percorso bloccato",
+        "three": "Tre svolte",
+        "clearLabel": "Coppia valida",
+        "clearTitle": "Tre tratti, due svolte",
+        "clearAlt": "Percorso libero tra le fragole a destra, in basso e a destra.",
+        "clearText": "Seleziona le fragole. Da quella in alto vai una casella a destra, due in basso e due a destra. Entrambe le svolte sono su caselle vuote.",
+        "blockedLabel": "Non ancora",
+        "blockedTitle": "Le mele bloccano la strada",
+        "blockedAlt": "Una croce rossa indica la mela superiore delle due che bloccano il percorso.",
+        "blockedText": "Abbina la mela segnata a quella subito sotto. Ora puoi unire le fragole con due svolte.",
+        "longLabel": "Una svolta di troppo",
+        "longTitle": "Un percorso libero può non bastare",
+        "longAlt": "Destra, giù, destra e giù richiede tre svolte.",
+        "longText": "Il tratteggio gira tre volte. Abbina prima i due avocado della riga centrale. Ora collega le fragole scendendo, andando a destra e scendendo ancora.",
+        "tipTitle": "Ragiona a ritroso.",
+        "tip": "Cerca una riga o colonna libera che entrambe le tessere raggiungano in linea retta. Unisci lì i due estremi."
+      },
       "genre": "Gioco di coppie online",
       "card": "Unisci le immagini uguali con due svolte al massimo.",
       "summary": "Trova le coppie tra frutta, dolci e gemme su Poki.",
@@ -181,6 +612,24 @@
       "description": "Unisci almeno tre blocchi dello stesso colore facendone combaciare i lati. Scopri dove mettere un quadratino blu per raccogliere due gemme insieme."
     },
     "domino-merge": {
+      "walkthrough": {
+        "title": "Come creare una reazione a catena",
+        "intro": "Cerca uno spazio dove una mossa possa provocare due fusioni. Immagina un cinque sopra e uno sotto lo spazio tra i quattro azzurri della figura.",
+        "dropLabel": "La tua mossa",
+        "dropTitle": "Riempi lo spazio",
+        "dropAlt": "Un quattro tra due quattro con un cinque sopra e uno sotto.",
+        "dropText": "Metti un quattro tra i due azzurri. Il dado evidenziato completa una fila di tre quattro da 12 punti.",
+        "firstLabel": "Prima fusione",
+        "firstTitle": "I cinque si allineano",
+        "firstAlt": "Tre cinque in colonna con quello nuovo al centro.",
+        "firstText": "Al posto del dado appena posato compare un cinque. I tre cinque si fondono automaticamente per altri 15 punti.",
+        "lastLabel": "Seconda fusione",
+        "lastTitle": "Resta un sei",
+        "lastAlt": "Un sei centrale con otto spazi vuoti intorno.",
+        "lastText": "Il sei resta al centro. Hai ottenuto 27 punti e tre spazi liberi in più rispetto a prima della mossa.",
+        "tipTitle": "Serve una linea retta?",
+        "tip": "Va bene anche una L. Ogni dado deve condividere un lato con un altro del gruppo. Un angolo solo non basta."
+      },
       "genre": "Unisci i dadi",
       "card": "Ruota le coppie di dadi e crea reazioni a catena.",
       "summary": "Unisci dadi uguali su una griglia 5×5 per aumentare il loro valore.",
@@ -258,6 +707,26 @@
       "description": "Sposta i punti lasciando libero il passaggio al centro. Segui l’esempio per trasformare tre 1 rossi in un 2 giallo e poi ottenere un 3 blu."
     },
     "numbers": {
+      "walkthrough": {
+        "title": "Come trovare coppie tra spazi e righe",
+        "intro": "Cerca numeri uguali o che sommati diano 10. Se un numero blocca il passaggio, abbinalo prima. Svuota la riga in tre mosse.",
+        "gap": "spazio vuoto",
+        "selected": "{n} selezionato",
+        "move": "Mossa {n}",
+        "clearTitle": "Libera il passaggio",
+        "clearText": "Il 3 e il 7 sono vicini e fanno 10. Abbinali per liberare il percorso fra il 4 e il 6.",
+        "gapTitle": "Supera lo spazio",
+        "across": "Le croci indicano le caselle vuote. Ora puoi unire il 4 e il 6 perché fanno 10.",
+        "equalTitle": "Abbina numeri uguali",
+        "equal": "I due 8 sono uguali. Abbinali per svuotare la riga.",
+        "otherTitle": "Due coppie facili da ignorare",
+        "breakTitle": "A cavallo di due righe.",
+        "break": "Leggi da sinistra a destra. Il 2 a fine riga e l’8 all’inizio della successiva sono vicini e fanno 10.",
+        "endsTitle": "Alle estremità.",
+        "ends": "Il 7 e il 3 sono il primo e l’ultimo numero rimasti. Puoi abbinarli anche se in mezzo ci sono altri numeri.",
+        "tipTitle": "Prima di aggiungere numeri,",
+        "tip": "cerca coppie sopra e sotto ogni nuovo spazio. Su Android controlla anche le diagonali."
+      },
       "genre": "Coppie di numeri",
       "card": "Cerca numeri uguali o coppie che sommano dieci.",
       "summary": "Elimina due 5 oppure un 4 e un 6. Quale coppia apre la prossima mossa?",
