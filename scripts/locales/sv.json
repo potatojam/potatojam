@@ -54,13 +54,13 @@
         "bagsTitle": "Väskor och badleksaker",
         "bags": "Tryck på motorcykeln på steg 4 för väskor. Två motorcyklar blir en blå bil. Tryck på bilen så kan du få en gul anka, den första badleksaken. Två rödvita livbojar blir en flamingo.",
         "beachTitle": "Hinkar och sandslott",
-        "beach": "Tryck på det röda parasollet med fot på steg 4. Slå ihop delarna tills du har en hink med spade på steg 5. Tryck på hinken för att få sand till slotten. Den försvinner efter sista användningen.",
+        "beach": "Tryck på det röda parasollet med fot på steg 4 för att få delar till en hink. Slå ihop dem tills du har en hink med spade på steg 5. Tryck på hinken för att få sand till sandslotten. Hinken försvinner när du har använt den för sista gången.",
         "shellsTitle": "Snäckor och pärlsmycken",
         "shells": "Lämna en ruta ledig bredvid en snäcka på steg 4 eller högre. Pärlor dyker upp av sig själva så länge snäckan har laddningar kvar. Är det fullt, gör plats först.",
         "fridgeTitle": "Cheesecake, glass och milkshake",
         "fridge": "Tryck på kylen på steg 2 för cheesecake. På steg 4 kan den även ge mjölk. Slå ihop förpackningarna till en kanna på steg 8. Varje tryck ger glass eller milkshake. Efter sista trycket blir kannan en kartong på steg 5 igen.",
         "tipTitle": "Ont om plats?",
-        "tip": "Gör en beställning i taget. Behöver du en hamburgare och en baguette, spara en baguette och gör två till för hamburgaren.",
+        "tip": "Ta en beställning i taget. Behöver du både en hamburgare och en baguette? Spara en baguette till beställningen och gör två till som du kan slå ihop till en hamburgare.",
         "stages": "{name} · Steg",
         "chains": {
           "GA": {
@@ -111,7 +111,7 @@
             "items": [
               "Sparkcykel",
               "Cykel",
-              "Skoter",
+              "Moped",
               "Motorcykel",
               "Blå bil",
               "Bil med husvagn",
@@ -288,12 +288,14 @@
         "Lämna över beställningen när allt är klart."
       ],
       "example": [
-        "Ge resenären med glasögon hamburgaren och drycken. Du får 60 mynt och två lediga rutor."
+        "Titta på resenären med solglasögon. Både hamburgaren och fruktdrycken har en grön bock. Servera henne nu så får du 60 mynt och två lediga rutor.",
+        "Resenären till vänster saknar fortfarande sin väska. Hans uppblåsbara flamingo är redan klar, så spara den medan du gör väskan."
       ],
       "alt": "Hamburgaren och drycken har gröna bockar.",
-      "caption": "Spara den rosa flamingon åt gästen till vänster.",
+      "caption": "De gröna bockarna visar vilka varor du redan har. Beställningen i mitten är klar att servera.",
       "title": "Travel Merge – Slå ihop ingredienser till en picknick | Potato Jam",
-      "description": "Öppna picknickkorgen och fixa mat åt resenärerna. Se när du kan servera en hamburgare och en dryck för att få 60 mynt och två lediga rutor."
+      "description": "Öppna picknickkorgen och fixa mat åt resenärerna. Se när du kan servera en hamburgare och en dryck för att få 60 mynt och två lediga rutor.",
+      "question": "Ska jag servera hamburgaren eller slå ihop den med en till?"
     },
     "merge-summer": {
       "walkthrough": {
@@ -305,7 +307,7 @@
         "extras": "Blommor, mynt och biljetter",
         "gifts": "Öppna presenter för att börja samla blommor. Mynt och biljetter har kortare serier.",
         "tipTitle": "Vilken knapp ska jag trycka på?",
-        "tip": "På det vanliga kaféet ger kaffekannan våfflor och kaffe, tårtfatet tårtor och glass och smörgåsen smörgåsar och drinkar. Du låser upp fler ingredienser efter hand.",
+        "tip": "På det vanliga kaféet trycker du på kaffekannan för att få våfflor och kaffe. Välj tårtfatet för tårtor och glass och smörgåsen för smörgåsar och drinkar. Du låser upp fler ingredienser efter hand.",
         "stages": "{name} · Steg",
         "chains": {
           "A": {
@@ -383,7 +385,7 @@
               "Lemonad",
               "Apelsindryck",
               "Citrusdryck med mörka pärlor",
-              "Lime, körsbär och chokladsås",
+              "Drink med lime, körsbär och chokladsås",
               "Tropisk drink",
               "Rosa drink"
             ]
@@ -435,12 +437,14 @@
         "Lämna ut beställningen och röj undan växter."
       ],
       "example": [
-        "Du har 145 mynt. Gästen till höger betalar 12 till. Med 157 kan du låsa upp rutan för 150 där uppe."
+        "Du har 145 mynt och rutan högst upp kostar 150. Servera gästen till höger först. Hon betalar 12 mynt, så då har du 157 och kan låsa upp rutan.",
+        "Du har redan råd med rutan för 15 mynt till vänster. Om en låst vara dyker upp kan du dra en likadan vara till den för att låsa upp den."
       ],
       "alt": "En klar beställning värd 12 och en låst ruta för 150.",
-      "caption": "Till vänster kostar en ruta bara 15 mynt.",
+      "caption": "Jämför priset på varje grön ruta med antalet mynt ovanför disken.",
       "title": "Merge Summer – Kombinera bakverk på strandkaféet | Potato Jam",
-      "description": "Slå ihop två våfflor till en ny efterrätt. Se vilken beställning du ska servera först för att få råd att öppna en ruta till på kaféet."
+      "description": "Slå ihop två våfflor till en ny efterrätt. Se vilken beställning du ska servera först för att få råd att öppna en ruta till på kaféet.",
+      "question": "Hur låser jag upp en ruta snabbare?"
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -456,10 +460,10 @@
         "gapText": "Luckan ger en extra stjärna. Leta efter den här vägen när ett par i närheten försvinner.",
         "longScore": "7 stjärnor",
         "longTitle": "Två hörn",
-        "longAlt": "Från övre vänstra hörnet två åt höger, två nedåt och två åt höger till nedre högra hörnet.",
+        "longAlt": "Gå från juvelen uppe till vänster två rutor åt höger, två nedåt och två åt höger till juvelen nere till höger.",
         "longText": "Gå från den röda juvelen två rutor åt höger, två nedåt och två åt höger. Det blir fem tomma rutor och två juveler.",
         "tipTitle": "Vilket par först?",
-        "tip": "Ta ett nära par om det öppnar en väg. Leta sedan efter lika juveler på motsatta sidor. I Maraton fyller långa vägar också mätaren för extraliv."
+        "tip": "Ta först bort två juveler som ligger nära varandra om det öppnar en väg tvärs över spelplanen. Leta sedan efter likadana juveler på varsin sida. I Maraton fyller långa vägar också på mätaren för extraliv."
       },
       "genre": "Mahjong med juveler",
       "card": "Hitta par och samla stjärnor längs vägen.",
@@ -473,23 +477,25 @@
         "Ta bort alla par."
       ],
       "example": [
-        "Börja vid den övre röda juvelen. Gå ner, åt vänster och ner igen till den andra."
+        "Titta på andra sidan spelplanen innan du väljer det närmaste paret. Följ den tomma kolumnen nedåt från den övre röda juvelen. Sväng vänster längs den fria raden och sedan nedåt igen.",
+        "Har du flera par att välja på? Ta först bort två juveler nära varandra om det öppnar en lång rad. Ofta kan du använda samma rad flera gånger för att få många stjärnor."
       ],
       "alt": "Ett spår av stjärnor mellan två röda juveler.",
-      "caption": "Ett kort drag kan öppna en lång väg.",
+      "caption": "Den tomma raden i mitten gör att du kan ta en lång väg med bara två svängar.",
       "title": "King of Mahjong – Så får du fler stjärnor | Potato Jam",
-      "description": "Hitta en väg med högst två svängar mellan de röda juvelerna. Se varför en längre väg ger fler stjärnor och prova dagens utmaning."
+      "description": "Hitta en väg med högst två svängar mellan de röda juvelerna. Se varför en längre väg ger fler stjärnor och prova dagens utmaning.",
+      "question": "Hur får jag fler stjärnor?"
     },
     "market-sort": {
       "walkthrough": {
         "title": "Tips för en full spelplan",
         "intro": "Kontrollera hur mycket plats gruppen behöver och vad som döljer sig bakom. Prova de här tre knepen.",
         "kiwiTitle": "Förbered nästa par",
-        "kiwi": "Har två lådor kiwi längst fram? Titta bakom frukterna och flytta den som visar en vara du genast kan para ihop.",
+        "kiwi": "Ligger det kiwi längst fram i två lådor? Se vad som ligger bakom varje kiwi. Flytta den som gör att du direkt kan para ihop nästa frukt med en likadan.",
         "plumTitle": "Räkna lediga platser",
         "plum": "Om två plommon skymmer en jordgubbe räcker en plats bara till ett plommon. Hitta en tom låda eller en med plommon längst fram och plats för båda.",
         "orangeTitle": "Frigör en hel låda",
-        "orange": "Har två lådor med fyra platser bara två apelsiner var, lägg paren tillsammans. En låda blir full och den andra ledig.",
+        "orange": "Har du två lådor med plats för fyra frukter och bara två apelsiner i varje? Flytta över det ena paret till det andra. Då fyller du en låda och får en tom låda som du kan använda till vad som helst.",
         "undoTitle": "Döljs varan igen om jag ångrar?",
         "undo": "Nej. I specialbeställningar på Android kan du flytta främsta gruppen för att se vad som finns bakom. Kör du fast, tryck på Ångra. Gruppen flyttas tillbaka men varan förblir synlig."
       },
@@ -505,17 +511,19 @@
         "Samla alla varor av samma sort i en låda som de fyller precis. Lådor som blir över kan vara tomma."
       ],
       "example": [
-        "Flytta de tre jordgubbarna till den fjärde. Då fylls lådan och du har kvar en tom låda till nästa drag."
+        "Flytta de tre jordgubbarna till den fjärde. Då fylls lådan och du har kvar en tom låda till nästa drag.",
+        "Spara den tomma lådan till en rad med blandade frukter. Behöver du en kiwi som ligger bakom en apelsin? Lägg apelsinen i den tomma lådan så länge. Flytta kiwin och försök sedan hitta en fast plats åt apelsinen."
       ],
       "alt": "Tre jordgubbar på väg till en hylla med en jordgubbe.",
-      "caption": "Flytta undan apelsinen för att komma åt kiwin.",
+      "caption": "Alla fyra jordgubbar får plats tillsammans. Den tomma lådan nedanför är fortfarande ledig till nästa drag.",
       "title": "Market Sort – Sortera varor gratis utan installation | Potato Jam",
-      "description": "Spela direkt i webbläsaren på Poki eller hämta spelet till Android. Samla jordgubbarna i en låda och spara den tomma till nästa drag."
+      "description": "Spela direkt i webbläsaren på Poki eller hämta spelet till Android. Samla jordgubbarna i en låda och spara den tomma till nästa drag.",
+      "question": "När ska jag använda den tomma lådan?"
     },
     "bring-me-cakes": {
       "walkthrough": {
         "title": "Ledtrådar och lösningar för nivå 1–11",
-        "intro": "Börja från början på nivån i kapitel 1. Svep en gång per pil och vänta tills Rödluvan stannar. Om spelplanen är bredare än den är hög, välj {landscape} för att vrida kartor och pilar.",
+        "intro": "Starta om nivån i kapitel 1. Svep en gång för varje pil och vänta tills Rödluvan stannar. Är spelplanen bredare än den är hög? Välj {landscape} för att vrida kartorna och pilarna.",
         "landscape": "Liggande spelplan",
         "mobile": "Mobil",
         "level": "Nivå {n}",
@@ -545,16 +553,18 @@
         "Ta dig till utgången. Ångra ett drag eller be mormor om en ledtråd."
       ],
       "example": [
-        "Planera baklänges från bakverket. Hitta ett träd som kan hejda Rödluvan precis där hon ska svänga."
+        "Börja vid bakverket och tänk baklänges. Var behöver Rödluvan stanna för att kunna glida rakt fram till det? Ett träd på andra sidan stigen kan stoppa henne på precis rätt ställe.",
+        "Glider du hela tiden för långt? Prova att komma från andra hållet innan du använder dynamit. Hindret du tänkte spränga kanske är just det som gör att du kan svänga."
       ],
       "alt": "Rödluvan till vänster, tre vargar och två bakverk i labyrinten.",
-      "caption": "Vänta med dynamiten tills du vet vilka hinder du behöver.",
+      "caption": "Leta först upp de två bakverken och följ sedan vägen tillbaka mot Rödluvan.",
       "title": "Bring Me Cakes – Videoguide till bana 1–11 | Potato Jam",
-      "description": "Följ Rödluvan genom de elva första banorna. Lär dig att stanna vid rätt träd för att svänga, samla bakverk och undvika vargarna."
+      "description": "Följ Rödluvan genom de elva första banorna. Lär dig att stanna vid rätt träd för att svänga, samla bakverk och undvika vargarna.",
+      "question": "Hur får jag Rödluvan att svänga?"
     },
     "onet-master": {
       "walkthrough": {
-        "title": "Vilka bilder går att länka ihop?",
+        "title": "Vilka bilder kan du koppla ihop?",
         "intro": "Koppla ihop två likadana bilder längs en fri väg med högst två räta vinklar. Här ligger övriga brickor kvar. Kan du koppla ihop de markerade jordgubbarna?",
         "picker": "Exempel på vägar",
         "two": "Två svängar",
@@ -567,10 +577,10 @@
         "blockedLabel": "Inte än",
         "blockedTitle": "Äpplena är i vägen",
         "blockedAlt": "Ett rött kryss markerar det övre av två äpplen i vägen.",
-        "blockedText": "Para ihop det markerade äpplet med det direkt under. Nu räcker två svängar mellan jordgubbarna.",
+        "blockedText": "Äpplet med krysset blockerar vägen. Para ihop det med äpplet precis under. Nu kan du koppla ihop jordgubbarna med två svängar.",
         "longLabel": "En sväng för mycket",
         "longTitle": "En fri väg räcker inte alltid",
-        "longAlt": "Höger, nedåt, höger och nedåt kräver tre svängar.",
+        "longAlt": "Vägen går åt höger, nedåt, åt höger och nedåt igen. Det kräver tre svängar.",
         "longText": "Den streckade linjen svänger tre gånger. Para först ihop avokadorna på mittraden. Gå sedan nedåt, åt höger och nedåt mellan jordgubbarna.",
         "tipTitle": "Tänk baklänges.",
         "tip": "Hitta en fri rad eller kolumn som båda brickorna kan nå rakt fram. Koppla ihop ändarna där."
@@ -584,12 +594,14 @@
         "Töm brädet. Brickorna kan flytta sig efter ett drag."
       ],
       "example": [
-        "Gå åt höger från jordgubben, sedan ner och till vänster. Tre sträckor ger bara två svängar."
+        "Räkna svängarna. Linjen mellan jordgubbarna går åt höger, nedåt och sedan åt vänster. Det blir tre raka sträckor med bara två svängar, så paret är giltigt.",
+        "Kräver även den kortaste fria vägen tre svängar? Ta då först bort ett par som är i vägen. En ledtråd kan visa dig ett par som du har missat."
       ],
       "alt": "En gul linje mellan två jordgubbar.",
-      "caption": "Behövs en tredje sväng? Ta bort ett annat par först.",
+      "caption": "Följ den gula linjen från den övre jordgubben. Båda svängarna ligger i tomma rutor.",
       "title": "Onet Master – Så kopplar du ihop par med två svängar | Potato Jam",
-      "description": "Varför går det inte att para ihop två likadana brickor? Följ vägen mellan jordgubbarna och räkna svängarna innan du spelar på Poki."
+      "description": "Varför går det inte att para ihop två likadana brickor? Följ vägen mellan jordgubbarna och räkna svängarna innan du spelar på Poki.",
+      "question": "Varför går det inte att koppla ihop brickorna?"
     },
     "1010-color-match": {
       "genre": "Färgblock på 10×10 rutor",
@@ -618,9 +630,9 @@
         "dropLabel": "Ditt drag",
         "dropTitle": "Fyll luckan",
         "dropAlt": "En fyra mellan två fyror med en femma ovanför och en under.",
-        "dropText": "Lägg en fyra mellan de blå fyrorna. Den markerade tärningen ger en rad med tre fyror värd 12 poäng.",
+        "dropText": "Lägg en fyra mellan de två blå fyrorna. Med den markerade tärningen får du tre fyror i rad och 12 poäng.",
         "firstLabel": "Första steget",
-        "firstTitle": "Tre femmor i rad",
+        "firstTitle": "Tre femmor under varandra",
         "firstAlt": "Tre femmor i en kolumn med den nya i mitten.",
         "firstText": "Fyrorna blir en femma där du lade tärningen. De tre femmorna slås ihop automatiskt och ger 15 poäng till.",
         "lastLabel": "Andra steget",
@@ -642,12 +654,14 @@
         "Tre bonustärningar rensar rutorna runtom."
       ],
       "example": [
-        "Lägg en fyra mellan två andra fyror. Finns det femmor ovanför och nedanför blir den nya femman direkt en sexa."
+        "Lägg den blå fyran i luckan mellan de andra två fyrorna på bilden. Alla tre slås ihop till en femma i mitten. Rutorna ovanför och nedanför är tomma, så där tar draget slut.",
+        "Tryck två gånger på en dominobricka för att låta tärningarna byta plats. Då kan du välja vilken tärning som hamnar i luckan och ändå använda samma två rutor."
       ],
       "alt": "En blå fyra dras till luckan mellan två fyror.",
-      "caption": "Tänk på var den nya tärningen hamnar.",
+      "caption": "I mittrutan når du båda de blå tärningarna i ett enda drag.",
       "title": "Domino Merge! – Skapa kedjereaktioner med tärningar | Potato Jam",
-      "description": "Vrid dominobrickan och lägg tre fyror intill varandra. Med två femmor på rätt plats kan den nya femman bli en sexa direkt."
+      "description": "Vrid dominobrickan och lägg tre fyror intill varandra. Med två femmor på rätt plats kan den nya femman bli en sexa direkt.",
+      "question": "Var ska jag lägga tärningen?"
     },
     "solitaire-klondike": {
       "genre": "Harpan utan reklam",
@@ -708,7 +722,7 @@
     },
     "numbers": {
       "walkthrough": {
-        "title": "Hitta par över luckor och radbyten",
+        "title": "Så hittar du par över tomma rutor och mellan rader",
         "intro": "Leta efter lika tal eller två som tillsammans blir 10. Om ett tal är i vägen, para ihop det först. Så tömmer du raden på tre drag.",
         "gap": "tom ruta",
         "selected": "{n} markerat",
@@ -724,8 +738,8 @@
         "break": "Läs från vänster till höger. Tvåan sist på raden och åttan först på nästa är grannar och blir 10.",
         "endsTitle": "I ändarna.",
         "ends": "7 och 3 är första och sista talet som finns kvar. De bildar ett par trots talen emellan.",
-        "tipTitle": "Innan du lägger till fler tal,",
-        "tip": "leta efter par ovanför och nedanför varje ny lucka. På Android kan du även leta diagonalt."
+        "tipTitle": "Innan du lägger till fler tal",
+        "tip": "kan du leta efter par ovanför och nedanför varje ny lucka. På Android kan du också leta diagonalt."
       },
       "genre": "Talpar",
       "card": "Hitta lika tal eller par som blir tio.",
@@ -739,12 +753,14 @@
         "Töm brädet. På Android kan du lägga till kopior av talen som är kvar."
       ],
       "example": [
-        "På Android kan du ta bort de gula tvåorna diagonalt. I båda versionerna kan slutet av en rad bilda par med början av nästa."
+        "Ja, på Android. De gula tvåorna möts i ett hörn. På samma spelplan ser du också två femmor i samma kolumn och en fyra bredvid en sexa. Alla tre paren är giltiga.",
+        "Både på Android och på Poki räknas det sista talet på en rad och det första på nästa som grannar. Du kan till och med para ihop det allra första och det allra sista talet som finns kvar på spelplanen om de är lika eller blir 10 tillsammans."
       ],
       "alt": "Två femmor lodrätt och två tvåor diagonalt.",
-      "caption": "Jämför också det första och sista talet på brädet.",
+      "caption": "Femmorna uppfyller båda villkoren. De är lika och summan är 10.",
       "title": "Numbers – Hitta lika tal eller par som blir 10 | Potato Jam",
-      "description": "Stryk två femmor eller en fyra och en sexa. Se hur du hittar par med tomma rutor emellan och vilka tal som går att para ihop diagonalt på Android."
+      "description": "Stryk två femmor eller en fyra och en sexa. Se hur du hittar par med tomma rutor emellan och vilka tal som går att para ihop diagonalt på Android.",
+      "question": "Kan jag para ihop tal diagonalt?"
     },
     "onet-paradise": {
       "genre": "Tropiska par",
