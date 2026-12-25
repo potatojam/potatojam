@@ -106,12 +106,18 @@
             <section class="klondike" aria-labelledby="klondike-tips">
                 <h2 id="klondike-tips">{{ text.tips.heading }}</h2>
                 <div class="klondike-grid">
-{% for key, cards in [('eight', ['8♦', '9♥']), ('king', ['K♠', 'K♦']), ('draw', []), ('mobile', [])] %}
+{% for key, cards in [('eight', [('8', 'diamonds'), ('9', 'hearts')]), ('king', [('king-black', 'spades'), ('king-red', 'diamonds')]), ('draw', []), ('mobile', [])] %}
                     <div{% if cards %} class="klondike-deal"{% endif %}>
 {% if cards %}
                         <div class="klondike-cards" aria-hidden="true">
-{% for card in cards %}
-                            <span{% if '♠' in card %} class="spade"{% endif %}>{{ card }}</span>
+{# Card centers and scales follow Klondike's card.go and set_type_to_card. #}
+{% for rank, suit in cards %}
+                            <svg width="56" height="84" viewBox="0 0 140 209" focusable="false">
+                                <image href="/img/guides/solitaire-klondike/body.webp" width="140" height="209"/>
+                                <image href="/img/guides/solitaire-klondike/{{ rank }}.webp" x="-22" y="-26.5" width="44" height="53" transform="translate(35 34.5) scale(1.06)"/>
+                                <image href="/img/guides/solitaire-klondike/{{ suit }}.webp" x="73" y="3.5" width="58" height="62"/>
+                                <image href="/img/guides/solitaire-klondike/{{ suit }}.webp" x="12" y="73.5" width="116" height="124"/>
+                            </svg>
 {% endfor %}
                         </div>
 {% endif %}

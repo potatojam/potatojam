@@ -310,25 +310,9 @@ figcaption {
 
 .klondike-cards {
     display: flex;
-    gap: 6px;
+    gap: 10px;
     margin-bottom: 16px;
-}
-
-.klondike-cards span {
-    display: grid;
-    place-items: center;
-    width: 44px;
-    height: 56px;
-    border: 1px solid #d5dac7;
-    border-radius: 7px;
-    background: white;
-    box-shadow: 0 2px 0 rgb(55 75 30 / 12%);
-    color: var(--coral);
-    font: bold 20px/1 system-ui, sans-serif;
-}
-
-.klondike-cards .spade {
-    color: var(--ink);
+    filter: drop-shadow(0 2px 1px rgb(34 54 21 / 14%));
 }
 
 .related {
