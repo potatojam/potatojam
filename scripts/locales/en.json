@@ -211,10 +211,10 @@
       "teaser": "Fit colorful shapes together on a grid."
     },
     "domino-merge": {
-      "walkthrough": "How one four turns into a six",
+      "walkthrough": "How to set up a chain reaction",
       "genre": "Dice merge puzzle",
       "card": "Rotate dominoes and match three dice to make a bigger number.",
-      "summary": "You have 25 spaces, two blue fours and just the die you need. Place it well and a single move can start a whole chain of merges.",
+      "summary": "In Domino Merge!, place dice on a 5×5 board to connect groups of three or more. Plan where the next die will appear and one move can set off a chain of merges.",
       "videoDescriptions": {
         "b4sczb-Lhhg": "In Domino Merge!, three 4s merge into a 5. If that new die touches two more 5s, the same move can make a 6. Rotate the domino before you place it to set up a chain reaction."
       },
@@ -223,10 +223,10 @@
         "Connect at least three dice showing the same number. They merge into one die worth one more, freeing the other spaces.",
         "Build another match around the new die. When you reach the bonus dice, bringing three of them together clears nearby spaces."
       ],
-      "question": "How do I start a chain reaction?",
+      "question": "Where should I place a die?",
       "example": [
-        "Drop the blue four between the other two fours. The three become a five. Now imagine a five directly above the gap and another one below it. The new five would finish that group too, leaving you with a six.",
-        "When a pair can fit in two orientations, check which way puts the upgraded die closer to its next match."
+        "In the picture, drop the blue four into the gap between the other two fours. All three merge into a five in the center. The squares above and below it are empty, so the move ends there.",
+        "For a domino, try both orientations before you drop it. Look for a spot where the upgraded die will touch two more dice of its new value."
       ],
       "alt": "A blue four being dragged into the gap between two other fours in the middle row of the board.",
       "caption": "The center square connects both blue dice at once.",

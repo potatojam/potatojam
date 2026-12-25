@@ -13,23 +13,23 @@
 {% endfor %}
 </div>
 {%- endmacro %}
-<p class="walk-lead">Look at this patch of the board. The fours need a neighbor in the middle, and the fives need one in exactly the same place. One drop can finish both groups.</p>
+<p class="walk-lead">A chain starts when the die you create completes another group. This example shows the center of the board with two extra fives, one above the gap and one below it.</p>
 <div class="walk-grid dice-examples">
     <div class="walk-panel">
-        <p class="walk-label">Step 1 · Your move</p>
-        <h3>Drop the blue four</h3>
+        <p class="walk-label">Step 1 · After the drop</p>
+        <h3>Join the two fours</h3>
         {{ dice('050444050', 'A four lands between two fours, with a five above and a five below.') }}
-        <p>Place the four in the center. All three fours now touch along their sides, so they merge for 12 points.</p>
+        <p>The highlighted four connects the two blue fours on either side. The three dice merge for 12 points.</p>
     </div>
     <div class="walk-panel">
         <p class="walk-label">Step 2 · First merge</p>
-        <h3>Watch the new five</h3>
+        <h3>Line up three fives</h3>
         {{ dice('050050050', 'Three fives in a column. The new five is in the middle.') }}
         <p>The five appears where you dropped the four. The column of three fives now merges automatically for 15 more points.</p>
     </div>
     <div class="walk-panel">
         <p class="walk-label">Step 3 · Second merge</p>
-        <h3>Keep the six</h3>
+        <h3>Leave room for the next match</h3>
         {{ dice('000060000', 'A single six in the middle, surrounded by eight empty squares.') }}
         <p>You’ve earned 27 points and opened four spaces. Leave room next to the six to build another group.</p>
     </div>
