@@ -1,6 +1,13 @@
 {% from "badges.html" import badges with context %}
 {% from "videos.html" import preview with context %}
 {% set trailer = videos | selectattr('kind', 'equalto', 'trailer') | first | default(none) %}
+{% if text.walkthrough is defined %}
+{% set jump_id, jump_title = 'walkthrough', text.walkthrough.title %}
+{% elif text.tips is defined %}
+{% set jump_id, jump_title = 'klondike-tips', text.tips.heading %}
+{% else %}
+{% set jump_id, jump_title = 'how-to-play', ui.how.format(game=game.name) %}
+{% endif %}
 <!DOCTYPE html>
 <html lang="{{ lang }}">
 <head>
@@ -53,6 +60,13 @@
                 </picture>
 {% endif %}
                 <p class="summary">{{ text.summary }}</p>
+                <a class="guide-jump" href="#{{ jump_id }}">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    {{ jump_title }}
+                </a>
                 <div class="game-stores">
 {{ badges(game) | trim | indent(20, true) }}
                 </div>
@@ -74,9 +88,6 @@
 {% for paragraph in text.example %}
                         <p>{{ paragraph }}</p>
 {% endfor %}
-{% if text.walkthrough is defined %}
-                        <p><a href="#walkthrough">{{ text.walkthrough.title }} <span aria-hidden="true">↓</span></a></p>
-{% endif %}
                     </div>
 {% for video in videos if video != trailer %}
 {{ preview(video) | indent(20, true) }}

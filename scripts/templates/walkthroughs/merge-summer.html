@@ -11,20 +11,20 @@
     </div>
 </div>
 <div class="recipe-list">
-    {{ chain('A') }}
-    {{ chain('B') }}
-    {{ chain('C') }}
-    {{ chain('D') }}
-    {{ chain('E') }}
-    {{ chain('F') }}
+    {{ chain('A', 'waffles') }}
+    {{ chain('B', 'coffee') }}
+    {{ chain('C', 'ice-cream') }}
+    {{ chain('D', 'cakes') }}
+    {{ chain('E', 'sandwiches') }}
+    {{ chain('F', 'cocktails') }}
 </div>
 <details>
     <summary>{{ w.extras }}</summary>
     <p>{{ w.gifts }}</p>
     <div class="recipe-list">
-        {{ chain('M') }}
-        {{ chain('K') }}
-        {{ chain('U') }}
+        {{ chain('M', 'flowers') }}
+        {{ chain('K', 'coins') }}
+        {{ chain('U', 'tickets') }}
     </div>
 </details>
 <p class="walk-note"><strong>{{ w.tipTitle }}</strong> {{ w.tip }}</p>

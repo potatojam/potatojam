@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">Verzamel eten en strandspullen voor de reizigers. Met de munten die je per bestelling verdient, reis je verder over het eiland.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Hoe maak ik producten voor bestellingen?
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Speel op Poki — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Speel op Poki">
@@ -223,7 +230,6 @@
                         <h3>Geef ik de burger aan de klant of voeg ik hem samen met een andere?</h3>
                         <p>Bij de reizigster met de zonnebril zijn de burger en het fruitdrankje allebei afgevinkt. Geef ze nu aan haar. Je krijgt 60 munten en er komen twee vakjes vrij.</p>
                         <p>De reiziger links wacht nog op zijn tas. Zijn opblaasflamingo is al klaar. Bewaar die terwijl je de tas maakt.</p>
-                        <p><a href="#walkthrough">Hoe maak ik producten voor bestellingen? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Drankjes en broodjes</summary>
                     <p>Tik op een mand van niveau 4 voor glazen. Daarmee maak je koude drankjes. Zodra je broodjes hebt vrijgespeeld, kun je uit een mand van niveau 5 ook hotdogs krijgen. Voeg twee lange broodjes van niveau 4 samen tot een burger.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Manden</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">Manden</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Met burger en blauwe rol</p>
+                    </div>
                     <ol aria-label="Manden · Stappen">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="Gevlochten bodem" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="Mand met hengsel" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="Met burger en blauwe rol" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Koude drankjes</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">Koude drankjes</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> Ananasdrank</p>
+                    </div>
                     <ol aria-label="Koude drankjes · Stappen">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="Glas" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="Glas met ijs" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="Ananasdrank" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Broodjes</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Broodjes</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Burger met friet</p>
+                    </div>
                     <ol aria-label="Broodjes · Stappen">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="Hotdog" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="Hotdog met mosterd" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Tassen en zwembanden</summary>
                     <p>Tik op de motor van niveau 4 voor tassen. Voeg twee motoren samen tot een blauwe auto. Als je op de auto tikt, krijg je soms een gele eend, het eerste opblaasfiguurtje. Twee rood-witte reddingsboeien vormen samen een flamingo.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Vervoer</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">Vervoer</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Rode bus met luifel</p>
+                    </div>
                     <ol aria-label="Vervoer · Stappen">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="Step" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="Fiets" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="Rode bus met luifel" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Tassen</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">Tassen</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Kofferset</p>
+                    </div>
                     <ol aria-label="Tassen · Stappen">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="Blauw zakje" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="Trekkoordtas" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="Kofferset" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Zwembanden</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">Zwembanden</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Roze band met kap</p>
+                    </div>
                     <ol aria-label="Zwembanden · Stappen">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="Gele eend" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="Gele band" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Emmers en zandkastelen</summary>
                     <p>Tik op de rode parasol met voet van niveau 4 om onderdelen van een emmer te krijgen. Voeg ze samen tot je een emmer met schep van niveau 5 hebt. Tik op de emmer voor zand om kastelen te bouwen. Na het laatste gebruik verdwijnt de emmer.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Strandspullen</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">Strandspullen</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Ligstoel met drankje</p>
+                    </div>
                     <ol aria-label="Strandspullen · Stappen">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="Kapotte parasol" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="Strandparasol" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="Ligstoel met drankje" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Emmers</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">Emmers</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Met schep</p>
+                    </div>
                     <ol aria-label="Emmers · Stappen">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="Emmerdelen" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="Rode emmer" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="Met schep" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Zandkastelen</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">Zandkastelen</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Paleis aan zee</p>
+                    </div>
                     <ol aria-label="Zandkastelen · Stappen">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="Hoop zand" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="Zandtoren" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Schelpen en parelsieraden</summary>
                     <p>Laat een vakje vrij naast een schelp van niveau 4 of hoger. Zolang de schelp ladingen heeft, verschijnen vanzelf parels. Maak eerst ruimte als het bord vol is.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Schelpen</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">Schelpen</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Open oester met parel</p>
+                    </div>
                     <ol aria-label="Schelpen · Stappen">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="Fossiel" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="Kleine blauwe schelp" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="Open oester met parel" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Parels</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">Parels</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Parelkroon</p>
+                    </div>
                     <ol aria-label="Parels · Stappen">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="Parel" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="Parelring" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Cheesecake, ijs en milkshakes</summary>
                     <p>Tik op de koelkast van niveau 2 voor cheesecake. Die van niveau 4 kan ook melk geven. Combineer de pakken tot een kan van niveau 8. Elke tik geeft ijs of een milkshake. Na de laatste keer wordt de kan weer een pak van niveau 5.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Koelkasten</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">Koelkasten</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Gevuld</p>
+                    </div>
                     <ol aria-label="Koelkasten · Stappen">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="Leeg met spinnenweb" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="Losse deur" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="Gevuld" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Cheesecake</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">Cheesecake</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Hele bosbessencheesecake</p>
+                    </div>
                     <ol aria-label="Cheesecake · Stappen">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="Gewone punt" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="Punt met laagjes" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="Hele bosbessencheesecake" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Melk</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">Melk</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Melkkan</p>
+                    </div>
                     <ol aria-label="Melk · Stappen">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="Gescheurd zakje" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="Driehoekig zakje" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="Melkkan" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>IJs</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">IJs</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Coupe met bessen</p>
+                    </div>
                     <ol aria-label="IJs · Stappen">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="Bol vanille" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="Gestreepte bol" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="Coupe met bessen" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Milkshakes</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">Milkshakes</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Met wafeltjes</p>
+                    </div>
                     <ol aria-label="Milkshakes · Stappen">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="Beker melk" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="Beker met rietje" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

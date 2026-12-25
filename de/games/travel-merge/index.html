@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">Versorge deine Gäste mit Snacks und Strandzubehör. Mit den Münzen aus den Bestellungen erreichst du das nächste Ziel auf der Insel.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Wie bekomme ich die Artikel für eine Bestellung?
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Auf Poki spielen — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Auf Poki spielen">
@@ -223,7 +230,6 @@
                         <h3>Soll ich den Burger servieren oder mit einem zweiten kombinieren?</h3>
                         <p>Gib der Reisenden mit Brille den Burger und das Getränk. So bekommst du 60 Münzen und zwei freie Felder.</p>
                         <p>Für den Reisenden links ist der Flamingo schon da, die Tasche fehlt noch. Heb den Flamingo auf und kümmere dich zuerst um das Gepäck.</p>
-                        <p><a href="#walkthrough">Wie bekomme ich die Artikel für eine Bestellung? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Getränke und Sandwiches</summary>
                     <p>Tippe auf den Korb der Stufe 4, um Gläser zu bekommen. Damit beginnt die Reihe der Kaltgetränke. Sobald du Sandwiches freigeschaltet hast, kann ein Korb der Stufe 5 auch Hotdogs liefern. Zwei belegte Baguettes der Stufe 4 ergeben einen Burger.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Körbe</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">Körbe</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Mit Burger und blauer Rolle</p>
+                    </div>
                     <ol aria-label="Körbe · Stufen">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="Geflochtener Boden" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="Korb mit Henkel" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="Mit Burger und blauer Rolle" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Kaltgetränke</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">Kaltgetränke</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> Ananasdrink</p>
+                    </div>
                     <ol aria-label="Kaltgetränke · Stufen">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="Glas" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="Glas mit Eis" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="Ananasdrink" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Sandwiches</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Sandwiches</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Burger mit Pommes</p>
+                    </div>
                     <ol aria-label="Sandwiches · Stufen">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="Hotdog" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="Hotdog mit Senf" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Taschen und Schwimmhilfen</summary>
                     <p>Tippe für Taschen auf das Motorrad der Stufe 4. Kombiniere zwei Motorräder zu einem blauen Auto. Wenn du darauf tippst, bekommst du mit etwas Glück eine gelbe Ente, die erste Schwimmhilfe. Zwei rot-weiße Rettungsringe ergeben einen Flamingo.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Fahrzeuge</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">Fahrzeuge</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Roter Lieferwagen mit Markise</p>
+                    </div>
                     <ol aria-label="Fahrzeuge · Stufen">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="Tretroller" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="Fahrrad" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="Roter Lieferwagen mit Markise" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Taschen</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">Taschen</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Kofferset</p>
+                    </div>
                     <ol aria-label="Taschen · Stufen">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="Blaues Täschchen" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="Zugbeutel" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="Kofferset" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Schwimmhilfen</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">Schwimmhilfen</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Rosa Liege mit Dach</p>
+                    </div>
                     <ol aria-label="Schwimmhilfen · Stufen">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="Gelbe Ente" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="Gelber Ring" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Eimer und Sandburgen</summary>
                     <p>Tippe auf den roten Sonnenschirm mit Ständer auf Stufe 4, um Eimerteile zu bekommen. Füge sie zusammen, bis du auf Stufe 5 einen Eimer mit Schaufel hast. Tippe auf den Eimer, um Sand für deine Burgen zu bekommen. Nach der letzten Nutzung verschwindet er.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Strandzubehör</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">Strandzubehör</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Liege mit Getränk</p>
+                    </div>
                     <ol aria-label="Strandzubehör · Stufen">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="Kaputter Schirm" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="Sonnenschirm" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="Liege mit Getränk" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Sandeimer</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">Sandeimer</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Mit Schaufel</p>
+                    </div>
                     <ol aria-label="Sandeimer · Stufen">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="Eimerteile" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="Roter Eimer" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="Mit Schaufel" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Sandburgen</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">Sandburgen</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Palast am Meer</p>
+                    </div>
                     <ol aria-label="Sandburgen · Stufen">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="Sandhaufen" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="Sandturm" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Muscheln und Perlenschmuck</summary>
                     <p>Halte neben einer Muschel ab Stufe 4 ein Feld frei. Solange sie Ladungen hat, erscheinen von selbst Perlen. Ist das Brett voll, schaffe zuerst Platz.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Muscheln</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">Muscheln</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Offene Auster mit Perle</p>
+                    </div>
                     <ol aria-label="Muscheln · Stufen">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="Muschelfossil" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="Kleine blaue Muschel" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="Offene Auster mit Perle" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Perlen</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">Perlen</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Perlenkrone</p>
+                    </div>
                     <ol aria-label="Perlen · Stufen">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="Perle" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="Perlenring" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Käsekuchen, Eis und Milchshakes</summary>
                     <p>Tippe für Käsekuchen auf den Kühlschrank der Stufe 2. Auf Stufe 4 kann er auch Milch liefern. Kombiniere die Packungen bis zum Krug der Stufe 8. Jedes Tippen gibt Eis oder einen Milchshake. Zuletzt wird der Krug wieder zur Packung der Stufe 5.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Kühlschränke</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">Kühlschränke</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Gefüllt</p>
+                    </div>
                     <ol aria-label="Kühlschränke · Stufen">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="Leer mit Spinnennetz" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="Lose Tür" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="Gefüllt" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Käsekuchen</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">Käsekuchen</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Ganzer Blaubeerkäsekuchen</p>
+                    </div>
                     <ol aria-label="Käsekuchen · Stufen">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="Einfaches Stück" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="Stück mit mehreren Schichten" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="Ganzer Blaubeerkäsekuchen" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Milch</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">Milch</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Milchkrug</p>
+                    </div>
                     <ol aria-label="Milch · Stufen">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="Gerissener Beutel" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="Dreieckiger Beutel" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="Milchkrug" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Eis</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Eis</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Beerenbecher</p>
+                    </div>
                     <ol aria-label="Eis · Stufen">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="Vanillekugel" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="Gestreifte Kugel" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="Beerenbecher" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Milchshakes</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">Milchshakes</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Mit Waffeln</p>
+                    </div>
                     <ol aria-label="Milchshakes · Stufen">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="Becher Milch" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="Becher mit Strohhalm" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

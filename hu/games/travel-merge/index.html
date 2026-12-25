@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">Állítsd össze a nyaralók rendeléseit! Kombinálj harapnivalókat és strandfelszereléseket, hogy pénzt gyűjts az utazáshoz.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Hogyan készülnek a rendelt tárgyak?
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Játék a Pokin — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Játék a Pokin">
@@ -223,7 +230,6 @@
                         <h3>Add át a hamburgert, vagy egyesítsd egy másikkal?</h3>
                         <p>A napszemüveges vendég hamburgere és gyümölcsitala is kész. Add át mindkettőt, így 60 érmét kapsz, és két helyed is felszabadul.</p>
                         <p>A bal oldali vendégnek már megvan a flamingós úszógumija, de a táskája még hiányzik. Tedd félre az úszógumit, amíg elkészíted a táskát.</p>
-                        <p><a href="#walkthrough">Hogyan készülnek a rendelt tárgyak? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Italok és szendvicsek</summary>
                     <p>Koppints a 4. szintű kosárra. Poharakat kapsz, ezekből készíthetsz hideg italokat. Ha már feloldottad a szendvicseket, az 5. szintű kosárból hot dogot is kaphatsz. Két 4. szintű hosszú szendvicsből hamburger lesz.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Kosarak</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">Kosarak</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Hamburgerrel és kék tekerccsel</p>
+                    </div>
                     <ol aria-label="Kosarak · Szintek">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="Fonott alap" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="Füles kosár" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="Hamburgerrel és kék tekerccsel" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Hideg italok</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">Hideg italok</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> Ananászital</p>
+                    </div>
                     <ol aria-label="Hideg italok · Szintek">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="Pohár" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="Jeges pohár" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="Ananászital" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Szendvicsek</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Szendvicsek</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Hamburger sült krumplival</p>
+                    </div>
                     <ol aria-label="Szendvicsek · Szintek">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="Hot dog" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="Mustáros hot dog" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Táskák és strandjátékok</summary>
                     <p>A 4. szintű motorra koppintva táskákat kapsz. Két motorból kék autó lesz. Ha az autóra koppintasz, néha egy sárga kacsát kapsz. Ez az első strandjáték. Két piros-fehér mentőövből flamingó lesz.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Járművek</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">Járművek</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Piros furgon napellenzővel</p>
+                    </div>
                     <ol aria-label="Járművek · Szintek">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="Roller" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="Kerékpár" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="Piros furgon napellenzővel" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Táskák</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">Táskák</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Bőröndkészlet</p>
+                    </div>
                     <ol aria-label="Táskák · Szintek">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="Kék erszény" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="Zsinóros zsák" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="Bőröndkészlet" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Strandjátékok</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">Strandjátékok</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Rózsaszín úszógumi tetővel</p>
+                    </div>
                     <ol aria-label="Strandjátékok · Szintek">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="Sárga kacsa" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="Sárga úszógumi" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Vödrök és homokvárak</summary>
                     <p>A 4. szintű talpas piros napernyőre koppintva vödördarabokat kapsz. Egyesítsd őket, amíg el nem készülsz az 5. szintű lapátos vödörrel. Koppints a vödörre, hogy homokot kapj a várakhoz. Az utolsó használat után a vödör eltűnik.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Strandfelszerelés</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">Strandfelszerelés</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Nyugágy itallal</p>
+                    </div>
                     <ol aria-label="Strandfelszerelés · Szintek">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="Törött ernyő" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="Napernyő" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="Nyugágy itallal" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Vödrök</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">Vödrök</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Vödör lapáttal</p>
+                    </div>
                     <ol aria-label="Vödrök · Szintek">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="Vödördarabok" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="Piros vödör" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="Vödör lapáttal" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Homokvárak</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">Homokvárak</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Tengerparti palota</p>
+                    </div>
                     <ol aria-label="Homokvárak · Szintek">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="Homokhalom" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="Homoktorony" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Kagylók és gyöngyékszerek</summary>
                     <p>Hagyj üresen egy mezőt egy legalább 4. szintű kagyló mellett. Amíg van töltése, magától termel gyöngyöt. Ha tele a tábla, előbb csinálj helyet.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Kagylók</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">Kagylók</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Nyitott osztriga gyönggyel</p>
+                    </div>
                     <ol aria-label="Kagylók · Szintek">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="Kövület" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="Kis kék kagyló" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="Nyitott osztriga gyönggyel" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Gyöngyök</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">Gyöngyök</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Gyöngykorona</p>
+                    </div>
                     <ol aria-label="Gyöngyök · Szintek">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="Gyöngy" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="Gyöngyös gyűrű" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Sajttorta, fagylalt és turmix</summary>
                     <p>A 2. szintű hűtőre koppintva sajttortát kapsz. A 4. szintű hűtőből tejet is kaphatsz. Egyesítsd a tejesdobozokat, amíg el nem készül a 8. szintű kancsó. A kancsóra koppintva mindig fagylaltot vagy turmixot kapsz. Az utolsó koppintás után a kancsó ismét 5. szintű tejesdoboz lesz.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Hűtők</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">Hűtők</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Teli hűtő</p>
+                    </div>
                     <ol aria-label="Hűtők · Szintek">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="Üres, pókhálós hűtő" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="Lógó ajtó" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="Teli hűtő" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Sajttorta</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">Sajttorta</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Egész áfonyás sajttorta</p>
+                    </div>
                     <ol aria-label="Sajttorta · Szintek">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="Sima szelet" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="Réteges szelet" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="Egész áfonyás sajttorta" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Tej</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">Tej</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Tejeskancsó</p>
+                    </div>
                     <ol aria-label="Tej · Szintek">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="Szakadt zacskó" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="Háromszögletű zacskó" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="Tejeskancsó" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Fagylalt</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Fagylalt</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Erdei gyümölcsös kehely</p>
+                    </div>
                     <ol aria-label="Fagylalt · Szintek">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="Vaníliagombóc" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="Csíkos gombóc" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="Erdei gyümölcsös kehely" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Turmixok</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">Turmixok</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Turmix ostyával</p>
+                    </div>
                     <ol aria-label="Turmixok · Szintek">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="Pohár tej" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="Pohár szívószállal" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

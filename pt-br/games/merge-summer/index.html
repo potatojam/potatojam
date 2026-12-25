@@ -356,6 +356,13 @@
                     <img src="/img/optimized/icon-merge-summer-128.webp" srcset="/img/optimized/icon-merge-summer-128.webp 128w, /img/optimized/icon-merge-summer-240.webp 240w, /img/optimized/icon-merge-summer-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="128" height="128" alt="" loading="lazy">
                 </picture>
                 <p class="summary">Junte dois waffles simples para fazer um com geleia. Dois waffles com geleia viram um de banana. Atenda aos clientes para ganhar moedas e ampliar seu café à beira-mar.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Receitas e combinações da cafeteria
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://play.google.com/store/apps/details?id=com.potatojam.mergesummer&amp;referrer=utm_source%3Dpotatojam" aria-label="Baixar no Google Play — Merge Summer">
                         <img class="play-local" src="/img/badges/pt-br/google-play.png" width="646" height="250" alt="Baixar no Google Play">
@@ -390,7 +397,6 @@
                         <h3>Como liberar espaço mais rápido?</h3>
                         <p>Você tem 145 moedas. O pedido da direita rende mais 12. Com 157, já dá para liberar a casa de 150 lá em cima.</p>
                         <p>Você já pode liberar a casa de 15 moedas à esquerda. Se aparecer um item bloqueado, arraste outro igual até ele para desbloqueá-lo.</p>
-                        <p><a href="#walkthrough">Receitas e combinações da cafeteria <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -419,8 +425,11 @@
                     </div>
                 </div>
                 <div class="recipe-list">
-                    <div class="recipe-chain">
-                    <h4>Waffles</h4>
+                    <div class="recipe-chain" id="waffles">
+                    <div>
+                        <h4><a href="#waffles">Waffles</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Torre com sorvete</p>
+                    </div>
                     <ol aria-label="Etapas de Waffles">
                         <li><img src="/img/guides/merge-summer/A1.webp" width="56" height="56" alt="Waffle simples" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/A2.webp" width="56" height="56" alt="Com geleia" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -435,8 +444,11 @@
                         <li><img src="/img/guides/merge-summer/A11.webp" width="56" height="56" alt="Torre com sorvete" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Café</h4>
+                    <div class="recipe-chain" id="coffee">
+                    <div>
+                        <h4><a href="#coffee">Café</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Com chocolate</p>
+                    </div>
                     <ol aria-label="Etapas de Café">
                         <li><img src="/img/guides/merge-summer/B1.webp" width="56" height="56" alt="Grãos de café" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/B2.webp" width="56" height="56" alt="Expresso" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +460,11 @@
                         <li><img src="/img/guides/merge-summer/B8.webp" width="56" height="56" alt="Com chocolate" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Sorvetes</h4>
+                    <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Sorvetes</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Com confeitos e pirulito</p>
+                    </div>
                     <ol aria-label="Etapas de Sorvetes">
                         <li><img src="/img/guides/merge-summer/C1.webp" width="56" height="56" alt="Cubo de gelo" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/C2.webp" width="56" height="56" alt="Picolé em espiral" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +476,11 @@
                         <li><img src="/img/guides/merge-summer/C8.webp" width="56" height="56" alt="Com confeitos e pirulito" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Bolos</h4>
+                    <div class="recipe-chain" id="cakes">
+                    <div>
+                        <h4><a href="#cakes">Bolos</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Bolo de festa rosa</p>
+                    </div>
                     <ol aria-label="Etapas de Bolos">
                         <li><img src="/img/guides/merge-summer/D1.webp" width="56" height="56" alt="Massa" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/D2.webp" width="56" height="56" alt="Pilha de biscoitos" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -474,8 +492,11 @@
                         <li><img src="/img/guides/merge-summer/D8.webp" width="56" height="56" alt="Bolo de festa rosa" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Sanduíches</h4>
+                    <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Sanduíches</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Sanduíche club</p>
+                    </div>
                     <ol aria-label="Etapas de Sanduíches">
                         <li><img src="/img/guides/merge-summer/E1.webp" width="56" height="56" alt="Torrada" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/E2.webp" width="56" height="56" alt="Com alface" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -487,8 +508,11 @@
                         <li><img src="/img/guides/merge-summer/E8.webp" width="56" height="56" alt="Sanduíche club" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Coquetéis</h4>
+                    <div class="recipe-chain" id="cocktails">
+                    <div>
+                        <h4><a href="#cocktails">Coquetéis</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>7</span> Coquetel rosa</p>
+                    </div>
                     <ol aria-label="Etapas de Coquetéis">
                         <li><img src="/img/guides/merge-summer/F1.webp" width="56" height="56" alt="Limão" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/F2.webp" width="56" height="56" alt="Limonada" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -504,8 +528,11 @@
                     <summary>Flores, moedas e ingressos</summary>
                     <p>Abra presentes para começar a coleção de flores. As sequências de moedas e ingressos são mais curtas.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Flores</h4>
+                        <div class="recipe-chain" id="flowers">
+                    <div>
+                        <h4><a href="#flowers">Flores</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Pássaro branco entre flores</p>
+                    </div>
                     <ol aria-label="Etapas de Flores">
                         <li><img src="/img/guides/merge-summer/M1.webp" width="56" height="56" alt="Sementes" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/M2.webp" width="56" height="56" alt="Broto" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -519,8 +546,11 @@
                         <li><img src="/img/guides/merge-summer/M10.webp" width="56" height="56" alt="Pássaro branco entre flores" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Moedas</h4>
+                        <div class="recipe-chain" id="coins">
+                    <div>
+                        <h4><a href="#coins">Moedas</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Pilha de moedas</p>
+                    </div>
                     <ol aria-label="Etapas de Moedas">
                         <li><img src="/img/guides/merge-summer/K1.webp" width="56" height="56" alt="Uma moeda" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/K2.webp" width="56" height="56" alt="Duas moedas" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -529,8 +559,11 @@
                         <li><img src="/img/guides/merge-summer/K5.webp" width="56" height="56" alt="Pilha de moedas" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Ingressos</h4>
+                        <div class="recipe-chain" id="tickets">
+                    <div>
+                        <h4><a href="#tickets">Ingressos</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>3</span> Ingresso roxo de vídeo</p>
+                    </div>
                     <ol aria-label="Etapas de Ingressos">
                         <li><img src="/img/guides/merge-summer/U1.webp" width="56" height="56" alt="Pedaços de ingresso" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/U2.webp" width="56" height="56" alt="Ingresso vermelho" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

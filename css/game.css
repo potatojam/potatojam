@@ -129,7 +129,7 @@ nav a:hover {
 
 .intro {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: "title art" "description art" "stores art";
+    grid-template-areas: "title art" "description art" "jump art" "stores art";
     row-gap: 16px;
     background: #fff4d6;
 }
@@ -167,6 +167,31 @@ nav a:hover {
 .summary {
     grid-area: description;
     font-size: 18px;
+}
+
+.guide-jump {
+    grid-area: jump;
+    justify-self: start;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding-block: 8px;
+    margin-block: -8px;
+    color: #205844;
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+.guide-jump svg {
+    flex: none;
+}
+
+.guide-jump:hover {
+    color: var(--coral);
+}
+
+#klondike-tips {
+    scroll-margin-top: 24px;
 }
 
 .cover {
@@ -426,7 +451,7 @@ figcaption {
 
     .intro {
         grid-template-columns: clamp(70px, 21vw, 110px) minmax(0, 1fr);
-        grid-template-areas: "art title" "description description" "stores stores";
+        grid-template-areas: "art title" "description description" "jump jump" "stores stores";
         gap: 16px;
         padding-block: 28px;
     }

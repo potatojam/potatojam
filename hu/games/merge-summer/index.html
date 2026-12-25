@@ -356,6 +356,13 @@
                     <img src="/img/optimized/icon-merge-summer-128.webp" srcset="/img/optimized/icon-merge-summer-128.webp 128w, /img/optimized/icon-merge-summer-240.webp 240w, /img/optimized/icon-merge-summer-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="128" height="128" alt="" loading="lazy">
                 </picture>
                 <p class="summary">Két sima gofriból egy lekváros, két lekvárosból pedig egy banános gofri lesz. Szolgáld ki a vendégeket, majd a bevételből bővítsd a tengerparti kávézódat!</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Kávézói receptek és kombinációk
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://play.google.com/store/apps/details?id=com.potatojam.mergesummer&amp;referrer=utm_source%3Dpotatojam" aria-label="Letöltés a Google Playről — Merge Summer">
                         <img class="play-local" src="/img/badges/hu/google-play.png" width="646" height="250" alt="Letöltés a Google Playről">
@@ -390,7 +397,6 @@
                         <h3>Hogyan szabadíthatsz fel hamarabb egy mezőt?</h3>
                         <p>Most 145 érméd van, a felső mező pedig 150 érmébe kerül. Szolgáld ki először a jobb oldali vendéget. Ő 12 érmét fizet, így már 157 érméd lesz, és feloldhatod a felső mezőt.</p>
                         <p>A bal oldali mezőt már most feloldhatod 15 érméért. Ha zárolt tárgyat találsz alatta, húzz rá egy ugyanolyat a feloldásához.</p>
-                        <p><a href="#walkthrough">Kávézói receptek és kombinációk <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -419,8 +425,11 @@
                     </div>
                 </div>
                 <div class="recipe-list">
-                    <div class="recipe-chain">
-                    <h4>Gofri</h4>
+                    <div class="recipe-chain" id="waffles">
+                    <div>
+                        <h4><a href="#waffles">Gofri</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Gofritorony fagyival</p>
+                    </div>
                     <ol aria-label="Gofri · Szintek">
                         <li><img src="/img/guides/merge-summer/A1.webp" width="56" height="56" alt="Sima gofri" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/A2.webp" width="56" height="56" alt="Lekváros" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -435,8 +444,11 @@
                         <li><img src="/img/guides/merge-summer/A11.webp" width="56" height="56" alt="Gofritorony fagyival" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Kávé</h4>
+                    <div class="recipe-chain" id="coffee">
+                    <div>
+                        <h4><a href="#coffee">Kávé</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Csokoládéval</p>
+                    </div>
                     <ol aria-label="Kávé · Szintek">
                         <li><img src="/img/guides/merge-summer/B1.webp" width="56" height="56" alt="Kávészemek" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/B2.webp" width="56" height="56" alt="Eszpresszó" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +460,11 @@
                         <li><img src="/img/guides/merge-summer/B8.webp" width="56" height="56" alt="Csokoládéval" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Fagyi</h4>
+                    <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Fagyi</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Cukorszórással és nyalókával</p>
+                    </div>
                     <ol aria-label="Fagyi · Szintek">
                         <li><img src="/img/guides/merge-summer/C1.webp" width="56" height="56" alt="Jégkocka" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/C2.webp" width="56" height="56" alt="Csavart jégkrém" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +476,11 @@
                         <li><img src="/img/guides/merge-summer/C8.webp" width="56" height="56" alt="Cukorszórással és nyalókával" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Torták</h4>
+                    <div class="recipe-chain" id="cakes">
+                    <div>
+                        <h4><a href="#cakes">Torták</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Rózsaszín ünnepi torta</p>
+                    </div>
                     <ol aria-label="Torták · Szintek">
                         <li><img src="/img/guides/merge-summer/D1.webp" width="56" height="56" alt="Tészta" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/D2.webp" width="56" height="56" alt="Kekszhalom" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -474,8 +492,11 @@
                         <li><img src="/img/guides/merge-summer/D8.webp" width="56" height="56" alt="Rózsaszín ünnepi torta" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Szendvicsek</h4>
+                    <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Szendvicsek</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Klubszendvics</p>
+                    </div>
                     <ol aria-label="Szendvicsek · Szintek">
                         <li><img src="/img/guides/merge-summer/E1.webp" width="56" height="56" alt="Pirítós" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/E2.webp" width="56" height="56" alt="Salátával" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -487,8 +508,11 @@
                         <li><img src="/img/guides/merge-summer/E8.webp" width="56" height="56" alt="Klubszendvics" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Koktélok</h4>
+                    <div class="recipe-chain" id="cocktails">
+                    <div>
+                        <h4><a href="#cocktails">Koktélok</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>7</span> Rózsaszín koktél</p>
+                    </div>
                     <ol aria-label="Koktélok · Szintek">
                         <li><img src="/img/guides/merge-summer/F1.webp" width="56" height="56" alt="Citrom" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/F2.webp" width="56" height="56" alt="Limonádé" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -504,8 +528,11 @@
                     <summary>Virágok, érmék és jegyek</summary>
                     <p>A virágokhoz ajándékokat kell kinyitnod. Az érméket és a jegyeket kevesebb lépésben egyesítheted.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Virágok</h4>
+                        <div class="recipe-chain" id="flowers">
+                    <div>
+                        <h4><a href="#flowers">Virágok</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Fehér madár virágok között</p>
+                    </div>
                     <ol aria-label="Virágok · Szintek">
                         <li><img src="/img/guides/merge-summer/M1.webp" width="56" height="56" alt="Magok" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/M2.webp" width="56" height="56" alt="Hajtás" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -519,8 +546,11 @@
                         <li><img src="/img/guides/merge-summer/M10.webp" width="56" height="56" alt="Fehér madár virágok között" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Érmék</h4>
+                        <div class="recipe-chain" id="coins">
+                    <div>
+                        <h4><a href="#coins">Érmék</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Érmehalom</p>
+                    </div>
                     <ol aria-label="Érmék · Szintek">
                         <li><img src="/img/guides/merge-summer/K1.webp" width="56" height="56" alt="Egy érme" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/K2.webp" width="56" height="56" alt="Két érme" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -529,8 +559,11 @@
                         <li><img src="/img/guides/merge-summer/K5.webp" width="56" height="56" alt="Érmehalom" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Jegyek</h4>
+                        <div class="recipe-chain" id="tickets">
+                    <div>
+                        <h4><a href="#tickets">Jegyek</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>3</span> Lila videójegy</p>
+                    </div>
                     <ol aria-label="Jegyek · Szintek">
                         <li><img src="/img/guides/merge-summer/U1.webp" width="56" height="56" alt="Jegydarabok" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/U2.webp" width="56" height="56" alt="Piros jegy" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

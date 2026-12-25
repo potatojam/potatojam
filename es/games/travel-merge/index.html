@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">Combina aperitivos y artículos de playa para atender a los viajeros. Usa las monedas que ganes para descubrir tu próxima parada en la isla.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    ¿Cómo preparo los pedidos?
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Jugar en Poki — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Jugar en Poki">
@@ -223,7 +230,6 @@
                         <h3>¿Sirvo la hamburguesa o la combino?</h3>
                         <p>Dale la hamburguesa y la bebida a la viajera con gafas. Ganarás 60 monedas y liberarás dos casillas.</p>
                         <p>Al viajero de la izquierda todavía le falta el bolso. Guarda el flamenco hinchable y concéntrate en el equipaje.</p>
-                        <p><a href="#walkthrough">¿Cómo preparo los pedidos? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Bebidas y sándwiches</summary>
                     <p>Toca la cesta de la etapa 4 para conseguir vasos, el primer objeto de la fila de bebidas frías. Al desbloquear los sándwiches, la cesta de la etapa 5 también puede darte perritos calientes. Combina dos bocadillos de la etapa 4 para hacer una hamburguesa.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Cestas</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">Cestas</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Con hamburguesa y rollo azul</p>
+                    </div>
                     <ol aria-label="Etapas · Cestas">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="Base de mimbre" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="Cesta con asa" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="Con hamburguesa y rollo azul" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Bebidas frías</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">Bebidas frías</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> Bebida de piña</p>
+                    </div>
                     <ol aria-label="Etapas · Bebidas frías">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="Vaso" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="Vaso con hielo" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="Bebida de piña" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Sándwiches</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Sándwiches</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Hamburguesa con patatas</p>
+                    </div>
                     <ol aria-label="Etapas · Sándwiches">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="Perrito caliente" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="Con mostaza" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Bolsos e hinchables</summary>
                     <p>Toca la moto de la etapa 4 para conseguir bolsos. Combina dos motos para crear un coche azul. Al tocarlo puede salir un pato amarillo, el primer hinchable. Dos salvavidas rojos y blancos forman un flamenco.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Transporte</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">Transporte</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Furgoneta roja con toldo</p>
+                    </div>
                     <ol aria-label="Etapas · Transporte">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="Patinete" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="Bicicleta" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="Furgoneta roja con toldo" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Bolsos</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">Bolsos</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Juego de maletas</p>
+                    </div>
                     <ol aria-label="Etapas · Bolsos">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="Bolsita azul" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="Bolsa con cordón" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="Juego de maletas" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Hinchables</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">Hinchables</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Flotador rosa con toldo</p>
+                    </div>
                     <ol aria-label="Etapas · Hinchables">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="Pato amarillo" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="Flotador amarillo" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Cubos y castillos de arena</summary>
                     <p>Toca la sombrilla roja con pie de la etapa 4 para obtener piezas de cubo. Combínalas hasta conseguir el cubo con pala de la etapa 5. Tócalo para sacar arena para los castillos. El cubo desaparece tras el último uso.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Playa</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">Playa</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Tumbona con bebida</p>
+                    </div>
                     <ol aria-label="Etapas · Playa">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="Sombrilla rota" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="Sombrilla de playa" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="Tumbona con bebida" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Cubos</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">Cubos</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Con pala</p>
+                    </div>
                     <ol aria-label="Etapas · Cubos">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="Piezas de cubo" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="Cubo rojo" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="Con pala" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Castillos</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">Castillos</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Palacio junto al mar</p>
+                    </div>
                     <ol aria-label="Etapas · Castillos">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="Montón de arena" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="Torre de arena" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Conchas y joyas de perlas</summary>
                     <p>Deja un hueco junto a una concha de la etapa 4 o superior. Las perlas aparecen solas mientras a la concha le queden cargas. Si el tablero está lleno, haz sitio primero.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Conchas</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">Conchas</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Ostra abierta con perla</p>
+                    </div>
                     <ol aria-label="Etapas · Conchas">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="Fósil" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="Conchita azul" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="Ostra abierta con perla" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Perlas</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">Perlas</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Corona de perlas</p>
+                    </div>
                     <ol aria-label="Etapas · Perlas">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="Perla" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="Anillo" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Tarta de queso, helados y batidos</summary>
                     <p>Toca la nevera de la etapa 2 para conseguir tarta de queso. La de la etapa 4 también puede darte leche. Combina los envases hasta obtener la jarra de la etapa 8. Cada toque te da un helado o un batido. Tras el último uso, la jarra vuelve a ser un cartón de la etapa 5.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Neveras</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">Neveras</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Nevera llena</p>
+                    </div>
                     <ol aria-label="Etapas · Neveras">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="Nevera vacía con telaraña" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="Puerta suelta" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="Nevera llena" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Tarta de queso</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">Tarta de queso</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Tarta de queso entera con arándanos</p>
+                    </div>
                     <ol aria-label="Etapas · Tarta de queso">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="Porción sencilla" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="Porción en capas" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="Tarta de queso entera con arándanos" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Leche</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">Leche</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Jarra</p>
+                    </div>
                     <ol aria-label="Etapas · Leche">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="Bolsa rota" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="Bolsa triangular" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="Jarra" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Helados</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Helados</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Copa con frutos rojos</p>
+                    </div>
                     <ol aria-label="Etapas · Helados">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="Bola de vainilla" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="Bola a rayas" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="Copa con frutos rojos" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Batidos</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">Batidos</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Batido con barquillos</p>
+                    </div>
                     <ol aria-label="Etapas · Batidos">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="Vaso de leche" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="Vaso con pajita" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

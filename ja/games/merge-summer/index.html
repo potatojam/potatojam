@@ -356,6 +356,13 @@
                     <img src="/img/optimized/icon-merge-summer-128.webp" srcset="/img/optimized/icon-merge-summer-128.webp 128w, /img/optimized/icon-merge-summer-240.webp 240w, /img/optimized/icon-merge-summer-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="128" height="128" alt="" loading="lazy">
                 </picture>
                 <p class="summary">プレーンワッフルを2枚合わせるとジャム付きワッフルに。それをさらに2枚合わせるとバナナワッフルができます。注文に応えてコインを稼ぎ、海辺のカフェを広げましょう。</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    カフェのレシピと合成の順番
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://play.google.com/store/apps/details?id=com.potatojam.mergesummer&amp;referrer=utm_source%3Dpotatojam" aria-label="Google Playで手に入れよう — Merge Summer">
                         <img class="play-local" src="/img/badges/ja/google-play.png" width="646" height="250" alt="Google Playで手に入れよう">
@@ -390,7 +397,6 @@
                         <h3>新しいマスを早く開けるには？</h3>
                         <p>手持ちのコインは145枚。上のマスを開けるには150枚必要です。先に右のお客さんに注文の品を渡すと、コインが12枚もらえます。これで157枚になるので、上のマスを開けられます。</p>
                         <p>左のマスはコイン15枚で今すぐ開けられます。ロックされたアイテムが出てきたら、同じアイテムをドラッグして重ねるとロックが外れます。</p>
-                        <p><a href="#walkthrough">カフェのレシピと合成の順番 <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -419,8 +425,11 @@
                     </div>
                 </div>
                 <div class="recipe-list">
-                    <div class="recipe-chain">
-                    <h4>ワッフル</h4>
+                    <div class="recipe-chain" id="waffles">
+                    <div>
+                        <h4><a href="#waffles">ワッフル</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> アイスのせワッフルタワー</p>
+                    </div>
                     <ol aria-label="ワッフルの合成順">
                         <li><img src="/img/guides/merge-summer/A1.webp" width="56" height="56" alt="プレーンワッフル" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/A2.webp" width="56" height="56" alt="ジャム付き" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -435,8 +444,11 @@
                         <li><img src="/img/guides/merge-summer/A11.webp" width="56" height="56" alt="アイスのせワッフルタワー" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>コーヒー</h4>
+                    <div class="recipe-chain" id="coffee">
+                    <div>
+                        <h4><a href="#coffee">コーヒー</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> チョコ入り</p>
+                    </div>
                     <ol aria-label="コーヒーの合成順">
                         <li><img src="/img/guides/merge-summer/B1.webp" width="56" height="56" alt="コーヒー豆" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/B2.webp" width="56" height="56" alt="エスプレッソ" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +460,11 @@
                         <li><img src="/img/guides/merge-summer/B8.webp" width="56" height="56" alt="チョコ入り" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>アイス</h4>
+                    <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">アイス</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> カラースプレーと棒付きキャンディーを飾ったアイス</p>
+                    </div>
                     <ol aria-label="アイスの合成順">
                         <li><img src="/img/guides/merge-summer/C1.webp" width="56" height="56" alt="角氷" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/C2.webp" width="56" height="56" alt="渦巻きアイス" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +476,11 @@
                         <li><img src="/img/guides/merge-summer/C8.webp" width="56" height="56" alt="カラースプレーと棒付きキャンディーを飾ったアイス" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>ケーキ</h4>
+                    <div class="recipe-chain" id="cakes">
+                    <div>
+                        <h4><a href="#cakes">ケーキ</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> ピンクのお祝いケーキ</p>
+                    </div>
                     <ol aria-label="ケーキの合成順">
                         <li><img src="/img/guides/merge-summer/D1.webp" width="56" height="56" alt="生地" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/D2.webp" width="56" height="56" alt="重ねたクッキー" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -474,8 +492,11 @@
                         <li><img src="/img/guides/merge-summer/D8.webp" width="56" height="56" alt="ピンクのお祝いケーキ" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>サンドイッチ</h4>
+                    <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">サンドイッチ</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> クラブサンド</p>
+                    </div>
                     <ol aria-label="サンドイッチの合成順">
                         <li><img src="/img/guides/merge-summer/E1.webp" width="56" height="56" alt="トースト" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/E2.webp" width="56" height="56" alt="レタスのせ" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -487,8 +508,11 @@
                         <li><img src="/img/guides/merge-summer/E8.webp" width="56" height="56" alt="クラブサンド" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>カクテル</h4>
+                    <div class="recipe-chain" id="cocktails">
+                    <div>
+                        <h4><a href="#cocktails">カクテル</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>7</span> ピンクのカクテル</p>
+                    </div>
                     <ol aria-label="カクテルの合成順">
                         <li><img src="/img/guides/merge-summer/F1.webp" width="56" height="56" alt="レモン" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/F2.webp" width="56" height="56" alt="レモネード" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -504,8 +528,11 @@
                     <summary>花、コイン、チケット</summary>
                     <p>プレゼントを開けると花の合成を始められます。コインとチケットは段階が少なめです。</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>花</h4>
+                        <div class="recipe-chain" id="flowers">
+                    <div>
+                        <h4><a href="#flowers">花</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> 花に囲まれた白い鳥</p>
+                    </div>
                     <ol aria-label="花の合成順">
                         <li><img src="/img/guides/merge-summer/M1.webp" width="56" height="56" alt="種" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/M2.webp" width="56" height="56" alt="芽" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -519,8 +546,11 @@
                         <li><img src="/img/guides/merge-summer/M10.webp" width="56" height="56" alt="花に囲まれた白い鳥" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>コイン</h4>
+                        <div class="recipe-chain" id="coins">
+                    <div>
+                        <h4><a href="#coins">コイン</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> コインの山</p>
+                    </div>
                     <ol aria-label="コインの合成順">
                         <li><img src="/img/guides/merge-summer/K1.webp" width="56" height="56" alt="コイン1枚" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/K2.webp" width="56" height="56" alt="コイン2枚" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -529,8 +559,11 @@
                         <li><img src="/img/guides/merge-summer/K5.webp" width="56" height="56" alt="コインの山" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>チケット</h4>
+                        <div class="recipe-chain" id="tickets">
+                    <div>
+                        <h4><a href="#tickets">チケット</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>3</span> 紫の動画チケット</p>
+                    </div>
                     <ol aria-label="チケットの合成順">
                         <li><img src="/img/guides/merge-summer/U1.webp" width="56" height="56" alt="チケットの切れ端" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/U2.webp" width="56" height="56" alt="赤いチケット" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

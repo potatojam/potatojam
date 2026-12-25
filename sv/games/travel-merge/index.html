@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">Ordna mat och strandprylar åt resenärerna. Använd mynten du tjänar på varje beställning för att resa vidare på ön.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Hur får jag fram varorna i beställningen?
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Spela på Poki — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Spela på Poki">
@@ -223,7 +230,6 @@
                         <h3>Ska jag servera hamburgaren eller slå ihop den med en till?</h3>
                         <p>Titta på resenären med solglasögon. Både hamburgaren och fruktdrycken har en grön bock. Servera henne nu så får du 60 mynt och två lediga rutor.</p>
                         <p>Resenären till vänster saknar fortfarande sin väska. Hans uppblåsbara flamingo är redan klar, så spara den medan du gör väskan.</p>
-                        <p><a href="#walkthrough">Hur får jag fram varorna i beställningen? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Drycker och smörgåsar</summary>
                     <p>Tryck på korgen på steg 4 för att få glas och börja med kalla drycker. När du låst upp smörgåsar kan korgen på steg 5 även ge korv med bröd. Två baguetter på steg 4 blir en hamburgare.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Korgar</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">Korgar</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Med hamburgare och blå rulle</p>
+                    </div>
                     <ol aria-label="Korgar · Steg">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="Flätad botten" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="Korg med handtag" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="Med hamburgare och blå rulle" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Kalla drycker</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">Kalla drycker</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> Ananasdryck</p>
+                    </div>
                     <ol aria-label="Kalla drycker · Steg">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="Glas" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="Glas med is" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="Ananasdryck" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Smörgåsar</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Smörgåsar</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Hamburgare med pommes</p>
+                    </div>
                     <ol aria-label="Smörgåsar · Steg">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="Korv med bröd" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="Med senap" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Väskor och badleksaker</summary>
                     <p>Tryck på motorcykeln på steg 4 för väskor. Två motorcyklar blir en blå bil. Tryck på bilen så kan du få en gul anka, den första badleksaken. Två rödvita livbojar blir en flamingo.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Fordon</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">Fordon</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Röd skåpbil med markis</p>
+                    </div>
                     <ol aria-label="Fordon · Steg">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="Sparkcykel" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="Cykel" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="Röd skåpbil med markis" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Väskor</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">Väskor</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Matchande väskor</p>
+                    </div>
                     <ol aria-label="Väskor · Steg">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="Blå påse" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="Påse med dragsko" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="Matchande väskor" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Badleksaker</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">Badleksaker</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Rosa flytleksak med tak</p>
+                    </div>
                     <ol aria-label="Badleksaker · Steg">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="Gul anka" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="Gul badring" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Hinkar och sandslott</summary>
                     <p>Tryck på det röda parasollet med fot på steg 4 för att få delar till en hink. Slå ihop dem tills du har en hink med spade på steg 5. Tryck på hinken för att få sand till sandslotten. Hinken försvinner när du har använt den för sista gången.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Strandsaker</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">Strandsaker</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Solstol med dryck</p>
+                    </div>
                     <ol aria-label="Strandsaker · Steg">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="Trasigt parasoll" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="Strandparasoll" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="Solstol med dryck" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Hinkar</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">Hinkar</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Med spade</p>
+                    </div>
                     <ol aria-label="Hinkar · Steg">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="Hinkdelar" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="Röd hink" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="Med spade" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Sandslott</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">Sandslott</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Palats vid havet</p>
+                    </div>
                     <ol aria-label="Sandslott · Steg">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="Sandhög" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="Sandtorn" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Snäckor och pärlsmycken</summary>
                     <p>Lämna en ruta ledig bredvid en snäcka på steg 4 eller högre. Pärlor dyker upp av sig själva så länge snäckan har laddningar kvar. Är det fullt, gör plats först.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Snäckor</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">Snäckor</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Öppet ostron med pärla</p>
+                    </div>
                     <ol aria-label="Snäckor · Steg">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="Fossil" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="Liten blå snäcka" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="Öppet ostron med pärla" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Pärlor</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">Pärlor</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Pärlkrona</p>
+                    </div>
                     <ol aria-label="Pärlor · Steg">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="Pärla" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="Pärlring" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Cheesecake, glass och milkshake</summary>
                     <p>Tryck på kylen på steg 2 för cheesecake. På steg 4 kan den även ge mjölk. Slå ihop förpackningarna till en kanna på steg 8. Varje tryck ger glass eller milkshake. Efter sista trycket blir kannan en kartong på steg 5 igen.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Kylskåp</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">Kylskåp</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Välfyllt</p>
+                    </div>
                     <ol aria-label="Kylskåp · Steg">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="Tomt med spindelnät" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="Lös dörr" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="Välfyllt" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Cheesecake</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">Cheesecake</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Hel blåbärscheesecake</p>
+                    </div>
                     <ol aria-label="Cheesecake · Steg">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="Enkel bit" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="Bit i lager" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="Hel blåbärscheesecake" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Mjölk</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">Mjölk</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Kanna</p>
+                    </div>
                     <ol aria-label="Mjölk · Steg">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="Trasig påse" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="Trekantig påse" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="Kanna" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Glass</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Glass</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Glass med bär</p>
+                    </div>
                     <ol aria-label="Glass · Steg">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="Vaniljkula" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="Randig kula" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="Glass med bär" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Milkshake</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">Milkshake</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Med rån</p>
+                    </div>
                     <ol aria-label="Milkshake · Steg">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="Mugg med mjölk" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="Mugg med sugrör" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">Kosz piknikowy, kilkoro głodnych turystów i cała wyspa do zwiedzenia. Łącz przekąski i akcesoria plażowe, realizuj zamówienia i zarabiaj na dalszą podróż.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Jak zdobyć przedmioty do zamówień?
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Zagraj na Poki — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Zagraj na Poki">
@@ -223,7 +230,6 @@
                         <h3>Podać burgera czy połączyć go z drugim?</h3>
                         <p>Spójrz na podróżniczkę w okularach przeciwsłonecznych. Przy burgerze i napoju owocowym są już zielone znaczniki. Podaj jej zamówienie, a dostaniesz 60 monet i zwolnisz dwa pola.</p>
                         <p>Podróżnemu po lewej brakuje jeszcze torby. Dmuchany flaming jest już gotowy, więc odłóż go i zajmij się torbą.</p>
-                        <p><a href="#walkthrough">Jak zdobyć przedmioty do zamówień? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Napoje i kanapki</summary>
                     <p>Dotknij koszyka na poziomie 4, by zdobyć szklanki do zimnych napojów. Po odblokowaniu kanapek koszyk na poziomie 5 może też dać hot dogi. Dwie bagietki z poziomu 4 dają burgera.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Koszyki</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">Koszyki</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Z burgerem i niebieskim rulonem</p>
+                    </div>
                     <ol aria-label="Koszyki · Poziomy">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="Wiklinowe dno" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="Koszyk z rączką" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="Z burgerem i niebieskim rulonem" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Zimne napoje</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">Zimne napoje</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> Napój w ananasie</p>
+                    </div>
                     <ol aria-label="Zimne napoje · Poziomy">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="Szklanka" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="Szklanka z lodem" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="Napój w ananasie" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Kanapki</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Kanapki</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Burger z frytkami</p>
+                    </div>
                     <ol aria-label="Kanapki · Poziomy">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="Hot dog" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="Z musztardą" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Torby i dmuchańce</summary>
                     <p>Dotknij motocykla na poziomie 4, by dostać torby. Dwa motocykle tworzą niebieskie auto. Dotknij go, a możesz dostać żółtą kaczkę, pierwszą zabawkę do wody. Dwa biało-czerwone koła ratunkowe dają flaminga.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Pojazdy</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">Pojazdy</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Czerwony bus z markizą</p>
+                    </div>
                     <ol aria-label="Pojazdy · Poziomy">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="Hulajnoga" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="Rower" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="Czerwony bus z markizą" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Torby</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">Torby</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Zestaw walizek</p>
+                    </div>
                     <ol aria-label="Torby · Poziomy">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="Niebieski woreczek" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="Worek ze sznurkiem" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="Zestaw walizek" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Dmuchańce</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">Dmuchańce</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Różowe koło z daszkiem</p>
+                    </div>
                     <ol aria-label="Dmuchańce · Poziomy">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="Żółta kaczka" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="Żółte koło" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Wiaderka i zamki z piasku</summary>
                     <p>Dotknij czerwonego parasola z podstawą na poziomie 4, żeby zdobyć części wiaderka. Łącz je, aż powstanie wiaderko z łopatką na poziomie 5. Dotykaj wiaderka, żeby zbierać piasek na zamki. Po ostatnim użyciu wiaderko znika.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Na plażę</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">Na plażę</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Leżak z napojem</p>
+                    </div>
                     <ol aria-label="Na plażę · Poziomy">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="Złamany parasol" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="Parasol plażowy" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="Leżak z napojem" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Wiaderka</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">Wiaderka</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Z łopatką</p>
+                    </div>
                     <ol aria-label="Wiaderka · Poziomy">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="Części wiaderka" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="Czerwone wiaderko" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="Z łopatką" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Zamki z piasku</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">Zamki z piasku</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Pałac nad morzem</p>
+                    </div>
                     <ol aria-label="Zamki z piasku · Poziomy">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="Kopczyk piasku" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="Wieża z piasku" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Muszle i biżuteria z pereł</summary>
                     <p>Zostaw wolne pole obok muszli na poziomie 4 lub wyższym. Dopóki ma ładunki, perły pojawiają się same. Na pełnej planszy najpierw zrób miejsce.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Muszle</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">Muszle</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Otwarta ostryga z perłą</p>
+                    </div>
                     <ol aria-label="Muszle · Poziomy">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="Skamielina" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="Mała niebieska muszla" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="Otwarta ostryga z perłą" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Perły</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">Perły</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Korona z pereł</p>
+                    </div>
                     <ol aria-label="Perły · Poziomy">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="Perła" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="Pierścionek z perłą" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Serniki, lody i koktajle mleczne</summary>
                     <p>Dotknij lodówki na poziomie 2, żeby dostać sernik. Na poziomie 4 możesz też dostać mleko. Łącz opakowania mleka, aż powstanie dzbanek na poziomie 8. Za każdym razem, gdy go dotkniesz, dostaniesz lody lub koktajl mleczny. Po ostatnim użyciu dzbanek znów zmieni się w karton mleka z poziomu 5.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Lodówki</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">Lodówki</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Pełna</p>
+                    </div>
                     <ol aria-label="Lodówki · Poziomy">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="Pusta z pajęczyną" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="Luźne drzwi" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="Pełna" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Sernik</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">Sernik</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Cały sernik z jagodami</p>
+                    </div>
                     <ol aria-label="Sernik · Poziomy">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="Zwykły kawałek" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="Kawałek warstwowy" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="Cały sernik z jagodami" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Mleko</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">Mleko</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Dzbanek</p>
+                    </div>
                     <ol aria-label="Mleko · Poziomy">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="Rozerwana torebka" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="Trójkątna torebka" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="Dzbanek" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Lody</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Lody</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Pucharek z owocami leśnymi</p>
+                    </div>
                     <ol aria-label="Lody · Poziomy">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="Gałka waniliowa" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="Gałka w paski" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="Pucharek z owocami leśnymi" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Koktajle mleczne</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">Koktajle mleczne</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Z wafelkami</p>
+                    </div>
                     <ol aria-label="Koktajle mleczne · Poziomy">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="Kubek mleka" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="Kubek ze słomką" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

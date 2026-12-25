@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">Готовьте угощения и собирайте пляжные принадлежности для путешественников. На заработанные монеты можно отправиться дальше по острову.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Как получить предметы для заказа?
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Играть на Poki — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Играть на Poki">
@@ -223,7 +230,6 @@
                         <h3>Отдать бургер или объединить его с другим?</h3>
                         <p>Посмотрите на путешественницу в солнечных очках. И бургер, и фруктовый напиток отмечены галочками. Отдайте ей заказ, чтобы получить 60 монет и освободить две клетки.</p>
                         <p>У путешественника слева пока нет сумки, зато надувной фламинго уже готов. Отложите его и займитесь сумкой.</p>
-                        <p><a href="#walkthrough">Как получить предметы для заказа? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Напитки и сэндвичи</summary>
                     <p>Нажмите на корзину 4-го уровня, чтобы получить стаканы для холодных напитков. Когда откроются сэндвичи, из корзины 5-го уровня могут выпасть и хот-доги. Два длинных сэндвича 4-го уровня дадут бургер.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Корзины</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">Корзины</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> С бургером и синим свёртком</p>
+                    </div>
                     <ol aria-label="Корзины · Уровни">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="Плетёное дно" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="Корзина с ручкой" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="С бургером и синим свёртком" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Холодные напитки</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">Холодные напитки</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> Напиток в ананасе</p>
+                    </div>
                     <ol aria-label="Холодные напитки · Уровни">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="Стакан" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="Стакан со льдом" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="Напиток в ананасе" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Сэндвичи</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Сэндвичи</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Бургер с картошкой фри</p>
+                    </div>
                     <ol aria-label="Сэндвичи · Уровни">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="Хот-дог" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="С горчицей" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Сумки и надувные игрушки</summary>
                     <p>Нажмите на мотоцикл 4-го уровня, чтобы получить сумки. Два мотоцикла образуют синюю машину. Нажмите на неё, и вам может достаться первая игрушка — жёлтая утка. Два красно-белых спасательных круга дадут фламинго.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Транспорт</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">Транспорт</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Красный фургон с навесом</p>
+                    </div>
                     <ol aria-label="Транспорт · Уровни">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="Самокат" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="Велосипед" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="Красный фургон с навесом" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Сумки</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">Сумки</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Набор чемоданов</p>
+                    </div>
                     <ol aria-label="Сумки · Уровни">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="Синий мешочек" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="Мешочек на шнурке" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="Набор чемоданов" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Надувные игрушки</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">Надувные игрушки</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Розовый круг с навесом</p>
+                    </div>
                     <ol aria-label="Надувные игрушки · Уровни">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="Жёлтая утка" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="Жёлтый круг" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Вёдра и замки из песка</summary>
                     <p>Нажмите на красный зонт с подставкой 4-го уровня, чтобы получить части ведра. Объединяйте их, пока не получится ведро с лопаткой 5-го уровня. Нажимайте на ведро, чтобы получить песок для замков. После последнего нажатия ведро исчезнет.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Для пляжа</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">Для пляжа</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Шезлонг с напитком</p>
+                    </div>
                     <ol aria-label="Для пляжа · Уровни">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="Сломанный зонт" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="Пляжный зонт" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="Шезлонг с напитком" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Вёдра</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">Вёдра</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> С лопаткой</p>
+                    </div>
                     <ol aria-label="Вёдра · Уровни">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="Части ведра" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="Красное ведро" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="С лопаткой" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Замки из песка</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">Замки из песка</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Дворец у моря</p>
+                    </div>
                     <ol aria-label="Замки из песка · Уровни">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="Кучка песка" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="Песчаная башня" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Ракушки и жемчуг</summary>
                     <p>Освободите клетку рядом с ракушкой 4-го уровня или выше. Пока у неё есть заряды, жемчужины появляются сами. На тесном поле сначала освободите место.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Ракушки</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">Ракушки</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Открытая устрица с жемчужиной</p>
+                    </div>
                     <ol aria-label="Ракушки · Уровни">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="Окаменелость" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="Маленькая голубая ракушка" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="Открытая устрица с жемчужиной" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Жемчуг</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">Жемчуг</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Жемчужная корона</p>
+                    </div>
                     <ol aria-label="Жемчуг · Уровни">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="Жемчужина" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="Кольцо с жемчужиной" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Чизкейки, мороженое и молочные коктейли</summary>
                     <p>Нажмите на холодильник 2-го уровня, чтобы получить чизкейк. Из холодильника 4-го уровня можно получить и молоко. Объединяйте упаковки молока, пока не получится кувшин 8-го уровня. Нажимайте на него, чтобы получить мороженое или молочный коктейль. После последнего нажатия кувшин снова превратится в пакет молока 5-го уровня.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Холодильники</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">Холодильники</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Полный</p>
+                    </div>
                     <ol aria-label="Холодильники · Уровни">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="Пустой с паутиной" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="С перекошенной дверцей" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="Полный" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Чизкейки</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">Чизкейки</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Целый черничный чизкейк</p>
+                    </div>
                     <ol aria-label="Чизкейки · Уровни">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="Простой кусочек" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="Слоёный кусочек" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="Целый черничный чизкейк" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Молоко</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">Молоко</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Кувшин</p>
+                    </div>
                     <ol aria-label="Молоко · Уровни">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="Рваный пакет" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="Треугольный пакет" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="Кувшин" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Мороженое</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Мороженое</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Десерт с ягодами</p>
+                    </div>
                     <ol aria-label="Мороженое · Уровни">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="Ванильный шарик" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="Полосатый шарик" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="Десерт с ягодами" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Молочные коктейли</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">Молочные коктейли</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> С вафлями</p>
+                    </div>
                     <ol aria-label="Молочные коктейли · Уровни">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="Стакан молока" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="Стакан с трубочкой" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

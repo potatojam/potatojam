@@ -356,6 +356,13 @@
                     <img src="/img/optimized/icon-merge-summer-128.webp" srcset="/img/optimized/icon-merge-summer-128.webp 128w, /img/optimized/icon-merge-summer-240.webp 240w, /img/optimized/icon-merge-summer-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="128" height="128" alt="" loading="lazy">
                 </picture>
                 <p class="summary">Två vanliga våfflor blir en våffla med sylt. Slå ihop två sådana till en bananvåffla. Servera gästerna och bygg ut strandkaféet för mynten du tjänar.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Recept och kombinationer på kaféet
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://play.google.com/store/apps/details?id=com.potatojam.mergesummer&amp;referrer=utm_source%3Dpotatojam" aria-label="Ladda ned på Google Play — Merge Summer">
                         <img class="play-local" src="/img/badges/sv/google-play.png" width="646" height="250" alt="Ladda ned på Google Play">
@@ -390,7 +397,6 @@
                         <h3>Hur låser jag upp en ruta snabbare?</h3>
                         <p>Du har 145 mynt och rutan högst upp kostar 150. Servera gästen till höger först. Hon betalar 12 mynt, så då har du 157 och kan låsa upp rutan.</p>
                         <p>Du har redan råd med rutan för 15 mynt till vänster. Om en låst vara dyker upp kan du dra en likadan vara till den för att låsa upp den.</p>
-                        <p><a href="#walkthrough">Recept och kombinationer på kaféet <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -419,8 +425,11 @@
                     </div>
                 </div>
                 <div class="recipe-list">
-                    <div class="recipe-chain">
-                    <h4>Våfflor</h4>
+                    <div class="recipe-chain" id="waffles">
+                    <div>
+                        <h4><a href="#waffles">Våfflor</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Våffeltorn med glass</p>
+                    </div>
                     <ol aria-label="Våfflor · Steg">
                         <li><img src="/img/guides/merge-summer/A1.webp" width="56" height="56" alt="Vanlig våffla" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/A2.webp" width="56" height="56" alt="Med sylt" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -435,8 +444,11 @@
                         <li><img src="/img/guides/merge-summer/A11.webp" width="56" height="56" alt="Våffeltorn med glass" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Kaffe</h4>
+                    <div class="recipe-chain" id="coffee">
+                    <div>
+                        <h4><a href="#coffee">Kaffe</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Med choklad</p>
+                    </div>
                     <ol aria-label="Kaffe · Steg">
                         <li><img src="/img/guides/merge-summer/B1.webp" width="56" height="56" alt="Kaffebönor" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/B2.webp" width="56" height="56" alt="Espresso" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +460,11 @@
                         <li><img src="/img/guides/merge-summer/B8.webp" width="56" height="56" alt="Med choklad" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Glass</h4>
+                    <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Glass</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Strut med strössel och klubba</p>
+                    </div>
                     <ol aria-label="Glass · Steg">
                         <li><img src="/img/guides/merge-summer/C1.webp" width="56" height="56" alt="Isbit" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/C2.webp" width="56" height="56" alt="Snurrad isglass" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +476,11 @@
                         <li><img src="/img/guides/merge-summer/C8.webp" width="56" height="56" alt="Strut med strössel och klubba" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Tårtor</h4>
+                    <div class="recipe-chain" id="cakes">
+                    <div>
+                        <h4><a href="#cakes">Tårtor</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Rosa festtårta</p>
+                    </div>
                     <ol aria-label="Tårtor · Steg">
                         <li><img src="/img/guides/merge-summer/D1.webp" width="56" height="56" alt="Smet" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/D2.webp" width="56" height="56" alt="Trave med kakor" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -474,8 +492,11 @@
                         <li><img src="/img/guides/merge-summer/D8.webp" width="56" height="56" alt="Rosa festtårta" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Smörgåsar</h4>
+                    <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Smörgåsar</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Club sandwich</p>
+                    </div>
                     <ol aria-label="Smörgåsar · Steg">
                         <li><img src="/img/guides/merge-summer/E1.webp" width="56" height="56" alt="Rostat bröd" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/E2.webp" width="56" height="56" alt="Med sallad" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -487,8 +508,11 @@
                         <li><img src="/img/guides/merge-summer/E8.webp" width="56" height="56" alt="Club sandwich" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Drinkar</h4>
+                    <div class="recipe-chain" id="cocktails">
+                    <div>
+                        <h4><a href="#cocktails">Drinkar</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>7</span> Rosa drink</p>
+                    </div>
                     <ol aria-label="Drinkar · Steg">
                         <li><img src="/img/guides/merge-summer/F1.webp" width="56" height="56" alt="Citron" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/F2.webp" width="56" height="56" alt="Lemonad" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -504,8 +528,11 @@
                     <summary>Blommor, mynt och biljetter</summary>
                     <p>Öppna presenter för att börja samla blommor. Mynt och biljetter har kortare serier.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Blommor</h4>
+                        <div class="recipe-chain" id="flowers">
+                    <div>
+                        <h4><a href="#flowers">Blommor</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Vit fågel bland blommor</p>
+                    </div>
                     <ol aria-label="Blommor · Steg">
                         <li><img src="/img/guides/merge-summer/M1.webp" width="56" height="56" alt="Frön" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/M2.webp" width="56" height="56" alt="Skott" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -519,8 +546,11 @@
                         <li><img src="/img/guides/merge-summer/M10.webp" width="56" height="56" alt="Vit fågel bland blommor" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Mynt</h4>
+                        <div class="recipe-chain" id="coins">
+                    <div>
+                        <h4><a href="#coins">Mynt</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Mynthög</p>
+                    </div>
                     <ol aria-label="Mynt · Steg">
                         <li><img src="/img/guides/merge-summer/K1.webp" width="56" height="56" alt="Ett mynt" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/K2.webp" width="56" height="56" alt="Två mynt" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -529,8 +559,11 @@
                         <li><img src="/img/guides/merge-summer/K5.webp" width="56" height="56" alt="Mynthög" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Biljetter</h4>
+                        <div class="recipe-chain" id="tickets">
+                    <div>
+                        <h4><a href="#tickets">Biljetter</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>3</span> Lila videobiljett</p>
+                    </div>
                     <ol aria-label="Biljetter · Steg">
                         <li><img src="/img/guides/merge-summer/U1.webp" width="56" height="56" alt="Biljettbitar" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/U2.webp" width="56" height="56" alt="Röd biljett" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

@@ -356,6 +356,13 @@
                     <img src="/img/optimized/icon-merge-summer-128.webp" srcset="/img/optimized/icon-merge-summer-128.webp 128w, /img/optimized/icon-merge-summer-240.webp 240w, /img/optimized/icon-merge-summer-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="128" height="128" alt="" loading="lazy">
                 </picture>
                 <p class="summary">Ghép hai chiếc bánh quế thường để có một chiếc phủ mứt. Ghép hai chiếc phủ mứt để có một chiếc phủ chuối. Phục vụ khách và dùng xu kiếm được để mở rộng quán cà phê ven biển.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Công thức và cách ghép món ở quán cà phê
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://play.google.com/store/apps/details?id=com.potatojam.mergesummer&amp;referrer=utm_source%3Dpotatojam" aria-label="Tải trên Google Play — Merge Summer">
                         <img class="play-local" src="/img/badges/vi/google-play.png" width="646" height="250" alt="Tải trên Google Play">
@@ -390,7 +397,6 @@
                         <h3>Làm sao để mở ô mới nhanh hơn?</h3>
                         <p>Bạn có 145 xu, còn ô phía trên có giá 150 xu. Hãy phục vụ vị khách bên phải trước. Khách sẽ trả 12 xu, nâng tổng số xu của bạn lên 157, đủ để mở ô đó.</p>
                         <p>Bạn đã có đủ 15 xu để mở ô bên trái. Nếu thấy một món đồ bị khóa, hãy kéo một món giống hệt lên đó để mở khóa.</p>
-                        <p><a href="#walkthrough">Công thức và cách ghép món ở quán cà phê <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -419,8 +425,11 @@
                     </div>
                 </div>
                 <div class="recipe-list">
-                    <div class="recipe-chain">
-                    <h4>Bánh quế</h4>
+                    <div class="recipe-chain" id="waffles">
+                    <div>
+                        <h4><a href="#waffles">Bánh quế</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Tháp bánh có kem</p>
+                    </div>
                     <ol aria-label="Bánh quế · Các bậc">
                         <li><img src="/img/guides/merge-summer/A1.webp" width="56" height="56" alt="Bánh thường" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/A2.webp" width="56" height="56" alt="Phủ mứt" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -435,8 +444,11 @@
                         <li><img src="/img/guides/merge-summer/A11.webp" width="56" height="56" alt="Tháp bánh có kem" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Cà phê</h4>
+                    <div class="recipe-chain" id="coffee">
+                    <div>
+                        <h4><a href="#coffee">Cà phê</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Sô cô la</p>
+                    </div>
                     <ol aria-label="Cà phê · Các bậc">
                         <li><img src="/img/guides/merge-summer/B1.webp" width="56" height="56" alt="Hạt cà phê" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/B2.webp" width="56" height="56" alt="Espresso" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +460,11 @@
                         <li><img src="/img/guides/merge-summer/B8.webp" width="56" height="56" alt="Sô cô la" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Kem</h4>
+                    <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Kem</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Ốc quế rắc cốm và kẹo mút</p>
+                    </div>
                     <ol aria-label="Kem · Các bậc">
                         <li><img src="/img/guides/merge-summer/C1.webp" width="56" height="56" alt="Đá viên" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/C2.webp" width="56" height="56" alt="Kem que xoắn" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +476,11 @@
                         <li><img src="/img/guides/merge-summer/C8.webp" width="56" height="56" alt="Ốc quế rắc cốm và kẹo mút" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Bánh ngọt</h4>
+                    <div class="recipe-chain" id="cakes">
+                    <div>
+                        <h4><a href="#cakes">Bánh ngọt</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Bánh tiệc màu hồng</p>
+                    </div>
                     <ol aria-label="Bánh ngọt · Các bậc">
                         <li><img src="/img/guides/merge-summer/D1.webp" width="56" height="56" alt="Bột bánh" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/D2.webp" width="56" height="56" alt="Chồng bánh quy" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -474,8 +492,11 @@
                         <li><img src="/img/guides/merge-summer/D8.webp" width="56" height="56" alt="Bánh tiệc màu hồng" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Bánh mì kẹp</h4>
+                    <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Bánh mì kẹp</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Bánh mì kẹp nhiều tầng</p>
+                    </div>
                     <ol aria-label="Bánh mì kẹp · Các bậc">
                         <li><img src="/img/guides/merge-summer/E1.webp" width="56" height="56" alt="Bánh mì nướng" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/E2.webp" width="56" height="56" alt="Với xà lách" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -487,8 +508,11 @@
                         <li><img src="/img/guides/merge-summer/E8.webp" width="56" height="56" alt="Bánh mì kẹp nhiều tầng" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Cocktail</h4>
+                    <div class="recipe-chain" id="cocktails">
+                    <div>
+                        <h4><a href="#cocktails">Cocktail</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>7</span> Cocktail hồng</p>
+                    </div>
                     <ol aria-label="Cocktail · Các bậc">
                         <li><img src="/img/guides/merge-summer/F1.webp" width="56" height="56" alt="Chanh vàng" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/F2.webp" width="56" height="56" alt="Nước chanh" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -504,8 +528,11 @@
                     <summary>Hoa, xu và vé</summary>
                     <p>Mở quà để bắt đầu chuỗi hoa. Chuỗi xu và vé ngắn hơn.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Hoa</h4>
+                        <div class="recipe-chain" id="flowers">
+                    <div>
+                        <h4><a href="#flowers">Hoa</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Chim trắng giữa hoa</p>
+                    </div>
                     <ol aria-label="Hoa · Các bậc">
                         <li><img src="/img/guides/merge-summer/M1.webp" width="56" height="56" alt="Hạt giống" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/M2.webp" width="56" height="56" alt="Mầm" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -519,8 +546,11 @@
                         <li><img src="/img/guides/merge-summer/M10.webp" width="56" height="56" alt="Chim trắng giữa hoa" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Xu</h4>
+                        <div class="recipe-chain" id="coins">
+                    <div>
+                        <h4><a href="#coins">Xu</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Đống xu</p>
+                    </div>
                     <ol aria-label="Xu · Các bậc">
                         <li><img src="/img/guides/merge-summer/K1.webp" width="56" height="56" alt="Một xu" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/K2.webp" width="56" height="56" alt="Hai xu" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -529,8 +559,11 @@
                         <li><img src="/img/guides/merge-summer/K5.webp" width="56" height="56" alt="Đống xu" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Vé</h4>
+                        <div class="recipe-chain" id="tickets">
+                    <div>
+                        <h4><a href="#tickets">Vé</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>3</span> Vé video màu tím</p>
+                    </div>
                     <ol aria-label="Vé · Các bậc">
                         <li><img src="/img/guides/merge-summer/U1.webp" width="56" height="56" alt="Mảnh vé" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/U2.webp" width="56" height="56" alt="Vé đỏ" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

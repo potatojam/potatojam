@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">ピクニックかごを手に、おなかをすかせた旅行客が待つ島へ。食べ物やビーチ用品を合体させて注文に応え、稼いだコインで次の目的地に向かいましょう。</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    注文の品を作るには？
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Pokiで遊ぶ — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Pokiで遊ぶ">
@@ -223,7 +230,6 @@
                         <h3>ハンバーガーは渡す？ それとも合成する？</h3>
                         <p>サングラスをかけた旅行客の注文を見てみましょう。ハンバーガーにもフルーツドリンクにもチェックが付いています。今すぐ両方を渡せば、コインが60枚もらえて、盤面も2マス空きます。</p>
                         <p>左の旅行客が注文したフラミンゴの浮き輪は、もうできています。足りないのはバッグです。浮き輪はそのまま取っておき、バッグを作りましょう。</p>
-                        <p><a href="#walkthrough">注文の品を作るには？ <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">ドリンクとサンドイッチ</summary>
                     <p>4段階目のバスケットをタップすると、冷たいドリンクのもとになるグラスが出ます。サンドイッチを作れるようになると、5段階目のバスケットからホットドッグも出ることがあります。4段階目のロングサンドを2つ合わせるとハンバーガーができます。</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>バスケット</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">バスケット</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> ハンバーガーと青い筒状の荷物が入ったバスケット</p>
+                    </div>
                     <ol aria-label="バスケットの合成順">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="編んだ底板" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="持ち手付き" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="ハンバーガーと青い筒状の荷物が入ったバスケット" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>冷たいドリンク</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">冷たいドリンク</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> パイナップルドリンク</p>
+                    </div>
                     <ol aria-label="冷たいドリンクの合成順">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="グラス" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="氷入りグラス" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="パイナップルドリンク" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>サンドイッチ</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">サンドイッチ</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> ハンバーガーとポテト</p>
+                    </div>
                     <ol aria-label="サンドイッチの合成順">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="ホットドッグ" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="マスタード付き" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">バッグと浮き具</summary>
                     <p>4段階目のバイクをタップするとバッグが出ます。バイクを2台合わせて青い車を作り、タップしてみましょう。浮き具の最初のアイテム、黄色いアヒルが出ることがあります。赤と白の救命浮き輪を2つ合わせるとフラミンゴになります。</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>乗り物</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">乗り物</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> 日よけ付きの赤いバン</p>
+                    </div>
                     <ol aria-label="乗り物の合成順">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="キックボード" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="自転車" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="日よけ付きの赤いバン" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>バッグ</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">バッグ</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> 旅行かばんセット</p>
+                    </div>
                     <ol aria-label="バッグの合成順">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="青い小袋" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="巾着袋" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="旅行かばんセット" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>浮き具</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">浮き具</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> 日よけ付きのピンクの浮き輪</p>
+                    </div>
                     <ol aria-label="浮き具の合成順">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="黄色いアヒル" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="黄色い浮き輪" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">バケツと砂の城</summary>
                     <p>4段階目の台付きの赤いパラソルをタップし、バケツの部品を集めます。5段階目のスコップ付きバケツまで合成し、タップして城を作る砂を取り出しましょう。使い切るとバケツは消えます。</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>ビーチ用品</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">ビーチ用品</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> 飲み物付きの寝椅子</p>
+                    </div>
                     <ol aria-label="ビーチ用品の合成順">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="壊れた傘" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="ビーチパラソル" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="飲み物付きの寝椅子" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>バケツ</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">バケツ</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> スコップ付き</p>
+                    </div>
                     <ol aria-label="バケツの合成順">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="バケツの部品" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="赤いバケツ" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="スコップ付き" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>砂の城</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">砂の城</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> 海辺の宮殿</p>
+                    </div>
                     <ol aria-label="砂の城の合成順">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="砂山" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="砂の塔" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">貝と真珠のアクセサリー</summary>
                     <p>4段階目以上の貝の隣を1マス空けましょう。残り回数がある間は真珠が自動で出ます。盤面がいっぱいなら先に場所を空けてください。</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>貝</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">貝</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> 真珠入りの開いたカキ</p>
+                    </div>
                     <ol aria-label="貝の合成順">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="貝の化石" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="小さな青い貝" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="真珠入りの開いたカキ" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>真珠</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">真珠</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> 真珠の冠</p>
+                    </div>
                     <ol aria-label="真珠の合成順">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="真珠1粒" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="真珠の指輪" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">チーズケーキ、アイス、シェイク</summary>
                     <p>2段階目の冷蔵庫をタップするとチーズケーキが出ます。4段階目からは牛乳も出ることがあります。牛乳を合成して8段階目のピッチャーにすると、タップごとにアイスかシェイクが出ます。使い切ると5段階目の牛乳パックに戻ります。</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>冷蔵庫</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">冷蔵庫</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> 食材入りの冷蔵庫</p>
+                    </div>
                     <ol aria-label="冷蔵庫の合成順">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="クモの巣のある空の冷蔵庫" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="扉が外れかけた冷蔵庫" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="食材入りの冷蔵庫" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>チーズケーキ</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">チーズケーキ</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> 丸ごとのブルーベリーチーズケーキ</p>
+                    </div>
                     <ol aria-label="チーズケーキの合成順">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="プレーンの一切れ" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="層になったチーズケーキの一切れ" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="丸ごとのブルーベリーチーズケーキ" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>牛乳</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">牛乳</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> ピッチャー</p>
+                    </div>
                     <ol aria-label="牛乳の合成順">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="破れた袋" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="三角パック" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="ピッチャー" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>アイス</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">アイス</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> ベリーサンデー</p>
+                    </div>
                     <ol aria-label="アイスの合成順">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="バニラ1玉" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="しま模様の1玉" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="ベリーサンデー" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>シェイク</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">シェイク</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> ウエハース付き</p>
+                    </div>
                     <ol aria-label="シェイクの合成順">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="牛乳のカップ" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="ストロー付き" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">A picnic basket, a few hungry travelers and a whole island to explore. Combine snacks and beach gear to fill orders, then spend your earnings on your next stop.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    How do I make items for orders?
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Play on Poki — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Play on Poki">
@@ -223,7 +230,6 @@
                         <h3>Should I serve the burger or merge it?</h3>
                         <p>Look at the traveler in sunglasses. Her burger and fruit drink are both checked off. Serve them now to earn 60 coins and open two spaces.</p>
                         <p>The traveler on the left has a different problem. His flamingo float is ready, but his bag is missing. Keep the float and work on the luggage.</p>
-                        <p><a href="#walkthrough">How do I make items for orders? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Drinks and sandwiches</summary>
                     <p>Tap a stage 4 basket for glasses to start the cold drinks row. Once you unlock sandwiches, a stage 5 basket can also give you hot dogs. Merge two stage 4 subs to make a burger.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Baskets</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">Baskets</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Basket with a burger and a blue roll</p>
+                    </div>
                     <ol aria-label="Baskets stages">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="Wicker base" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="Basket with a handle" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="Basket with a burger and a blue roll" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Cold drinks</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">Cold drinks</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> Pineapple drink</p>
+                    </div>
                     <ol aria-label="Cold drinks stages">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="Glass" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="Glass with ice" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="Pineapple drink" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Sandwiches</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Sandwiches</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Burger and fries</p>
+                    </div>
                     <ol aria-label="Sandwiches stages">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="Hot dog" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="Hot dog with mustard" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Bags and pool floats</summary>
                     <p>Tap the stage 4 motorbike for bags. Merge two motorbikes to get a blue car. Tap the car for a chance at a yellow duck, the first pool float. Two red and white life rings make a flamingo.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Transport</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">Transport</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Red van with an awning</p>
+                    </div>
                     <ol aria-label="Transport stages">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="Kick scooter" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="Bicycle" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="Red van with an awning" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Bags</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">Bags</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Matching luggage set</p>
+                    </div>
                     <ol aria-label="Bags stages">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="Blue pouch" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="Drawstring bag" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="Matching luggage set" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Pool floats</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">Pool floats</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Pink canopy float</p>
+                    </div>
                     <ol aria-label="Pool floats stages">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="Yellow duck" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="Yellow ring" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Buckets and sandcastles</summary>
                     <p>Tap the red umbrella with a stand at stage 4 for bucket pieces. Merge them until you have a stage 5 bucket with a shovel. Tap the bucket for sand to build castles. The bucket disappears after its last use.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Beach gear</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">Beach gear</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Lounger with a drink</p>
+                    </div>
                     <ol aria-label="Beach gear stages">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="Broken umbrella" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="Beach umbrella" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="Lounger with a drink" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Sand buckets</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">Sand buckets</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Bucket with shovel</p>
+                    </div>
                     <ol aria-label="Sand buckets stages">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="Bucket pieces" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="Red bucket" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="Bucket with shovel" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Sandcastles</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">Sandcastles</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Seaside palace</p>
+                    </div>
                     <ol aria-label="Sandcastles stages">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="Sand pile" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="Sand tower" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Shells and pearl jewelry</summary>
                     <p>Leave a space next to a stage 4 or higher shell. Pearls appear on their own while the shell has charges. If the board is crowded, make room beside the shell first.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Shells</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">Shells</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Open oyster with a pearl</p>
+                    </div>
                     <ol aria-label="Shells stages">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="Shell fossil" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="Small blue shell" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="Open oyster with a pearl" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Pearls</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">Pearls</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Pearl crown</p>
+                    </div>
                     <ol aria-label="Pearls stages">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="Pearl" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="Pearl ring" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Cheesecake, ice cream and milkshakes</summary>
                     <p>Tap a stage 2 fridge for cheesecake. A stage 4 fridge can also give you milk. Merge the milk packs to make a stage 8 pitcher. Each tap gives you ice cream or a milkshake. After its last use, the pitcher turns back into a stage 5 carton.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Fridges</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">Fridges</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Stocked fridge</p>
+                    </div>
                     <ol aria-label="Fridges stages">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="Empty fridge with a cobweb" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="Fridge with a loose door" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="Stocked fridge" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Cheesecake</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">Cheesecake</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Whole blueberry cheesecake</p>
+                    </div>
                     <ol aria-label="Cheesecake stages">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="Plain slice" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="Layered slice" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="Whole blueberry cheesecake" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Milk</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">Milk</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Milk pitcher</p>
+                    </div>
                     <ol aria-label="Milk stages">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="Torn milk pouch" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="Triangular milk pouch" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="Milk pitcher" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Ice cream</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Ice cream</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Berry sundae</p>
+                    </div>
                     <ol aria-label="Ice cream stages">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="Vanilla scoop" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="Striped scoop" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="Berry sundae" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Milkshakes</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">Milkshakes</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Milkshake with wafers</p>
+                    </div>
                     <ol aria-label="Milkshakes stages">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="Milk cup" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="Cup with a straw" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

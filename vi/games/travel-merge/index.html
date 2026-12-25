@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">Một giỏ đồ ăn, vài du khách đang đói và cả một hòn đảo chờ bạn khám phá. Ghép đồ ăn nhẹ và vật dụng đi biển để giao đủ món khách cần, rồi dùng xu kiếm được để đi tiếp.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Làm sao tạo các món trong đơn hàng?
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Chơi trên Poki — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Chơi trên Poki">
@@ -223,7 +230,6 @@
                         <h3>Nên giao burger hay ghép với một chiếc khác?</h3>
                         <p>Nhìn vị khách đeo kính râm ở giữa. Cả burger và nước trái cây đều đã có dấu tích. Giao ngay hai món này để nhận 60 xu và có thêm hai ô trống.</p>
                         <p>Vị khách bên trái đã có phao hồng hạc nhưng còn thiếu túi. Hãy để riêng chiếc phao trong lúc làm túi cho khách.</p>
-                        <p><a href="#walkthrough">Làm sao tạo các món trong đơn hàng? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Đồ uống và bánh mì kẹp</summary>
                     <p>Chạm vào giỏ bậc 4 để lấy ly. Đây là món đầu tiên trong dãy đồ uống lạnh. Sau khi mở khóa bánh mì kẹp, bạn còn có thể lấy bánh mì xúc xích từ giỏ bậc 5. Ghép hai chiếc bánh mì kẹp dài bậc 4 để làm burger.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Giỏ</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">Giỏ</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Có burger và cuộn xanh</p>
+                    </div>
                     <ol aria-label="Giỏ · Các bậc">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="Đáy đan" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="Giỏ có quai" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="Có burger và cuộn xanh" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Đồ uống lạnh</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">Đồ uống lạnh</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> Nước dứa</p>
+                    </div>
                     <ol aria-label="Đồ uống lạnh · Các bậc">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="Ly" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="Ly đá" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="Nước dứa" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Bánh mì kẹp</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Bánh mì kẹp</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Burger và khoai tây chiên</p>
+                    </div>
                     <ol aria-label="Bánh mì kẹp · Các bậc">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="Bánh mì xúc xích" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="Có mù tạt" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Túi và phao bơi</summary>
                     <p>Chạm vào xe máy bậc 4 để lấy túi. Ghép hai xe máy thành ô tô màu xanh dương. Khi chạm vào ô tô, bạn có thể nhận được phao vịt vàng, món đầu tiên trong dãy phao bơi. Ghép hai phao cứu sinh đỏ trắng để có phao hồng hạc.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Xe cộ</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">Xe cộ</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Xe tải đỏ có mái che</p>
+                    </div>
                     <ol aria-label="Xe cộ · Các bậc">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="Xe trượt chân" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="Xe đạp" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="Xe tải đỏ có mái che" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Túi</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">Túi</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Bộ hành lý</p>
+                    </div>
                     <ol aria-label="Túi · Các bậc">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="Túi nhỏ xanh" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="Túi dây rút" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="Bộ hành lý" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Phao bơi</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">Phao bơi</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Phao hồng có mái che</p>
+                    </div>
                     <ol aria-label="Phao bơi · Các bậc">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="Vịt vàng" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="Phao tròn vàng" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Xô và lâu đài cát</summary>
                     <p>Chạm vào dù che nắng màu đỏ có đế ở bậc 4 để lấy các mảnh xô. Ghép các mảnh lại cho đến khi có xô kèm xẻng bậc 5. Chạm vào xô để lấy cát xây lâu đài. Xô sẽ biến mất sau lần dùng cuối.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Đồ đi biển</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">Đồ đi biển</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Ghế nằm kèm đồ uống</p>
+                    </div>
                     <ol aria-label="Đồ đi biển · Các bậc">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="Dù bị hỏng" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="Dù đi biển" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="Ghế nằm kèm đồ uống" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Xô cát</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">Xô cát</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Có xẻng</p>
+                    </div>
                     <ol aria-label="Xô cát · Các bậc">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="Mảnh xô" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="Xô đỏ" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="Có xẻng" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Lâu đài cát</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">Lâu đài cát</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Cung điện bên biển</p>
+                    </div>
                     <ol aria-label="Lâu đài cát · Các bậc">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="Đống cát" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="Tháp cát" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Vỏ sò và trang sức ngọc trai</summary>
                     <p>Để trống một ô cạnh vỏ sò từ bậc 4 trở lên. Ngọc trai tự xuất hiện khi vỏ sò còn lượt tạo ngọc. Nếu bàn đầy, hãy dọn chỗ trước.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Vỏ sò</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">Vỏ sò</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Hàu mở hẳn có ngọc</p>
+                    </div>
                     <ol aria-label="Vỏ sò · Các bậc">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="Hóa thạch" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="Vỏ sò nhỏ màu xanh" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="Hàu mở hẳn có ngọc" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Ngọc trai</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">Ngọc trai</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Vương miện ngọc trai</p>
+                    </div>
                     <ol aria-label="Ngọc trai · Các bậc">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="Viên ngọc" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="Nhẫn ngọc trai" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Bánh phô mai, kem và sữa lắc</summary>
                     <p>Chạm vào tủ lạnh bậc 2 để lấy bánh phô mai. Từ tủ lạnh bậc 4, bạn còn có thể lấy sữa. Ghép các gói sữa cho đến khi có bình sữa bậc 8. Mỗi lần chạm vào bình, bạn sẽ nhận được kem hoặc sữa lắc. Sau lần dùng cuối, bình sẽ trở lại thành hộp sữa bậc 5.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Tủ lạnh</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">Tủ lạnh</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Tủ đầy</p>
+                    </div>
                     <ol aria-label="Tủ lạnh · Các bậc">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="Tủ trống có mạng nhện" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="Cửa lỏng" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="Tủ đầy" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Bánh phô mai</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">Bánh phô mai</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Bánh phô mai việt quất nguyên chiếc</p>
+                    </div>
                     <ol aria-label="Bánh phô mai · Các bậc">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="Miếng thường" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="Miếng nhiều lớp" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="Bánh phô mai việt quất nguyên chiếc" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Sữa</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">Sữa</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Bình</p>
+                    </div>
                     <ol aria-label="Sữa · Các bậc">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="Túi rách" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="Túi tam giác" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="Bình" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Kem</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Kem</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Ly kem quả mọng</p>
+                    </div>
                     <ol aria-label="Kem · Các bậc">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="Viên vani" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="Viên sọc" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="Ly kem quả mọng" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Sữa lắc</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">Sữa lắc</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Kèm bánh xốp</p>
+                    </div>
                     <ol aria-label="Sữa lắc · Các bậc">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="Ly sữa" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="Ly có ống hút" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

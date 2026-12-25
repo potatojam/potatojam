@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">Ada sekeranjang bekal, beberapa wisatawan yang lapar, dan satu pulau untuk dijelajahi. Gabungkan camilan dan perlengkapan pantai untuk memenuhi pesanan. Gunakan hasilnya untuk melanjutkan perjalanan.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Bagaimana cara membuat barang pesanan?
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Main di Poki — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Main di Poki">
@@ -223,7 +230,6 @@
                         <h3>Burgernya sebaiknya disajikan atau digabungkan?</h3>
                         <p>Lihat wisatawan yang memakai kacamata hitam. Burger dan minuman buahnya sudah bertanda centang. Serahkan pesanannya sekarang untuk mendapatkan 60 koin dan mengosongkan dua petak.</p>
                         <p>Pelampung flamingo untuk wisatawan di kiri sudah siap, tetapi tasnya belum ada. Sisihkan pelampung itu sambil membuat tas.</p>
-                        <p><a href="#walkthrough">Bagaimana cara membuat barang pesanan? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Minuman dan roti lapis</summary>
                     <p>Ketuk keranjang tahap 4 untuk mendapatkan gelas. Gelas adalah bahan awal untuk membuat minuman dingin. Setelah kamu membuka menu roti lapis, keranjang tahap 5 juga bisa menghasilkan hot dog. Gabungkan dua roti lapis panjang tahap 4 untuk membuat burger.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Keranjang</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">Keranjang</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Dengan burger dan gulungan biru</p>
+                    </div>
                     <ol aria-label="Tahapan Keranjang">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="Alas anyaman" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="Keranjang bergagang" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="Dengan burger dan gulungan biru" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Minuman dingin</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">Minuman dingin</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> Minuman nanas</p>
+                    </div>
                     <ol aria-label="Tahapan Minuman dingin">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="Gelas" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="Gelas dengan es" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="Minuman nanas" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Roti lapis</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Roti lapis</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Burger dan kentang goreng</p>
+                    </div>
                     <ol aria-label="Tahapan Roti lapis">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="Hot dog" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="Hot dog dengan moster" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Tas dan pelampung</summary>
                     <p>Ketuk motor tahap 4 untuk mendapatkan tas. Gabungkan dua motor menjadi mobil biru. Saat kamu mengetuk mobil, kamu bisa mendapatkan bebek kuning, pelampung pertama dalam rangkaian ini. Gabungkan dua pelampung merah putih untuk membuat flamingo.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Kendaraan</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">Kendaraan</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Van merah dengan kanopi</p>
+                    </div>
                     <ol aria-label="Tahapan Kendaraan">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="Skuter dorong" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="Sepeda" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="Van merah dengan kanopi" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Tas</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">Tas</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Set koper</p>
+                    </div>
                     <ol aria-label="Tahapan Tas">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="Kantong biru" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="Tas serut" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="Set koper" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Pelampung</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">Pelampung</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Pelampung merah muda berkanopi</p>
+                    </div>
                     <ol aria-label="Tahapan Pelampung">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="Bebek kuning" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="Ban kuning" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Ember dan istana pasir</summary>
                     <p>Ketuk payung merah berkaki pada tahap 4 untuk mendapatkan potongan ember. Gabungkan potongan itu sampai kamu punya ember dengan sekop pada tahap 5. Ketuk ember untuk mendapatkan pasir yang kamu butuhkan untuk membangun istana. Ember akan hilang setelah pemakaian terakhir.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Peralatan pantai</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">Peralatan pantai</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Kursi panjang dengan minuman</p>
+                    </div>
                     <ol aria-label="Tahapan Peralatan pantai">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="Payung rusak" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="Payung pantai" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="Kursi panjang dengan minuman" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Ember pasir</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">Ember pasir</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Dengan sekop</p>
+                    </div>
                     <ol aria-label="Tahapan Ember pasir">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="Potongan ember" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="Ember merah" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="Dengan sekop" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Istana pasir</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">Istana pasir</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Istana tepi laut</p>
+                    </div>
                     <ol aria-label="Tahapan Istana pasir">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="Gundukan pasir" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="Menara pasir" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Kerang dan perhiasan mutiara</summary>
                     <p>Kosongkan satu petak di samping kerang tahap 4 atau lebih tinggi. Mutiara muncul sendiri selama kerang masih punya energi. Jika papan penuh, buat ruang dulu.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Kerang</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">Kerang</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Tiram terbuka berisi mutiara</p>
+                    </div>
                     <ol aria-label="Tahapan Kerang">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="Fosil kerang" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="Kerang kecil biru" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="Tiram terbuka berisi mutiara" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Mutiara</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">Mutiara</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Mahkota mutiara</p>
+                    </div>
                     <ol aria-label="Tahapan Mutiara">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="Mutiara" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="Cincin mutiara" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Kue keju, es krim, dan susu kocok</summary>
                     <p>Ketuk kulkas tahap 2 untuk kue keju. Kulkas tahap 4 juga bisa memberi susu. Gabungkan kemasan susu hingga menjadi teko tahap 8. Tiap ketukan memberi es krim atau susu kocok. Setelah pemakaian terakhir, teko kembali menjadi kotak susu tahap 5.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Kulkas</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">Kulkas</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Penuh</p>
+                    </div>
                     <ol aria-label="Tahapan Kulkas">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="Kosong dengan sarang laba-laba" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="Pintu longgar" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="Penuh" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Kue keju</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">Kue keju</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Kue keju bluberi utuh</p>
+                    </div>
                     <ol aria-label="Tahapan Kue keju">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="Potongan polos" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="Potongan berlapis" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="Kue keju bluberi utuh" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Susu</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">Susu</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Teko</p>
+                    </div>
                     <ol aria-label="Tahapan Susu">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="Kantong sobek" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="Kantong segitiga" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="Teko" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Es krim</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Es krim</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Es krim beri</p>
+                    </div>
                     <ol aria-label="Tahapan Es krim">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="Satu sendok vanila" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="Bola bergaris" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="Es krim beri" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Susu kocok</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">Susu kocok</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Dengan wafer</p>
+                    </div>
                     <ol aria-label="Tahapan Susu kocok">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="Gelas susu" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="Gelas dengan sedotan" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

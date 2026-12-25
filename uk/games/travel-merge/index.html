@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">Кошик для пікніка, зголоднілі мандрівники й цілий острів для пригод. Поєднуйте закуски та пляжне спорядження, щоб виконувати замовлення й заробляти на подальшу мандрівку.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Як отримати предмети для замовлення?
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Грати на Poki — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Грати на Poki">
@@ -223,7 +230,6 @@
                         <h3>Віддати бургер чи об’єднати його з іншим?</h3>
                         <p>Погляньте на мандрівницю в сонцезахисних окулярах. Біля бургера й фруктового напою стоять галочки. Віддайте їй замовлення, щоб отримати 60 монет і звільнити дві клітинки.</p>
                         <p>Для мандрівника ліворуч уже є надувний фламінго, але ще бракує сумки. Відкладіть фламінго й займіться сумкою.</p>
-                        <p><a href="#walkthrough">Як отримати предмети для замовлення? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Напої та сендвічі</summary>
                     <p>Натисніть на кошик 4-го рівня, щоб дістати склянки для холодних напоїв. Коли відкриються сендвічі, кошик 5-го рівня може дати й хот-доги. Два довгі сендвічі 4-го рівня утворять бургер.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Кошики</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">Кошики</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> З бургером і синім згортком</p>
+                    </div>
                     <ol aria-label="Кошики · Рівні">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="Плетене дно" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="Кошик із ручкою" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="З бургером і синім згортком" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Холодні напої</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">Холодні напої</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> Напій в ананасі</p>
+                    </div>
                     <ol aria-label="Холодні напої · Рівні">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="Склянка" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="Склянка з льодом" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="Напій в ананасі" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Сендвічі</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Сендвічі</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Бургер із картоплею фрі</p>
+                    </div>
                     <ol aria-label="Сендвічі · Рівні">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="Хот-дог" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="З гірчицею" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Сумки й надувні іграшки</summary>
                     <p>Натисніть на мотоцикл 4-го рівня, щоб отримати сумки. З двох мотоциклів вийде синя машина. Натисніть на неї, і вам може дістатися перша іграшка — жовта качка. Два червоно-білі рятувальні круги утворять фламінго.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Транспорт</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">Транспорт</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Червоний фургон із навісом</p>
+                    </div>
                     <ol aria-label="Транспорт · Рівні">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="Самокат" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="Велосипед" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="Червоний фургон із навісом" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Сумки</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">Сумки</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Набір валіз</p>
+                    </div>
                     <ol aria-label="Сумки · Рівні">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="Синій мішечок" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="Мішечок на шнурку" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="Набір валіз" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Надувні іграшки</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">Надувні іграшки</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Рожевий круг із навісом</p>
+                    </div>
                     <ol aria-label="Надувні іграшки · Рівні">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="Жовта качка" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="Жовтий круг" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Відерця й піщані замки</summary>
                     <p>Натисніть на червону парасолю з підставкою 4-го рівня, щоб отримати частини відерця. Поєднуйте їх, доки не отримаєте відерце з лопаткою 5-го рівня. Натискайте на відерце, щоб набрати піску для замків. Після останнього натискання відерце зникне.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Для пляжу</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">Для пляжу</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Шезлонг із напоєм</p>
+                    </div>
                     <ol aria-label="Для пляжу · Рівні">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="Зламана парасоля" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="Пляжна парасоля" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="Шезлонг із напоєм" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Відерця</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">Відерця</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> З лопаткою</p>
+                    </div>
                     <ol aria-label="Відерця · Рівні">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="Частини відерця" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="Червоне відерце" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="З лопаткою" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Піщані замки</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">Піщані замки</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Палац біля моря</p>
+                    </div>
                     <ol aria-label="Піщані замки · Рівні">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="Купка піску" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="Піщана вежа" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Мушлі й перли</summary>
                     <p>Залиште вільну клітинку біля мушлі 4-го рівня або вище. Поки є заряди, перлини з’являються самі. Якщо поле заповнене, спершу звільніть місце.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Мушлі</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">Мушлі</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Відкрита устриця з перлиною</p>
+                    </div>
                     <ol aria-label="Мушлі · Рівні">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="Скам’янілість" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="Маленька блакитна мушля" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="Відкрита устриця з перлиною" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Перли</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">Перли</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Перлова корона</p>
+                    </div>
                     <ol aria-label="Перли · Рівні">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="Перлина" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="Каблучка з перлиною" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Чизкейки, морозиво й молочні коктейлі</summary>
                     <p>Натисніть на холодильник 2-го рівня, щоб отримати чизкейк. Із холодильника 4-го рівня можна отримати й молоко. Поєднуйте пакети молока, доки не отримаєте глечик 8-го рівня. Щоразу, коли ви натискаєте на глечик, з’являється морозиво або молочний коктейль. Після останнього натискання глечик знову стане пакетом молока 5-го рівня.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Холодильники</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">Холодильники</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Повний</p>
+                    </div>
                     <ol aria-label="Холодильники · Рівні">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="Порожній із павутинням" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="З перекошеними дверцятами" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="Повний" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Чизкейки</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">Чизкейки</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Цілий чорничний чизкейк</p>
+                    </div>
                     <ol aria-label="Чизкейки · Рівні">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="Простий шматок" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="Багатошаровий шматок" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="Цілий чорничний чизкейк" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Молоко</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">Молоко</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Глечик</p>
+                    </div>
                     <ol aria-label="Молоко · Рівні">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="Розірваний пакет" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="Трикутний пакет" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="Глечик" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Морозиво</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Морозиво</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Десерт із ягодами</p>
+                    </div>
                     <ol aria-label="Морозиво · Рівні">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="Ванільна кулька" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="Смугаста кулька" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="Десерт із ягодами" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Молочні коктейлі</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">Молочні коктейлі</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> З вафлями</p>
+                    </div>
                     <ol aria-label="Молочні коктейлі · Рівні">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="Склянка молока" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="Склянка із соломинкою" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

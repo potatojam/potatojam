@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">Piknik sepetini aç ve tatilcilerin siparişlerini hazırla. Yiyecekleri ve plaj eşyalarını birleştirerek bir sonraki durağın için para kazan.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Siparişlerdeki eşyaları nasıl yaparım?
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Poki’de oyna — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Poki’de oyna">
@@ -223,7 +230,6 @@
                         <h3>Hamburgeri teslim mi etmelisin, yoksa bir diğeriyle mi birleştirmelisin?</h3>
                         <p>Güneş gözlüklü tatilcinin hamburgeri ve meyveli içeceği hazır. İkisini teslim edersen 60 altın kazanır ve iki kare boşaltırsın.</p>
                         <p>Soldaki tatilcinin flamingolu deniz simidi hazır, ama çantası eksik. Çantayı hazırlarken simidi bir kenara ayır.</p>
-                        <p><a href="#walkthrough">Siparişlerdeki eşyaları nasıl yaparım? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">İçecekler ve sandviçler</summary>
                     <p>Soğuk içecekler için önce 4. seviyedeki sepete dokunarak bardak al. Sandviçlerin kilidini açtıktan sonra 5. seviyedeki sepetten sosisli de çıkabilir. Hamburger yapmak için 4. seviyedeki iki uzun sandviçi birleştir.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Sepetler</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">Sepetler</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Hamburger ve mavi rulolu sepet</p>
+                    </div>
                     <ol aria-label="Sepetler · Seviyeler">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="Hasır taban" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="Saplı sepet" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="Hamburger ve mavi rulolu sepet" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Soğuk içecekler</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">Soğuk içecekler</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> Ananaslı içecek</p>
+                    </div>
                     <ol aria-label="Soğuk içecekler · Seviyeler">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="Bardak" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="Buzlu bardak" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="Ananaslı içecek" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Sandviçler</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Sandviçler</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Patates kızartmalı hamburger</p>
+                    </div>
                     <ol aria-label="Sandviçler · Seviyeler">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="Sosisli" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="Hardallı sosisli" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Çantalar ve şişme oyuncaklar</summary>
                     <p>Çanta almak için 4. seviyedeki motosiklete dokun. İki motosikleti birleştirince mavi bir araba elde edersin. Arabaya dokunduğunda şişme oyuncakların ilki olan sarı ördek çıkabilir. İki kırmızı beyaz can simidini birleştirerek flamingo yapabilirsin.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Araçlar</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">Araçlar</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Tenteli kırmızı minibüs</p>
+                    </div>
                     <ol aria-label="Araçlar · Seviyeler">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="Ayaklı scooter" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="Bisiklet" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="Tenteli kırmızı minibüs" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Çantalar</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">Çantalar</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Valiz takımı</p>
+                    </div>
                     <ol aria-label="Çantalar · Seviyeler">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="Mavi kese" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="Büzgülü çanta" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="Valiz takımı" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Şişme oyuncaklar</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">Şişme oyuncaklar</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Tenteli pembe simit</p>
+                    </div>
                     <ol aria-label="Şişme oyuncaklar · Seviyeler">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="Sarı ördek" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="Sarı simit" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Kovalar ve kumdan kaleler</summary>
                     <p>Kova parçaları almak için 4. seviyedeki ayaklı kırmızı şemsiyeye dokun. Parçaları birleştirerek 5. seviyedeki kürekli kovayı yap. Kumdan kale yapmak için kovaya dokunup kum al. Son kullanımdan sonra kova kaybolur.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Plaj eşyaları</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">Plaj eşyaları</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> İçecekli şezlong</p>
+                    </div>
                     <ol aria-label="Plaj eşyaları · Seviyeler">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="Kırık şemsiye" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="Plaj şemsiyesi" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="İçecekli şezlong" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Kum kovaları</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">Kum kovaları</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Kürekli kova</p>
+                    </div>
                     <ol aria-label="Kum kovaları · Seviyeler">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="Kova parçaları" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="Kırmızı kova" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="Kürekli kova" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Kumdan kaleler</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">Kumdan kaleler</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Sahil sarayı</p>
+                    </div>
                     <ol aria-label="Kumdan kaleler · Seviyeler">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="Kum yığını" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="Kumdan kule" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Deniz kabukları ve inci takılar</summary>
                     <p>4. seviye veya daha üst seviyedeki bir deniz kabuğunun yanında bir kare boş bırak. Deniz kabuğunun kullanım hakkı bitene kadar inciler kendiliğinden çıkar. Tahta doluysa önce kabuğun yanında yer aç.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Deniz kabukları</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">Deniz kabukları</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> İncili açık istiridye</p>
+                    </div>
                     <ol aria-label="Deniz kabukları · Seviyeler">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="Fosil" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="Küçük mavi kabuk" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="İncili açık istiridye" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>İnciler</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">İnciler</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> İnci taç</p>
+                    </div>
                     <ol aria-label="İnciler · Seviyeler">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="İnci" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="İncili yüzük" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">Cheesecake, dondurma ve milkshake</summary>
                     <p>Cheesecake için 2. seviye buzdolabına dokun. 4. seviyede süt de verebilir. Süt paketlerini birleştirerek 8. seviye sürahi yap. Her dokunuşta dondurma veya milkshake çıkar. Sonunda sürahi yine 5. seviye süt kutusuna dönüşür.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Buzdolapları</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">Buzdolapları</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> Dolu dolap</p>
+                    </div>
                     <ol aria-label="Buzdolapları · Seviyeler">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="Örümcek ağlı boş dolap" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="Kapağı gevşek dolap" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="Dolu dolap" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Cheesecake</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">Cheesecake</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Bütün yaban mersinli cheesecake</p>
+                    </div>
                     <ol aria-label="Cheesecake · Seviyeler">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="Sade dilim" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="Katlı dilim" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="Bütün yaban mersinli cheesecake" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Süt</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">Süt</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Sürahi</p>
+                    </div>
                     <ol aria-label="Süt · Seviyeler">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="Yırtık poşet" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="Üçgen poşet" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="Sürahi" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Dondurma</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Dondurma</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Orman meyveli kup</p>
+                    </div>
                     <ol aria-label="Dondurma · Seviyeler">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="Vanilyalı top" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="Çizgili top" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="Orman meyveli kup" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Milkshake</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">Milkshake</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> Gofretli milkshake</p>
+                    </div>
                     <ol aria-label="Milkshake · Seviyeler">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="Süt bardağı" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="Pipetli bardak" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

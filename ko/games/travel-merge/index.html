@@ -204,6 +204,13 @@
                     <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
                 </picture>
                 <p class="summary">피크닉 바구니 하나와 배고픈 여행객들, 그리고 탐험할 섬이 기다려요. 간식과 물놀이 용품을 합쳐 주문을 완성하고, 모은 동전으로 다음 여행지로 떠나세요.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    주문에 필요한 물건은 어떻게 만들까요?
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Poki에서 플레이 — Travel Merge">
                         <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Poki에서 플레이">
@@ -223,7 +230,6 @@
                         <h3>햄버거를 손님에게 줄까요, 다른 햄버거와 합칠까요?</h3>
                         <p>선글라스를 쓴 여행객의 주문을 보세요. 햄버거와 과일 음료에 모두 체크 표시가 있어요. 지금 두 가지를 건네주면 동전 60개를 받고 두 칸이 비어요.</p>
                         <p>왼쪽 여행객이 주문한 홍학 튜브는 준비됐지만 가방이 아직 없어요. 튜브는 남겨 두고 가방을 만드세요.</p>
-                        <p><a href="#walkthrough">주문에 필요한 물건은 어떻게 만들까요? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -245,8 +251,11 @@
                     <summary><img src="/img/guides/travel-merge/GA5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">음료와 샌드위치</summary>
                     <p>4단계 바구니를 누르면 차가운 음료의 첫 재료인 유리잔이 나와요. 샌드위치를 만들 수 있게 되면 5단계 바구니에서 핫도그도 나올 수 있어요. 4단계 긴 샌드위치 두 개를 합치면 햄버거가 돼요.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>바구니</h4>
+                        <div class="recipe-chain" id="baskets">
+                    <div>
+                        <h4><a href="#baskets">바구니</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> 햄버거와 파란 두루마리가 든 바구니</p>
+                    </div>
                     <ol aria-label="바구니 합성 단계">
                         <li><img src="/img/guides/travel-merge/GA1.webp" width="56" height="56" alt="엮은 바닥" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GA2.webp" width="56" height="56" alt="손잡이 바구니" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -259,8 +268,11 @@
                         <li><img src="/img/guides/travel-merge/GA9.webp" width="56" height="56" alt="햄버거와 파란 두루마리가 든 바구니" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>차가운 음료</h4>
+                        <div class="recipe-chain" id="cold-drinks">
+                    <div>
+                        <h4><a href="#cold-drinks">차가운 음료</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>13</span> 파인애플 음료</p>
+                    </div>
                     <ol aria-label="차가운 음료 합성 단계">
                         <li><img src="/img/guides/travel-merge/AA1.webp" width="56" height="56" alt="유리잔" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AA2.webp" width="56" height="56" alt="얼음이 든 잔" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -277,8 +289,11 @@
                         <li><img src="/img/guides/travel-merge/AA13.webp" width="56" height="56" alt="파인애플 음료" loading="lazy" decoding="async"><span aria-hidden="true">13</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>샌드위치</h4>
+                        <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">샌드위치</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> 햄버거와 감자튀김</p>
+                    </div>
                     <ol aria-label="샌드위치 합성 단계">
                         <li><img src="/img/guides/travel-merge/AB1.webp" width="56" height="56" alt="핫도그" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/AB2.webp" width="56" height="56" alt="머스터드 핫도그" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -294,8 +309,11 @@
                     <summary><img src="/img/guides/travel-merge/GB5.webp" width="56" height="56" alt="" loading="lazy" decoding="async">가방과 물놀이 튜브</summary>
                     <p>4단계 오토바이를 누르면 가방이 나와요. 오토바이 두 대를 합쳐 파란 자동차를 만드세요. 자동차를 누르면 물놀이 튜브의 첫 단계인 노란 오리가 나올 수 있어요. 빨간색과 흰색으로 된 구명환 두 개를 합치면 홍학 튜브가 돼요.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>탈것</h4>
+                        <div class="recipe-chain" id="transport">
+                    <div>
+                        <h4><a href="#transport">탈것</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> 차양이 달린 빨간 밴</p>
+                    </div>
                     <ol aria-label="탈것 합성 단계">
                         <li><img src="/img/guides/travel-merge/GB1.webp" width="56" height="56" alt="킥보드" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GB2.webp" width="56" height="56" alt="자전거" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -308,8 +326,11 @@
                         <li><img src="/img/guides/travel-merge/GB9.webp" width="56" height="56" alt="차양이 달린 빨간 밴" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>가방</h4>
+                        <div class="recipe-chain" id="bags">
+                    <div>
+                        <h4><a href="#bags">가방</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> 여행 가방 세트</p>
+                    </div>
                     <ol aria-label="가방 합성 단계">
                         <li><img src="/img/guides/travel-merge/BA1.webp" width="56" height="56" alt="파란 주머니" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BA2.webp" width="56" height="56" alt="끈 주머니" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -324,8 +345,11 @@
                         <li><img src="/img/guides/travel-merge/BA11.webp" width="56" height="56" alt="여행 가방 세트" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>물놀이 튜브</h4>
+                        <div class="recipe-chain" id="pool-floats">
+                    <div>
+                        <h4><a href="#pool-floats">물놀이 튜브</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> 차양이 달린 분홍 튜브</p>
+                    </div>
                     <ol aria-label="물놀이 튜브 합성 단계">
                         <li><img src="/img/guides/travel-merge/BB1.webp" width="56" height="56" alt="노란 오리" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/BB2.webp" width="56" height="56" alt="노란 튜브" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -344,8 +368,11 @@
                     <summary><img src="/img/guides/travel-merge/CA6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">양동이와 모래성</summary>
                     <p>받침이 달린 4단계 빨간 파라솔을 눌러 양동이 조각을 모으세요. 조각을 계속 합치면 삽이 든 5단계 양동이가 돼요. 양동이를 누르면 모래성을 쌓을 모래가 나와요. 양동이는 사용 횟수를 다 채우면 사라져요.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>해변 용품</h4>
+                        <div class="recipe-chain" id="beach-gear">
+                    <div>
+                        <h4><a href="#beach-gear">해변 용품</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> 음료가 놓인 긴 의자</p>
+                    </div>
                     <ol aria-label="해변 용품 합성 단계">
                         <li><img src="/img/guides/travel-merge/GC1.webp" width="56" height="56" alt="부러진 파라솔" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GC2.webp" width="56" height="56" alt="해변 파라솔" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -358,8 +385,11 @@
                         <li><img src="/img/guides/travel-merge/GC9.webp" width="56" height="56" alt="음료가 놓인 긴 의자" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>모래 양동이</h4>
+                        <div class="recipe-chain" id="sand-buckets">
+                    <div>
+                        <h4><a href="#sand-buckets">모래 양동이</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> 삽이 든 양동이</p>
+                    </div>
                     <ol aria-label="모래 양동이 합성 단계">
                         <li><img src="/img/guides/travel-merge/CG1.webp" width="56" height="56" alt="양동이 조각" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CG2.webp" width="56" height="56" alt="빨간 양동이" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -368,8 +398,11 @@
                         <li><img src="/img/guides/travel-merge/CG5.webp" width="56" height="56" alt="삽이 든 양동이" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>모래성</h4>
+                        <div class="recipe-chain" id="sandcastles">
+                    <div>
+                        <h4><a href="#sandcastles">모래성</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> 바닷가 궁전</p>
+                    </div>
                     <ol aria-label="모래성 합성 단계">
                         <li><img src="/img/guides/travel-merge/CA1.webp" width="56" height="56" alt="모래 더미" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/CA2.webp" width="56" height="56" alt="모래 탑" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -388,8 +421,11 @@
                     <summary><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="" loading="lazy" decoding="async">조개와 진주 장신구</summary>
                     <p>4단계 이상 조개 옆에 한 칸을 비워 두세요. 남은 횟수가 있으면 진주가 저절로 생겨요. 보드가 가득 찼다면 먼저 자리를 만드세요.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>조개</h4>
+                        <div class="recipe-chain" id="shells">
+                    <div>
+                        <h4><a href="#shells">조개</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> 진주가 든 활짝 열린 굴</p>
+                    </div>
                     <ol aria-label="조개 합성 단계">
                         <li><img src="/img/guides/travel-merge/GD1.webp" width="56" height="56" alt="조개 화석" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GD2.webp" width="56" height="56" alt="작은 파란 조개" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -403,8 +439,11 @@
                         <li><img src="/img/guides/travel-merge/GD10.webp" width="56" height="56" alt="진주가 든 활짝 열린 굴" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>진주</h4>
+                        <div class="recipe-chain" id="pearls">
+                    <div>
+                        <h4><a href="#pearls">진주</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> 진주 왕관</p>
+                    </div>
                     <ol aria-label="진주 합성 단계">
                         <li><img src="/img/guides/travel-merge/DA1.webp" width="56" height="56" alt="진주 한 알" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/DA2.webp" width="56" height="56" alt="진주 반지" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -423,8 +462,11 @@
                     <summary><img src="/img/guides/travel-merge/EC6.webp" width="56" height="56" alt="" loading="lazy" decoding="async">치즈케이크, 아이스크림, 밀크셰이크</summary>
                     <p>2단계 냉장고를 누르면 치즈케이크가 나와요. 4단계부터는 우유도 나올 수 있어요. 우유 팩을 합쳐 8단계 우유 주전자를 만드세요. 누를 때마다 아이스크림이나 밀크셰이크가 나와요. 다 쓰면 다시 5단계 우유 팩이 돼요.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>냉장고</h4>
+                        <div class="recipe-chain" id="fridges">
+                    <div>
+                        <h4><a href="#fridges">냉장고</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>9</span> 가득 찬 냉장고</p>
+                    </div>
                     <ol aria-label="냉장고 합성 단계">
                         <li><img src="/img/guides/travel-merge/GE1.webp" width="56" height="56" alt="거미줄이 있는 빈 냉장고" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/GE2.webp" width="56" height="56" alt="문이 헐거운 냉장고" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -437,8 +479,11 @@
                         <li><img src="/img/guides/travel-merge/GE9.webp" width="56" height="56" alt="가득 찬 냉장고" loading="lazy" decoding="async"><span aria-hidden="true">9</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>치즈케이크</h4>
+                        <div class="recipe-chain" id="cheesecake">
+                    <div>
+                        <h4><a href="#cheesecake">치즈케이크</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> 블루베리 치즈케이크 한 판</p>
+                    </div>
                     <ol aria-label="치즈케이크 합성 단계">
                         <li><img src="/img/guides/travel-merge/EA1.webp" width="56" height="56" alt="기본 조각" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EA2.webp" width="56" height="56" alt="여러 층의 조각" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +493,11 @@
                         <li><img src="/img/guides/travel-merge/EA6.webp" width="56" height="56" alt="블루베리 치즈케이크 한 판" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>우유</h4>
+                        <div class="recipe-chain" id="milk">
+                    <div>
+                        <h4><a href="#milk">우유</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> 우유 주전자</p>
+                    </div>
                     <ol aria-label="우유 합성 단계">
                         <li><img src="/img/guides/travel-merge/EG1.webp" width="56" height="56" alt="찢어진 봉지" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EG2.webp" width="56" height="56" alt="삼각 팩" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +509,11 @@
                         <li><img src="/img/guides/travel-merge/EG8.webp" width="56" height="56" alt="우유 주전자" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>아이스크림</h4>
+                        <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">아이스크림</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> 베리 선데</p>
+                    </div>
                     <ol aria-label="아이스크림 합성 단계">
                         <li><img src="/img/guides/travel-merge/EB1.webp" width="56" height="56" alt="바닐라 한 스쿱" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EB2.webp" width="56" height="56" alt="줄무늬 한 스쿱" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -472,8 +523,11 @@
                         <li><img src="/img/guides/travel-merge/EB6.webp" width="56" height="56" alt="베리 선데" loading="lazy" decoding="async"><span aria-hidden="true">6</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>밀크셰이크</h4>
+                        <div class="recipe-chain" id="milkshakes">
+                    <div>
+                        <h4><a href="#milkshakes">밀크셰이크</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>6</span> 웨이퍼 셰이크</p>
+                    </div>
                     <ol aria-label="밀크셰이크 합성 단계">
                         <li><img src="/img/guides/travel-merge/EC1.webp" width="56" height="56" alt="우유 한 컵" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/travel-merge/EC2.webp" width="56" height="56" alt="빨대가 꽂힌 컵" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

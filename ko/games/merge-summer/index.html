@@ -356,6 +356,13 @@
                     <img src="/img/optimized/icon-merge-summer-128.webp" srcset="/img/optimized/icon-merge-summer-128.webp 128w, /img/optimized/icon-merge-summer-240.webp 240w, /img/optimized/icon-merge-summer-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="128" height="128" alt="" loading="lazy">
                 </picture>
                 <p class="summary">기본 와플 두 개를 합치면 잼 와플이 되고, 잼 와플 두 개를 합치면 바나나 와플이 돼요. 손님의 주문을 완성하고 받은 동전으로 바닷가 카페를 넓혀 보세요.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    카페 레시피와 합성 순서
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://play.google.com/store/apps/details?id=com.potatojam.mergesummer&amp;referrer=utm_source%3Dpotatojam" aria-label="Google Play에서 다운로드 — Merge Summer">
                         <img class="play-local" src="/img/badges/ko/google-play.png" width="646" height="250" alt="Google Play에서 다운로드">
@@ -390,7 +397,6 @@
                         <h3>새 칸을 더 빨리 열려면 어떻게 해야 하나요?</h3>
                         <p>지금 가진 동전은 145개이고 위쪽 칸을 열려면 150개가 필요해요. 오른쪽 손님의 주문부터 완성해 보세요. 동전 12개를 받아 총 157개가 되니 위쪽 칸을 열 수 있어요.</p>
                         <p>왼쪽 칸은 동전 15개로 지금 바로 열 수 있어요. 잠긴 아이템이 나오면 똑같은 아이템을 그 위에 끌어다 놓아 잠금을 해제하세요.</p>
-                        <p><a href="#walkthrough">카페 레시피와 합성 순서 <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -419,8 +425,11 @@
                     </div>
                 </div>
                 <div class="recipe-list">
-                    <div class="recipe-chain">
-                    <h4>와플</h4>
+                    <div class="recipe-chain" id="waffles">
+                    <div>
+                        <h4><a href="#waffles">와플</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> 아이스크림 와플 탑</p>
+                    </div>
                     <ol aria-label="와플 합성 단계">
                         <li><img src="/img/guides/merge-summer/A1.webp" width="56" height="56" alt="기본 와플" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/A2.webp" width="56" height="56" alt="잼 와플" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -435,8 +444,11 @@
                         <li><img src="/img/guides/merge-summer/A11.webp" width="56" height="56" alt="아이스크림 와플 탑" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>커피</h4>
+                    <div class="recipe-chain" id="coffee">
+                    <div>
+                        <h4><a href="#coffee">커피</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> 초콜릿 커피</p>
+                    </div>
                     <ol aria-label="커피 합성 단계">
                         <li><img src="/img/guides/merge-summer/B1.webp" width="56" height="56" alt="원두" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/B2.webp" width="56" height="56" alt="에스프레소" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +460,11 @@
                         <li><img src="/img/guides/merge-summer/B8.webp" width="56" height="56" alt="초콜릿 커피" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>아이스크림</h4>
+                    <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">아이스크림</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> 스프링클과 막대사탕 콘</p>
+                    </div>
                     <ol aria-label="아이스크림 합성 단계">
                         <li><img src="/img/guides/merge-summer/C1.webp" width="56" height="56" alt="얼음 조각" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/C2.webp" width="56" height="56" alt="꼬인 아이스바" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +476,11 @@
                         <li><img src="/img/guides/merge-summer/C8.webp" width="56" height="56" alt="스프링클과 막대사탕 콘" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>케이크</h4>
+                    <div class="recipe-chain" id="cakes">
+                    <div>
+                        <h4><a href="#cakes">케이크</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> 분홍 파티 케이크</p>
+                    </div>
                     <ol aria-label="케이크 합성 단계">
                         <li><img src="/img/guides/merge-summer/D1.webp" width="56" height="56" alt="반죽" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/D2.webp" width="56" height="56" alt="쌓인 쿠키" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -474,8 +492,11 @@
                         <li><img src="/img/guides/merge-summer/D8.webp" width="56" height="56" alt="분홍 파티 케이크" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>샌드위치</h4>
+                    <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">샌드위치</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> 클럽 샌드위치</p>
+                    </div>
                     <ol aria-label="샌드위치 합성 단계">
                         <li><img src="/img/guides/merge-summer/E1.webp" width="56" height="56" alt="토스트" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/E2.webp" width="56" height="56" alt="양상추 토스트" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -487,8 +508,11 @@
                         <li><img src="/img/guides/merge-summer/E8.webp" width="56" height="56" alt="클럽 샌드위치" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>칵테일</h4>
+                    <div class="recipe-chain" id="cocktails">
+                    <div>
+                        <h4><a href="#cocktails">칵테일</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>7</span> 분홍 칵테일</p>
+                    </div>
                     <ol aria-label="칵테일 합성 단계">
                         <li><img src="/img/guides/merge-summer/F1.webp" width="56" height="56" alt="레몬" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/F2.webp" width="56" height="56" alt="레모네이드" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -504,8 +528,11 @@
                     <summary>꽃, 동전, 티켓</summary>
                     <p>선물을 열면 꽃을 합성할 수 있어요. 동전과 티켓은 합성 단계가 더 적어요.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>꽃</h4>
+                        <div class="recipe-chain" id="flowers">
+                    <div>
+                        <h4><a href="#flowers">꽃</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> 꽃에 둘러싸인 흰 새</p>
+                    </div>
                     <ol aria-label="꽃 합성 단계">
                         <li><img src="/img/guides/merge-summer/M1.webp" width="56" height="56" alt="씨앗" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/M2.webp" width="56" height="56" alt="새싹" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -519,8 +546,11 @@
                         <li><img src="/img/guides/merge-summer/M10.webp" width="56" height="56" alt="꽃에 둘러싸인 흰 새" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>동전</h4>
+                        <div class="recipe-chain" id="coins">
+                    <div>
+                        <h4><a href="#coins">동전</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> 동전 더미</p>
+                    </div>
                     <ol aria-label="동전 합성 단계">
                         <li><img src="/img/guides/merge-summer/K1.webp" width="56" height="56" alt="동전 한 개" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/K2.webp" width="56" height="56" alt="동전 두 개" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -529,8 +559,11 @@
                         <li><img src="/img/guides/merge-summer/K5.webp" width="56" height="56" alt="동전 더미" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>티켓</h4>
+                        <div class="recipe-chain" id="tickets">
+                    <div>
+                        <h4><a href="#tickets">티켓</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>3</span> 보라색 동영상 티켓</p>
+                    </div>
                     <ol aria-label="티켓 합성 단계">
                         <li><img src="/img/guides/merge-summer/U1.webp" width="56" height="56" alt="티켓 조각" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/U2.webp" width="56" height="56" alt="빨간 티켓" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>

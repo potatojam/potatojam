@@ -129,6 +129,8 @@ Each language in `scripts/locales` has a complete catalog. The filename supplies
 
 Illustrated guides share their boards and move sequences in `scripts/templates/walkthroughs/`. Translate the game's `walkthrough` object in each locale, including the diagram descriptions. Keep placeholders such as `{dir}` and `{n}` intact. The order of the item names in each recipe chain determines which picture gets each label. The renderer checks the fields, placeholders and stage counts against English before writing pages.
 
+The link in each introduction uses the translated walkthrough, Solitaire tips or rules heading. Keep recipe anchors such as `#sandwiches` stable across languages so players can share individual sequences. The last item in each chain supplies the visible result and its stage number.
+
 The renderer builds the JSON-LD from the same content as the visible pages. Each catalog is a `CollectionPage` whose `ItemList` follows the game cards in display order. Each list item links to the localized guide and its `#game` identifier. Each guide is a `WebPage` that references its game and breadcrumb. The game's `ImageObject` uses the screenshot dimensions and the translated figure caption. The page language describes the guide and makes no claim about which languages the game supports.
 
 Write a `title` and `description` for every guide in each locale. Identify the game and a specific reason to visit, such as a level range, a move shown on the board or the difference between app and browser editions. The renderer uses these fields for the HTML head and the corresponding `WebPage` in JSON-LD.

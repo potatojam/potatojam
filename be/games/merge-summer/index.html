@@ -356,6 +356,13 @@
                     <img src="/img/optimized/icon-merge-summer-128.webp" srcset="/img/optimized/icon-merge-summer-128.webp 128w, /img/optimized/icon-merge-summer-240.webp 240w, /img/optimized/icon-merge-summer-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="128" height="128" alt="" loading="lazy">
                 </picture>
                 <p class="summary">З дзвюх простых вафель атрымаецца вафля з джэмам, а з дзвюх вафель з джэмам — вафля з бананам. Выконвайце заказы і пашырайце кавярню ля мора за заробленыя манеты.</p>
+                <a class="guide-jump" href="#walkthrough">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="currentColor"/>
+                        <path d="M10 5v10m-4-4 4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Рэцэпты і спалучэнні ў кавярні
+                </a>
                 <div class="game-stores">
                     <a class="store-link" href="https://play.google.com/store/apps/details?id=com.potatojam.mergesummer&amp;referrer=utm_source%3Dpotatojam" aria-label="Спампаваць з Google Play — Merge Summer">
                         <img class="play-local" src="/img/badges/be/google-play.png" width="646" height="250" alt="Спампаваць з Google Play">
@@ -390,7 +397,6 @@
                         <h3>Як хутчэй адкрыць новую клетку?</h3>
                         <p>У вас 145 манет, а клетка ўверсе каштуе 150. Спачатку абслужыце госцю справа. Яна заплаціць 12 манет. Цяпер у вас 157 манет, і гэтага хопіць, каб адкрыць клетку.</p>
                         <p>Клетку злева за 15 манет можна адкрыць адразу. Калі там з’явіцца заблакаваны прадмет, перацягніце на яго такі самы, каб зняць блакіроўку.</p>
-                        <p><a href="#walkthrough">Рэцэпты і спалучэнні ў кавярні <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -419,8 +425,11 @@
                     </div>
                 </div>
                 <div class="recipe-list">
-                    <div class="recipe-chain">
-                    <h4>Вафлі</h4>
+                    <div class="recipe-chain" id="waffles">
+                    <div>
+                        <h4><a href="#waffles">Вафлі</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>11</span> Вежа з марожаным</p>
+                    </div>
                     <ol aria-label="Вафлі · Прыступкі">
                         <li><img src="/img/guides/merge-summer/A1.webp" width="56" height="56" alt="Простая вафля" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/A2.webp" width="56" height="56" alt="З джэмам" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -435,8 +444,11 @@
                         <li><img src="/img/guides/merge-summer/A11.webp" width="56" height="56" alt="Вежа з марожаным" loading="lazy" decoding="async"><span aria-hidden="true">11</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Кава</h4>
+                    <div class="recipe-chain" id="coffee">
+                    <div>
+                        <h4><a href="#coffee">Кава</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> З шакаладам</p>
+                    </div>
                     <ol aria-label="Кава · Прыступкі">
                         <li><img src="/img/guides/merge-summer/B1.webp" width="56" height="56" alt="Кававыя зярняты" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/B2.webp" width="56" height="56" alt="Эспрэса" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -448,8 +460,11 @@
                         <li><img src="/img/guides/merge-summer/B8.webp" width="56" height="56" alt="З шакаладам" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Марожанае</h4>
+                    <div class="recipe-chain" id="ice-cream">
+                    <div>
+                        <h4><a href="#ice-cream">Марожанае</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Ражок з пасыпкай і ледзянцом</p>
+                    </div>
                     <ol aria-label="Марожанае · Прыступкі">
                         <li><img src="/img/guides/merge-summer/C1.webp" width="56" height="56" alt="Кубік лёду" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/C2.webp" width="56" height="56" alt="Віты фруктовы лёд" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -461,8 +476,11 @@
                         <li><img src="/img/guides/merge-summer/C8.webp" width="56" height="56" alt="Ражок з пасыпкай і ледзянцом" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Тарты</h4>
+                    <div class="recipe-chain" id="cakes">
+                    <div>
+                        <h4><a href="#cakes">Тарты</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Ружовы святочны торт</p>
+                    </div>
                     <ol aria-label="Тарты · Прыступкі">
                         <li><img src="/img/guides/merge-summer/D1.webp" width="56" height="56" alt="Цеста" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/D2.webp" width="56" height="56" alt="Стос пячэння" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -474,8 +492,11 @@
                         <li><img src="/img/guides/merge-summer/D8.webp" width="56" height="56" alt="Ружовы святочны торт" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Сэндвічы</h4>
+                    <div class="recipe-chain" id="sandwiches">
+                    <div>
+                        <h4><a href="#sandwiches">Сэндвічы</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>8</span> Клубны сэндвіч</p>
+                    </div>
                     <ol aria-label="Сэндвічы · Прыступкі">
                         <li><img src="/img/guides/merge-summer/E1.webp" width="56" height="56" alt="Тост" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/E2.webp" width="56" height="56" alt="З салатай" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -487,8 +508,11 @@
                         <li><img src="/img/guides/merge-summer/E8.webp" width="56" height="56" alt="Клубны сэндвіч" loading="lazy" decoding="async"><span aria-hidden="true">8</span></li>
                     </ol>
                 </div>
-                    <div class="recipe-chain">
-                    <h4>Кактэйлі</h4>
+                    <div class="recipe-chain" id="cocktails">
+                    <div>
+                        <h4><a href="#cocktails">Кактэйлі</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>7</span> Ружовы кактэйль</p>
+                    </div>
                     <ol aria-label="Кактэйлі · Прыступкі">
                         <li><img src="/img/guides/merge-summer/F1.webp" width="56" height="56" alt="Лімон" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/F2.webp" width="56" height="56" alt="Ліманад" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -504,8 +528,11 @@
                     <summary>Кветкі, манеты і квіткі</summary>
                     <p>Адкрывайце падарункі, каб пачаць збіраць кветкі. У манет і квіткоў карацейшыя ланцужкі.</p>
                     <div class="recipe-list">
-                        <div class="recipe-chain">
-                    <h4>Кветкі</h4>
+                        <div class="recipe-chain" id="flowers">
+                    <div>
+                        <h4><a href="#flowers">Кветкі</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>10</span> Белая птушка сярод кветак</p>
+                    </div>
                     <ol aria-label="Кветкі · Прыступкі">
                         <li><img src="/img/guides/merge-summer/M1.webp" width="56" height="56" alt="Насенне" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/M2.webp" width="56" height="56" alt="Парастак" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -519,8 +546,11 @@
                         <li><img src="/img/guides/merge-summer/M10.webp" width="56" height="56" alt="Белая птушка сярод кветак" loading="lazy" decoding="async"><span aria-hidden="true">10</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Манеты</h4>
+                        <div class="recipe-chain" id="coins">
+                    <div>
+                        <h4><a href="#coins">Манеты</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>5</span> Кучка манет</p>
+                    </div>
                     <ol aria-label="Манеты · Прыступкі">
                         <li><img src="/img/guides/merge-summer/K1.webp" width="56" height="56" alt="Адна манета" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/K2.webp" width="56" height="56" alt="Дзве манеты" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
@@ -529,8 +559,11 @@
                         <li><img src="/img/guides/merge-summer/K5.webp" width="56" height="56" alt="Кучка манет" loading="lazy" decoding="async"><span aria-hidden="true">5</span></li>
                     </ol>
                 </div>
-                        <div class="recipe-chain">
-                    <h4>Квіткі</h4>
+                        <div class="recipe-chain" id="tickets">
+                    <div>
+                        <h4><a href="#tickets">Квіткі</a></h4>
+                        <p class="recipe-result" aria-hidden="true"><span>3</span> Фіялетавы відэаквіток</p>
+                    </div>
                     <ol aria-label="Квіткі · Прыступкі">
                         <li><img src="/img/guides/merge-summer/U1.webp" width="56" height="56" alt="Кавалкі квітка" loading="lazy" decoding="async"><span aria-hidden="true">1</span></li>
                         <li><img src="/img/guides/merge-summer/U2.webp" width="56" height="56" alt="Чырвоны квіток" loading="lazy" decoding="async"><span aria-hidden="true">2</span></li>
