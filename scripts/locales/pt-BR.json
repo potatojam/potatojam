@@ -48,20 +48,20 @@
     "travel-merge": {
       "walkthrough": {
         "title": "Como preparar os itens dos pedidos?",
-        "intro": "Procure a figura do pedido nos grupos abaixo. Os números indicam as etapas de cada linha. Junte dois itens iguais para fazer o próximo.",
+        "intro": "Procure a figura do pedido nos grupos abaixo. Os números indicam os estágios de cada sequência. Junte dois itens iguais para criar o próximo.",
         "foodTitle": "Bebidas e sanduíches",
-        "food": "Toque na cesta de etapa 4 para conseguir copos e começar a linha de bebidas geladas. Após liberar os sanduíches, a cesta de etapa 5 também pode dar cachorros-quentes. Dois sanduíches de etapa 4 viram um hambúrguer.",
+        "food": "Toque na cesta do estágio 4 para conseguir copos, o primeiro item da sequência de bebidas geladas. Depois de liberar os sanduíches, a cesta do estágio 5 também pode dar cachorros-quentes. Dois sanduíches compridos do estágio 4 viram um hambúrguer.",
         "bagsTitle": "Bolsas e boias",
-        "bags": "Toque na moto de etapa 4 para ganhar bolsas. Junte duas motos para fazer um carro azul. Ao tocar nele, pode sair um pato amarelo, a primeira boia. Duas boias salva-vidas vermelhas e brancas viram um flamingo.",
+        "bags": "Toque na moto do estágio 4 para conseguir bolsas. Junte duas motos para fazer um carro azul. Ao tocar nele, você pode ganhar um pato amarelo, a primeira boia. Duas boias salva-vidas vermelhas e brancas viram um flamingo.",
         "beachTitle": "Baldes e castelos de areia",
-        "beach": "Toque no guarda-sol vermelho com base da etapa 4. Junte as peças até formar o balde com pá da etapa 5. Toque nele para obter areia para os castelos. O balde some após o último uso.",
+        "beach": "Toque no guarda-sol vermelho com base do estágio 4 para obter peças de balde. Junte as peças até formar o balde com pá do estágio 5. Toque nele para conseguir areia para os castelos. O balde some depois do último uso.",
         "shellsTitle": "Conchas e joias de pérolas",
-        "shells": "Deixe uma casa livre ao lado de uma concha de etapa 4 ou superior. As pérolas surgem sozinhas enquanto houver cargas. Se o tabuleiro estiver cheio, abra espaço primeiro.",
+        "shells": "Deixe uma casa livre ao lado de uma concha do estágio 4 ou superior. As pérolas aparecem sozinhas enquanto a concha tiver cargas. Se o tabuleiro estiver cheio, abra espaço primeiro.",
         "fridgeTitle": "Cheesecake, sorvete e milk-shakes",
-        "fridge": "Toque na geladeira de etapa 2 para obter cheesecake. A de etapa 4 também pode dar leite. Junte as embalagens até formar a jarra de etapa 8. Cada toque dá sorvete ou milk-shake. Após o último uso, ela volta a ser uma caixa de etapa 5.",
+        "fridge": "Toque na geladeira do estágio 2 para obter cheesecake. A do estágio 4 também pode dar leite. Junte as embalagens até formar a jarra do estágio 8. Cada toque rende um sorvete ou milk-shake. Depois do último uso, a jarra volta a ser uma caixa de leite do estágio 5.",
         "tipTitle": "Falta espaço?",
         "tip": "Faça um pedido por vez. Se precisar de um hambúrguer e um sanduíche comprido, reserve um sanduíche e faça mais dois para o hambúrguer.",
-        "stages": "Etapas de {name}",
+        "stages": "{name} · Estágios",
         "chains": {
           "GA": {
             "name": "Cestas",
@@ -288,24 +288,26 @@
         "Entregue o pedido assim que estiver completo."
       ],
       "example": [
-        "A viajante de óculos já pode receber o hambúrguer e a bebida. A entrega rende 60 moedas e libera dois espaços."
+        "A viajante de óculos já pode receber o hambúrguer e a bebida. A entrega rende 60 moedas e libera dois espaços.",
+        "O viajante à esquerda ainda precisa de uma bolsa. Guarde a boia de flamingo que já está pronta e concentre-se na bagagem."
       ],
       "alt": "O hambúrguer e a bebida estão marcados em verde.",
-      "caption": "Guarde a boia de flamingo para o pedido da esquerda.",
+      "caption": "As marcas verdes mostram os itens que você já tem. O pedido do meio está pronto.",
       "title": "Travel Merge – Combine lanches para os turistas | Potato Jam",
-      "description": "Abra a cesta de piquenique e junte ingredientes iguais. Veja quando servir o hambúrguer com a bebida para ganhar 60 moedas e liberar duas casas."
+      "description": "Abra a cesta de piquenique e junte ingredientes iguais. Veja quando servir o hambúrguer com a bebida para ganhar 60 moedas e liberar duas casas.",
+      "question": "Sirvo o hambúrguer ou junto com outro?"
     },
     "merge-summer": {
       "walkthrough": {
         "title": "Receitas e combinações da cafeteria",
         "intro": "Procure a figura do pedido. Cada linha mostra como os itens evoluem. Junte dois iguais para avançar uma etapa.",
         "stage": "Waffles · Etapa 4",
-        "question": "Quantos waffles preciso fazer?",
+        "question": "De quantos waffles eu preciso?",
         "recipe": "Dois waffles de banana viram um rosa. Junte oito simples para fazer quatro com geleia. Faça dois de banana e junte os dois.",
         "extras": "Flores, moedas e ingressos",
-        "gifts": "Abra presentes para começar a coleção de flores. Moedas e ingressos têm menos etapas.",
+        "gifts": "Abra presentes para começar a coleção de flores. As sequências de moedas e ingressos são mais curtas.",
         "tipTitle": "Qual botão devo tocar?",
-        "tip": "Na cafeteria normal, use a cafeteira para waffles e café, o suporte de bolos para bolos e sorvetes e o sanduíche para sanduíches e coquetéis. Você libera mais ingredientes ao jogar.",
+        "tip": "Na cafeteria normal, toque na cafeteira para obter waffles e café, no suporte de bolos para conseguir bolos e sorvetes e no botão do sanduíche para fazer sanduíches e coquetéis. Você libera mais ingredientes à medida que joga.",
         "stages": "Etapas de {name}",
         "chains": {
           "A": {
@@ -373,7 +375,7 @@
               "Com presunto",
               "Com pepino",
               "Com ovo",
-              "Sanduíche de três andares"
+              "Sanduíche club"
             ]
           },
           "F": {
@@ -435,12 +437,14 @@
         "Entregue os doces e retire as plantas com as moedas."
       ],
       "example": [
-        "Você tem 145 moedas. O pedido da direita rende mais 12. Com 157, já dá para liberar a casa de 150 lá em cima."
+        "Você tem 145 moedas. O pedido da direita rende mais 12. Com 157, já dá para liberar a casa de 150 lá em cima.",
+        "Você já pode liberar a casa de 15 moedas à esquerda. Se aparecer um item bloqueado, arraste outro igual até ele para desbloqueá-lo."
       ],
       "alt": "Pedido pronto de 12 moedas e uma casa bloqueada de 150.",
-      "caption": "À esquerda há uma opção de apenas 15 moedas.",
+      "caption": "Compare o preço de cada casa verde com o saldo acima do balcão.",
       "title": "Merge Summer – Como combinar sobremesas no café | Potato Jam",
-      "description": "Junte dois waffles para criar uma nova sobremesa. Descubra qual pedido servir primeiro para liberar espaço no seu café à beira-mar."
+      "description": "Junte dois waffles para criar uma nova sobremesa. Descubra qual pedido servir primeiro para liberar espaço no seu café à beira-mar.",
+      "question": "Como liberar espaço mais rápido?"
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -456,7 +460,7 @@
         "gapText": "O espaço vale uma estrela extra. Procure essa ligação ao remover um par próximo.",
         "longScore": "7 estrelas",
         "longTitle": "Duas curvas",
-        "longAlt": "Do alto à esquerda, duas à direita, duas abaixo e duas à direita até a outra joia.",
+        "longAlt": "Da joia no canto superior esquerdo, siga duas casas à direita, duas para baixo e duas à direita até a joia no canto inferior direito.",
         "longText": "Da joia vermelha, siga duas casas à direita, duas para baixo e duas à direita. São cinco casas vazias e duas joias.",
         "tipTitle": "Qual par escolher primeiro?",
         "tip": "Se um par próximo abrir um corredor, remova-o. Depois procure joias iguais em lados opostos. Na Maratona, caminhos longos também enchem a barra de vida extra."
@@ -473,12 +477,14 @@
         "Remova todos os pares."
       ],
       "example": [
-        "A partir da joia vermelha de cima, desça, vire à esquerda e desça de novo até a outra."
+        "A partir da joia vermelha de cima, desça, vire à esquerda e desça de novo até a outra.",
+        "Antes de escolher o par mais próximo, olhe o outro lado do tabuleiro. Se um par abrir uma passagem longa, remova-o primeiro. Assim, você pode aproveitar a mesma passagem em várias jogadas."
       ],
       "alt": "Uma trilha de estrelas liga duas joias vermelhas.",
-      "caption": "Um par próximo pode abrir um caminho longo.",
+      "caption": "A linha livre no meio permite fazer um caminho longo com só duas curvas.",
       "title": "King of Mahjong – Como ligar peças e ganhar estrelas | Potato Jam",
-      "description": "Ligue as joias vermelhas com até duas curvas. Veja por que um caminho mais longo pode render mais estrelas e experimente o desafio diário."
+      "description": "Ligue as joias vermelhas com até duas curvas. Veja por que um caminho mais longo pode render mais estrelas e experimente o desafio diário.",
+      "question": "Como ganhar mais estrelas?"
     },
     "market-sort": {
       "walkthrough": {
@@ -487,10 +493,10 @@
         "kiwiTitle": "Prepare o próximo par",
         "kiwi": "Se duas caixas têm kiwis na frente, veja o que há atrás. Mova o que revelar um item que já tenha par.",
         "plumTitle": "Conte os espaços",
-        "plum": "Se duas ameixas escondem um morango, uma vaga só comporta uma ameixa. Procure uma caixa vazia ou com ameixa na frente e espaço para as duas.",
+        "plum": "Se duas ameixas esconderem um morango e só houver um espaço livre, você só poderá mover uma delas. Procure uma caixa vazia ou uma com uma ameixa na frente e lugar para as duas.",
         "orangeTitle": "Esvazie uma caixa",
         "orange": "Se duas caixas de quatro lugares têm só duas laranjas cada, junte os pares. Uma caixa fica completa e a outra fica livre.",
-        "undoTitle": "Desfazer esconde o item de novo?",
+        "undoTitle": "Se eu desfizer a jogada, o item fica escondido de novo?",
         "undo": "Não. Nos pedidos especiais do Android, mova o grupo da frente para ver o que está atrás. Se ficar sem saída, toque em Desfazer. O grupo volta, mas o item revelado continua visível."
       },
       "genre": "Organize o mercado",
@@ -505,17 +511,19 @@
         "Reúna todos os itens de cada tipo em uma caixa do tamanho certo. As caixas que sobrarem podem ficar vazias."
       ],
       "example": [
-        "Junte os três morangos ao que está sozinho. A caixa fica cheia e a vazia continua disponível."
+        "Junte os três morangos ao que está sozinho. A caixa fica cheia e a vazia continua disponível.",
+        "Reserve a caixa vazia para separar itens diferentes. Se uma laranja estiver na frente do kiwi, coloque a laranja nessa caixa, mova o kiwi e depois junte a laranja às outras."
       ],
       "alt": "Três morangos a caminho da prateleira com um morango.",
-      "caption": "Tire a laranja da frente para alcançar o kiwi.",
+      "caption": "Os quatro morangos cabem juntos. A caixa de baixo fica livre para a próxima jogada.",
       "title": "Market Sort – Organize produtos grátis sem instalar | Potato Jam",
-      "description": "Jogue no navegador pelo Poki ou baixe a versão para Android. Veja como juntar os morangos em uma caixa e guardar a caixa vazia para a próxima jogada."
+      "description": "Jogue no navegador pelo Poki ou baixe a versão para Android. Veja como juntar os morangos em uma caixa e guardar a caixa vazia para a próxima jogada.",
+      "question": "Quando devo usar a caixa vazia?"
     },
     "bring-me-cakes": {
       "walkthrough": {
         "title": "Dicas e soluções das fases 1 a 11",
-        "intro": "Comece a fase do capítulo 1 do início. Deslize uma vez por seta e espere a Chapeuzinho parar. Se o tabuleiro for mais largo que alto, marque {landscape} para girar os mapas e as setas.",
+        "intro": "Recomece a fase do capítulo 1. Deslize o dedo uma vez por seta e espere a Chapeuzinho Vermelho parar. Se o tabuleiro for mais largo que alto, marque “{landscape}” para girar os mapas e as setas.",
         "landscape": "Tabuleiro horizontal",
         "mobile": "Celular",
         "level": "Fase {n}",
@@ -526,7 +534,7 @@
         "down": "baixo",
         "three": "Três movimentos levam à saída.",
         "question": "Quer só a primeira jogada?",
-        "help": "Abra a fase para ver o caminho completo. Da fase 6 à 11, siga a rota normal se escolheu o botão marrom no mapa ou a difícil se escolheu o vermelho com ossos.",
+        "help": "Abra uma fase para ver o caminho completo. Nas fases de 6 a 11, siga o caminho normal se você escolheu o botão marrom no mapa ou o difícil se escolheu o botão vermelho com ossos.",
         "regular": "Normal",
         "hard": "Difícil",
         "start": "Início",
@@ -545,12 +553,14 @@
         "Chegue à saída. Se precisar, desfaça a jogada ou peça uma dica à vovó."
       ],
       "example": [
-        "Trace o caminho de volta a partir do bolinho. Procure uma árvore que faça a menina parar no ponto certo para virar."
+        "Trace o caminho de volta a partir do bolinho. Procure uma árvore que faça a menina parar no ponto certo para virar.",
+        "Se a menina sempre passa do ponto, tente chegar pelo outro lado antes de usar a dinamite. Talvez seja justamente aquele obstáculo que a faça parar na hora certa."
       ],
       "alt": "Chapeuzinho à esquerda, três lobos e dois bolinhos no labirinto.",
-      "caption": "Antes de usar a dinamite, veja se vai precisar do obstáculo.",
+      "caption": "Localize os dois bolinhos e trace o caminho de volta até a Chapeuzinho Vermelho.",
       "title": "Bring Me Cakes – Detonado em vídeo das fases 1 a 11 | Potato Jam",
-      "description": "Veja o passo a passo das primeiras 11 fases. Use as árvores para parar a Chapeuzinho Vermelho no ponto certo, pegar os bolos e desviar dos lobos."
+      "description": "Veja o passo a passo das primeiras 11 fases. Use as árvores para parar a Chapeuzinho Vermelho no ponto certo, pegar os bolos e desviar dos lobos.",
+      "question": "Como faço para virar na esquina?"
     },
     "onet-master": {
       "walkthrough": {
@@ -563,14 +573,14 @@
         "clearLabel": "Par válido",
         "clearTitle": "Três trechos e duas curvas",
         "clearAlt": "Caminho livre entre morangos pela direita, para baixo e à direita.",
-        "clearText": "Toque nos dois morangos. Do de cima, siga uma casa à direita, duas para baixo e duas à direita. As duas curvas ficam em casas vazias.",
+        "clearText": "Toque nos dois morangos. A partir do morango de cima, a linha segue uma casa à direita, duas para baixo e duas à direita. As duas curvas ficam em casas vazias.",
         "blockedLabel": "Ainda não dá",
         "blockedTitle": "Maçãs no caminho",
-        "blockedAlt": "Um X vermelho marca a maçã de cima entre as duas que bloqueiam a passagem.",
+        "blockedAlt": "Das duas maçãs que bloqueiam o caminho, a de cima tem um X vermelho.",
         "blockedText": "Junte a maçã marcada com a que está logo abaixo. Agora os morangos se ligam com duas curvas.",
         "longLabel": "Uma curva a mais",
         "longTitle": "Nem todo caminho livre vale",
-        "longAlt": "Direita, baixo, direita e baixo exigem três curvas.",
+        "longAlt": "O caminho livre vai para a direita, desce, segue para a direita e desce outra vez. São três curvas.",
         "longText": "O tracejado faz três curvas. Junte primeiro os abacates da linha central. Agora ligue os morangos descendo, indo à direita e descendo de novo.",
         "tipTitle": "Pense de trás para a frente.",
         "tip": "Procure uma linha ou coluna livre que as duas peças alcancem em linha reta. Una as pontas ali."
@@ -584,12 +594,14 @@
         "Elimine todos os pares. As peças podem mudar de lugar."
       ],
       "example": [
-        "Saia do morango pela direita, desça e siga para a esquerda. São três trechos e só duas curvas."
+        "Saia do morango pela direita, desça e siga para a esquerda. São três trechos e só duas curvas.",
+        "Se até o caminho livre mais curto precisar de uma terceira curva, remova antes um par que esteja no caminho. Peça uma dica para encontrar um par que passou despercebido."
       ],
       "alt": "Uma linha amarela liga os morangos.",
-      "caption": "Se faltar uma curva, retire outro par primeiro.",
+      "caption": "Siga a linha amarela a partir do morango de cima. As duas curvas ficam em casas vazias.",
       "title": "Onet Master – Como ligar pares com até duas curvas | Potato Jam",
-      "description": "Por que duas peças iguais não se conectam? Siga o caminho entre os morangos e aprenda a contar as curvas antes de jogar no Poki."
+      "description": "Por que duas peças iguais não se conectam? Siga o caminho entre os morangos e aprenda a contar as curvas antes de jogar no Poki.",
+      "question": "Por que não consigo ligar as peças?"
     },
     "1010-color-match": {
       "genre": "Blocos coloridos 10×10",
@@ -614,15 +626,15 @@
     "domino-merge": {
       "walkthrough": {
         "title": "Como criar uma reação em cadeia",
-        "intro": "Procure um espaço onde uma jogada provoque duas fusões. Imagine um cinco acima e outro abaixo do espaço entre os quatros azuis da imagem.",
+        "intro": "Procure um espaço onde uma só jogada possa provocar duas fusões. Imagine que há um dado com o número 5 acima do espaço entre os dois dados azuis da imagem e outro 5 logo abaixo.",
         "dropLabel": "Sua jogada",
         "dropTitle": "Preencha o espaço",
-        "dropAlt": "Um quatro entre dois quatros, com um cinco acima e outro abaixo.",
-        "dropText": "Coloque um quatro entre os dois azuis. O dado destacado completa uma linha de três quatros que vale 12 pontos.",
+        "dropAlt": "Um dado com o número 4 entre outros dois de mesmo valor, com um 5 acima e outro abaixo.",
+        "dropText": "Coloque o 4 entre os dois dados azuis. O dado destacado completa uma fileira de três dados com o número 4 e rende 12 pontos.",
         "firstLabel": "Primeira fusão",
-        "firstTitle": "Os cincos se alinham",
-        "firstAlt": "Três cincos em coluna, com o novo no meio.",
-        "firstText": "Os quatros viram um cinco onde você soltou o dado. Os três cincos se juntam automaticamente e dão mais 15 pontos.",
+        "firstTitle": "Três dados com o número 5",
+        "firstAlt": "Três dados com o número 5 na mesma coluna. O novo fica no meio.",
+        "firstText": "Os dados se fundem e formam um 5 na casa onde você soltou o dado. Os três dados da coluna se fundem automaticamente e rendem mais 15 pontos.",
         "lastLabel": "Segunda fusão",
         "lastTitle": "Sobra um seis",
         "lastAlt": "Um seis no centro com oito espaços livres ao redor.",
@@ -642,12 +654,14 @@
         "Junte três dados especiais para limpar a área ao redor."
       ],
       "example": [
-        "Coloque o quatro entre os outros dois quatros. Se já houver um cinco acima e outro abaixo, o novo cinco vira um seis na hora."
+        "Na imagem, encaixe o dado azul de valor 4 entre os outros dois. Eles se fundem e formam um 5 no centro. Como as casas acima e abaixo estão vazias, a jogada termina aí.",
+        "Quando a peça tiver dois dados, toque nela duas vezes para inverter as posições. Assim, você escolhe qual dado vai no espaço sem mudar as duas casas que a peça ocupa."
       ],
       "alt": "Um quatro azul entra no espaço entre outros dois.",
-      "caption": "Planeje onde o novo dado vai aparecer.",
+      "caption": "O espaço central liga os dois dados azuis de uma só vez.",
       "title": "Domino Merge! – Como criar uma reação em cadeia | Potato Jam",
-      "description": "Gire a peça de dominó e junte três dados de valor quatro. Veja como transformar o novo cinco em um seis na mesma jogada."
+      "description": "Gire a peça de dominó e junte três dados de valor quatro. Veja como transformar o novo cinco em um seis na mesma jogada.",
+      "question": "Onde devo colocar o dado?"
     },
     "solitaire-klondike": {
       "genre": "Paciência Klondike sem anúncios",
@@ -708,7 +722,7 @@
     },
     "numbers": {
       "walkthrough": {
-        "title": "Como achar pares entre espaços e linhas",
+        "title": "Como encontrar pares com espaços no meio ou em linhas diferentes",
         "intro": "Procure números iguais ou que somem 10. Se outro número bloquear o caminho, forme um par com ele primeiro. Limpe a linha em três jogadas.",
         "gap": "espaço vazio",
         "selected": "{n} selecionado",
@@ -719,7 +733,7 @@
         "across": "As cruzes indicam casas vazias. Agora dá para unir o 4 e o 6, que somam 10.",
         "equalTitle": "Junte números iguais",
         "equal": "Os dois oitos são iguais. Junte os dois para limpar a linha.",
-        "otherTitle": "Dois pares fáceis de perder de vista",
+        "otherTitle": "Dois pares que podem passar despercebidos",
         "breakTitle": "Na mudança de linha.",
         "break": "Leia da esquerda para a direita. O 2 no fim da linha e o 8 no início da próxima são vizinhos e somam 10.",
         "endsTitle": "Nas pontas.",
@@ -739,12 +753,14 @@
         "Limpe o tabuleiro. No Android, você pode adicionar cópias dos números restantes."
       ],
       "example": [
-        "No Android dá para juntar os dois números 2 amarelos na diagonal. Nas duas versões, confira o fim de uma linha e o começo da próxima."
+        "No Android, sim. Os dois números 2 em amarelo se tocam pelo canto. Você também pode juntar os dois números 5 na mesma coluna e o 4 com o 6 ao lado.",
+        "Tanto no Android quanto no Poki, o último número de uma linha é vizinho do primeiro da próxima. O primeiro e o último número que sobraram no tabuleiro também formam um par se forem iguais ou somarem 10."
       ],
       "alt": "Dois números 5 na vertical e dois números 2 na diagonal.",
-      "caption": "Compare também o primeiro e o último número do tabuleiro.",
+      "caption": "Os dois números 5 atendem às duas regras. São iguais e somam 10.",
       "title": "Numbers – Combine números iguais ou que somem 10 | Potato Jam",
-      "description": "Elimine dois números iguais ou um par como 4 e 6. Aprenda a aproveitar espaços vazios e a identificar pares na diagonal no Android."
+      "description": "Elimine dois números iguais ou um par como 4 e 6. Aprenda a aproveitar espaços vazios e a identificar pares na diagonal no Android.",
+      "question": "Dá para combinar números na diagonal?"
     },
     "onet-paradise": {
       "genre": "Pares tropicais",
