@@ -14,6 +14,15 @@
     letter-spacing: -.025em;
 }
 
+.walkthrough:lang(ko) {
+    word-break: keep-all;
+}
+
+.walkthrough:is(:lang(hi), :lang(th)) :is(h2, h3, h4, .walk-label) {
+    line-height: 1.35;
+    letter-spacing: normal;
+}
+
 .walk-head {
     display: flex;
     gap: 16px;
