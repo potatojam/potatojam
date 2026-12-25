@@ -1,13 +1,13 @@
 {% from 'walkthroughs/chains.html' import item, chain with context %}
-<p class="walk-lead">Find your customer’s order in the chart. Get stage 1 from a generator. For every other stage, merge two items from the previous number in the same row.</p>
+<p class="walk-lead">Find the picture from your order in the chart. Each row shows how an item changes. Merge two identical items to move up one stage.</p>
 <div class="walk-panel recipe-sample">
     <div class="recipe-math" aria-hidden="true">
         {{ item('A3', size=76) }} + {{ item('A3', size=76) }} → {{ item('A4', size=76) }}
     </div>
     <div>
         <p class="walk-label">Waffles · Stage 4</p>
-        <h3>How do I make the pink waffle?</h3>
-        <p>Merge two banana waffles. Starting with plain waffles? You’ll need eight to make four jam waffles, then two banana waffles and finally one pink waffle.</p>
+        <h3>How many waffles do I need?</h3>
+        <p>Two banana waffles make one pink waffle. If you start with plain waffles, merge eight into four jam waffles, then make two banana waffles and combine them.</p>
     </div>
 </div>
 <div class="recipe-list">
