@@ -1,0 +1,30 @@
+{% from 'walkthroughs/chains.html' import item, chain with context %}
+<p class="walk-lead">Find your customer’s order in the chart. Get stage 1 from a generator. For every other stage, merge two items from the previous number in the same row.</p>
+<div class="walk-panel recipe-sample">
+    <div class="recipe-math" aria-hidden="true">
+        {{ item('A3', size=76) }} + {{ item('A3', size=76) }} → {{ item('A4', size=76) }}
+    </div>
+    <div>
+        <p class="walk-label">Waffles · Stage 4</p>
+        <h3>How do I make the pink waffle?</h3>
+        <p>Merge two banana waffles. Starting with plain waffles? You’ll need eight to make four jam waffles, then two banana waffles and finally one pink waffle.</p>
+    </div>
+</div>
+<div class="recipe-list">
+    {{ chain('Waffles', 'A', ['Plain waffle','Jam waffle','Banana waffle','Pink cream waffle','Chocolate cream waffle','Caramel waffle stack','Kiwi waffle stack','Waffle stack with cream','Chocolate waffle stack','Waffle stack with berries','Waffle tower with ice cream']) }}
+    {{ chain('Coffee', 'B', ['Coffee beans','Espresso','Black coffee','Coffee with milk','Foamy coffee','Iced coffee','Fruit cream coffee','Chocolate coffee']) }}
+    {{ chain('Ice cream', 'C', ['Ice cube','Twisted ice pop','Vanilla ice pop','Chocolate-dipped ice pop','Vanilla scoop','Berry sundae','Sundae with a wafer','Decorated sundae']) }}
+    {{ chain('Cakes', 'D', ['Cake batter','Cookie','Muffin','Frosted cupcake','Strawberry cake','Red glazed cake','Purple layer cake','Pink celebration cake']) }}
+    {{ chain('Sandwiches', 'E', ['Toast','Lettuce toast','Tomato toast','Cheese toast','Ham toast','Cucumber toast','Egg toast','Club sandwich']) }}
+    {{ chain('Cocktails', 'F', ['Lemon','Lemonade','Orange drink','Citrus cooler','Dark cooler with lime','Tropical cocktail','Pink cocktail']) }}
+</div>
+<details>
+    <summary>Flowers, coins and tickets</summary>
+    <p>Open gifts for the flower chain. Coins and tickets have their own shorter chains.</p>
+    <div class="recipe-list">
+        {{ chain('Flowers', 'M', ['Seeds','Shoot','Seedling','Flower bud','Pink buds','Yellow flower','Pink and yellow flowers','Flower pot','Large bouquet','Flower fountain']) }}
+        {{ chain('Coins', 'K', ['Single coin','Two coins','Three coins','Coin pile','Large coin pile']) }}
+        {{ chain('Tickets', 'U', ['Ticket pieces','Red ticket','Purple video ticket']) }}
+    </div>
+</details>
+<p class="walk-note"><strong>Waiting for a new ingredient?</strong> In the regular café, coffee can appear from level 3, ice cream and cakes from level 4, and sandwiches and cocktails from level 5. Seasonal menus can look different.</p>

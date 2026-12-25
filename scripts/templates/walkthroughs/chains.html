@@ -1,0 +1,14 @@
+{% macro item(code, alt='', size=56) -%}
+<img src="/img/guides/{{ slug }}/{{ code }}.webp" width="{{ size }}" height="{{ size }}" alt="{{ alt }}" loading="lazy" decoding="async">
+{%- endmacro %}
+
+{% macro chain(name, code, stages) -%}
+<div class="recipe-chain">
+    <h4>{{ name }}</h4>
+    <ol aria-label="{{ name }} stages">
+{% for caption in stages %}
+        <li>{{ item(code ~ loop.index, caption) }}<span aria-hidden="true">{{ loop.index }}</span></li>
+{% endfor %}
+    </ol>
+</div>
+{%- endmacro %}
