@@ -46,7 +46,239 @@
   "description": "Explore Onet Master, Bring Me Cakes, Classic Solitaire Klondike and more games by Potato Jam. Play on Poki or download select games for Android and iPhone.",
   "games": {
     "travel-merge": {
-      "walkthrough": "How do I make items for orders?",
+      "walkthrough": {
+        "title": "How do I make items for orders?",
+        "intro": "Find the picture from your order in one of the groups below. The numbers show the stages in each row. Merge two identical items to make the next one.",
+        "foodTitle": "Drinks and sandwiches",
+        "food": "Tap a stage 4 basket for glasses to start the cold drinks row. Once you unlock sandwiches, a stage 5 basket can also give you hot dogs. Merge two stage 4 subs to make a burger.",
+        "bagsTitle": "Bags and pool floats",
+        "bags": "Tap the stage 4 motorbike for bags. Merge two motorbikes to get a blue car. Tap the car for a chance at a yellow duck, the first pool float. Two red and white life rings make a flamingo.",
+        "beachTitle": "Buckets and sandcastles",
+        "beach": "Tap the red umbrella with a stand at stage 4 for bucket pieces. Merge them until you have a stage 5 bucket with a shovel. Tap the bucket for sand to build castles. The bucket disappears after its last use.",
+        "shellsTitle": "Shells and pearl jewelry",
+        "shells": "Leave a space next to a stage 4 or higher shell. Pearls appear on their own while the shell has charges. If the board is crowded, make room beside the shell first.",
+        "fridgeTitle": "Cheesecake, ice cream and milkshakes",
+        "fridge": "Tap a stage 2 fridge for cheesecake. A stage 4 fridge can also give you milk. Merge the milk packs to make a stage 8 pitcher. Each tap gives you ice cream or a milkshake. After its last use, the pitcher turns back into a stage 5 carton.",
+        "tipTitle": "Short on space?",
+        "tip": "Work on one order at a time. If you need both a burger and a sub, keep one sub for the order and make two more for the burger.",
+        "stages": "{name} stages",
+        "chains": {
+          "GA": {
+            "name": "Baskets",
+            "items": [
+              "Wicker base",
+              "Basket with a handle",
+              "Woven basket with a scalloped rim",
+              "Cloth-lined basket",
+              "Open basket with a pink bow",
+              "Lidded basket with a pink bow",
+              "Picnic basket with two bottles",
+              "Basket with bread and oranges",
+              "Basket with a burger and a blue roll"
+            ]
+          },
+          "AA": {
+            "name": "Cold drinks",
+            "items": [
+              "Glass",
+              "Glass with ice",
+              "Lemon water",
+              "Orange juice",
+              "Watermelon juice",
+              "Strawberry drink with a pink umbrella",
+              "Berry drink with an orange slice",
+              "Red drink with a purple flower",
+              "Orange and pineapple drink",
+              "Green drink with citrus slices",
+              "Coconut drink",
+              "Watermelon bowl",
+              "Pineapple drink"
+            ]
+          },
+          "AB": {
+            "name": "Sandwiches",
+            "items": [
+              "Hot dog",
+              "Hot dog with mustard",
+              "Roll with lettuce",
+              "Sub sandwich",
+              "Burger",
+              "Burger and fries"
+            ]
+          },
+          "GB": {
+            "name": "Transport",
+            "items": [
+              "Kick scooter",
+              "Bicycle",
+              "Scooter",
+              "Motorbike",
+              "Blue car",
+              "Car with a caravan",
+              "Orange and white minibus",
+              "Orange camper van",
+              "Red van with an awning"
+            ]
+          },
+          "BA": {
+            "name": "Bags",
+            "items": [
+              "Blue pouch",
+              "Drawstring bag",
+              "Blue handbag",
+              "Clasp purse",
+              "Quilted shoulder bag",
+              "Satchel",
+              "Duffle bag",
+              "Travel bag",
+              "Suitcase",
+              "Rolling suitcase",
+              "Matching luggage set"
+            ]
+          },
+          "BB": {
+            "name": "Pool floats",
+            "items": [
+              "Yellow duck",
+              "Yellow ring",
+              "Red and white life ring",
+              "Flamingo",
+              "Unicorn",
+              "Air mattress",
+              "Pool lounger",
+              "Orange canopy float",
+              "Pink canopy float"
+            ]
+          },
+          "GC": {
+            "name": "Beach gear",
+            "items": [
+              "Broken umbrella",
+              "Beach umbrella",
+              "Round yellow umbrella",
+              "Red umbrella with stand",
+              "Beach chair",
+              "Striped chair",
+              "Reclining chair",
+              "Cushioned lounger",
+              "Lounger with a drink"
+            ]
+          },
+          "CG": {
+            "name": "Sand buckets",
+            "items": [
+              "Bucket pieces",
+              "Red bucket",
+              "Bucket with handle",
+              "Bucket with sand",
+              "Bucket with shovel"
+            ]
+          },
+          "CA": {
+            "name": "Sandcastles",
+            "items": [
+              "Sand pile",
+              "Sand tower",
+              "Turret",
+              "Small castle",
+              "Tall tower with a starfish",
+              "Two towers with a shell and starfish",
+              "Three towers with shells and a starfish",
+              "Sandcastle with a blue roof",
+              "Seaside palace"
+            ]
+          },
+          "GD": {
+            "name": "Shells",
+            "items": [
+              "Shell fossil",
+              "Small blue shell",
+              "Scallop shell",
+              "Pink shell",
+              "Spiral shell",
+              "Pink conch",
+              "Pointed shell",
+              "Spiny shell",
+              "Partly open oyster with a pearl",
+              "Open oyster with a pearl"
+            ]
+          },
+          "DA": {
+            "name": "Pearls",
+            "items": [
+              "Pearl",
+              "Pearl ring",
+              "Stud earrings",
+              "Drop earrings",
+              "Gold bracelet with three pearls",
+              "Pearl strand",
+              "Layered pearls",
+              "Pearl necklace",
+              "Pearl crown"
+            ]
+          },
+          "GE": {
+            "name": "Fridges",
+            "items": [
+              "Empty fridge with a cobweb",
+              "Fridge with a loose door",
+              "Mini fridge",
+              "Mini fridge with a blue badge",
+              "Fridge with a freezer compartment",
+              "Double-door fridge",
+              "Water dispenser fridge",
+              "Open fridge",
+              "Stocked fridge"
+            ]
+          },
+          "EA": {
+            "name": "Cheesecake",
+            "items": [
+              "Plain slice",
+              "Layered slice",
+              "Blueberry slice",
+              "Small blueberry cake",
+              "Blueberry layer cake",
+              "Whole blueberry cheesecake"
+            ]
+          },
+          "EG": {
+            "name": "Milk",
+            "items": [
+              "Torn milk pouch",
+              "Triangular milk pouch",
+              "Open carton",
+              "Carton with a straw",
+              "Milk carton",
+              "Milk bottle",
+              "Two milk bottles",
+              "Milk pitcher"
+            ]
+          },
+          "EB": {
+            "name": "Ice cream",
+            "items": [
+              "Vanilla scoop",
+              "Striped scoop",
+              "Scoop with sauce",
+              "Two scoops",
+              "Cherry sundae",
+              "Berry sundae"
+            ]
+          },
+          "EC": {
+            "name": "Milkshakes",
+            "items": [
+              "Milk cup",
+              "Cup with a straw",
+              "Striped milkshake cup",
+              "Milkshake with whipped cream",
+              "Strawberry milkshake",
+              "Milkshake with wafers"
+            ]
+          }
+        }
+      },
       "genre": "Travel & food puzzle",
       "card": "Combine picnic treats and spend your earnings on an island getaway.",
       "summary": "A picnic basket, a few hungry travelers and a whole island to explore. Combine snacks and beach gear to fill orders, then spend your earnings on your next stop.",
@@ -67,7 +299,133 @@
       "teaser": "Fill picnic orders and explore new islands."
     },
     "merge-summer": {
-      "walkthrough": "Café recipes and merge chains",
+      "walkthrough": {
+        "title": "Café recipes and merge chains",
+        "intro": "Find the picture from your order in the chart. Each row shows how an item changes. Merge two identical items to move up one stage.",
+        "stage": "Waffles · Stage 4",
+        "question": "How many waffles do I need?",
+        "recipe": "Two banana waffles make one pink waffle. If you start with plain waffles, merge eight into four jam waffles, then make two banana waffles and combine them.",
+        "extras": "Flowers, coins and tickets",
+        "gifts": "Open gifts for the flower chain. Coins and tickets have their own shorter chains.",
+        "tipTitle": "Which button should I tap?",
+        "tip": "In the regular café, use the coffee pot for waffles and coffee, the cake stand for cakes and ice cream, and the sandwich for sandwiches and cocktails. More ingredients become available as you play.",
+        "stages": "{name} stages",
+        "chains": {
+          "A": {
+            "name": "Waffles",
+            "items": [
+              "Plain waffle",
+              "Jam waffle",
+              "Banana waffle",
+              "Pink cream waffle",
+              "Chocolate cream waffle",
+              "Waffle stack with caramel sauce",
+              "Kiwi waffle stack",
+              "Waffle stack with kiwi and cream",
+              "Waffle stack with chocolate drizzle",
+              "Waffle stack with berries",
+              "Waffle tower with ice cream"
+            ]
+          },
+          "B": {
+            "name": "Coffee",
+            "items": [
+              "Coffee beans",
+              "Espresso",
+              "Black coffee",
+              "Coffee with milk",
+              "Foamy coffee",
+              "Tall coffee with a striped straw",
+              "Coffee with cream and strawberries",
+              "Chocolate coffee"
+            ]
+          },
+          "C": {
+            "name": "Ice cream",
+            "items": [
+              "Ice cube",
+              "Twisted ice pop",
+              "Vanilla ice pop",
+              "Chocolate-dipped ice pop",
+              "Ice cream cone with chocolate sauce",
+              "Cone with berry sauce",
+              "Cone with a strawberry and wafer",
+              "Cone with sprinkles and a lollipop"
+            ]
+          },
+          "D": {
+            "name": "Cakes",
+            "items": [
+              "Cake batter",
+              "Stack of cookies",
+              "Muffin",
+              "Frosted cupcake",
+              "Strawberry cake",
+              "Red glazed cake with a candle",
+              "Purple layer cake",
+              "Pink celebration cake"
+            ]
+          },
+          "E": {
+            "name": "Sandwiches",
+            "items": [
+              "Toast",
+              "Lettuce toast",
+              "Tomato toast",
+              "Cheese toast",
+              "Ham toast",
+              "Cucumber toast",
+              "Egg toast",
+              "Club sandwich"
+            ]
+          },
+          "F": {
+            "name": "Cocktails",
+            "items": [
+              "Lemon",
+              "Lemonade",
+              "Orange drink",
+              "Citrus drink with dark pearls",
+              "Drink with lime, cherry and chocolate drizzle",
+              "Tropical cocktail",
+              "Pink cocktail"
+            ]
+          },
+          "M": {
+            "name": "Flowers",
+            "items": [
+              "Seeds",
+              "Shoot",
+              "Seedling",
+              "Pink bud in a square pot",
+              "Pink and purple buds in a round pot",
+              "Pink and yellow flowers",
+              "Pink, yellow and purple flowers",
+              "Red pot with yellow flowers",
+              "Large mixed bouquet",
+              "White bird surrounded by flowers"
+            ]
+          },
+          "K": {
+            "name": "Coins",
+            "items": [
+              "Single coin",
+              "Two coins",
+              "Three coins",
+              "Four coins",
+              "Pile of coins"
+            ]
+          },
+          "U": {
+            "name": "Tickets",
+            "items": [
+              "Ticket pieces",
+              "Red ticket",
+              "Purple video ticket"
+            ]
+          }
+        }
+      },
       "genre": "Food merge puzzle",
       "card": "Merge waffles and ice cream to fill orders at your seaside café.",
       "shareDescription": "Merge waffles and ice cream at your seaside café.",
@@ -92,7 +450,24 @@
       "teaser": "Make desserts for a seaside café."
     },
     "king-of-mahjong": {
-      "walkthrough": "How to earn more stars per match",
+      "walkthrough": {
+        "title": "How to earn more stars per match",
+        "intro": "On a Calendar board, a regular match earns one star for each square on the path. Count both jewels and the empty squares between them. Count each corner only once.",
+        "nearScore": "2 stars",
+        "nearTitle": "Side by side",
+        "nearAlt": "Two adjacent red jewels in the middle row.",
+        "nearText": "The red jewels touch, so the path covers just the two squares they sit on.",
+        "gapScore": "3 stars",
+        "gapTitle": "One empty square",
+        "gapAlt": "Two red jewels with a single gap between them.",
+        "gapText": "The gap adds one star. Look for this short connection when a nearby pair leaves a space behind.",
+        "longScore": "7 stars",
+        "longTitle": "Two corners",
+        "longAlt": "From the top left jewel, go right two, down two and right two to the bottom right jewel.",
+        "longText": "Start on red, then go right two, down two and right two. That’s five empty squares plus two jewels.",
+        "tipTitle": "Which pair should you take first?",
+        "tip": "If a short match opens a channel across the board, take it. Then look for identical jewels on opposite sides. In Marathon, long paths also help fill the extra-life bar."
+      },
       "genre": "Mahjong connect",
       "card": "Find a longer path between matching gems to earn more stars.",
       "summary": "Two red jewels are a long way apart. That’s good news in King of Mahjong. A long connection earns more stars, as long as you can make it in two turns or fewer.",
@@ -116,7 +491,18 @@
       "teaser": "Try longer paths to earn extra stars."
     },
     "market-sort": {
-      "walkthrough": "Tips for a crowded board",
+      "walkthrough": {
+        "title": "Tips for a crowded board",
+        "intro": "Before moving a group, check how much room it needs and what it will uncover. Try these three ways to make space.",
+        "kiwiTitle": "Set up your next match",
+        "kiwi": "If two boxes have kiwis at the front, look behind each kiwi. Move the one that uncovers an item you can match right away.",
+        "plumTitle": "Count the free spaces",
+        "plum": "If two plums block a strawberry, one free space only lets you move one plum. Look for an empty box or a box with a plum at the front and room for both.",
+        "orangeTitle": "Free up a whole box",
+        "orange": "If two four-space boxes each hold just two oranges, move one pair onto the other. You’ll pack one box and free the other for any item.",
+        "undoTitle": "Does Undo hide an item again?",
+        "undo": "No. In Special Orders on Android, move the front group to see what’s behind it. If that move leaves you stuck, use Undo. The group goes back, but the item you uncovered stays visible."
+      },
       "genre": "Grocery sorting puzzle",
       "card": "Sort groceries into boxes, one kind of item per box.",
       "summary": "A strawberry has landed on the wrong shelf. Sort the groceries so each box holds just one kind of item. Play in your browser on Poki without installing anything, or get the Android app.",
@@ -140,7 +526,25 @@
       "teaser": "Pack each box with matching goods."
     },
     "bring-me-cakes": {
-      "walkthrough": "Hints and solutions for levels 1–11",
+      "walkthrough": {
+        "title": "Hints and solutions for levels 1–11",
+        "intro": "Start with a fresh board in Chapter 1. Swipe once per arrow and wait for Red to stop. If your board is wider than it is tall, select {landscape} to rotate the maps and arrows.",
+        "landscape": "Landscape board",
+        "mobile": "Mobile",
+        "level": "Level {n}",
+        "first": "Swipe {dir} first",
+        "right": "right",
+        "up": "up",
+        "left": "left",
+        "down": "down",
+        "three": "Three swipes take Red to the exit.",
+        "question": "Need just the first move?",
+        "help": "Open a level to see the full route. For levels 6–11, follow Regular if you picked the brown button on the map or Hard if you picked the red button with bones.",
+        "regular": "Regular",
+        "hard": "Hard",
+        "start": "Start",
+        "swipes": "{n} swipes"
+      },
       "genre": "Fairy-tale maze",
       "card": "Slide Little Red Riding Hood through a forest maze, dodge wolves and deliver cakes to Granny.",
       "shareDescription": "Dodge wolves and deliver cakes to Granny in a forest maze.",
@@ -166,7 +570,28 @@
       "teaser": "Plan a route through a fairy-tale maze."
     },
     "onet-master": {
-      "walkthrough": "Which items can you connect?",
+      "walkthrough": {
+        "title": "Which items can you connect?",
+        "intro": "You can connect two matching items if the path between them is clear and makes at most two right-angle turns. On these boards the other tiles stay put. Can you connect the highlighted strawberries?",
+        "picker": "Connection examples",
+        "two": "Two turns",
+        "blocked": "Blocked path",
+        "three": "Three turns",
+        "clearLabel": "Valid match",
+        "clearTitle": "Three straight lines, two turns",
+        "clearAlt": "A clear path goes right, down and right between two strawberries.",
+        "clearText": "Select the two strawberries. From the upper one, the line goes right one square, down two, then right two. Both turns are in empty squares.",
+        "blockedLabel": "No match yet",
+        "blockedTitle": "The apples block the way",
+        "blockedAlt": "A red cross marks the upper of two apples blocking the path between the strawberries.",
+        "blockedText": "The line hits the apple marked with a cross. Match it with the apple directly below it. The strawberries can now connect in two turns.",
+        "longLabel": "One turn too many",
+        "longTitle": "An empty path can still fail",
+        "longAlt": "An open route goes right, down, right and down. This needs three turns.",
+        "longText": "The dashed path turns three times. Match the two avocados in the middle row first. The strawberries can now connect by going down, right, then down.",
+        "tipTitle": "Try working backward.",
+        "tip": "Look for a clear row or column that both tiles can reach in a straight line. That gives you a place to join the two ends."
+      },
       "genre": "Onet tile matching",
       "card": "Connect matching tiles with a path that turns at most twice.",
       "summary": "Play Onet Master online on Poki. To clear a board, connect pairs of fruit, sweets and gems. Can you find a path between the two strawberries in the picture?",
@@ -211,7 +636,24 @@
       "teaser": "Fit colorful shapes together on a grid."
     },
     "domino-merge": {
-      "walkthrough": "How to set up a chain reaction",
+      "walkthrough": {
+        "title": "How to set up a chain reaction",
+        "intro": "Look for a gap where one move can trigger two merges. Start with the two blue fours in the screenshot and imagine a five above the gap and another below it.",
+        "dropLabel": "Your move",
+        "dropTitle": "Fill the gap",
+        "dropAlt": "A four lands between two fours, with a five above and a five below.",
+        "dropText": "Drop a four between the two blue fours. The highlighted die completes a row of three fours worth 12 points.",
+        "firstLabel": "First merge",
+        "firstTitle": "The fives line up",
+        "firstAlt": "Three fives in a column. The new five is in the middle.",
+        "firstText": "The fours merge into a five where you dropped the die. The three fives in that column merge automatically for 15 more points.",
+        "lastLabel": "Second merge",
+        "lastTitle": "One six remains",
+        "lastAlt": "A single six in the middle, surrounded by eight empty squares.",
+        "lastText": "The six stays in the center. You’ve earned 27 points and have three more empty squares than before you placed the four.",
+        "tipTitle": "Does the group have to form a line?",
+        "tip": "An L shape works too. Each die needs to share a side with another die in the group. Touching only at a corner doesn’t count."
+      },
       "genre": "Dice merge puzzle",
       "card": "Rotate dominoes and match three dice to make a bigger number.",
       "summary": "Place dice on a 5×5 board to connect three or more of the same number. Rotate a domino to put each die where it can start a chain of merges.",
@@ -297,7 +739,26 @@
       "teaser": "Slide matching dots together to level up."
     },
     "numbers": {
-      "walkthrough": "How to spot pairs across gaps and rows",
+      "walkthrough": {
+        "title": "How to spot pairs across gaps and rows",
+        "intro": "Look for equal numbers or two that add up to 10. If another number blocks the way, try matching it first. Here’s how to clear this row in three moves.",
+        "gap": "gap",
+        "selected": "{n} selected",
+        "move": "Move {n}",
+        "clearTitle": "Clear the blockers",
+        "clearText": "The 3 and 7 are neighbors and add up to 10. Match them to open a path between the 4 and 6.",
+        "gapTitle": "Reach across the gap",
+        "across": "The crosses mark cleared spaces. You can now pair the 4 and 6 across the gap because they add up to 10.",
+        "equalTitle": "Match equal numbers",
+        "equal": "The two eights make a pair because they’re equal. Match them to clear the row.",
+        "otherTitle": "Two pairs that are easy to miss",
+        "breakTitle": "Across a row break.",
+        "break": "Read left to right. The 2 ends one row and the 8 starts the next. They’re neighbors and add up to 10.",
+        "endsTitle": "Around the board.",
+        "ends": "The 7 and 3 are the first and last numbers left. They can pair even though other numbers sit between them.",
+        "tipTitle": "Before adding more numbers,",
+        "tip": "look above and below each new gap for a match. On Android, check diagonals too."
+      },
       "genre": "Number matching puzzle",
       "card": "Pair equal numbers or find two that add up to 10.",
       "summary": "In Numbers, pair two equal numbers or make ten. Matching a 6 with a 4 instead of another 6 can open a path to your next pair. Try it on Android or in your browser on Poki.",

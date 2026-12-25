@@ -1,0 +1,30 @@
+{% from 'walkthroughs/chains.html' import item, chain with context %}
+<p class="walk-lead">{{ w.intro }}</p>
+<div class="walk-panel recipe-sample">
+    <div class="recipe-math" aria-hidden="true">
+        {{ item('A3', size=76) }} + {{ item('A3', size=76) }} → {{ item('A4', size=76) }}
+    </div>
+    <div>
+        <p class="walk-label">{{ w.stage }}</p>
+        <h3>{{ w.question }}</h3>
+        <p>{{ w.recipe }}</p>
+    </div>
+</div>
+<div class="recipe-list">
+    {{ chain('A') }}
+    {{ chain('B') }}
+    {{ chain('C') }}
+    {{ chain('D') }}
+    {{ chain('E') }}
+    {{ chain('F') }}
+</div>
+<details>
+    <summary>{{ w.extras }}</summary>
+    <p>{{ w.gifts }}</p>
+    <div class="recipe-list">
+        {{ chain('M') }}
+        {{ chain('K') }}
+        {{ chain('U') }}
+    </div>
+</details>
+<p class="walk-note"><strong>{{ w.tipTitle }}</strong> {{ w.tip }}</p>

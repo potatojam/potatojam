@@ -1,0 +1,36 @@
+{% from 'walkthroughs/path.html' import diagram with context %}
+{% set fruit = {'A':'apple', 'C':'cherry', 'G':'avocado', 'P':'pineapple', 'H':'pear', 'S':'strawberry'} %}
+<p class="walk-lead">{{ w.intro }}</p>
+<div class="path-picker" role="group" aria-label="{{ w.picker }}">
+    <input id="two-turns" type="radio" name="route" checked>
+    <label for="two-turns">{{ w.two }}</label>
+    <input id="blocked" type="radio" name="route">
+    <label for="blocked">{{ w.blocked }}</label>
+    <input id="three-turns" type="radio" name="route">
+    <label for="three-turns">{{ w.three }}</label>
+    <div class="walk-panel path-example path-clear">
+        {{ diagram(fruit, ['AAPPCG','CS.HAA','PG.HCG','PP..SC','GGHHGP'], 'M150 150H250V350H450', w.clearAlt) }}
+        <div>
+            <p class="walk-label">{{ w.clearLabel }}</p>
+            <h3>{{ w.clearTitle }}</h3>
+            <p>{{ w.clearText }}</p>
+        </div>
+    </div>
+    <div class="walk-panel path-example path-blocked">
+        {{ diagram(fruit, ['AAPPCG','CS.HAA','PGAHCG','PPA.SC','GGHHGP'], 'M150 150H250V250', w.blockedAlt, true) }}
+        <div>
+            <p class="walk-label">{{ w.blockedLabel }}</p>
+            <h3>{{ w.blockedTitle }}</h3>
+            <p>{{ w.blockedText }}</p>
+        </div>
+    </div>
+    <div class="walk-panel path-example path-long">
+        {{ diagram(fruit, ['AAPPCG','CS.HAA','PG...G','PPHCSC','GGHHGP'], 'M150 150H250V250H450V350', w.longAlt) }}
+        <div>
+            <p class="walk-label">{{ w.longLabel }}</p>
+            <h3>{{ w.longTitle }}</h3>
+            <p>{{ w.longText }}</p>
+        </div>
+    </div>
+</div>
+<p class="walk-note"><strong>{{ w.tipTitle }}</strong> {{ w.tip }}</p>

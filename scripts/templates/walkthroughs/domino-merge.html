@@ -1,0 +1,37 @@
+{% macro dice(cells, description) -%}
+<div class="dice-grid" role="img" aria-label="{{ description }}">
+{% for value in cells %}
+    <span{% if value != '0' %} class="die die-{{ value }}"{% endif %}>
+{% if value != '0' %}
+        <svg viewBox="0 0 60 60" aria-hidden="true">
+{% for x,y in [(15,15),(45,15),(15,45),(45,45)] + {'4': [], '5': [(30,30)], '6': [(15,30),(45,30)]}[value] %}
+            <circle cx="{{ x }}" cy="{{ y }}" r="5"/>
+{% endfor %}
+        </svg>
+{% endif %}
+    </span>
+{% endfor %}
+</div>
+{%- endmacro %}
+<p class="walk-lead">{{ w.intro }}</p>
+<div class="walk-grid dice-examples">
+    <div class="walk-panel">
+        <p class="walk-label">{{ w.dropLabel }}</p>
+        <h3>{{ w.dropTitle }}</h3>
+        {{ dice('050444050', w.dropAlt) }}
+        <p>{{ w.dropText }}</p>
+    </div>
+    <div class="walk-panel">
+        <p class="walk-label">{{ w.firstLabel }}</p>
+        <h3>{{ w.firstTitle }}</h3>
+        {{ dice('050050050', w.firstAlt) }}
+        <p>{{ w.firstText }}</p>
+    </div>
+    <div class="walk-panel">
+        <p class="walk-label">{{ w.lastLabel }}</p>
+        <h3>{{ w.lastTitle }}</h3>
+        {{ dice('000060000', w.lastAlt) }}
+        <p>{{ w.lastText }}</p>
+    </div>
+</div>
+<p class="walk-note"><strong>{{ w.tipTitle }}</strong> {{ w.tip }}</p>

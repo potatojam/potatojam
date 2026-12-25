@@ -1,0 +1,46 @@
+{% macro row(digits, selected) -%}
+<div class="number-row" role="img" aria-label="{% for digit in digits %}{{ w.gap if digit == '-' else w.selected.format(n=digit) if loop.index in selected else digit }}{{ ', ' if not loop.last }}{% endfor %}">
+{% for digit in digits %}
+    <b{% if loop.index in selected %} class="number-pair"{% endif %}>{{ digit if digit != '-' }}</b>
+{% endfor %}
+</div>
+{%- endmacro %}
+<p class="walk-lead">{{ w.intro }}</p>
+<div class="walk-grid number-steps">
+    <div class="walk-panel">
+        <p class="walk-label">{{ w.move.format(n=1) }}</p>
+        <h3>{{ w.clearTitle }}</h3>
+        {{ row('-437688--', [3,4]) }}
+        <p>{{ w.clearText }}</p>
+    </div>
+    <div class="walk-panel">
+        <p class="walk-label">{{ w.move.format(n=2) }}</p>
+        <h3>{{ w.gapTitle }}</h3>
+        {{ row('-4--688--', [2,5]) }}
+        <p>{{ w.across }}</p>
+    </div>
+    <div class="walk-panel">
+        <p class="walk-label">{{ w.move.format(n=3) }}</p>
+        <h3>{{ w.equalTitle }}</h3>
+        {{ row('-----88--', [6,7]) }}
+        <p>{{ w.equal }}</p>
+    </div>
+</div>
+<h3 class="walk-subhead">{{ w.otherTitle }}</h3>
+<div class="walk-grid">
+    <div class="number-trick">
+        <div>
+            {{ row('-93-5-1-2', [9]) }}
+            {{ row('8-416--2-', [1]) }}
+        </div>
+        <p><strong>{{ w.breakTitle }}</strong> {{ w.break }}</p>
+    </div>
+    <div class="number-trick">
+        <div>
+            {{ row('7--1-84--', [1]) }}
+            {{ row('--95--3--', [7]) }}
+        </div>
+        <p><strong>{{ w.endsTitle }}</strong> {{ w.ends }}</p>
+    </div>
+</div>
+<p class="walk-note"><strong>{{ w.tipTitle }}</strong> {{ w.tip }}</p>

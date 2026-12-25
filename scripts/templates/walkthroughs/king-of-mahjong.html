@@ -1,0 +1,24 @@
+{% from 'walkthroughs/path.html' import diagram with context %}
+{% set gems = {'G':'green', 'B':'blue', 'Y':'yellow', 'P':'purple', 'S':'red'} %}
+<p class="walk-lead">{{ w.intro }}</p>
+<div class="walk-grid star-examples">
+    <div class="walk-panel">
+        <p class="star-value"><span aria-hidden="true">★</span> {{ w.nearScore }}</p>
+        <h3>{{ w.nearTitle }}</h3>
+        {{ diagram(gems, ['GBYPG','GSSPY','BYGY.'], 'M150 150H250', w.nearAlt) }}
+        <p>{{ w.nearText }}</p>
+    </div>
+    <div class="walk-panel">
+        <p class="star-value"><span aria-hidden="true">★</span> {{ w.gapScore }}</p>
+        <h3>{{ w.gapTitle }}</h3>
+        {{ diagram(gems, ['GBYPG','GS.SP','BYGYY'], 'M150 150H350', w.gapAlt) }}
+        <p>{{ w.gapText }}</p>
+    </div>
+    <div class="walk-panel">
+        <p class="star-value"><span aria-hidden="true">★</span> {{ w.longScore }}</p>
+        <h3>{{ w.longTitle }}</h3>
+        {{ diagram(gems, ['S..PG','GY.BY','BP..S'], 'M50 50H250V250H450', w.longAlt) }}
+        <p>{{ w.longText }}</p>
+    </div>
+</div>
+<p class="walk-note"><strong>{{ w.tipTitle }}</strong> {{ w.tip }}</p>

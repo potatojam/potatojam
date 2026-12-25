@@ -1,0 +1,49 @@
+{% from 'walkthroughs/chains.html' import item, chain with context %}
+<p class="walk-lead">{{ w.intro }}</p>
+<details class="travel-source" open>
+    <summary>{{ item('GA5') }}{{ w.foodTitle }}</summary>
+    <p>{{ w.food }}</p>
+    <div class="recipe-list">
+        {{ chain('GA') }}
+        {{ chain('AA') }}
+        {{ chain('AB') }}
+    </div>
+</details>
+<details class="travel-source">
+    <summary>{{ item('GB5') }}{{ w.bagsTitle }}</summary>
+    <p>{{ w.bags }}</p>
+    <div class="recipe-list">
+        {{ chain('GB') }}
+        {{ chain('BA') }}
+        {{ chain('BB') }}
+    </div>
+</details>
+<details class="travel-source">
+    <summary>{{ item('CA6') }}{{ w.beachTitle }}</summary>
+    <p>{{ w.beach }}</p>
+    <div class="recipe-list">
+        {{ chain('GC') }}
+        {{ chain('CG') }}
+        {{ chain('CA') }}
+    </div>
+</details>
+<details class="travel-source">
+    <summary>{{ item('GD10') }}{{ w.shellsTitle }}</summary>
+    <p>{{ w.shells }}</p>
+    <div class="recipe-list">
+        {{ chain('GD') }}
+        {{ chain('DA') }}
+    </div>
+</details>
+<details class="travel-source">
+    <summary>{{ item('EC6') }}{{ w.fridgeTitle }}</summary>
+    <p>{{ w.fridge }}</p>
+    <div class="recipe-list">
+        {{ chain('GE') }}
+        {{ chain('EA') }}
+        {{ chain('EG') }}
+        {{ chain('EB') }}
+        {{ chain('EC') }}
+    </div>
+</details>
+<p class="walk-note"><strong>{{ w.tipTitle }}</strong> {{ w.tip }}</p>

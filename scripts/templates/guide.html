@@ -75,7 +75,7 @@
                         <p>{{ paragraph }}</p>
 {% endfor %}
 {% if text.walkthrough is defined %}
-                        <p><a href="#walkthrough">{{ text.walkthrough }} <span aria-hidden="true">↓</span></a></p>
+                        <p><a href="#walkthrough">{{ text.walkthrough.title }} <span aria-hidden="true">↓</span></a></p>
 {% endif %}
                     </div>
 {% for video in videos if video != trailer %}
@@ -94,11 +94,13 @@
                     <img src="/img/optimized/icon-{{ slug }}-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
                     <div>
                         <p>{{ game.name }}</p>
-                        <h2 id="walkthrough-title">{{ text.walkthrough }}</h2>
+                        <h2 id="walkthrough-title">{{ text.walkthrough.title }}</h2>
                     </div>
                 </header>
 {% filter indent(16, true) %}
-{% include 'walkthroughs/' ~ lang ~ '/' ~ slug ~ '.html' %}
+{% with w = text.walkthrough %}
+{% include 'walkthroughs/' ~ slug ~ '.html' %}
+{% endwith %}
 {% endfilter %}
             </section>
 {% endif %}

@@ -2,11 +2,12 @@
 <img src="/img/guides/{{ slug }}/{{ code }}.webp" width="{{ size }}" height="{{ size }}" alt="{{ alt }}" loading="lazy" decoding="async">
 {%- endmacro %}
 
-{% macro chain(name, code, stages) -%}
+{% macro chain(code) -%}
+{% set row = w.chains[code] -%}
 <div class="recipe-chain">
-    <h4>{{ name }}</h4>
-    <ol aria-label="{{ name }} stages">
-{% for caption in stages %}
+    <h4>{{ row.name }}</h4>
+    <ol aria-label="{{ w.stages.format(name=row.name) }}">
+{% for caption in row["items"] %}
         <li>{{ item(code ~ loop.index, caption) }}<span aria-hidden="true">{{ loop.index }}</span></li>
 {% endfor %}
     </ol>

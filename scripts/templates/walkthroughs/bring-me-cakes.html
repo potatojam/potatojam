@@ -8,7 +8,7 @@
     ('341432141431', '1232143414123412323'),
     ('323414214234341234', '32341243212321432141')
 ] %}
-{% set words = ['right','up','left','down','right'] %}
+{% set words = [w.right, w.up, w.left, w.down, w.right] %}
 {% set arrows = '→↑←↓→' %}
 {% macro sequence(moves) %}
 {% for offset, mode in [(0,'tall-board'), (1,'wide-board')] %}
@@ -17,11 +17,12 @@
 </div>
 {% endfor %}
 {% endmacro %}
-<p class="walk-lead">Start with a fresh board in Chapter 1. Swipe once per arrow and wait for Red to stop. If your board is wider than it is tall, select <strong>Landscape board</strong> to rotate the maps and arrows.</p>
-<input class="orientation" type="checkbox" id="landscape"><label for="landscape">Landscape board</label>
+{% set before, after = w.intro.split('{landscape}') %}
+<p class="walk-lead">{{ before }}<strong>{{ w.landscape }}</strong>{{ after }}</p>
+<input class="orientation" type="checkbox" id="landscape"><label for="landscape">{{ w.landscape }}</label>
 <div class="walk-grid cake-boards">
 {% for edition, moves, route, start, finish, trees in [
-    ('Mobile', '341', 'M156 48 H54 V150 H156', (156,48), (156,150), [(10,4),(92,91),(158,76),(14,141)]),
+    (w.mobile, '341', 'M156 48 H54 V150 H156', (156,48), (156,150), [(10,4),(92,91),(158,76),(14,141)]),
     ('Poki', '234', 'M156 150 V48 H54 V150', (156,150), (54,150), [(10,4),(88,82),(94,138),(160,2)])
 ] %}
     <div class="walk-panel cake-board">
@@ -35,31 +36,31 @@
             <image href="/img/guides/bring-me-cakes/house.webp" x="{{ finish[0]-27 }}" y="{{ finish[1]-31 }}" width="54" height="64"/>
         </svg>
         <div>
-            <p class="walk-label">Level 1 · {{ edition }}</p>
-            <h3 class="tall-board">Swipe {{ words[moves[0]|int - 1] }} first</h3>
-            <h3 class="wide-board">Swipe {{ words[moves[0]|int] }} first</h3>
+            <p class="walk-label">{{ w.level.format(n=1) }} · {{ edition }}</p>
+            <h3 class="tall-board">{{ w.first.format(dir=words[moves[0]|int - 1]) }}</h3>
+            <h3 class="wide-board">{{ w.first.format(dir=words[moves[0]|int]) }}</h3>
             {{ sequence(moves) }}
-            <p>Three swipes take Red to the exit.</p>
+            <p>{{ w.three }}</p>
         </div>
     </div>
 {% endfor %}
 </div>
-<h3>Need just the first move?</h3>
-<p>Open a level to see the full route. For levels 6–11, follow Regular if you picked the brown button on the map or Hard if you picked the red button with bones.</p>
+<h3>{{ w.question }}</h3>
+<p>{{ w.help }}</p>
 <div class="cake-levels">
 {% for regular, hard in routes %}
     <details>
-        <summary>Level {{ loop.index + 1 }}
+        <summary>{{ w.level.format(n=loop.index + 1) }}
 {% for offset, mode in [(0,'tall-board'), (1,'wide-board')] %}
-            <span class="{{ mode }}">{{ 'Regular' if hard else 'Start' }} {{ words[regular[0]|int - 1 + offset] }}{% if hard %} · Hard {{ words[hard[0]|int - 1 + offset] }}{% endif %}</span>
+            <span class="{{ mode }}">{{ w.regular if hard else w.start }} {{ words[regular[0]|int - 1 + offset] }}{% if hard %} · {{ w.hard }} {{ words[hard[0]|int - 1 + offset] }}{% endif %}</span>
 {% endfor %}
         </summary>
 {% if hard %}
-        <strong>Regular · {{ regular|length }} swipes</strong>
+        <strong>{{ w.regular }} · {{ w.swipes.format(n=regular|length) }}</strong>
 {% endif %}
         {{ sequence(regular) }}
 {% if hard %}
-        <strong>Hard · {{ hard|length }} swipes</strong>
+        <strong>{{ w.hard }} · {{ w.swipes.format(n=hard|length) }}</strong>
         {{ sequence(hard) }}
 {% endif %}
     </details>
