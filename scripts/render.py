@@ -4,6 +4,7 @@
 import argparse
 import json
 from pathlib import Path
+import re
 import sys
 from xml.sax.saxutils import escape
 
@@ -19,6 +20,24 @@ TEMPLATES = SOURCE / "templates"
 
 def read_json(path):
     return json.loads((SOURCE / path).read_text(encoding="utf-8"))
+
+
+def check_walkthrough(reference, translated, path):
+    """Keep translated instructions and ordered image labels in sync with the diagrams."""
+    if isinstance(reference, dict):
+        if not isinstance(translated, dict) or translated.keys() != reference.keys():
+            raise ValueError(f"{path} has missing or unexpected walkthrough fields")
+        for key, value in reference.items():
+            check_walkthrough(value, translated[key], f"{path}.{key}")
+    elif isinstance(reference, list):
+        if not isinstance(translated, list) or len(translated) != len(reference):
+            raise ValueError(f"{path} needs {len(reference)} stage descriptions")
+        for index, value in enumerate(reference):
+            check_walkthrough(value, translated[index], f"{path}[{index}]")
+    elif not isinstance(translated, str) or not translated.strip():
+        raise ValueError(f"{path} needs text")
+    elif sorted(re.findall(r"{[^{}]*}", reference)) != sorted(re.findall(r"{[^{}]*}", translated)):
+        raise ValueError(f"{path} has mismatched placeholders")
 
 
 def variants(slug, widths):
@@ -120,6 +139,13 @@ def render():
     catalog = read_json("catalog.json")
     videos = read_json("videos.json")
     locales = {f.stem: read_json(f) for f in sorted((SOURCE / "locales").glob("*.json"))}
+    walkthroughs = {
+        lang: {slug: game["walkthrough"] for slug, game in content["games"].items()
+               if "walkthrough" in game}
+        for lang, content in locales.items()
+    }
+    for lang, guides in walkthroughs.items():
+        check_walkthrough(walkthroughs["en"], guides, f"{lang}.walkthroughs")
     for slug, game in catalog.items():
         yield "/press/" + slug + ".zip", press_kit(
             SITE, slug, game, locales["en"]["games"][slug], videos.get(slug, []))
