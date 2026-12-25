@@ -145,6 +145,7 @@
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://potatojam.com/pl/games/numbers/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Wszystkie gry","item":"https://potatojam.com/pl/"},{"@type":"ListItem","position":2,"name":"Numbers","item":"https://potatojam.com/pl/games/numbers/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/pl/games/numbers/#game","url":"https://potatojam.com/pl/games/numbers/","name":"Numbers","description":"Usunąć dwie piątki czy czwórkę i szóstkę? Wybierz parę, która umożliwi kolejny ruch.","genre":"Pary liczb","image":"https://potatojam.com/img/optimized/numbers-1200.webp","screenshot":{"@type":"ImageObject","contentUrl":"https://potatojam.com/img/guides/numbers.webp","width":540,"height":960,"caption":"Porównaj też pierwszą i ostatnią liczbę na planszy."},"applicationCategory":"GameApplication","gamePlatform":["Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://play.google.com/store/apps/details?id=com.potatojam.two.numbers\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/numbers"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/numbers"},"operatingSystem":["Android"],"installUrl":["https://play.google.com/store/apps/details?id=com.potatojam.two.numbers\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"Numbers: Brain Match Game - Gameplay Trailer","uploadDate":"2026-11-18T05:28:55-08:00","duration":"PT0M28S","description":"Połączysz 6 z drugą szóstką czy z czwórką? W Numbers oba ruchy są poprawne. Łącz takie same liczby lub pary, które dają w sumie 10. Szukaj kolejnych par także po drugiej stronie pustych pól.","url":"https://www.youtube.com/watch?v=w70mSlYvPuw","thumbnailUrl":"https://i.ytimg.com/vi/w70mSlYvPuw/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/w70mSlYvPuw"}]},{"@type":"WebPage","@id":"https://potatojam.com/pl/games/numbers/#webpage","url":"https://potatojam.com/pl/games/numbers/","name":"Numbers – Znajdź pary liczb o sumie 10 | Potato Jam","description":"Skreślaj równe liczby lub pary takie jak 4 i 6. Dowiedz się, kiedy można łączyć liczby przez puste pola i po skosie w wersji na Androida.","inLanguage":"pl","isPartOf":{"@id":"https://potatojam.com/#website"},"mainEntity":{"@id":"https://potatojam.com/pl/games/numbers/#game"},"breadcrumb":{"@id":"https://potatojam.com/pl/games/numbers/#breadcrumb"}}]}</script>
     <link rel="stylesheet" href="/css/game.css">
+    <link rel="stylesheet" href="/css/walkthroughs.css">
     <style>
         .clip-icon {
             display: none;
@@ -388,6 +389,7 @@
                     <div class="example">
                         <h3>Przykładowy ruch</h3>
                         <p>Na Androidzie połączysz żółte dwójki po przekątnej. W obu wersjach sprawdź koniec wiersza i początek następnego.</p>
+                        <p><a href="#walkthrough">Jak znaleźć pary przez luki i między rzędami <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -396,6 +398,124 @@
                 </figure>
             </section>
 
+            <section id="walkthrough" class="walkthrough" aria-labelledby="walkthrough-title">
+                <header class="walk-head">
+                    <img src="/img/optimized/icon-numbers-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                    <div>
+                        <p>Numbers</p>
+                        <h2 id="walkthrough-title">Jak znaleźć pary przez luki i między rzędami</h2>
+                    </div>
+                </header>
+                <p class="walk-lead">Szukaj równych liczb lub dwóch o sumie 10. Jeśli coś przeszkadza, najpierw znajdź parę dla tej liczby. Opróżnij rząd w trzech ruchach.</p>
+                <div class="walk-grid number-steps">
+                    <div class="walk-panel">
+                        <p class="walk-label">Ruch 1</p>
+                        <h3>Otwórz drogę</h3>
+                        <div class="number-row" role="img" aria-label="puste pole, 4, wybrano 3, wybrano 7, 6, 8, 8, puste pole, puste pole">
+                    <b></b>
+                    <b>4</b>
+                    <b class="number-pair">3</b>
+                    <b class="number-pair">7</b>
+                    <b>6</b>
+                    <b>8</b>
+                    <b>8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>Sąsiednie 3 i 7 dają 10. Usuń je, by odsłonić drogę między 4 a 6.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">Ruch 2</p>
+                        <h3>Połącz przez lukę</h3>
+                        <div class="number-row" role="img" aria-label="puste pole, wybrano 4, puste pole, puste pole, wybrano 6, 8, 8, puste pole, puste pole">
+                    <b></b>
+                    <b class="number-pair">4</b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">6</b>
+                    <b>8</b>
+                    <b>8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>Krzyżyki oznaczają wolne pola. Teraz połącz 4 i 6 przez lukę, bo dają 10.</p>
+                    </div>
+                    <div class="walk-panel">
+                        <p class="walk-label">Ruch 3</p>
+                        <h3>Połącz równe liczby</h3>
+                        <div class="number-row" role="img" aria-label="puste pole, puste pole, puste pole, puste pole, puste pole, wybrano 8, wybrano 8, puste pole, puste pole">
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">8</b>
+                    <b class="number-pair">8</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        <p>Obie ósemki są takie same. Połącz je, by usunąć rząd.</p>
+                    </div>
+                </div>
+                <h3 class="walk-subhead">Dwie łatwe do przeoczenia pary</h3>
+                <div class="walk-grid">
+                    <div class="number-trick">
+                        <div>
+                            <div class="number-row" role="img" aria-label="puste pole, 9, 3, puste pole, 5, puste pole, 1, puste pole, wybrano 2">
+                    <b></b>
+                    <b>9</b>
+                    <b>3</b>
+                    <b></b>
+                    <b>5</b>
+                    <b></b>
+                    <b>1</b>
+                    <b></b>
+                    <b class="number-pair">2</b>
+                </div>
+                            <div class="number-row" role="img" aria-label="wybrano 8, puste pole, 4, 1, 6, puste pole, puste pole, 2, puste pole">
+                    <b class="number-pair">8</b>
+                    <b></b>
+                    <b>4</b>
+                    <b>1</b>
+                    <b>6</b>
+                    <b></b>
+                    <b></b>
+                    <b>2</b>
+                    <b></b>
+                </div>
+                        </div>
+                        <p><strong>Między rzędami.</strong> Czytaj od lewej. 2 na końcu rzędu i 8 na początku następnego sąsiadują i dają 10.</p>
+                    </div>
+                    <div class="number-trick">
+                        <div>
+                            <div class="number-row" role="img" aria-label="wybrano 7, puste pole, puste pole, 1, puste pole, 8, 4, puste pole, puste pole">
+                    <b class="number-pair">7</b>
+                    <b></b>
+                    <b></b>
+                    <b>1</b>
+                    <b></b>
+                    <b>8</b>
+                    <b>4</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                            <div class="number-row" role="img" aria-label="puste pole, puste pole, 9, 5, puste pole, puste pole, wybrano 3, puste pole, puste pole">
+                    <b></b>
+                    <b></b>
+                    <b>9</b>
+                    <b>5</b>
+                    <b></b>
+                    <b></b>
+                    <b class="number-pair">3</b>
+                    <b></b>
+                    <b></b>
+                </div>
+                        </div>
+                        <p><strong>Na krańcach.</strong> 7 i 3 to pierwsza i ostatnia pozostała liczba. Możesz je połączyć mimo innych liczb pomiędzy nimi.</p>
+                    </div>
+                </div>
+                <p class="walk-note"><strong>Zanim dodasz liczby,</strong> poszukaj par nad i pod każdą nową luką. Na Androidzie sprawdź też przekątne.</p>
+            </section>
             <section class="related" aria-labelledby="related-title">
                 <h2 id="related-title">Wypróbuj też</h2>
                 <div class="recommendations">
