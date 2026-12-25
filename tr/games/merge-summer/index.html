@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merge Summer – Sahil kafesinde tatlı birleştirme | Potato Jam</title>
+    <meta name="description" content="Merge Summer – İki sade waffle’ı birleştirip muzlu waffle yap. Müşterilerin siparişlerini tamamla, kazandığın parayla mutfakta yer aç.">
+    <link rel="canonical" href="https://potatojam.com/tr/games/merge-summer/">
+    <link rel="alternate" hreflang="be" href="https://potatojam.com/be/games/merge-summer/">
+    <link rel="alternate" hreflang="de" href="https://potatojam.com/de/games/merge-summer/">
+    <link rel="alternate" hreflang="en" href="https://potatojam.com/games/merge-summer/">
+    <link rel="alternate" hreflang="es" href="https://potatojam.com/es/games/merge-summer/">
+    <link rel="alternate" hreflang="fr" href="https://potatojam.com/fr/games/merge-summer/">
+    <link rel="alternate" hreflang="hu" href="https://potatojam.com/hu/games/merge-summer/">
+    <link rel="alternate" hreflang="id" href="https://potatojam.com/id/games/merge-summer/">
+    <link rel="alternate" hreflang="it" href="https://potatojam.com/it/games/merge-summer/">
+    <link rel="alternate" hreflang="ja" href="https://potatojam.com/ja/games/merge-summer/">
+    <link rel="alternate" hreflang="ko" href="https://potatojam.com/ko/games/merge-summer/">
+    <link rel="alternate" hreflang="nl" href="https://potatojam.com/nl/games/merge-summer/">
+    <link rel="alternate" hreflang="pl" href="https://potatojam.com/pl/games/merge-summer/">
+    <link rel="alternate" hreflang="pt-BR" href="https://potatojam.com/pt-br/games/merge-summer/">
+    <link rel="alternate" hreflang="ru" href="https://potatojam.com/ru/games/merge-summer/">
+    <link rel="alternate" hreflang="sv" href="https://potatojam.com/sv/games/merge-summer/">
+    <link rel="alternate" hreflang="th" href="https://potatojam.com/th/games/merge-summer/">
+    <link rel="alternate" hreflang="tr" href="https://potatojam.com/tr/games/merge-summer/">
+    <link rel="alternate" hreflang="uk" href="https://potatojam.com/uk/games/merge-summer/">
+    <link rel="alternate" hreflang="vi" href="https://potatojam.com/vi/games/merge-summer/">
+    <link rel="alternate" hreflang="x-default" href="https://potatojam.com/games/merge-summer/">
+    <style>
+        .languages {
+            position: relative;
+            z-index: 4;
+            font-size: 14px;
+            color: var(--ink);
+        }
+
+        .languages summary {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 44px;
+            padding: 6px 12px;
+            list-style: none;
+            cursor: pointer;
+            font-weight: 750;
+            border-radius: 24px;
+            background: #eaf0d8;
+        }
+
+        .languages summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .languages summary::after {
+            content: "";
+            width: 5px;
+            height: 5px;
+            margin: -3px 1px 0 2px;
+            border: solid currentColor;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+
+        .languages[open] summary::after {
+            transform: rotate(225deg);
+            margin-top: 3px;
+        }
+
+        .languages ul {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            width: min(328px, 100vw - 42px);
+            max-height: min(65vh, 500px);
+            overflow: auto;
+            margin: 6px 0;
+            padding: 8px;
+            list-style: none;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--paper);
+            box-shadow: 0 8px 26px rgb(61 48 30 / 18%);
+        }
+
+        .languages a {
+            display: block;
+            padding: 10px 12px;
+            min-height: 44px;
+            border-radius: 10px;
+            color: inherit;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .languages [aria-current] {
+            color: #fff;
+            background: #b8322b;
+        }
+
+        .languages a:not([aria-current]):hover,
+        .languages summary:hover {
+            background: #ffebc1;
+        }
+
+        .languages :focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: -3px;
+        }
+
+        /* Preserve the transparent padding in Google's two official badge layouts. */
+        html .store-link img.play-local {
+            width: 135px;
+            max-width: none;
+            height: auto;
+            margin: -6px 0.5px;
+        }
+
+        html[lang="be"] .store-link img.play-local {
+            width: 154px;
+            margin: -9.8px -9px;
+        }
+    </style>
+    <meta property="og:site_name" content="Potato Jam">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Merge Summer">
+    <meta property="og:description" content="Waffle ve dondurma yap, kafeni büyüt.">
+    <meta property="og:url" content="https://potatojam.com/tr/games/merge-summer/">
+    <meta property="og:image" content="https://potatojam.com/img/icons/merge-summer.webp">
+    <meta property="og:image:alt" content="Merge Summer">
+    <meta property="og:image:width" content="384">
+    <meta property="og:image:height" content="384">
+    <meta property="og:image:type" content="image/webp">
+    <meta name="twitter:card" content="summary">
+    <meta name="author" content="Potato Jam">
+    <meta name="twitter:title" content="Merge Summer">
+    <meta name="twitter:description" content="Waffle ve dondurma yap, kafeni büyüt.">
+    <meta name="twitter:image" content="https://potatojam.com/img/icons/merge-summer.webp">
+    <meta name="twitter:image:alt" content="Merge Summer">
+    <meta name="twitter:site" content="@potatojam">
+    <meta name="theme-color" content="#fff9e9">
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tüm oyunlar","item":"https://potatojam.com/tr/"},{"@type":"ListItem","position":2,"name":"Merge Summer","item":"https://potatojam.com/tr/games/merge-summer/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/tr/games/merge-summer/#game","url":"https://potatojam.com/tr/games/merge-summer/","name":"Merge Summer","description":"İki sade waffle’ı birleştirip muzlu waffle yap. Müşterilerin siparişlerini tamamla, kazandığın parayla mutfakta yer aç.","genre":"Sahil kafesinde tatlı birleştirme","image":"https://potatojam.com/img/optimized/merge-summer-1200.webp","screenshot":"https://potatojam.com/img/guides/merge-summer.webp","applicationCategory":"GameApplication","gamePlatform":["Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://play.google.com/store/apps/details?id=com.potatojam.mergesummer\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/merge-summer"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/merge-summer"},"operatingSystem":["Android"],"installUrl":["https://play.google.com/store/apps/details?id=com.potatojam.mergesummer\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"Merge Summer: Match \u0026 Serve - Gameplay Trailer","uploadDate":"2026-12-24T08:27:51-08:00","duration":"PT0M21S","description":"Merge Summer’da iki sade waffle’dan muzlu waffle yapmayı izle. Aynı tatlıları birleştir, siparişleri teslim et ve kazandığın parayla sahildeki kafeni genişlet.","url":"https://www.youtube.com/watch?v=u_74sMBdtQw","thumbnailUrl":"https://i.ytimg.com/vi/u_74sMBdtQw/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/u_74sMBdtQw"}]}]}</script>
+    <link rel="stylesheet" href="/css/game.css">
+    <style>
+        .clip-icon {
+            display: none;
+        }
+
+        /* Let the controls use part of the space below the video. */
+        .clip {
+            margin-bottom: -16px;
+        }
+
+        @media (min-width: 951px) {
+            .clip {
+                margin-bottom: -40px;
+            }
+        }
+
+        .intro .clip {
+            grid-area: art;
+        }
+
+        .guide .clip {
+            margin-top: 24px;
+        }
+
+        .clip-stage {
+            position: relative;
+            container-type: inline-size;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            min-height: 200px;
+            background: #211e20;
+            border-radius: 18px;
+            box-shadow: 0 6px 20px rgb(50 42 21 / 10%);
+        }
+
+        .clip-preview, .clip-stage iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: inherit;
+        }
+
+        .clip-preview {
+            overflow: hidden;
+        }
+
+        .clip-preview img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+
+        /* Preserve the entire cover when the player's 200px minimum makes it taller. */
+        @container (max-width: 356px) {
+            .clip-preview img {
+                mask-image: linear-gradient(black 72%, transparent);
+            }
+        }
+
+        .clip-stage iframe {
+            border-radius: 4px;
+            background: #151515;
+        }
+
+        .clip-label::before {
+            content: "";
+            flex: none;
+            width: clamp(46px, 5vw, 60px);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            border: 3px solid white;
+            background: var(--coral) 55% center / 38% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 24'%3E%3Cpath fill='white' d='M1 2Q1 0 3 1L19 11Q21 12 19 13L3 23Q1 24 1 22Z'/%3E%3C/svg%3E");
+            box-shadow: 0 3px 14px rgb(0 0 0 / 32%);
+        }
+
+        .clip-preview:hover .clip-label::before, .clip-preview:focus-visible .clip-label::before {
+            background-color: #df3b31;
+        }
+
+        .clip-label {
+            position: absolute;
+            inset: auto 0 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 60px clamp(14px, 1.7vw, 24px) clamp(14px, 1.7vw, 24px);
+            border-radius: 0 0 18px 18px;
+            background: linear-gradient(transparent, rgb(0 0 0 / 65%) 62%, rgb(0 0 0 / 88%));
+            color: white;
+            font-weight: 700;
+            font-size: clamp(16px, 1.6vw, 20px);
+            line-height: 1.3;
+            text-shadow: 0 1px 3px rgb(0 0 0 / 65%);
+        }
+
+        .clip-label small {
+            display: block;
+            margin-top: 2px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .clip-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        /* Keep the localized controls in the layout even when their labels wrap. */
+        .clip-controls[hidden] {
+            visibility: hidden;
+        }
+
+        .clip-controls button, .clip-controls a {
+            padding: 10px 0;
+        }
+
+        .clip-controls a {
+            text-align: end;
+        }
+
+        .clip-controls button {
+            border: 0;
+            background: transparent;
+            font: inherit;
+            text-align: start;
+            color: var(--ink);
+            cursor: pointer;
+        }
+
+        .clip-controls button::before {
+            content: "×";
+            margin-right: 6px;
+            font-size: 18px;
+            line-height: 1;
+        }
+
+        @media (max-width: 740px) {
+            .clip-icon {
+                display: block;
+            }
+
+            .intro .clip {
+                grid-area: auto / 1 / auto / -1;
+                margin-top: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#how-to-play">Oyun kurallarına geç</a>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="/tr/" aria-label="Potato Jam ana sayfası">
+                <img src="/img/optimized/logo-300.webp" width="300" height="154" alt="Potato Jam">
+            </a>
+            <nav class="crumbs" aria-label="Tüm oyunlar">
+                <a class="all-games" href="/tr/#games">Tüm oyunlar</a>
+                <span aria-hidden="true">›</span>
+                <span aria-current="page">Merge Summer</span>
+            </nav>
+            <nav aria-label="Ana menü">
+                <a href="#support">Destek</a>
+            </nav>
+            <details class="languages">
+                <summary aria-label="Dil seçin · Türkçe (TR)">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/>
+                    </svg>
+                    TR
+                </summary>
+                <ul>
+                    <li><a href="/be/games/merge-summer/" lang="be" hreflang="be">Беларуская</a></li>
+                    <li><a href="/de/games/merge-summer/" lang="de" hreflang="de">Deutsch</a></li>
+                    <li><a href="/games/merge-summer/" lang="en" hreflang="en">English</a></li>
+                    <li><a href="/es/games/merge-summer/" lang="es" hreflang="es">Español</a></li>
+                    <li><a href="/fr/games/merge-summer/" lang="fr" hreflang="fr">Français</a></li>
+                    <li><a href="/hu/games/merge-summer/" lang="hu" hreflang="hu">Magyar</a></li>
+                    <li><a href="/id/games/merge-summer/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+                    <li><a href="/it/games/merge-summer/" lang="it" hreflang="it">Italiano</a></li>
+                    <li><a href="/ja/games/merge-summer/" lang="ja" hreflang="ja">日本語</a></li>
+                    <li><a href="/ko/games/merge-summer/" lang="ko" hreflang="ko">한국어</a></li>
+                    <li><a href="/nl/games/merge-summer/" lang="nl" hreflang="nl">Nederlands</a></li>
+                    <li><a href="/pl/games/merge-summer/" lang="pl" hreflang="pl">Polski</a></li>
+                    <li><a href="/pt-br/games/merge-summer/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+                    <li><a href="/ru/games/merge-summer/" lang="ru" hreflang="ru">Русский</a></li>
+                    <li><a href="/sv/games/merge-summer/" lang="sv" hreflang="sv">Svenska</a></li>
+                    <li><a href="/th/games/merge-summer/" lang="th" hreflang="th">ไทย</a></li>
+                    <li><a href="/tr/games/merge-summer/" lang="tr" hreflang="tr" aria-current="page">Türkçe</a></li>
+                    <li><a href="/uk/games/merge-summer/" lang="uk" hreflang="uk">Українська</a></li>
+                    <li><a href="/vi/games/merge-summer/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+                </ul>
+            </details>
+        </header>
+        <main>
+            <section class="intro" aria-labelledby="game-title">
+                <div class="title">
+                    <p class="genre">Sahil kafesinde tatlı birleştirme</p>
+                    <h1 id="game-title">Merge Summer</h1>
+                </div>
+                <picture class="cover clip-icon">
+                    <img src="/img/optimized/icon-merge-summer-128.webp" srcset="/img/optimized/icon-merge-summer-128.webp 128w, /img/optimized/icon-merge-summer-240.webp 240w, /img/optimized/icon-merge-summer-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="128" height="128" alt="" loading="lazy">
+                </picture>
+                <p class="summary">İki sade waffle’ı birleştirip muzlu waffle yap. Müşterilerin siparişlerini tamamla, kazandığın parayla mutfakta yer aç.</p>
+                <div class="game-stores">
+                    <a class="store-link" href="https://play.google.com/store/apps/details?id=com.potatojam.mergesummer&amp;referrer=utm_source%3Dpotatojam" aria-label="Google Play’den indir — Merge Summer">
+                        <img class="play-local" src="/img/badges/tr/google-play.png" width="646" height="250" alt="Google Play’den indir">
+                    </a>
+                    <a class="store-link" href="https://poki.com/en/g/merge-summer" aria-label="Poki’de oyna — Merge Summer">
+                        <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Poki’de oyna">
+                    </a>
+                </div>
+                <div class="clip" data-video="u_74sMBdtQw">
+                    <div class="clip-stage">
+                        <a class="clip-preview" href="https://www.youtube.com/watch?v=u_74sMBdtQw" rel="noreferrer" aria-label="Videoyu oynat — Merge Summer — Oyun tanıtımı (YouTube, 0:21)">
+                            <img src="/img/optimized/merge-summer-800.webp" srcset="/img/optimized/merge-summer-320.webp 320w, /img/optimized/merge-summer-480.webp 480w, /img/optimized/merge-summer-800.webp 800w, /img/optimized/merge-summer-1200.webp 1200w" sizes="(max-width: 740px) 90vw, (max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
+                            <span class="clip-label"><span>Oyun tanıtımı<small>YouTube · 0:21</small></span></span>
+                        </a>
+                    </div>
+                    <div class="clip-controls" hidden>
+                        <button type="button">Videoyu kapat</button>
+                        <a href="https://www.youtube.com/watch?v=u_74sMBdtQw" rel="noreferrer">YouTube’da izle</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="guide" id="how-to-play" aria-labelledby="guide-title">
+                <div>
+                    <h2 id="guide-title">Merge Summer nasıl oynanır?</h2>
+                    <ol>
+                        <li>Tezgâhın üzerindeki resimlerden müşterilerin hangi tatlıları ve içecekleri istediğine bak.</li>
+                        <li>Yeni bir tarif için aynı iki ürünü üst üste sürükle. Siparişteki tatlıyı elde edince dur.</li>
+                        <li>Siparişi teslim et. Kazandığın parayla bitkileri temizleyip yeni kareler aç.</li>
+                    </ol>
+                    <div class="example">
+                        <h3>Üstteki kareyi nasıl açarsın?</h3>
+                        <p>145 altının var ve üstteki kare 150 altın. Önce sağdaki müşteriye siparişini ver. Alacağın 12 altınla toplam 157 altının olur.</p>
+                    </div>
+                </div>
+                <figure class="portrait">
+                    <img src="/img/guides/merge-summer.webp" width="540" height="960" alt="Tezgâhın üstünde 145 altın, sağda 12 altınlık hazır sipariş ve üst sırada 150 altınlık kapalı kare." loading="lazy" decoding="async">
+                    <figcaption>Hemen bir kareye ihtiyacın varsa soldakini 15 altına açabilirsin.</figcaption>
+                </figure>
+            </section>
+
+            <section class="related" aria-labelledby="related-title">
+                <h2 id="related-title">Diğer oyunlar</h2>
+                <div class="recommendations">
+                        <a href="/tr/games/travel-merge/">
+                            <img src="/img/optimized/icon-travel-merge-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Travel Merge</strong>Atıştırmalıkları birleştir, adayı keşfet.</span>
+                        </a>
+                        <a href="/tr/games/market-sort/">
+                            <img src="/img/optimized/icon-market-sort-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Market Sort</strong>Her kutuya tek çeşit ürün yerleştir.</span>
+                        </a>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer" id="support">
+            <p>Yardım mı gerekiyor? <a href="mailto:support@potatojam.com">support@potatojam.com</a></p>
+            <nav aria-label="Yasal bilgiler ve destek">
+                <a href="/press/merge-summer.zip" download>Basın kiti (ZIP, EN)</a>
+                <a href="/policy.html">Gizlilik politikası (EN)</a>
+                <a href="/tou.html">Kullanım koşulları (EN)</a>
+            </nav>
+            <p class="fineprint" lang="en">© Potato Jam · Google Play and the Google Play logo are trademarks of Google LLC.</p>
+        </footer>
+    </div>
+    <script>
+        // Keep the direct link usable without JavaScript or when opening a new tab.
+        {
+            let stopCurrent;
+            for (const clip of document.querySelectorAll(".clip")) {
+                const preview = clip.querySelector(".clip-preview");
+                const controls = clip.querySelector(".clip-controls");
+                const close = controls.querySelector("button");
+                preview.setAttribute("role", "button");
+                preview.addEventListener("keydown", event => {
+                    if (event.key === " ") {
+                        event.preventDefault();
+                        preview.click();
+                    }
+                });
+                preview.addEventListener("click", event => {
+                    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button) return;
+                    event.preventDefault();
+                    if (stopCurrent) stopCurrent();
+
+                    const player = document.createElement("iframe");
+                    player.title = preview.getAttribute("aria-label");
+                    player.allow = "autoplay; encrypted-media; picture-in-picture";
+                    player.allowFullscreen = true;
+                    player.referrerPolicy = "strict-origin-when-cross-origin";
+                    player.src = "https://www.youtube-nocookie.com/embed/" + clip.dataset.video
+                        + "?autoplay=1&playsinline=1&hl=" + document.documentElement.lang;
+                    preview.hidden = true;
+                    preview.after(player);
+                    controls.hidden = false;
+                    player.focus({preventScroll: true});
+
+                    stopCurrent = () => {
+                        player.remove();
+                        preview.hidden = false;
+                        controls.hidden = true;
+                        stopCurrent = null;
+                    };
+                });
+                close.addEventListener("click", () => {
+                    stopCurrent();
+                    preview.focus();
+                });
+            }
+        }
+    </script>
+</body>
+</html>

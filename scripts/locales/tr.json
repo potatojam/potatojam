@@ -1,0 +1,282 @@
+{
+  "ui": {
+    "language": "Türkçe",
+    "press": "Basın kiti",
+    "choose": "Dil seçin",
+    "home": "Potato Jam ana sayfası",
+    "navigation": "Ana menü",
+    "games": "Oyunlar",
+    "about": "Hakkımızda",
+    "support": "Destek",
+    "skip": "Oyunlara geç",
+    "hello": "Merhaba, biz Potato Jam!",
+    "heading": "Bulmaca ve|kart oyunları",
+    "intro": "Eşleri bul, yeni tatlılar hazırla ya da bir el solitaire oyna. Poki’de hemen başla veya sevdiğin oyunu telefonuna indir.",
+    "explore": "Oyunları keşfet",
+    "pick": "Küçük bir macera",
+    "all": "Oyunlarımız",
+    "breakTime": "Molada bir el oyun",
+    "feature": "Sevilen bir masal",
+    "tagline": "Küçük ekip, büyük hayaller",
+    "made": "Potato Jam oyunları",
+    "studio": "Tarayıcı, Android ve iPhone için bulmaca ve kart oyunları yapıyoruz. İster iskambil kartlarını sırala, ister Kırmızı Başlıklı Kız’a ormanda yol göster.",
+    "wolf": "Gözlüklü masal kurdu",
+    "defold": "Defold ile geliştirildi",
+    "contact": "İletişim",
+    "privacy": "Gizlilik politikası (EN)",
+    "terms": "Kullanım koşulları (EN)",
+    "legal": "Yasal bilgiler ve destek",
+    "guide": "{game} oyun rehberi",
+    "poki": "Poki’de oyna",
+    "apple": "App Store’dan indir",
+    "google": "Google Play’den indir",
+    "more": "Diğer oyunlar",
+    "catalog": "Tüm oyunlar",
+    "how": "{game} nasıl oynanır?",
+    "skipHow": "Oyun kurallarına geç",
+    "help": "Yardım mı gerekiyor?",
+    "example": "Örnek hamle",
+    "playVideo": "Videoyu oynat",
+    "closeVideo": "Videoyu kapat",
+    "trailer": "Oyun tanıtımı",
+    "walkthrough": "1–11. bölümlerin çözümü",
+    "youtube": "YouTube’da izle"
+  },
+  "title": "Potato Jam | Bulmaca ve kart oyunları",
+  "description": "Potato Jam’in eşleştirme, birleştirme ve kart oyunlarını keşfet. Poki’de tarayıcından oyna veya Android ve iPhone için oyunları incele.",
+  "games": {
+    "travel-merge": {
+      "genre": "Adada eşya birleştirme oyunu",
+      "card": "Atıştırmalıkları birleştir, adayı keşfet.",
+      "summary": "Piknik sepetini aç ve tatilcilerin siparişlerini hazırla. Yiyecekleri ve plaj eşyalarını birleştirerek bir sonraki durağın için para kazan.",
+      "steps": [
+        "Sepete dokunarak malzeme çıkar. Yukarıdaki resimlerden kimin ne istediğine bak.",
+        "Aynı iki eşyayı üst üste sürükle. Yeni eşyayı tekrar birleştirmeden önce siparişleri kontrol et.",
+        "İstenenlerin hepsi hazır olunca siparişi teslim et. Böylece yeni malzemelere yer açılır."
+      ],
+      "question": "Önce hangi siparişi teslim etmeli?",
+      "example": [
+        "Güneş gözlüklü tatilcinin hamburgeri ve meyveli içeceği hazır. İkisini teslim edersen 60 altın kazanır ve iki kare boşaltırsın."
+      ],
+      "alt": "Ortadaki siparişte hamburgerin ve içeceğin yanında yeşil onay işaretleri var.",
+      "caption": "Soldaki tatilcinin çantasını hazırlarken pembe flamingolu simidi sakla."
+    },
+    "merge-summer": {
+      "genre": "Sahil kafesinde tatlı birleştirme",
+      "card": "Waffle ve dondurma yap, kafeni büyüt.",
+      "summary": "İki sade waffle’ı birleştirip muzlu waffle yap. Müşterilerin siparişlerini tamamla, kazandığın parayla mutfakta yer aç.",
+      "videoDescriptions": {
+        "u_74sMBdtQw": "Merge Summer’da iki sade waffle’dan muzlu waffle yapmayı izle. Aynı tatlıları birleştir, siparişleri teslim et ve kazandığın parayla sahildeki kafeni genişlet."
+      },
+      "steps": [
+        "Tezgâhın üzerindeki resimlerden müşterilerin hangi tatlıları ve içecekleri istediğine bak.",
+        "Yeni bir tarif için aynı iki ürünü üst üste sürükle. Siparişteki tatlıyı elde edince dur.",
+        "Siparişi teslim et. Kazandığın parayla bitkileri temizleyip yeni kareler aç."
+      ],
+      "question": "Üstteki kareyi nasıl açarsın?",
+      "example": [
+        "145 altının var ve üstteki kare 150 altın. Önce sağdaki müşteriye siparişini ver. Alacağın 12 altınla toplam 157 altının olur."
+      ],
+      "alt": "Tezgâhın üstünde 145 altın, sağda 12 altınlık hazır sipariş ve üst sırada 150 altınlık kapalı kare.",
+      "caption": "Hemen bir kareye ihtiyacın varsa soldakini 15 altına açabilirsin."
+    },
+    "king-of-mahjong": {
+      "genre": "Mücevher eşleştirme oyunu",
+      "card": "Uzak taşları eşleştir, daha çok yıldız topla.",
+      "summary": "Aynı iki mücevheri en fazla iki dönüşle birleştir. Yol ne kadar uzunsa o kadar çok yıldız kazanırsın.",
+      "videoDescriptions": {
+        "kkb_c6ugJWs": "King of Mahjong’da birbirinin aynı iki taşı en fazla iki dönüşle bağla. Daha fazla yıldız kazanmak için yakındaki taşın yerine uzaktaki eşini seçmeyi dene."
+      },
+      "steps": [
+        "Birbirinin aynı iki taşı seç. Aralarındaki boş kareleri yatay ve dikey yönde takip et.",
+        "Yol en fazla iki kez dik açıyla dönebilir. Önünü bir taş kapatıyorsa önce onun eşini ara.",
+        "Tüm taşları kaldır. Günlük oyun için Calendar, art arda oynamak için Marathon modunu seç."
+      ],
+      "question": "Kırmızı taşları nasıl bağlarsın?",
+      "example": [
+        "Yukarıdaki kırmızı taştan aşağı in. Boş sıradan sola dön, ardından tekrar aşağı in. Bu uzun yolu iki dönüşle tamamlayabilirsin."
+      ],
+      "alt": "Sağ üstteki kırmızı taşı sol alttaki eşine bağlayan yıldızlı yol.",
+      "caption": "Yakın bir çifti kaldırarak daha uzun bir yol için bütün sırayı açabilirsin."
+    },
+    "market-sort": {
+      "genre": "Market ürünlerini ayırma oyunu",
+      "card": "Her kutuya tek çeşit ürün yerleştir.",
+      "summary": "Raftaki meyveleri ve diğer ürünleri kutulara ayır. Poki’de indirmeden tarayıcında oyna veya Android uygulamasını edin.",
+      "videoDescriptions": {
+        "wMdCfC7zNIc": "Market Sort’ta her kutuyu aynı ürünle doldur. Son boş kutuyu ne zaman kullanırsan arkadaki ürünlere daha kolay ulaşabileceğini keşfet."
+      },
+      "steps": [
+        "Bir kutunun önündeki ürün grubunu seç. Arkadakilere ulaşmak için önce önü boşaltmalısın.",
+        "Grubu boş bir kutuya veya aynı ürünü içeren, yeterince boş yeri olan bir kutuya taşı.",
+        "Tek çeşit ürünle dolan kutu paketlenmeye hazırdır. Siparişi bitirene kadar devam et."
+      ],
+      "question": "Boş kutuyu ne zaman kullanmalısın?",
+      "example": [
+        "Üç çileği tek duran çileğin yanına taşı. Böylece boş kutu sana kalır. Portakalın arkasındaki kiviye ulaşmak için portakalı geçici olarak bu kutuya koyabilirsin."
+      ],
+      "alt": "Üç çilek tek çileğin yanına taşınıyor. Alttaki kutu boş.",
+      "caption": "Dört çilek bir kutuya sığıyor, alttaki kutu sonraki hamleye kalıyor."
+    },
+    "bring-me-cakes": {
+      "genre": "Ormanda kaydırmalı bulmaca",
+      "card": "Kurtlardan kaç, pastaları büyükanneye götür.",
+      "summary": "Kırmızı Başlıklı Kız bir engele çarpana kadar kayıyor. Ormandaki pastaları toplayıp kurtlara yakalanmadan çıkışa ulaşabilir misin?",
+      "videoDescriptions": {
+        "KaEW52ApZgs": "Bring Me Cakes tanıtımında Kırmızı Başlıklı Kız’ın ağaç ve kayaların önünde nasıl durduğunu izle. Dönüşlerini planla, kurtları atlat ve pastaları büyükanneye ulaştır.",
+        "xci9liX4SRY": "Bring Me Cakes’in ilk 11 bölümünün adım adım çözümünü izle. Bir sonraki dönüşü ayarlamak ve pastaları toplamak için Kırmızı Başlıklı Kız’ın nerede durduğuna dikkat et."
+      },
+      "steps": [
+        "Yukarı, aşağı, sola veya sağa kaydır. Hangi ağacın ya da kayanın seni durduracağını önceden bul.",
+        "Pastalarla aynı hizaya gel ve üzerlerinden geç. Her hamleden sonra kurtların yerini kontrol et.",
+        "Pastalarla çıkışa ulaş. Bir hamleyi geri alabilir, büyükanneden ipucu isteyebilir veya dinamitle bir engeli kaldırabilirsin."
+      ],
+      "question": "Dönüşü sürekli kaçırıyorsan ne yapabilirsin?",
+      "example": [
+        "Pastadan başlayıp yolu geriye doğru izle. Tam doğru yerde durmanı sağlayacak bir ağaç ara. Dinamit kullanmadan önce diğer yönden gelmeyi dene."
+      ],
+      "alt": "Solda Kırmızı Başlıklı Kız, orman labirentinde üç kurt, üstte ve sağ altta iki pasta.",
+      "caption": "Önce iki pastayı bul, ardından yolu Kırmızı Başlıklı Kız’a doğru takip et."
+    },
+    "onet-master": {
+      "genre": "Meyve ve şeker eşleştirme",
+      "card": "Aynı meyveleri en fazla iki dönüşle bağla.",
+      "summary": "Poki’de meyveleri, şekerleri ve mücevherleri eşleştirerek tüm taşları kaldır. İki çileğin arasındaki yolu görebiliyor musun?",
+      "steps": [
+        "Bir taşa, ardından aynı resmi taşıyan başka bir taşa dokun.",
+        "Aradaki çizgi başka bir taşın üzerinden geçemez. Düz gidebilir veya en fazla iki kez dönebilir.",
+        "Tüm çiftleri kaldır. Bazı bölümlerde taşlar kayar, bu yüzden her eşleşmeden sonra yeni boşluklara bak."
+      ],
+      "question": "Çilekler arasındaki yolda kaç dönüş var?",
+      "example": [
+        "Üstteki çilekten sağa, aşağı ve sonra sola git. Üç düz parça var ama sadece iki dönüş yapıyorsun. Bu yüzden çilekler eşleşiyor."
+      ],
+      "alt": "Meyvelerin arasında iki çileği birbirine bağlayan sarı çizgi.",
+      "caption": "Sarı çizginin iki köşesi de boş karelere denk geliyor."
+    },
+    "1010-color-match": {
+      "genre": "10×10 renkli blok bulmacası",
+      "card": "Aynı renkten en az üç bloğu yan yana getir.",
+      "summary": "Şekilleri boş karelere yerleştir ve aynı renkteki blokları birleştir. Tek hamlede iki farklı rengi silebilir misin?",
+      "videoDescriptions": {
+        "XbF5cL9NNI8": "1010 Color Match’te şekilleri 10×10 karelik alana yerleştir. Aynı renkli en az üç bloğu kenarlarından birleştirerek kaldır ve tek hamlede iki grubu tamamlamayı dene."
+      },
+      "steps": [
+        "Şekli 10×10’luk alana sürükle. Her blok boş bir kareye sığmalı.",
+        "Aynı renkte en az üç blok kenarlarından birleşince kaybolur. Yalnızca köşelerin değmesi yetmez.",
+        "Tek şekille iki farklı renk grubunu tamamlarsan kombo yapar, daha büyük şekillere yer açarsın."
+      ],
+      "question": "İki mor taşı tek hamlede nasıl toplarsın?",
+      "example": [
+        "Ortadaki iki mavi blokta mor taşlar var. Küçük mavi kareyi bu bloklardan birinin hemen üstüne koy. Böylece üç mavi blok birleşir ve iki taşı da toplarsın."
+      ],
+      "alt": "Ortada mor taşlı iki mavi blok, oyun alanının altında küçük mavi kare.",
+      "caption": "Android’deki bu etkinlikte altı kutu ve sekiz taş toplaman gerekiyor."
+    },
+    "domino-merge": {
+      "genre": "Zar birleştirme oyunu",
+      "card": "Domino taşlarını döndür, zincirleme eşleşmeler yap.",
+      "summary": "5×5’lik alanda aynı sayıyı gösteren zarları birleştir. İyi bir hamleyle dörtten altıya çıkabilirsin.",
+      "videoDescriptions": {
+        "b4sczb-Lhhg": "Domino Merge! oyununda üç tane dört birleşince beş olur. Yeni zar iki beşe daha değerse tek hamlede altı elde edebilirsin. Yerleştirmeden önce domino taşını döndür."
+      },
+      "steps": [
+        "Tek zarı veya ikili domino taşını alana sürükle. İkili taşı yerleştirmeden önce dokunarak döndürebilirsin.",
+        "Aynı sayıyı gösteren en az üç komşu zar birleşir. Geriye değeri bir fazla olan tek bir zar kalır.",
+        "Yeni zarın etrafına bir grup daha kur. Üç bonus zarı birleşince yakındaki kareler de temizlenir."
+      ],
+      "question": "Tek hamlede dörtten altıya nasıl çıkılır?",
+      "example": [
+        "Mavi dördü diğer iki dördün arasına koy. Ortada bir beş oluşur. Üstünde ve altında da birer beş olsaydı üçü birleşip altı olurdu."
+      ],
+      "alt": "Mavi dört, orta sıradaki iki dördün arasındaki boşluğa sürükleniyor.",
+      "caption": "Ortadaki kare her iki mavi zara da değiyor."
+    },
+    "solitaire-klondike": {
+      "genre": "Mobilde reklamsız solitaire",
+      "card": "Kartları astan papaza kadar sırala.",
+      "summary": "Android ve iPhone için ücretsiz, küçük boyutlu solitaire uygulaması reklamsızdır ve internetsiz çalışır. Poki’de Solitaire Klondike 2.0’ı oyna.",
+      "videoDescriptions": {
+        "7wReXN7ZBpI": "Classic Solitaire Klondike’ın ücretsiz mobil sürümü az yer kaplar. Android veya iPhone’da reklamsız ve çevrimdışı oyna. Bir ya da üç kart çekerek her seriyi astan papaza tamamla."
+      },
+      "steps": [
+        "Yedi sütunda kartları büyükten küçüğe, bir kırmızı bir siyah olacak şekilde diz. Sıralı kartları birlikte taşıyabilirsin.",
+        "Açığa çıkan kartları çevir veya desteden çek. Boş sütuna yalnızca papaz ya da papazla başlayan bir seri koyabilirsin.",
+        "Her ası ayrı bir yığına taşı. Aynı türden kartları ikiliden papaza kadar sırayla üstüne koy."
+      ],
+      "question": "Karo üçlüyü hangi dörtlünün üzerine koyabilirsin?",
+      "example": [
+        "Üçüncü sütundaki kırmızı üçlüyü ikinci sütundaki siyah maça dörtlüsüne taşı. Karo dörtlü de kırmızı olduğu için uygun değil. Şimdi açığa çıkan kartı çevir."
+      ],
+      "alt": "İkinci sütunda maça dörtlüsü, üçüncüde karo üçlüsü, altıncıda bir dörtlü daha var.",
+      "caption": "Mobilde desteden birer veya üçer kart çekmeyi seçebilirsin."
+    },
+    "color-merge-lines": {
+      "genre": "Renkli sayı bulmacası",
+      "card": "Noktaları kaydırarak daha büyük sayılar oluştur.",
+      "summary": "Aynı sayılı noktaları boş karelerden geçirip bir araya getir. Yeni sayı, hareket ettirdiğin noktanın durduğu yerde belirir.",
+      "steps": [
+        "Bir nokta seç, ardından boş karelerden geçerek ulaşabileceği bir hedefe dokun.",
+        "Rengi ve sayısı aynı olan en az üç noktayı kenarlarından birleştir. L şekli de olur.",
+        "Hedefte bir büyük sayı oluşur. Sonraki eşleşme için bu sayıyı benzerlerinin yanına getirmeyi dene."
+      ],
+      "question": "Ortada mavi bir 3 nasıl oluşur?",
+      "example": [
+        "Kırmızı 1’i sağdaki boşluğa kaydır. Üç kırmızı 1 birleşip sarı bir 2 olur. Orta kare boş kalırsa sol alttaki 2’yi oraya getir. L şeklindeki üç sarı 2 birleşerek mavi bir 3 oluşturur."
+      ],
+      "alt": "Sağda iki kırmızı 1’in arasına bir 1 geliyor. Üst ortada ve sol altta sarı 2’ler var.",
+      "caption": "Ortayı kullanmayı planlamadan önce yeni noktaların nerede çıkacağına bak."
+    },
+    "numbers": {
+      "genre": "Sayı eşleştirme oyunu",
+      "card": "Eşit sayıları veya toplamı 10 olan çiftleri bul.",
+      "summary": "6’yı başka bir 6 ile mi, yoksa 4 ile mi eşleştirirsin? İkisi de olur. Tüm sayıları silmek için boşlukların ötesindeki çiftlere bak.",
+      "videoDescriptions": {
+        "w70mSlYvPuw": "Numbers’ta aynı iki sayıyı veya toplamı 10 eden bir çifti seç. Önceki hamlelerden kalan boşlukların üzerinden yeni eşleşmeler bul."
+      },
+      "steps": [
+        "Aynı satırda veya sütunda iki eşit sayı ya da toplamı 10 olan iki sayı ara.",
+        "Arada başka bir sayı yoksa boş karelerin üzerinden de eşleştirebilirsin.",
+        "Tüm çiftleri kaldır. Android’de hamlen bittiğinde kalan sayıların birer kopyasını ekleyebilirsin."
+      ],
+      "question": "Çapraz duran iki tane 2 eşleşir mi?",
+      "example": [
+        "Android’de evet. Alt alta duran iki 5 ve yan yana duran 4 ile 6 da eşleşir. Hem Android’de hem Poki’de satırın son sayısıyla sonraki satırın ilk sayısı komşu sayılır."
+      ],
+      "alt": "Mavi çizgiler 4 ile 6’yı, alt alta iki 5’i ve çapraz duran iki 2’yi gösteriyor.",
+      "caption": "İki tane 5 her iki kurala da uyuyor. Hem eşitler hem de toplamları 10."
+    },
+    "onet-paradise": {
+      "genre": "Tropik eşleştirme oyunu",
+      "card": "Deniz kabuklarını ve çapaları eşleştir.",
+      "summary": "Çiftleri bağlamak için taşların dışındaki boş yolu kullan. Poki’de oyna veya ProGamesLab’in Android sürümünü indir.",
+      "steps": [
+        "Aynı resme sahip iki taş seç. Yan yana iki deniz kabuğu iyi bir başlangıç olabilir.",
+        "En fazla iki dik açılı dönüşü olan boş bir yol ara. Tahtanın dış kenarını da kullanabilirsin.",
+        "Bölümü bitirmek için bütün çiftleri kaldır. Her eşleşme yeni yollar açar."
+      ],
+      "question": "Hangi oyun modunu seçmelisin?",
+      "example": [
+        "Poki’de Normal modunda bölümleri geçersin, Leisure modunda hamle kalmayana kadar oynarsın. Time modunda 60 saniyeyle başlar ve her çiftte ek süre kazanırsın. Android’de Marathon modunda süre sınırı yok."
+      ],
+      "alt": "İki çapa üstteki boş sıradan geçen sarı çizgiyle birbirine bağlanıyor.",
+      "caption": "Bir çapadan yukarı çık, üst sıradan ilerle ve diğer çapaya doğru aşağı in."
+    },
+    "monster-duo": {
+      "genre": "Sevimli canavarları eşleştir",
+      "card": "Orman ruhlarının ikizlerini bul.",
+      "summary": "Her küçük canavar bir orman ruhu. İkizleri bir araya getirerek ormana yeniden hayat ver.",
+      "steps": [
+        "Bir canavar seç ve aynı yüzü ara. Birbirlerine benziyorlarsa gözlerini say.",
+        "İkizleri en fazla iki dönüş yapan, önü açık bir çizgiyle bağla.",
+        "Tüm canavarları eşleştir. Yeni bölümlerde başka orman ruhlarıyla tanış."
+      ],
+      "question": "Ortadaki boşluk ne işe yarar?",
+      "example": [
+        "Üç gözlü iki mor canavarı ortadaki boşluktan bağlayabilirsin. Sağ kenardaki turuncu ikizler ise yan yana duruyor. Onları tek bir düz çizgiyle eşleştirebilirsin."
+      ],
+      "alt": "İki mor canavarın arasında boş bir şerit, sağda yan yana iki turuncu canavar var.",
+      "caption": "Ortadaki dar geçit, karşı taraftaki canavarlara ulaşmanı sağlar."
+    }
+  }
+}

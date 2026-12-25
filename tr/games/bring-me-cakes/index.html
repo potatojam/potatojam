@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bring Me Cakes – Ormanda kaydırmalı bulmaca | Potato Jam</title>
+    <meta name="description" content="Bring Me Cakes – Kırmızı Başlıklı Kız bir engele çarpana kadar kayıyor. Ormandaki pastaları toplayıp kurtlara yakalanmadan çıkışa ulaşabilir misin?">
+    <link rel="canonical" href="https://potatojam.com/tr/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="be" href="https://potatojam.com/be/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="de" href="https://potatojam.com/de/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="en" href="https://potatojam.com/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="es" href="https://potatojam.com/es/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="fr" href="https://potatojam.com/fr/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="hu" href="https://potatojam.com/hu/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="id" href="https://potatojam.com/id/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="it" href="https://potatojam.com/it/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="ja" href="https://potatojam.com/ja/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="ko" href="https://potatojam.com/ko/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="nl" href="https://potatojam.com/nl/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="pl" href="https://potatojam.com/pl/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="pt-BR" href="https://potatojam.com/pt-br/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="ru" href="https://potatojam.com/ru/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="sv" href="https://potatojam.com/sv/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="th" href="https://potatojam.com/th/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="tr" href="https://potatojam.com/tr/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="uk" href="https://potatojam.com/uk/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="vi" href="https://potatojam.com/vi/games/bring-me-cakes/">
+    <link rel="alternate" hreflang="x-default" href="https://potatojam.com/games/bring-me-cakes/">
+    <style>
+        .languages {
+            position: relative;
+            z-index: 4;
+            font-size: 14px;
+            color: var(--ink);
+        }
+
+        .languages summary {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 44px;
+            padding: 6px 12px;
+            list-style: none;
+            cursor: pointer;
+            font-weight: 750;
+            border-radius: 24px;
+            background: #eaf0d8;
+        }
+
+        .languages summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .languages summary::after {
+            content: "";
+            width: 5px;
+            height: 5px;
+            margin: -3px 1px 0 2px;
+            border: solid currentColor;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+
+        .languages[open] summary::after {
+            transform: rotate(225deg);
+            margin-top: 3px;
+        }
+
+        .languages ul {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            width: min(328px, 100vw - 42px);
+            max-height: min(65vh, 500px);
+            overflow: auto;
+            margin: 6px 0;
+            padding: 8px;
+            list-style: none;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--paper);
+            box-shadow: 0 8px 26px rgb(61 48 30 / 18%);
+        }
+
+        .languages a {
+            display: block;
+            padding: 10px 12px;
+            min-height: 44px;
+            border-radius: 10px;
+            color: inherit;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .languages [aria-current] {
+            color: #fff;
+            background: #b8322b;
+        }
+
+        .languages a:not([aria-current]):hover,
+        .languages summary:hover {
+            background: #ffebc1;
+        }
+
+        .languages :focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: -3px;
+        }
+
+        /* Preserve the transparent padding in Google's two official badge layouts. */
+        html .store-link img.play-local {
+            width: 135px;
+            max-width: none;
+            height: auto;
+            margin: -6px 0.5px;
+        }
+
+        html[lang="be"] .store-link img.play-local {
+            width: 154px;
+            margin: -9.8px -9px;
+        }
+    </style>
+    <meta property="og:site_name" content="Potato Jam">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Bring Me Cakes">
+    <meta property="og:description" content="Kurtlardan kaç, pastaları büyükanneye götür.">
+    <meta property="og:url" content="https://potatojam.com/tr/games/bring-me-cakes/">
+    <meta property="og:image" content="https://potatojam.com/img/icons/bring-me-cakes.webp">
+    <meta property="og:image:alt" content="Bring Me Cakes">
+    <meta property="og:image:width" content="384">
+    <meta property="og:image:height" content="384">
+    <meta property="og:image:type" content="image/webp">
+    <meta name="twitter:card" content="summary">
+    <meta name="author" content="Potato Jam">
+    <meta name="twitter:title" content="Bring Me Cakes">
+    <meta name="twitter:description" content="Kurtlardan kaç, pastaları büyükanneye götür.">
+    <meta name="twitter:image" content="https://potatojam.com/img/icons/bring-me-cakes.webp">
+    <meta name="twitter:image:alt" content="Bring Me Cakes">
+    <meta name="twitter:site" content="@potatojam">
+    <meta name="theme-color" content="#fff9e9">
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tüm oyunlar","item":"https://potatojam.com/tr/"},{"@type":"ListItem","position":2,"name":"Bring Me Cakes","item":"https://potatojam.com/tr/games/bring-me-cakes/"}]},{"@type":["VideoGame","MobileApplication"],"@id":"https://potatojam.com/tr/games/bring-me-cakes/#game","url":"https://potatojam.com/tr/games/bring-me-cakes/","name":"Bring Me Cakes","description":"Kırmızı Başlıklı Kız bir engele çarpana kadar kayıyor. Ormandaki pastaları toplayıp kurtlara yakalanmadan çıkışa ulaşabilir misin?","genre":"Ormanda kaydırmalı bulmaca","image":"https://potatojam.com/img/optimized/bring-me-cakes-1200.webp","screenshot":"https://potatojam.com/img/guides/bring-me-cakes.webp","applicationCategory":"GameApplication","gamePlatform":["iOS","Android","Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://apps.apple.com/us/app/bring-me-cakes-fairy-maze/id1167655230","https://play.google.com/store/apps/details?id=com.bringmecakes\u0026referrer=utm_source%3Dpotatojam","https://poki.com/en/g/bring-me-cakes"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/bring-me-cakes"},"operatingSystem":["iOS","Android"],"installUrl":["https://apps.apple.com/us/app/bring-me-cakes-fairy-maze/id1167655230","https://play.google.com/store/apps/details?id=com.bringmecakes\u0026referrer=utm_source%3Dpotatojam"],"video":[{"@type":"VideoObject","name":"Bring me Cakes - Gameplay Trailer","uploadDate":"2017-04-26T08:24:15-07:00","duration":"PT0M30S","description":"Bring Me Cakes tanıtımında Kırmızı Başlıklı Kız’ın ağaç ve kayaların önünde nasıl durduğunu izle. Dönüşlerini planla, kurtları atlat ve pastaları büyükanneye ulaştır.","url":"https://www.youtube.com/watch?v=KaEW52ApZgs","thumbnailUrl":"https://i.ytimg.com/vi/KaEW52ApZgs/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/KaEW52ApZgs"},{"@type":"VideoObject","name":"Bring me Cakes - Gameplay (Levels 1 - 11)","uploadDate":"2026-11-06T09:29:13-08:00","duration":"PT4M20S","description":"Bring Me Cakes’in ilk 11 bölümünün adım adım çözümünü izle. Bir sonraki dönüşü ayarlamak ve pastaları toplamak için Kırmızı Başlıklı Kız’ın nerede durduğuna dikkat et.","url":"https://www.youtube.com/watch?v=xci9liX4SRY","thumbnailUrl":"https://i.ytimg.com/vi/xci9liX4SRY/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/xci9liX4SRY"}]}]}</script>
+    <link rel="stylesheet" href="/css/game.css">
+    <style>
+        .clip-icon {
+            display: none;
+        }
+
+        /* Let the controls use part of the space below the video. */
+        .clip {
+            margin-bottom: -16px;
+        }
+
+        @media (min-width: 951px) {
+            .clip {
+                margin-bottom: -40px;
+            }
+        }
+
+        .intro .clip {
+            grid-area: art;
+        }
+
+        .guide .clip {
+            margin-top: 24px;
+        }
+
+        .clip-stage {
+            position: relative;
+            container-type: inline-size;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            min-height: 200px;
+            background: #211e20;
+            border-radius: 18px;
+            box-shadow: 0 6px 20px rgb(50 42 21 / 10%);
+        }
+
+        .clip-preview, .clip-stage iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: inherit;
+        }
+
+        .clip-preview {
+            overflow: hidden;
+        }
+
+        .clip-preview img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+
+        /* Preserve the entire cover when the player's 200px minimum makes it taller. */
+        @container (max-width: 356px) {
+            .clip-preview img {
+                mask-image: linear-gradient(black 72%, transparent);
+            }
+        }
+
+        .clip-stage iframe {
+            border-radius: 4px;
+            background: #151515;
+        }
+
+        .clip-label::before {
+            content: "";
+            flex: none;
+            width: clamp(46px, 5vw, 60px);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            border: 3px solid white;
+            background: var(--coral) 55% center / 38% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 24'%3E%3Cpath fill='white' d='M1 2Q1 0 3 1L19 11Q21 12 19 13L3 23Q1 24 1 22Z'/%3E%3C/svg%3E");
+            box-shadow: 0 3px 14px rgb(0 0 0 / 32%);
+        }
+
+        .clip-preview:hover .clip-label::before, .clip-preview:focus-visible .clip-label::before {
+            background-color: #df3b31;
+        }
+
+        .clip-label {
+            position: absolute;
+            inset: auto 0 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 60px clamp(14px, 1.7vw, 24px) clamp(14px, 1.7vw, 24px);
+            border-radius: 0 0 18px 18px;
+            background: linear-gradient(transparent, rgb(0 0 0 / 65%) 62%, rgb(0 0 0 / 88%));
+            color: white;
+            font-weight: 700;
+            font-size: clamp(16px, 1.6vw, 20px);
+            line-height: 1.3;
+            text-shadow: 0 1px 3px rgb(0 0 0 / 65%);
+        }
+
+        .clip-label small {
+            display: block;
+            margin-top: 2px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .clip-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        /* Keep the localized controls in the layout even when their labels wrap. */
+        .clip-controls[hidden] {
+            visibility: hidden;
+        }
+
+        .clip-controls button, .clip-controls a {
+            padding: 10px 0;
+        }
+
+        .clip-controls a {
+            text-align: end;
+        }
+
+        .clip-controls button {
+            border: 0;
+            background: transparent;
+            font: inherit;
+            text-align: start;
+            color: var(--ink);
+            cursor: pointer;
+        }
+
+        .clip-controls button::before {
+            content: "×";
+            margin-right: 6px;
+            font-size: 18px;
+            line-height: 1;
+        }
+
+        @media (max-width: 740px) {
+            .clip-icon {
+                display: block;
+            }
+
+            .intro .clip {
+                grid-area: auto / 1 / auto / -1;
+                margin-top: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#how-to-play">Oyun kurallarına geç</a>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="/tr/" aria-label="Potato Jam ana sayfası">
+                <img src="/img/optimized/logo-300.webp" width="300" height="154" alt="Potato Jam">
+            </a>
+            <nav class="crumbs" aria-label="Tüm oyunlar">
+                <a class="all-games" href="/tr/#games">Tüm oyunlar</a>
+                <span aria-hidden="true">›</span>
+                <span aria-current="page">Bring Me Cakes</span>
+            </nav>
+            <nav aria-label="Ana menü">
+                <a href="#support">Destek</a>
+            </nav>
+            <details class="languages">
+                <summary aria-label="Dil seçin · Türkçe (TR)">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/>
+                    </svg>
+                    TR
+                </summary>
+                <ul>
+                    <li><a href="/be/games/bring-me-cakes/" lang="be" hreflang="be">Беларуская</a></li>
+                    <li><a href="/de/games/bring-me-cakes/" lang="de" hreflang="de">Deutsch</a></li>
+                    <li><a href="/games/bring-me-cakes/" lang="en" hreflang="en">English</a></li>
+                    <li><a href="/es/games/bring-me-cakes/" lang="es" hreflang="es">Español</a></li>
+                    <li><a href="/fr/games/bring-me-cakes/" lang="fr" hreflang="fr">Français</a></li>
+                    <li><a href="/hu/games/bring-me-cakes/" lang="hu" hreflang="hu">Magyar</a></li>
+                    <li><a href="/id/games/bring-me-cakes/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+                    <li><a href="/it/games/bring-me-cakes/" lang="it" hreflang="it">Italiano</a></li>
+                    <li><a href="/ja/games/bring-me-cakes/" lang="ja" hreflang="ja">日本語</a></li>
+                    <li><a href="/ko/games/bring-me-cakes/" lang="ko" hreflang="ko">한국어</a></li>
+                    <li><a href="/nl/games/bring-me-cakes/" lang="nl" hreflang="nl">Nederlands</a></li>
+                    <li><a href="/pl/games/bring-me-cakes/" lang="pl" hreflang="pl">Polski</a></li>
+                    <li><a href="/pt-br/games/bring-me-cakes/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+                    <li><a href="/ru/games/bring-me-cakes/" lang="ru" hreflang="ru">Русский</a></li>
+                    <li><a href="/sv/games/bring-me-cakes/" lang="sv" hreflang="sv">Svenska</a></li>
+                    <li><a href="/th/games/bring-me-cakes/" lang="th" hreflang="th">ไทย</a></li>
+                    <li><a href="/tr/games/bring-me-cakes/" lang="tr" hreflang="tr" aria-current="page">Türkçe</a></li>
+                    <li><a href="/uk/games/bring-me-cakes/" lang="uk" hreflang="uk">Українська</a></li>
+                    <li><a href="/vi/games/bring-me-cakes/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+                </ul>
+            </details>
+        </header>
+        <main>
+            <section class="intro" aria-labelledby="game-title">
+                <div class="title">
+                    <p class="genre">Ormanda kaydırmalı bulmaca</p>
+                    <h1 id="game-title">Bring Me Cakes</h1>
+                </div>
+                <picture class="cover clip-icon">
+                    <img src="/img/optimized/icon-bring-me-cakes-128.webp" srcset="/img/optimized/icon-bring-me-cakes-128.webp 128w, /img/optimized/icon-bring-me-cakes-240.webp 240w, /img/optimized/icon-bring-me-cakes-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="128" height="128" alt="" loading="lazy">
+                </picture>
+                <p class="summary">Kırmızı Başlıklı Kız bir engele çarpana kadar kayıyor. Ormandaki pastaları toplayıp kurtlara yakalanmadan çıkışa ulaşabilir misin?</p>
+                <div class="game-stores">
+                    <a class="store-link" href="https://apps.apple.com/us/app/bring-me-cakes-fairy-maze/id1167655230" aria-label="App Store’dan indir — Bring Me Cakes">
+                        <span class="store-badge-frame">
+                            <img src="/img/badges/tr/app-store.svg" width="120" height="40" alt="App Store’dan indir">
+                        </span>
+                    </a>
+                    <a class="store-link" href="https://play.google.com/store/apps/details?id=com.bringmecakes&amp;referrer=utm_source%3Dpotatojam" aria-label="Google Play’den indir — Bring Me Cakes">
+                        <img class="play-local" src="/img/badges/tr/google-play.png" width="646" height="250" alt="Google Play’den indir">
+                    </a>
+                    <a class="store-link" href="https://poki.com/en/g/bring-me-cakes" aria-label="Poki’de oyna — Bring Me Cakes">
+                        <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Poki’de oyna">
+                    </a>
+                </div>
+                <div class="clip" data-video="KaEW52ApZgs">
+                    <div class="clip-stage">
+                        <a class="clip-preview" href="https://www.youtube.com/watch?v=KaEW52ApZgs" rel="noreferrer" aria-label="Videoyu oynat — Bring Me Cakes — Oyun tanıtımı (YouTube, 0:30)">
+                            <img src="/img/optimized/bring-me-cakes-800.webp" srcset="/img/optimized/bring-me-cakes-320.webp 320w, /img/optimized/bring-me-cakes-480.webp 480w, /img/optimized/bring-me-cakes-800.webp 800w, /img/optimized/bring-me-cakes-1200.webp 1200w" sizes="(max-width: 740px) 90vw, (max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
+                            <span class="clip-label"><span>Oyun tanıtımı<small>YouTube · 0:30</small></span></span>
+                        </a>
+                    </div>
+                    <div class="clip-controls" hidden>
+                        <button type="button">Videoyu kapat</button>
+                        <a href="https://www.youtube.com/watch?v=KaEW52ApZgs" rel="noreferrer">YouTube’da izle</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="guide" id="how-to-play" aria-labelledby="guide-title">
+                <div>
+                    <h2 id="guide-title">Bring Me Cakes nasıl oynanır?</h2>
+                    <ol>
+                        <li>Yukarı, aşağı, sola veya sağa kaydır. Hangi ağacın ya da kayanın seni durduracağını önceden bul.</li>
+                        <li>Pastalarla aynı hizaya gel ve üzerlerinden geç. Her hamleden sonra kurtların yerini kontrol et.</li>
+                        <li>Pastalarla çıkışa ulaş. Bir hamleyi geri alabilir, büyükanneden ipucu isteyebilir veya dinamitle bir engeli kaldırabilirsin.</li>
+                    </ol>
+                    <div class="example">
+                        <h3>Dönüşü sürekli kaçırıyorsan ne yapabilirsin?</h3>
+                        <p>Pastadan başlayıp yolu geriye doğru izle. Tam doğru yerde durmanı sağlayacak bir ağaç ara. Dinamit kullanmadan önce diğer yönden gelmeyi dene.</p>
+                    </div>
+                    <div class="clip" data-video="xci9liX4SRY">
+                        <div class="clip-stage">
+                            <a class="clip-preview" href="https://www.youtube.com/watch?v=xci9liX4SRY" rel="noreferrer" aria-label="Videoyu oynat — Bring Me Cakes — 1–11. bölümlerin çözümü (YouTube, 4:20)">
+                                <img src="/img/videos/xci9liX4SRY.webp" width="640" height="480" alt="" loading="lazy" decoding="async">
+                                <span class="clip-label"><span>1–11. bölümlerin çözümü<small>YouTube · 4:20</small></span></span>
+                            </a>
+                        </div>
+                        <div class="clip-controls" hidden>
+                            <button type="button">Videoyu kapat</button>
+                            <a href="https://www.youtube.com/watch?v=xci9liX4SRY" rel="noreferrer">YouTube’da izle</a>
+                        </div>
+                    </div>
+                </div>
+                <figure class="portrait">
+                    <img src="/img/guides/bring-me-cakes.webp" width="540" height="960" alt="Solda Kırmızı Başlıklı Kız, orman labirentinde üç kurt, üstte ve sağ altta iki pasta." loading="lazy" decoding="async">
+                    <figcaption>Önce iki pastayı bul, ardından yolu Kırmızı Başlıklı Kız’a doğru takip et.</figcaption>
+                </figure>
+            </section>
+
+            <section class="related" aria-labelledby="related-title">
+                <h2 id="related-title">Diğer oyunlar</h2>
+                <div class="recommendations">
+                        <a href="/tr/games/market-sort/">
+                            <img src="/img/optimized/icon-market-sort-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Market Sort</strong>Her kutuya tek çeşit ürün yerleştir.</span>
+                        </a>
+                        <a href="/tr/games/numbers/">
+                            <img src="/img/optimized/icon-numbers-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Numbers</strong>Eşit sayıları veya toplamı 10 olan çiftleri bul.</span>
+                        </a>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer" id="support">
+            <p>Yardım mı gerekiyor? <a href="mailto:support@potatojam.com">support@potatojam.com</a></p>
+            <nav aria-label="Yasal bilgiler ve destek">
+                <a href="/press/bring-me-cakes.zip" download>Basın kiti (ZIP, EN)</a>
+                <a href="/policy.html">Gizlilik politikası (EN)</a>
+                <a href="/tou.html">Kullanım koşulları (EN)</a>
+            </nav>
+            <p class="fineprint" lang="en">© Potato Jam · Apple and the Apple logo are trademarks of Apple Inc. App Store is a service mark of Apple Inc. · Google Play and the Google Play logo are trademarks of Google LLC.</p>
+        </footer>
+    </div>
+    <script>
+        // Keep the direct link usable without JavaScript or when opening a new tab.
+        {
+            let stopCurrent;
+            for (const clip of document.querySelectorAll(".clip")) {
+                const preview = clip.querySelector(".clip-preview");
+                const controls = clip.querySelector(".clip-controls");
+                const close = controls.querySelector("button");
+                preview.setAttribute("role", "button");
+                preview.addEventListener("keydown", event => {
+                    if (event.key === " ") {
+                        event.preventDefault();
+                        preview.click();
+                    }
+                });
+                preview.addEventListener("click", event => {
+                    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button) return;
+                    event.preventDefault();
+                    if (stopCurrent) stopCurrent();
+
+                    const player = document.createElement("iframe");
+                    player.title = preview.getAttribute("aria-label");
+                    player.allow = "autoplay; encrypted-media; picture-in-picture";
+                    player.allowFullscreen = true;
+                    player.referrerPolicy = "strict-origin-when-cross-origin";
+                    player.src = "https://www.youtube-nocookie.com/embed/" + clip.dataset.video
+                        + "?autoplay=1&playsinline=1&hl=" + document.documentElement.lang;
+                    preview.hidden = true;
+                    preview.after(player);
+                    controls.hidden = false;
+                    player.focus({preventScroll: true});
+
+                    stopCurrent = () => {
+                        player.remove();
+                        preview.hidden = false;
+                        controls.hidden = true;
+                        stopCurrent = null;
+                    };
+                });
+                close.addEventListener("click", () => {
+                    stopCurrent();
+                    preview.focus();
+                });
+            }
+        }
+    </script>
+</body>
+</html>

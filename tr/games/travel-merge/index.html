@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Merge – Adada eşya birleştirme oyunu | Potato Jam</title>
+    <meta name="description" content="Travel Merge – Piknik sepetini aç ve tatilcilerin siparişlerini hazırla. Yiyecekleri ve plaj eşyalarını birleştirerek bir sonraki durağın için para kazan.">
+    <link rel="canonical" href="https://potatojam.com/tr/games/travel-merge/">
+    <link rel="alternate" hreflang="be" href="https://potatojam.com/be/games/travel-merge/">
+    <link rel="alternate" hreflang="de" href="https://potatojam.com/de/games/travel-merge/">
+    <link rel="alternate" hreflang="en" href="https://potatojam.com/games/travel-merge/">
+    <link rel="alternate" hreflang="es" href="https://potatojam.com/es/games/travel-merge/">
+    <link rel="alternate" hreflang="fr" href="https://potatojam.com/fr/games/travel-merge/">
+    <link rel="alternate" hreflang="hu" href="https://potatojam.com/hu/games/travel-merge/">
+    <link rel="alternate" hreflang="id" href="https://potatojam.com/id/games/travel-merge/">
+    <link rel="alternate" hreflang="it" href="https://potatojam.com/it/games/travel-merge/">
+    <link rel="alternate" hreflang="ja" href="https://potatojam.com/ja/games/travel-merge/">
+    <link rel="alternate" hreflang="ko" href="https://potatojam.com/ko/games/travel-merge/">
+    <link rel="alternate" hreflang="nl" href="https://potatojam.com/nl/games/travel-merge/">
+    <link rel="alternate" hreflang="pl" href="https://potatojam.com/pl/games/travel-merge/">
+    <link rel="alternate" hreflang="pt-BR" href="https://potatojam.com/pt-br/games/travel-merge/">
+    <link rel="alternate" hreflang="ru" href="https://potatojam.com/ru/games/travel-merge/">
+    <link rel="alternate" hreflang="sv" href="https://potatojam.com/sv/games/travel-merge/">
+    <link rel="alternate" hreflang="th" href="https://potatojam.com/th/games/travel-merge/">
+    <link rel="alternate" hreflang="tr" href="https://potatojam.com/tr/games/travel-merge/">
+    <link rel="alternate" hreflang="uk" href="https://potatojam.com/uk/games/travel-merge/">
+    <link rel="alternate" hreflang="vi" href="https://potatojam.com/vi/games/travel-merge/">
+    <link rel="alternate" hreflang="x-default" href="https://potatojam.com/games/travel-merge/">
+    <style>
+        .languages {
+            position: relative;
+            z-index: 4;
+            font-size: 14px;
+            color: var(--ink);
+        }
+
+        .languages summary {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 44px;
+            padding: 6px 12px;
+            list-style: none;
+            cursor: pointer;
+            font-weight: 750;
+            border-radius: 24px;
+            background: #eaf0d8;
+        }
+
+        .languages summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .languages summary::after {
+            content: "";
+            width: 5px;
+            height: 5px;
+            margin: -3px 1px 0 2px;
+            border: solid currentColor;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+
+        .languages[open] summary::after {
+            transform: rotate(225deg);
+            margin-top: 3px;
+        }
+
+        .languages ul {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            width: min(328px, 100vw - 42px);
+            max-height: min(65vh, 500px);
+            overflow: auto;
+            margin: 6px 0;
+            padding: 8px;
+            list-style: none;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--paper);
+            box-shadow: 0 8px 26px rgb(61 48 30 / 18%);
+        }
+
+        .languages a {
+            display: block;
+            padding: 10px 12px;
+            min-height: 44px;
+            border-radius: 10px;
+            color: inherit;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .languages [aria-current] {
+            color: #fff;
+            background: #b8322b;
+        }
+
+        .languages a:not([aria-current]):hover,
+        .languages summary:hover {
+            background: #ffebc1;
+        }
+
+        .languages :focus-visible {
+            outline: 3px solid #276585;
+            outline-offset: -3px;
+        }
+
+        /* Preserve the transparent padding in Google's two official badge layouts. */
+        html .store-link img.play-local {
+            width: 135px;
+            max-width: none;
+            height: auto;
+            margin: -6px 0.5px;
+        }
+
+        html[lang="be"] .store-link img.play-local {
+            width: 154px;
+            margin: -9.8px -9px;
+        }
+    </style>
+    <meta property="og:site_name" content="Potato Jam">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Travel Merge">
+    <meta property="og:description" content="Atıştırmalıkları birleştir, adayı keşfet.">
+    <meta property="og:url" content="https://potatojam.com/tr/games/travel-merge/">
+    <meta property="og:image" content="https://potatojam.com/img/icons/travel-merge.webp">
+    <meta property="og:image:alt" content="Travel Merge">
+    <meta property="og:image:width" content="384">
+    <meta property="og:image:height" content="384">
+    <meta property="og:image:type" content="image/webp">
+    <meta name="twitter:card" content="summary">
+    <meta name="author" content="Potato Jam">
+    <meta name="twitter:title" content="Travel Merge">
+    <meta name="twitter:description" content="Atıştırmalıkları birleştir, adayı keşfet.">
+    <meta name="twitter:image" content="https://potatojam.com/img/icons/travel-merge.webp">
+    <meta name="twitter:image:alt" content="Travel Merge">
+    <meta name="twitter:site" content="@potatojam">
+    <meta name="theme-color" content="#fff9e9">
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tüm oyunlar","item":"https://potatojam.com/tr/"},{"@type":"ListItem","position":2,"name":"Travel Merge","item":"https://potatojam.com/tr/games/travel-merge/"}]},{"@type":["VideoGame","WebApplication"],"@id":"https://potatojam.com/tr/games/travel-merge/#game","url":"https://potatojam.com/tr/games/travel-merge/","name":"Travel Merge","description":"Piknik sepetini aç ve tatilcilerin siparişlerini hazırla. Yiyecekleri ve plaj eşyalarını birleştirerek bir sonraki durağın için para kazan.","genre":"Adada eşya birleştirme oyunu","image":"https://potatojam.com/img/optimized/travel-merge-1200.webp","screenshot":"https://potatojam.com/img/guides/travel-merge.webp","applicationCategory":"GameApplication","gamePlatform":["Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://poki.com/en/g/travel-merge"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/travel-merge"},"browserRequirements":"HTML5"}]}</script>
+    <link rel="stylesheet" href="/css/game.css">
+</head>
+<body>
+    <a class="skip-link" href="#how-to-play">Oyun kurallarına geç</a>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="/tr/" aria-label="Potato Jam ana sayfası">
+                <img src="/img/optimized/logo-300.webp" width="300" height="154" alt="Potato Jam">
+            </a>
+            <nav class="crumbs" aria-label="Tüm oyunlar">
+                <a class="all-games" href="/tr/#games">Tüm oyunlar</a>
+                <span aria-hidden="true">›</span>
+                <span aria-current="page">Travel Merge</span>
+            </nav>
+            <nav aria-label="Ana menü">
+                <a href="#support">Destek</a>
+            </nav>
+            <details class="languages">
+                <summary aria-label="Dil seçin · Türkçe (TR)">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/>
+                    </svg>
+                    TR
+                </summary>
+                <ul>
+                    <li><a href="/be/games/travel-merge/" lang="be" hreflang="be">Беларуская</a></li>
+                    <li><a href="/de/games/travel-merge/" lang="de" hreflang="de">Deutsch</a></li>
+                    <li><a href="/games/travel-merge/" lang="en" hreflang="en">English</a></li>
+                    <li><a href="/es/games/travel-merge/" lang="es" hreflang="es">Español</a></li>
+                    <li><a href="/fr/games/travel-merge/" lang="fr" hreflang="fr">Français</a></li>
+                    <li><a href="/hu/games/travel-merge/" lang="hu" hreflang="hu">Magyar</a></li>
+                    <li><a href="/id/games/travel-merge/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+                    <li><a href="/it/games/travel-merge/" lang="it" hreflang="it">Italiano</a></li>
+                    <li><a href="/ja/games/travel-merge/" lang="ja" hreflang="ja">日本語</a></li>
+                    <li><a href="/ko/games/travel-merge/" lang="ko" hreflang="ko">한국어</a></li>
+                    <li><a href="/nl/games/travel-merge/" lang="nl" hreflang="nl">Nederlands</a></li>
+                    <li><a href="/pl/games/travel-merge/" lang="pl" hreflang="pl">Polski</a></li>
+                    <li><a href="/pt-br/games/travel-merge/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+                    <li><a href="/ru/games/travel-merge/" lang="ru" hreflang="ru">Русский</a></li>
+                    <li><a href="/sv/games/travel-merge/" lang="sv" hreflang="sv">Svenska</a></li>
+                    <li><a href="/th/games/travel-merge/" lang="th" hreflang="th">ไทย</a></li>
+                    <li><a href="/tr/games/travel-merge/" lang="tr" hreflang="tr" aria-current="page">Türkçe</a></li>
+                    <li><a href="/uk/games/travel-merge/" lang="uk" hreflang="uk">Українська</a></li>
+                    <li><a href="/vi/games/travel-merge/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+                </ul>
+            </details>
+        </header>
+        <main>
+            <section class="intro" aria-labelledby="game-title">
+                <div class="title">
+                    <p class="genre">Adada eşya birleştirme oyunu</p>
+                    <h1 id="game-title">Travel Merge</h1>
+                </div>
+                <picture class="cover">
+                    <source media="(max-width: 740px)" srcset="/img/optimized/icon-travel-merge-128.webp 128w, /img/optimized/icon-travel-merge-240.webp 240w, /img/optimized/icon-travel-merge-384.webp 384w" sizes="(max-width: 520px) 21vw, 110px" width="384" height="384">
+                    <img src="/img/optimized/travel-merge-800.webp" srcset="/img/optimized/travel-merge-480.webp 480w, /img/optimized/travel-merge-800.webp 800w, /img/optimized/travel-merge-1200.webp 1200w" sizes="(max-width: 1200px) 43vw, 504px" width="800" height="450" alt="" fetchpriority="high">
+                </picture>
+                <p class="summary">Piknik sepetini aç ve tatilcilerin siparişlerini hazırla. Yiyecekleri ve plaj eşyalarını birleştirerek bir sonraki durağın için para kazan.</p>
+                <div class="game-stores">
+                    <a class="store-link" href="https://poki.com/en/g/travel-merge" aria-label="Poki’de oyna — Travel Merge">
+                        <img src="/img/badges/poki-light.svg" width="136" height="40" alt="Poki’de oyna">
+                    </a>
+                </div>
+            </section>
+
+            <section class="guide" id="how-to-play" aria-labelledby="guide-title">
+                <div>
+                    <h2 id="guide-title">Travel Merge nasıl oynanır?</h2>
+                    <ol>
+                        <li>Sepete dokunarak malzeme çıkar. Yukarıdaki resimlerden kimin ne istediğine bak.</li>
+                        <li>Aynı iki eşyayı üst üste sürükle. Yeni eşyayı tekrar birleştirmeden önce siparişleri kontrol et.</li>
+                        <li>İstenenlerin hepsi hazır olunca siparişi teslim et. Böylece yeni malzemelere yer açılır.</li>
+                    </ol>
+                    <div class="example">
+                        <h3>Önce hangi siparişi teslim etmeli?</h3>
+                        <p>Güneş gözlüklü tatilcinin hamburgeri ve meyveli içeceği hazır. İkisini teslim edersen 60 altın kazanır ve iki kare boşaltırsın.</p>
+                    </div>
+                </div>
+                <figure class="portrait">
+                    <img src="/img/guides/travel-merge.webp" width="540" height="960" alt="Ortadaki siparişte hamburgerin ve içeceğin yanında yeşil onay işaretleri var." loading="lazy" decoding="async">
+                    <figcaption>Soldaki tatilcinin çantasını hazırlarken pembe flamingolu simidi sakla.</figcaption>
+                </figure>
+            </section>
+
+            <section class="related" aria-labelledby="related-title">
+                <h2 id="related-title">Diğer oyunlar</h2>
+                <div class="recommendations">
+                        <a href="/tr/games/merge-summer/">
+                            <img src="/img/optimized/icon-merge-summer-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Merge Summer</strong>Waffle ve dondurma yap, kafeni büyüt.</span>
+                        </a>
+                        <a href="/tr/games/domino-merge/">
+                            <img src="/img/optimized/icon-domino-merge-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                            <span><strong>Domino Merge!</strong>Domino taşlarını döndür, zincirleme eşleşmeler yap.</span>
+                        </a>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer" id="support">
+            <p>Yardım mı gerekiyor? <a href="mailto:support@potatojam.com">support@potatojam.com</a></p>
+            <nav aria-label="Yasal bilgiler ve destek">
+                <a href="/press/travel-merge.zip" download>Basın kiti (ZIP, EN)</a>
+                <a href="/policy.html">Gizlilik politikası (EN)</a>
+                <a href="/tou.html">Kullanım koşulları (EN)</a>
+            </nav>
+            <p class="fineprint" lang="en">© Potato Jam</p>
+        </footer>
+    </div>
+</body>
+</html>
