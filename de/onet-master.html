@@ -145,6 +145,7 @@
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://potatojam.com/de/onet-master.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Alle Spiele","item":"https://potatojam.com/de/"},{"@type":"ListItem","position":2,"name":"Onet Master","item":"https://potatojam.com/de/onet-master.html"}]},{"@type":["VideoGame","WebApplication"],"@id":"https://potatojam.com/de/onet-master.html#game","url":"https://potatojam.com/de/onet-master.html","name":"Onet Master","description":"Finde auf Poki die passenden Paare unter Früchten, Süßigkeiten und Edelsteinen.","genre":"Paare verbinden","image":"https://potatojam.com/img/optimized/onet-master-1200.webp","screenshot":{"@type":"ImageObject","contentUrl":"https://potatojam.com/img/guides/onet-master.webp","width":540,"height":960,"caption":"Brauchst du eine dritte Kurve, entferne zuerst ein anderes Paar."},"applicationCategory":"GameApplication","gamePlatform":["Web browser"],"author":{"@type":"Organization","@id":"https://potatojam.com/#studio","name":"Potato Jam"},"sameAs":["https://poki.com/en/g/onet-master"],"potentialAction":{"@type":"PlayAction","target":"https://poki.com/en/g/onet-master"},"browserRequirements":"HTML5"},{"@type":"WebPage","@id":"https://potatojam.com/de/onet-master.html#webpage","url":"https://potatojam.com/de/onet-master.html","name":"Onet Master – Paare mit höchstens zwei Ecken verbinden | Potato Jam","description":"Warum lassen sich zwei gleiche Früchte manchmal nicht verbinden? Verfolge den Weg zwischen den Erdbeeren und spiele Onet Master online auf Poki.","inLanguage":"de","isPartOf":{"@id":"https://potatojam.com/#website"},"mainEntity":{"@id":"https://potatojam.com/de/onet-master.html#game"},"breadcrumb":{"@id":"https://potatojam.com/de/onet-master.html#breadcrumb"}}]}</script>
     <link rel="stylesheet" href="/css/game.css">
+    <link rel="stylesheet" href="/css/walkthroughs.css">
 </head>
 <body>
     <a class="skip-link" href="#how-to-play">Zur Anleitung</a>
@@ -221,6 +222,7 @@
                     <div class="example">
                         <h3>Beispielzug</h3>
                         <p>Gehe von der Erdbeere nach rechts, nach unten und dann nach links. Das sind drei Strecken und nur zwei Kurven.</p>
+                        <p><a href="#walkthrough">Welche Motive kannst du verbinden? <span aria-hidden="true">↓</span></a></p>
                     </div>
                 </div>
                 <figure class="portrait">
@@ -229,6 +231,153 @@
                 </figure>
             </section>
 
+            <section id="walkthrough" class="walkthrough" aria-labelledby="walkthrough-title">
+                <header class="walk-head">
+                    <img src="/img/optimized/icon-onet-master-128.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+                    <div>
+                        <p>Onet Master</p>
+                        <h2 id="walkthrough-title">Welche Motive kannst du verbinden?</h2>
+                    </div>
+                </header>
+                <p class="walk-lead">Verbinde gleiche Motive über einen freien Weg mit höchstens zwei rechtwinkligen Kurven. Hier bleiben die übrigen Steine liegen. Lassen sich die markierten Erdbeeren verbinden?</p>
+                <div class="path-picker" role="group" aria-label="Beispielwege">
+                    <input id="two-turns" type="radio" name="route" checked>
+                    <label for="two-turns">Zwei Ecken</label>
+                    <input id="blocked" type="radio" name="route">
+                    <label for="blocked">Weg versperrt</label>
+                    <input id="three-turns" type="radio" name="route">
+                    <label for="three-turns">Drei Ecken</label>
+                    <div class="walk-panel path-example path-clear">
+                        <div class="path-board" style="--columns: 6" role="img" aria-label="Freier Weg zwischen den Erdbeeren nach rechts, unten und rechts.">
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span class="path-target"><img src="/img/guides/onet-master/strawberry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span></span>
+                    <span class="path-target"><img src="/img/guides/onet-master/strawberry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <svg viewBox="0 0 600 500" aria-hidden="true">
+                        <path d="M150 150H250V350H450" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                        <div>
+                            <p class="walk-label">Gültiges Paar</p>
+                            <h3>Drei Strecken, zwei Ecken</h3>
+                            <p>Wähle die beiden Erdbeeren. Gehe von der oberen ein Feld nach rechts, zwei nach unten und zwei nach rechts. Beide Ecken sind frei.</p>
+                        </div>
+                    </div>
+                    <div class="walk-panel path-example path-blocked">
+                        <div class="path-board" style="--columns: 6" role="img" aria-label="Ein rotes Kreuz markiert den oberen der beiden störenden Äpfel.">
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span class="path-target"><img src="/img/guides/onet-master/strawberry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span class="path-target"><img src="/img/guides/onet-master/strawberry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <svg viewBox="0 0 600 500" aria-hidden="true">
+                        <path d="M150 150H250V250" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+                        <path d="M225 225l50 50m0-50l-50 50" stroke="white" stroke-width="24" stroke-linecap="round"/>
+                        <path d="M225 225l50 50m0-50l-50 50" stroke="currentColor" stroke-width="14" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                        <div>
+                            <p class="walk-label">Noch kein Paar</p>
+                            <h3>Äpfel im Weg</h3>
+                            <p>Verbinde den markierten Apfel mit dem direkt darunter. Jetzt reichen zwei Ecken für die Erdbeeren.</p>
+                        </div>
+                    </div>
+                    <div class="walk-panel path-example path-long">
+                        <div class="path-board" style="--columns: 6" role="img" aria-label="Rechts, unten, rechts und unten erfordert drei Ecken.">
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span class="path-target"><img src="/img/guides/onet-master/strawberry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/apple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span class="path-target"><img src="/img/guides/onet-master/strawberry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/cherry.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pear.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/avocado.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <span><img src="/img/guides/onet-master/pineapple.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></span>
+                    <svg viewBox="0 0 600 500" aria-hidden="true">
+                        <path d="M150 150H250V250H450V350" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                        <div>
+                            <p class="walk-label">Eine Ecke zu viel</p>
+                            <h3>Ein freier Weg reicht nicht immer</h3>
+                            <p>Die gestrichelte Linie knickt dreimal ab. Verbinde erst die Avocados in der mittleren Reihe. Die Erdbeeren erreichst du dann über unten, rechts und wieder unten.</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="walk-note"><strong>Denke rückwärts.</strong> Suche eine freie Reihe oder Spalte, die beide Steine geradeaus erreichen. Verbinde dort beide Enden.</p>
+            </section>
             <section class="related" aria-labelledby="related-title">
                 <h2 id="related-title">Weitere Spiele</h2>
                 <div class="recommendations">

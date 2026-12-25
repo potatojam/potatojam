@@ -46,6 +46,239 @@
   "description": "Finde Paare, kombiniere Desserts oder leg eine Runde Solitär. Spiele auf Poki oder lade ein Spiel auf dein Handy.",
   "games": {
     "travel-merge": {
+      "walkthrough": {
+        "title": "Wie stelle ich Artikel für Bestellungen her?",
+        "intro": "Suche das Bild aus der Bestellung in den Gruppen. Die Zahlen zeigen die Stufen jeder Reihe. Kombiniere zwei gleiche Artikel für die nächste Stufe.",
+        "foodTitle": "Getränke und Sandwiches",
+        "food": "Tippe auf den Korb der Stufe 4 für Gläser, mit denen die Kaltgetränke beginnen. Sobald du Sandwiches freischaltest, kann der Korb der Stufe 5 auch Hotdogs liefern. Zwei Baguettes der Stufe 4 ergeben einen Burger.",
+        "bagsTitle": "Taschen und Schwimmtiere",
+        "bags": "Tippe für Taschen auf das Motorrad der Stufe 4. Zwei Motorräder ergeben ein blaues Auto. Beim Antippen kann es eine gelbe Ente liefern, das erste Schwimmtier. Zwei rot-weiße Rettungsringe ergeben einen Flamingo.",
+        "beachTitle": "Eimer und Sandburgen",
+        "beach": "Tippe auf den roten Schirm mit Ständer auf Stufe 4. Kombiniere die Teile bis zum Eimer mit Schaufel auf Stufe 5. Tippe für Sand auf den Eimer und baue Burgen. Nach dem letzten Einsatz verschwindet er.",
+        "shellsTitle": "Muscheln und Perlenschmuck",
+        "shells": "Halte neben einer Muschel ab Stufe 4 ein Feld frei. Solange sie Ladungen hat, erscheinen von selbst Perlen. Ist das Brett voll, schaffe zuerst Platz.",
+        "fridgeTitle": "Käsekuchen, Eis und Milchshakes",
+        "fridge": "Tippe für Käsekuchen auf den Kühlschrank der Stufe 2. Auf Stufe 4 kann er auch Milch liefern. Kombiniere die Packungen bis zum Krug der Stufe 8. Jedes Tippen gibt Eis oder einen Milchshake. Zuletzt wird der Krug wieder zur Packung der Stufe 5.",
+        "tipTitle": "Zu wenig Platz?",
+        "tip": "Erledige eine Bestellung nach der anderen. Brauchst du einen Burger und ein Baguette, lege ein Baguette zur Seite und mache zwei weitere für den Burger.",
+        "stages": "{name} · Stufen",
+        "chains": {
+          "GA": {
+            "name": "Körbe",
+            "items": [
+              "Geflochtener Boden",
+              "Korb mit Henkel",
+              "Gewellter Rand",
+              "Mit Stoff ausgelegt",
+              "Offen mit rosa Schleife",
+              "Mit Deckel und rosa Schleife",
+              "Mit zwei Flaschen",
+              "Mit Brot und Orangen",
+              "Mit Burger und blauer Rolle"
+            ]
+          },
+          "AA": {
+            "name": "Kaltgetränke",
+            "items": [
+              "Glas",
+              "Glas mit Eis",
+              "Zitronenwasser",
+              "Orangensaft",
+              "Wassermelonensaft",
+              "Erdbeerdrink mit rosa Schirm",
+              "Beerendrink mit Orangenscheibe",
+              "Roter Drink mit lila Blüte",
+              "Orange und Ananas",
+              "Grüner Drink mit Zitrusscheiben",
+              "Kokosdrink",
+              "Wassermelonenschale",
+              "Ananasdrink"
+            ]
+          },
+          "AB": {
+            "name": "Sandwiches",
+            "items": [
+              "Hotdog",
+              "Hotdog mit Senf",
+              "Brötchen mit Salat",
+              "Belegtes Baguette",
+              "Burger",
+              "Burger mit Pommes"
+            ]
+          },
+          "GB": {
+            "name": "Fahrzeuge",
+            "items": [
+              "Tretroller",
+              "Fahrrad",
+              "Motorroller",
+              "Motorrad",
+              "Blaues Auto",
+              "Auto mit Wohnwagen",
+              "Orange-weißer Kleinbus",
+              "Oranges Wohnmobil",
+              "Roter Lieferwagen mit Markise"
+            ]
+          },
+          "BA": {
+            "name": "Taschen",
+            "items": [
+              "Blaues Täschchen",
+              "Zugbeutel",
+              "Blaue Handtasche",
+              "Geldbörse mit Bügel",
+              "Gesteppte Schultertasche",
+              "Schultasche",
+              "Sporttasche",
+              "Reisetasche",
+              "Koffer",
+              "Rollkoffer",
+              "Kofferset"
+            ]
+          },
+          "BB": {
+            "name": "Schwimmhilfen",
+            "items": [
+              "Gelbe Ente",
+              "Gelber Ring",
+              "Rot-weißer Rettungsring",
+              "Flamingo",
+              "Einhorn",
+              "Luftmatratze",
+              "Schwimmliege",
+              "Orange Liege mit Dach",
+              "Rosa Liege mit Dach"
+            ]
+          },
+          "GC": {
+            "name": "Strandzubehör",
+            "items": [
+              "Kaputter Schirm",
+              "Sonnenschirm",
+              "Runder gelber Schirm",
+              "Roter Schirm mit Ständer",
+              "Strandstuhl",
+              "Gestreifter Stuhl",
+              "Klappstuhl mit Lehne",
+              "Gepolsterte Liege",
+              "Liege mit Getränk"
+            ]
+          },
+          "CG": {
+            "name": "Sandeimer",
+            "items": [
+              "Eimerteile",
+              "Roter Eimer",
+              "Mit Henkel",
+              "Mit Sand",
+              "Mit Schaufel"
+            ]
+          },
+          "CA": {
+            "name": "Sandburgen",
+            "items": [
+              "Sandhaufen",
+              "Sandturm",
+              "Türmchen",
+              "Kleine Burg",
+              "Hoher Turm mit Seestern",
+              "Zwei Türme mit Muschel und Seestern",
+              "Drei Türme mit Muscheln und Seestern",
+              "Burg mit blauem Dach",
+              "Palast am Meer"
+            ]
+          },
+          "GD": {
+            "name": "Muscheln",
+            "items": [
+              "Muschelfossil",
+              "Kleine blaue Muschel",
+              "Jakobsmuschel",
+              "Rosa Muschel",
+              "Spiralmuschel",
+              "Rosa Schneckenhaus",
+              "Spitze Muschel",
+              "Stachelmuschel",
+              "Halboffene Auster mit Perle",
+              "Offene Auster mit Perle"
+            ]
+          },
+          "DA": {
+            "name": "Perlen",
+            "items": [
+              "Perle",
+              "Perlenring",
+              "Ohrstecker",
+              "Ohrhänger",
+              "Goldarmband mit drei Perlen",
+              "Perlenschnur",
+              "Mehrere Perlenreihen",
+              "Perlenkette",
+              "Perlenkrone"
+            ]
+          },
+          "GE": {
+            "name": "Kühlschränke",
+            "items": [
+              "Leer mit Spinnennetz",
+              "Lose Tür",
+              "Minikühlschrank",
+              "Minikühlschrank mit blauem Schild",
+              "Mit Gefrierfach",
+              "Doppeltür",
+              "Mit Wasserspender",
+              "Offen",
+              "Gefüllt"
+            ]
+          },
+          "EA": {
+            "name": "Käsekuchen",
+            "items": [
+              "Einfaches Stück",
+              "Schichtstück",
+              "Stück mit Blaubeeren",
+              "Kleiner Blaubeerkuchen",
+              "Blaubeer-Schichttorte",
+              "Ganzer Blaubeerkäsekuchen"
+            ]
+          },
+          "EG": {
+            "name": "Milch",
+            "items": [
+              "Gerissener Beutel",
+              "Dreieckiger Beutel",
+              "Offene Packung",
+              "Packung mit Strohhalm",
+              "Milchkarton",
+              "Milchflasche",
+              "Zwei Flaschen",
+              "Milchkrug"
+            ]
+          },
+          "EB": {
+            "name": "Eis",
+            "items": [
+              "Vanillekugel",
+              "Gestreifte Kugel",
+              "Kugel mit Soße",
+              "Zwei Kugeln",
+              "Kirschbecher",
+              "Beerenbecher"
+            ]
+          },
+          "EC": {
+            "name": "Milchshakes",
+            "items": [
+              "Becher Milch",
+              "Becher mit Strohhalm",
+              "Gestreifter Becher",
+              "Mit Sahne",
+              "Erdbeershake",
+              "Mit Waffeln"
+            ]
+          }
+        }
+      },
       "genre": "Inselpicknick",
       "card": "Kombiniere Snacks und richte die Insel ein.",
       "summary": "Stelle Essen und Strandzubehör für Reisende zusammen. Für jede Lieferung gibt es Münzen.",
@@ -63,6 +296,133 @@
       "description": "Erfülle die Wünsche deiner Inselgäste auf Poki. Sieh dir an, wann dir ein Burger und ein Getränk 60 Münzen und zwei freie Felder bringen."
     },
     "merge-summer": {
+      "walkthrough": {
+        "title": "Rezepte und Kombinationen im Café",
+        "intro": "Suche das Bild aus der Bestellung. Jede Reihe zeigt, wie sich ein Produkt entwickelt. Kombiniere zwei gleiche Produkte für die nächste Stufe.",
+        "stage": "Waffeln · Stufe 4",
+        "question": "Wie viele Waffeln brauche ich?",
+        "recipe": "Aus zwei Bananenwaffeln wird eine rosa Waffel. Mache aus acht einfachen Waffeln vier mit Marmelade, daraus zwei mit Banane und lege beide zusammen.",
+        "extras": "Blumen, Münzen und Tickets",
+        "gifts": "Öffne Geschenke für die Blumenreihe. Münzen und Tickets haben kürzere Reihen.",
+        "tipTitle": "Welche Taste brauche ich?",
+        "tip": "Im normalen Café liefert die Kaffeekanne Waffeln und Kaffee, der Tortenständer Kuchen und Eis und das Sandwich belegte Brote und Cocktails. Beim Spielen schaltest du weitere Zutaten frei.",
+        "stages": "{name} · Stufen",
+        "chains": {
+          "A": {
+            "name": "Waffeln",
+            "items": [
+              "Einfache Waffel",
+              "Mit Marmelade",
+              "Mit Banane",
+              "Mit rosa Creme",
+              "Mit Schokocreme",
+              "Stapel mit Karamell",
+              "Stapel mit Kiwi",
+              "Stapel mit Kiwi und Sahne",
+              "Stapel mit Schokosoße",
+              "Stapel mit Beeren",
+              "Waffelturm mit Eis"
+            ]
+          },
+          "B": {
+            "name": "Kaffee",
+            "items": [
+              "Kaffeebohnen",
+              "Espresso",
+              "Schwarzer Kaffee",
+              "Mit Milch",
+              "Mit Schaum",
+              "Hohes Glas mit gestreiftem Strohhalm",
+              "Mit Sahne und Erdbeeren",
+              "Mit Schokolade"
+            ]
+          },
+          "C": {
+            "name": "Eis",
+            "items": [
+              "Eiswürfel",
+              "Gedrehtes Stieleis",
+              "Vanilleeis am Stiel",
+              "Stieleis mit Schokoglasur",
+              "Eistüte mit Schokosoße",
+              "Tüte mit Beerensoße",
+              "Tüte mit Erdbeere und Waffel",
+              "Tüte mit Streuseln und Lutscher"
+            ]
+          },
+          "D": {
+            "name": "Kuchen",
+            "items": [
+              "Teig",
+              "Keksstapel",
+              "Muffin",
+              "Cupcake mit Creme",
+              "Erdbeerkuchen",
+              "Rote Torte mit Kerze",
+              "Lila Schichttorte",
+              "Rosa Festtagstorte"
+            ]
+          },
+          "E": {
+            "name": "Sandwiches",
+            "items": [
+              "Toast",
+              "Mit Salat",
+              "Mit Tomate",
+              "Mit Käse",
+              "Mit Schinken",
+              "Mit Gurke",
+              "Mit Ei",
+              "Club-Sandwich"
+            ]
+          },
+          "F": {
+            "name": "Cocktails",
+            "items": [
+              "Zitrone",
+              "Limonade",
+              "Orangengetränk",
+              "Zitrusdrink mit dunklen Perlen",
+              "Limette, Kirsche und Schokosoße",
+              "Tropencocktail",
+              "Rosa Cocktail"
+            ]
+          },
+          "M": {
+            "name": "Blumen",
+            "items": [
+              "Samen",
+              "Spross",
+              "Setzling",
+              "Rosa Knospe im eckigen Topf",
+              "Rosa und lila Knospen im runden Topf",
+              "Rosa und gelbe Blumen",
+              "Rosa, gelbe und lila Blumen",
+              "Roter Topf mit gelben Blumen",
+              "Großer bunter Strauß",
+              "Weißer Vogel zwischen Blumen"
+            ]
+          },
+          "K": {
+            "name": "Münzen",
+            "items": [
+              "Eine Münze",
+              "Zwei Münzen",
+              "Drei Münzen",
+              "Vier Münzen",
+              "Münzhaufen"
+            ]
+          },
+          "U": {
+            "name": "Tickets",
+            "items": [
+              "Ticketstücke",
+              "Rotes Ticket",
+              "Lila Videoticket"
+            ]
+          }
+        }
+      },
       "genre": "Desserts im Strandcafé kombinieren",
       "card": "Serviere deinen Gästen Waffeln und Eis.",
       "summary": "Kombiniere Süßspeisen im Sommercafé und schaffe Platz für neue Rezepte.",
@@ -83,6 +443,24 @@
       "description": "Aus zwei Waffeln wird eine neue Leckerei. Finde heraus, welche Bestellung du zuerst servieren kannst, um Platz in deinem Café zu schaffen."
     },
     "king-of-mahjong": {
+      "walkthrough": {
+        "title": "Mehr Sterne pro Paar sammeln",
+        "intro": "Im Kalender erhältst du für ein normales Paar einen Stern pro Feld des Wegs. Zähle beide Juwelen und die leeren Felder. Jede Ecke zählt nur einmal.",
+        "nearScore": "2 Sterne",
+        "nearTitle": "Nebeneinander",
+        "nearAlt": "Zwei benachbarte rote Juwelen in der mittleren Reihe.",
+        "nearText": "Die Juwelen berühren sich. Nur ihre beiden Felder zählen.",
+        "gapScore": "3 Sterne",
+        "gapTitle": "Eine Lücke",
+        "gapAlt": "Ein freies Feld zwischen roten Juwelen.",
+        "gapText": "Die Lücke bringt einen Stern mehr. Achte auf solche Wege, wenn ein Paar daneben Platz schafft.",
+        "longScore": "7 Sterne",
+        "longTitle": "Zwei Ecken",
+        "longAlt": "Von links oben zwei nach rechts, zwei nach unten und zwei nach rechts zum Juwel rechts unten.",
+        "longText": "Gehe vom roten Juwel zwei Felder nach rechts, zwei nach unten und zwei nach rechts. Das sind fünf Leerfelder und zwei Juwelen.",
+        "tipTitle": "Welches Paar zuerst?",
+        "tip": "Öffnet ein nahes Paar einen Durchgang, entferne es zuerst. Suche dann gleiche Juwelen auf gegenüberliegenden Seiten. Im Marathon füllen lange Wege auch die Leiste fürs Extraleben."
+      },
       "genre": "Mahjong mit Edelsteinen",
       "card": "Verbinde gleiche Edelsteine und sammle Sterne.",
       "summary": "Je länger der freie Weg zwischen den Steinen, desto mehr Sterne bekommst du. Probiere die Tagesaufgabe im Kalender oder den Marathon.",
@@ -103,6 +481,18 @@
       "description": "Wie verdienst du mit einem längeren Weg mehr Sterne? Verbinde zwei rote Edelsteine mit höchstens zwei Knicken und probiere das Tagesrätsel aus."
     },
     "market-sort": {
+      "walkthrough": {
+        "title": "Tipps für ein volles Spielfeld",
+        "intro": "Prüfe vor jedem Zug, wie viel Platz eine Gruppe braucht und was dahinter liegt. Diese drei Tricks schaffen Platz.",
+        "kiwiTitle": "Bereite das nächste Paar vor",
+        "kiwi": "Liegen in zwei Kisten vorne Kiwis, schau dahinter. Verschiebe die Kiwi, die einen sofort passenden Artikel freilegt.",
+        "plumTitle": "Zähle die freien Plätze",
+        "plum": "Vor einer Erdbeere liegen zwei Pflaumen. Auf einen freien Platz passt nur eine. Suche eine leere Kiste oder eine mit einer Pflaume vorne und Platz für beide.",
+        "orangeTitle": "Leere eine ganze Kiste",
+        "orange": "Enthalten zwei Viererkisten je zwei Orangen, lege beide Paare zusammen. Eine Kiste ist voll und die andere frei.",
+        "undoTitle": "Verdeckt Rückgängig den Artikel wieder?",
+        "undo": "Nein. Verschiebe bei Sonderaufträgen auf Android die vordere Gruppe. Kommst du nicht weiter, tippe auf Rückgängig. Die Gruppe kehrt zurück, der aufgedeckte Artikel bleibt sichtbar."
+      },
       "genre": "Lebensmittel sortieren",
       "card": "Sortiere jede Obstsorte in eine eigene Kiste.",
       "summary": "Sortiere Waren direkt im Browser auf Poki ohne Installation oder lade das Spiel für Android herunter.",
@@ -123,6 +513,25 @@
       "description": "Spiele auf Poki direkt im Browser oder hol dir die Android-App. Sortiere die Erdbeeren in eine Kiste und halte eine leere für den nächsten Zug frei."
     },
     "bring-me-cakes": {
+      "walkthrough": {
+        "title": "Tipps und Lösungen für Level 1 bis 11",
+        "intro": "Starte das Level in Kapitel 1 von vorn. Wische einmal pro Pfeil und warte, bis Rotkäppchen stehen bleibt. Ist das Feld breiter als hoch, aktiviere {landscape}, um Karten und Pfeile zu drehen.",
+        "landscape": "Querformat",
+        "mobile": "Handy",
+        "level": "Level {n}",
+        "first": "Wische zuerst {dir}",
+        "right": "nach rechts",
+        "up": "nach oben",
+        "left": "nach links",
+        "down": "nach unten",
+        "three": "Drei Züge führen zum Ausgang.",
+        "question": "Nur den ersten Zug sehen?",
+        "help": "Öffne ein Level für den ganzen Weg. Bei Level 6 bis 11 gilt auf der Karte die braune Taste für Normal und die rote mit den Knochen für Schwer.",
+        "regular": "Normal",
+        "hard": "Schwer",
+        "start": "Start",
+        "swipes": "Züge · {n}"
+      },
       "genre": "Märchenlabyrinth",
       "card": "Führe Rotkäppchen an den Wölfen vorbei zur Großmutter.",
       "summary": "Sammle Kuchen im Wald. Das Video zeigt dir die Lösung für Level 1 bis 11.",
@@ -144,6 +553,28 @@
       "description": "Sieh dir im Video an, wie Rotkäppchen alle Kuchen einsammelt. Nutze Bäume als Bremse, um richtig abzubiegen und den Wölfen auszuweichen."
     },
     "onet-master": {
+      "walkthrough": {
+        "title": "Welche Motive kannst du verbinden?",
+        "intro": "Verbinde gleiche Motive über einen freien Weg mit höchstens zwei rechtwinkligen Kurven. Hier bleiben die übrigen Steine liegen. Lassen sich die markierten Erdbeeren verbinden?",
+        "picker": "Beispielwege",
+        "two": "Zwei Ecken",
+        "blocked": "Weg versperrt",
+        "three": "Drei Ecken",
+        "clearLabel": "Gültiges Paar",
+        "clearTitle": "Drei Strecken, zwei Ecken",
+        "clearAlt": "Freier Weg zwischen den Erdbeeren nach rechts, unten und rechts.",
+        "clearText": "Wähle die beiden Erdbeeren. Gehe von der oberen ein Feld nach rechts, zwei nach unten und zwei nach rechts. Beide Ecken sind frei.",
+        "blockedLabel": "Noch kein Paar",
+        "blockedTitle": "Äpfel im Weg",
+        "blockedAlt": "Ein rotes Kreuz markiert den oberen der beiden störenden Äpfel.",
+        "blockedText": "Verbinde den markierten Apfel mit dem direkt darunter. Jetzt reichen zwei Ecken für die Erdbeeren.",
+        "longLabel": "Eine Ecke zu viel",
+        "longTitle": "Ein freier Weg reicht nicht immer",
+        "longAlt": "Rechts, unten, rechts und unten erfordert drei Ecken.",
+        "longText": "Die gestrichelte Linie knickt dreimal ab. Verbinde erst die Avocados in der mittleren Reihe. Die Erdbeeren erreichst du dann über unten, rechts und wieder unten.",
+        "tipTitle": "Denke rückwärts.",
+        "tip": "Suche eine freie Reihe oder Spalte, die beide Steine geradeaus erreichen. Verbinde dort beide Enden."
+      },
       "genre": "Paare verbinden",
       "card": "Verbinde gleiche Bilder mit höchstens zwei Kurven.",
       "summary": "Finde auf Poki die passenden Paare unter Früchten, Süßigkeiten und Edelsteinen.",
@@ -181,6 +612,24 @@
       "description": "Lege gleichfarbige Blöcke Kante an Kante. Ein einziges blaues Quadrat reicht aus, um beide Edelsteine einzusammeln. Finde den richtigen Platz."
     },
     "domino-merge": {
+      "walkthrough": {
+        "title": "So löst du eine Kettenreaktion aus",
+        "intro": "Suche eine Lücke, in der ein Zug zwei Kombinationen auslöst. Stell dir über und unter der Lücke zwischen den blauen Vieren im Bild je eine Fünf vor.",
+        "dropLabel": "Dein Zug",
+        "dropTitle": "Fülle die Lücke",
+        "dropAlt": "Eine Vier zwischen zwei Vieren, darüber und darunter je eine Fünf.",
+        "dropText": "Setze eine Vier zwischen die blauen Vieren. Der markierte Würfel vervollständigt die Dreierreihe für 12 Punkte.",
+        "firstLabel": "Erste Kombination",
+        "firstTitle": "Drei Fünfen",
+        "firstAlt": "Drei Fünfen in einer Spalte, die neue in der Mitte.",
+        "firstText": "Die Vieren werden an der Ablagestelle zu einer Fünf. Die drei Fünfen verschmelzen automatisch für weitere 15 Punkte.",
+        "lastLabel": "Zweite Kombination",
+        "lastTitle": "Eine Sechs bleibt",
+        "lastAlt": "Eine Sechs in der Mitte mit acht freien Feldern ringsum.",
+        "lastText": "Die Sechs bleibt in der Mitte. Du hast 27 Punkte verdient und drei freie Felder mehr als vor dem Zug.",
+        "tipTitle": "Muss es eine Linie sein?",
+        "tip": "Auch ein L zählt. Jeder Würfel muss mit einem anderen der Gruppe eine Seite teilen. Eine gemeinsame Ecke reicht nicht."
+      },
       "genre": "Würfel kombinieren",
       "card": "Drehe Würfelpaare und starte Kettenreaktionen.",
       "summary": "Verbinde gleiche Würfel auf einem 5×5-Feld, um höhere Augenzahlen zu erreichen.",
@@ -258,6 +707,26 @@
       "description": "Verbinde drei gleiche Punkte und lass den Weg zur Mitte frei. So entsteht aus roten Einsen und gelben Zweien in zwei Zügen eine blaue Drei."
     },
     "numbers": {
+      "walkthrough": {
+        "title": "Paare über Lücken und Zeilen hinweg finden",
+        "intro": "Suche gleiche Zahlen oder zwei mit der Summe 10. Räume störende Zahlen zuerst paarweise ab. So leerst du die Zeile in drei Zügen.",
+        "gap": "Lücke",
+        "selected": "{n} ausgewählt",
+        "move": "Zug {n}",
+        "clearTitle": "Mach den Weg frei",
+        "clearText": "Die 3 und die 7 liegen nebeneinander und ergeben 10. Entferne sie, um den Weg zwischen 4 und 6 zu öffnen.",
+        "gapTitle": "Überbrücke die Lücke",
+        "across": "Kreuze markieren freie Felder. Verbinde jetzt die 4 und die 6 über die Lücke hinweg. Zusammen ergeben sie 10.",
+        "equalTitle": "Gleiche Zahlen verbinden",
+        "equal": "Die beiden Achten sind gleich. Verbinde sie, um die Zeile zu leeren.",
+        "otherTitle": "Zwei leicht übersehene Paare",
+        "breakTitle": "Am Zeilenwechsel.",
+        "break": "Lies von links nach rechts. Die 2 am Ende und die 8 am Anfang der nächsten Zeile sind Nachbarn und ergeben 10.",
+        "endsTitle": "An den Enden.",
+        "ends": "Die 7 und die 3 sind die erste und letzte übrige Zahl. Sie passen trotz der Zahlen dazwischen zusammen.",
+        "tipTitle": "Bevor du Zahlen hinzufügst,",
+        "tip": "suche über und unter jeder neuen Lücke nach Paaren. Prüfe auf Android auch die Diagonalen."
+      },
       "genre": "Zahlenpaare",
       "card": "Finde gleiche Zahlen oder Paare mit der Summe zehn.",
       "summary": "Entferne zwei Fünfen oder eine Vier und eine Sechs. Welches Paar macht den nächsten Zug möglich?",
