@@ -48,17 +48,17 @@
     "travel-merge": {
       "walkthrough": {
         "title": "Hogyan készülnek a rendelt tárgyak?",
-        "intro": "Keresd meg a rendelés képét a csoportokban. A számok a sorok szintjeit jelölik. Két egyforma tárgyból lesz a következő.",
+        "intro": "Keresd meg a megrendelt tárgyat az alábbi csoportokban. A számok az egyes tárgyak szintjét jelölik. Ha két egyforma tárgyat egymásra húzol, megkapod a sorban következőt.",
         "foodTitle": "Italok és szendvicsek",
-        "food": "Koppints a 4. szintű kosárra a hideg italok sorát indító poharakért. A szendvicsek feloldása után az 5. szintű kosár hot dogot is adhat. Két 4. szintű hosszú szendvicsből hamburger lesz.",
+        "food": "Koppints a 4. szintű kosárra. Poharakat kapsz, ezekből készíthetsz hideg italokat. Ha már feloldottad a szendvicseket, az 5. szintű kosárból hot dogot is kaphatsz. Két 4. szintű hosszú szendvicsből hamburger lesz.",
         "bagsTitle": "Táskák és strandjátékok",
-        "bags": "A 4. szintű motorra koppintva táskákat kapsz. Két motorból kék autó lesz. Koppints rá, hogy esélyed legyen sárga kacsát kapni, az első strandjátékot. Két piros-fehér mentőövből flamingó lesz.",
+        "bags": "A 4. szintű motorra koppintva táskákat kapsz. Két motorból kék autó lesz. Ha az autóra koppintasz, néha egy sárga kacsát kapsz. Ez az első strandjáték. Két piros-fehér mentőövből flamingó lesz.",
         "beachTitle": "Vödrök és homokvárak",
-        "beach": "Koppints a 4. szintű talpas piros napernyőre. Egyesítsd a részeket az 5. szintű lapátos vödörig. Koppints a vödörre a várakhoz szükséges homokért. Az utolsó használat után eltűnik.",
+        "beach": "A 4. szintű talpas piros napernyőre koppintva vödördarabokat kapsz. Egyesítsd őket, amíg el nem készülsz az 5. szintű lapátos vödörrel. Koppints a vödörre, hogy homokot kapj a várakhoz. Az utolsó használat után a vödör eltűnik.",
         "shellsTitle": "Kagylók és gyöngyékszerek",
         "shells": "Hagyj üresen egy mezőt egy legalább 4. szintű kagyló mellett. Amíg van töltése, magától termel gyöngyöt. Ha tele a tábla, előbb csinálj helyet.",
         "fridgeTitle": "Sajttorta, fagylalt és turmix",
-        "fridge": "A 2. szintű hűtőre koppintva sajttortát kapsz. A 4. szintű tejet is adhat. Egyesítsd a tejesdobozokat a 8. szintű kancsóig. Minden koppintás fagyit vagy turmixot ad. Az utolsó után a kancsó ismét 5. szintű doboz lesz.",
+        "fridge": "A 2. szintű hűtőre koppintva sajttortát kapsz. A 4. szintű hűtőből tejet is kaphatsz. Egyesítsd a tejesdobozokat, amíg el nem készül a 8. szintű kancsó. A kancsóra koppintva mindig fagylaltot vagy turmixot kapsz. Az utolsó koppintás után a kancsó ismét 5. szintű tejesdoboz lesz.",
         "tipTitle": "Kevés a hely?",
         "tip": "Egyszerre egy rendelést készíts. Ha hamburger és hosszú szendvics is kell, tegyél félre egy szendvicset, és készíts még kettőt a hamburgerhez.",
         "stages": "{name} · Szintek",
@@ -207,7 +207,7 @@
             "name": "Gyöngyök",
             "items": [
               "Gyöngy",
-              "Gyűrű",
+              "Gyöngyös gyűrű",
               "Bedugós fülbevaló",
               "Lógós fülbevaló",
               "Arany karkötő három gyönggyel",
@@ -287,12 +287,13 @@
         "Húzz egymásra két egyforma tárgyat. Mielőtt tovább kombinálnád az újat, nézd meg, kéri-e valaki.",
         "Ha minden megvan, add át a rendelést. A tárgyak helye felszabadul."
       ],
-      "question": "Melyik vendégnek van meg mindene?",
+      "question": "Add át a hamburgert, vagy egyesítsd egy másikkal?",
       "example": [
-        "A napszemüveges vendég hamburgere és gyümölcsitala is kész. Add át mindkettőt, így 60 érmét kapsz, és két helyed is felszabadul."
+        "A napszemüveges vendég hamburgere és gyümölcsitala is kész. Add át mindkettőt, így 60 érmét kapsz, és két helyed is felszabadul.",
+        "A bal oldali vendégnek már megvan a flamingós úszógumija, de a táskája még hiányzik. Tedd félre az úszógumit, amíg elkészíted a táskát."
       ],
       "alt": "Zöld pipa jelzi a kész hamburgert és italt a középső rendelésen.",
-      "caption": "A flamingós úszógumit tedd félre a bal oldali vendégnek, amíg elkészül a táskája.",
+      "caption": "A zöld pipák jelzik, mi van már meg. A középső rendelést azonnal átadhatod.",
       "title": "Travel Merge – Piknik és rendelések a szigeten | Potato Jam",
       "description": "Nyisd ki a piknikkosarat, és párosítsd a hozzávalókat. Nézd meg, mikor érdemes átadni a hamburgert és az italt, hogy 60 érmét és két üres mezőt nyerj."
     },
@@ -304,9 +305,9 @@
         "question": "Hány gofri kell?",
         "recipe": "Két banános gofriból egy rózsaszín lesz. Nyolc simából készíts négy lekvárosat, majd két banánosat, és egyesítsd őket.",
         "extras": "Virágok, érmék és jegyek",
-        "gifts": "A virágsorhoz nyiss ki ajándékokat. Az érmék és a jegyek sora rövidebb.",
+        "gifts": "A virágokhoz ajándékokat kell kinyitnod. Az érméket és a jegyeket kevesebb lépésben egyesítheted.",
         "tipTitle": "Melyik gombot válasszam?",
-        "tip": "Az alap kávézóban a kávéskanna gofrit és kávét, a tortatál tortát és fagyit, a szendvics pedig szendvicset és koktélt ad. Játék közben új hozzávalók nyílnak meg.",
+        "tip": "A kávézóban koppints a kávéskannára, ha gofri vagy kávé kell. A tortatálról tortát és fagyit, a szendvics ikonra koppintva pedig szendvicset és koktélt kaphatsz. Ahogy haladsz a játékban, újabb hozzávalók válnak elérhetővé.",
         "stages": "{name} · Szintek",
         "chains": {
           "A": {
@@ -357,7 +358,7 @@
               "Tészta",
               "Kekszhalom",
               "Muffin",
-              "Krémes sütemény",
+              "Krémmel díszített muffin",
               "Epertorta",
               "Piros torta gyertyával",
               "Lila réteges torta",
@@ -435,19 +436,20 @@
         "Húzz egymásra két azonos édességet. Ha elkészült a kért desszert, tedd félre.",
         "Add át a rendelést, és költsd az érméket a növények eltávolítására."
       ],
-      "question": "Hogyan nyithatod meg a felső mezőt?",
+      "question": "Hogyan szabadíthatsz fel hamarabb egy mezőt?",
       "example": [
-        "Most 145 érméd van. A jobb oldali vendég 12 érmét fizet, így már 157 lesz. Ebből megnyithatod a 150 érmés mezőt."
+        "Most 145 érméd van, a felső mező pedig 150 érmébe kerül. Szolgáld ki először a jobb oldali vendéget. Ő 12 érmét fizet, így már 157 érméd lesz, és feloldhatod a felső mezőt.",
+        "A bal oldali mezőt már most feloldhatod 15 érméért. Ha zárolt tárgyat találsz alatta, húzz rá egy ugyanolyat a feloldásához."
       ],
       "alt": "A pult felett 145 érme, jobbra egy kész rendelés, felül egy 150 érmés mező látható.",
-      "caption": "Ha azonnal kell egy üres hely, balra már 15 érméért is kapsz egyet.",
+      "caption": "Hasonlítsd össze a zöld mezőkön látható árakat a pult fölött jelzett érmeszámmal.",
       "title": "Merge Summer – Desszertek a parti kávézóban | Potato Jam",
       "description": "Egyesíts két gofrit, és készíts új édességet. Melyik rendelést érdemes előbb teljesítened, hogy legyen elég érméd még egy mezőre?"
     },
     "king-of-mahjong": {
       "walkthrough": {
         "title": "Több csillag páronként",
-        "intro": "A Calendar módban egy sima pár az út minden mezőjéért egy csillagot ér. Számold bele a két ékkövet és az üres mezőket. A sarkokat csak egyszer számold.",
+        "intro": "A Calendar módban egy egyszerű párosításért annyi csillagot kapsz, ahány mezőn az út áthalad. Számold bele a két drágakövet és a köztük lévő üres mezőket is. A kanyarokat csak egyszer számold.",
         "nearScore": "2 csillag",
         "nearTitle": "Egymás mellett",
         "nearAlt": "Két szomszédos piros ékkő a középső sorban.",
@@ -474,12 +476,13 @@
         "Az út legfeljebb kétszer kanyarodhat derékszögben. Ha egy kő útban van, előbb keresd meg a párját.",
         "Tisztítsd meg a táblát. A Calendar módban naponta új pálya vár, a Marathon módban egymás után jönnek a táblák."
       ],
-      "question": "Merre vezet az út a két piros kő között?",
+      "question": "Hogyan szerezhetsz több csillagot?",
       "example": [
-        "A felső kőtől indulj lefelé, a szabad sorban fordulj balra, majd ismét lefelé. A távoli párhoz is elég két kanyar."
+        "Mielőtt a legközelebbi párt választanád, nézd meg a tábla túlsó oldalát is. A felső piros kőtől indulj lefelé az üres oszlopban, a szabad sorban fordulj balra, majd ismét lefelé.",
+        "Ha több pár közül választhatsz, először két olyan közeli követ vegyél le, amelyekkel egy hosszú sort szabadíthatsz fel. Ezen a soron át gyakran több párt is összeköthetsz sok csillagért."
       ],
       "alt": "Csillagokból álló vonal vezet a jobb felső piros kőtől a bal alsóig.",
-      "caption": "Egy rövid pár eltüntetésével akár egy egész sort megnyithatsz.",
+      "caption": "Az üres középső soron át hosszú utat tehetsz meg mindössze két kanyarral.",
       "title": "King of Mahjong – Kösd össze a köveket több csillagért | Potato Jam",
       "description": "Kösd össze a piros drágaköveket legfeljebb két kanyarral. Tudd meg, miért ér több csillagot a hosszabb út, és próbáld ki a napi feladványt."
     },
@@ -489,12 +492,12 @@
         "intro": "Mozgatás előtt nézd meg, mennyi hely kell a csoportnak, és mit takar. Próbáld ki ezt a három trükköt.",
         "kiwiTitle": "Készítsd elő a következő párt",
         "kiwi": "Ha két doboz elején is kivi van, nézz mögéjük. Azt mozgasd, amelyik mögött rögtön párosítható áru van.",
-        "plumTitle": "Számold meg a helyeket",
+        "plumTitle": "Számold meg a szabad helyeket",
         "plum": "Ha két szilva takar egy epret, egy helyre csak az egyik fér. Keress üres dobozt vagy olyat, amelynek elején szilva van, és mindkettő belefér.",
         "orangeTitle": "Üríts ki egy dobozt",
-        "orange": "Ha két négyszemes dobozban két-két narancs van, tedd őket egy helyre. Az egyik doboz megtelik, a másik kiürül.",
+        "orange": "Ha két dobozban is négy férőhely van, de mindkettőben csak két narancs van, tedd át az egyik párt a másik mellé. Az egyik doboz megtelik, a másikba pedig bármit tehetsz.",
         "undoTitle": "A visszavonás újra elrejti az árut?",
-        "undo": "Nem. Androidon a különleges rendeléseknél mozgasd el az első csoportot. Ha elakadsz, vond vissza a lépést. A csoport visszakerül, de a felfedett áru látható marad."
+        "undo": "Nem. Androidon a különleges rendeléseknél tedd át a legelöl lévő csoportot, hogy lásd, mi van mögötte. Ha elakadsz, vond vissza a lépést. A csoport visszakerül a helyére, de amit felfedtél, látható marad."
       },
       "genre": "Bevásárlós válogatójáték",
       "card": "Válogasd szét az árut a dobozokban!",
@@ -509,7 +512,8 @@
       ],
       "question": "Mikor használd az üres dobozt?",
       "example": [
-        "Tedd a három epret a negyedik mellé. Így marad helyed félretenni a narancsot, ha a mögötte lévő kivire van szükséged."
+        "Tedd a három epret a negyedik mellé. Így az egyik doboz megtelik, az üres pedig szabad marad.",
+        "Tartogasd az üres dobozt arra az esetre, ha többféle gyümölcs van egy sorban. Ha a narancs mögötti kivi kell, tedd át a narancsot az üres dobozba. Helyezd át a kivit, majd keress végleges helyet a narancsnak."
       ],
       "alt": "Három eper kerül egy negyedik mellé, alattuk üres a doboz.",
       "caption": "Mind a négy eper elfér együtt, az alsó doboz szabad marad.",
@@ -523,14 +527,14 @@
         "landscape": "Fekvő tábla",
         "mobile": "Mobil",
         "level": "{n}. pálya",
-        "first": "Először húzd {dir}",
+        "first": "Először húzd az ujjad {dir}",
         "right": "jobbra",
         "up": "felfelé",
         "left": "balra",
         "down": "lefelé",
         "three": "Három lépéssel eléred a kijáratot.",
         "question": "Csak az első lépés érdekel?",
-        "help": "Nyisd le a pályát a teljes útvonalhoz. A 6–11. pályán a térkép barna gombja a normál, a piros, csontokkal díszített gomb a nehéz változatot jelöli.",
+        "help": "Nyisd le az adott pályát, hogy lásd a teljes útvonalat. A 6–11. pályán a normál útvonalat kövesd, ha a térképen a barna gombot választottad. Ha a piros, csontokkal díszített gombot választottad, a nehéz útvonalat kövesd.",
         "regular": "Normál",
         "hard": "Nehéz",
         "start": "Kezdés",
@@ -550,7 +554,8 @@
       ],
       "question": "Mit tegyél, ha mindig túlcsúszol a kanyaron?",
       "example": [
-        "Tervezd meg az utat a süteménytől visszafelé. Keress egy fát, amely éppen a megfelelő sorban állít meg. Mielőtt felrobbantanád, próbálkozz a másik irányból is!"
+        "Tervezd meg az utat a süteménytől visszafelé. Hol kell megállnia Piroskának, hogy onnan egyenesen a süteményhez csúszhasson? Egy fa az ösvény túloldalán épp a megfelelő helyen állíthatja meg.",
+        "Ha mindig túlcsúszol a kanyaron, próbálkozz a másik irányból, mielőtt dinamitot használnál. Lehet, hogy éppen az az akadály segít befordulni, amelyiket fel akartad robbantani."
       ],
       "alt": "Piroska az erdő bal oldalán áll, három farkas között két sütemény várja.",
       "caption": "Keresd meg a felső és a jobb alsó süteményt, majd kövesd az utat vissza Piroskáig.",
@@ -559,7 +564,7 @@
     },
     "onet-master": {
       "walkthrough": {
-        "title": "Melyik tárgyakat kötheted össze?",
+        "title": "Mely tárgyakat kötheted össze?",
         "intro": "Két egyforma tárgyat szabad úton, legfeljebb két derékszögű kanyarral köthetsz össze. Itt a többi lapka helyben marad. Össze tudod kötni a kijelölt epreket?",
         "picker": "Útvonalpéldák",
         "two": "Két kanyar",
@@ -573,9 +578,9 @@
         "blockedTitle": "Almák az útban",
         "blockedAlt": "Piros kereszt jelöli az utat elzáró két alma közül a felsőt.",
         "blockedText": "Párosítsd a megjelölt almát a közvetlenül alatta lévővel. Az epreket most két kanyarral összekötheted.",
-        "longLabel": "Eggyel több kanyar",
+        "longLabel": "Eggyel több kanyar a megengedettnél",
         "longTitle": "A szabad út sem mindig jó",
-        "longAlt": "Jobbra, le, jobbra és le három kanyart jelent.",
+        "longAlt": "Az út jobbra, lefelé, jobbra, majd ismét lefelé vezet. Ez három kanyar.",
         "longText": "A szaggatott vonal háromszor fordul. Párosítsd a középső sor két avokádóját. Az eprek között most lefelé, jobbra és lefelé vezet az út.",
         "tipTitle": "Gondolkodj visszafelé.",
         "tip": "Keress szabad sort vagy oszlopot, amelyet mindkét lapka egyenesen elér. Ott kösd össze a két véget."
@@ -588,12 +593,13 @@
         "Az összekötő vonal nem mehet át másik lapkán, és legfeljebb kétszer fordulhat.",
         "Távolíts el minden párt. Egyes pályákon a lapkák elmozdulnak, ezért figyeld az új réseket."
       ],
-      "question": "Miért jó pár a két eper?",
+      "question": "Miért nem tudom összekötni a lapkákat?",
       "example": [
-        "A felső epertől jobbra, lefelé, majd balra vezet az út. Ez három egyenes szakasz, de csak két kanyar."
+        "A felső epertől jobbra, lefelé, majd balra vezet az út. Ez három egyenes szakasz, de csak két kanyar.",
+        "Ha a legrövidebb szabad út is háromszor kanyarodik, előbb vegyél le egy útban lévő párt. Kérj tippet, ha nem veszed észre, melyik két lapkát kötheted össze."
       ],
       "alt": "Sárga vonal köti össze a két epret a gyümölcsös táblán.",
-      "caption": "A sárga vonal mindkét kanyarja üres mezőre esik.",
+      "caption": "Kövesd a sárga vonalat a felső epertől. Mindkét kanyar üres mezőre esik.",
       "title": "Onet Master – Párosítás legfeljebb két kanyarral | Potato Jam",
       "description": "Miért nem lehet néha összekötni két egyforma lapkát? Kövesd az eprek közötti útvonalat, számold meg a kanyarokat, majd játssz a Pokin."
     },
@@ -625,9 +631,9 @@
         "dropLabel": "Te lépsz",
         "dropTitle": "Töltsd ki a rést",
         "dropAlt": "Négyes két négyes között, alul és felül egy-egy ötössel.",
-        "dropText": "Tegyél egy négyest a két kék közé. A kijelölt kockával három négyes áll sorba 12 pontért.",
+        "dropText": "Tegyél egy négyest a két kék négyes közé. A kiemelt kockával együtt már három négyes van egy sorban, amiért 12 pontot kapsz.",
         "firstLabel": "Első egyesítés",
-        "firstTitle": "Sorakozó ötösök",
+        "firstTitle": "Három ötös egy oszlopban",
         "firstAlt": "Három ötös egy oszlopban, középen az újjal.",
         "firstText": "A letett kocka helyén ötös keletkezik. A három ötös magától egyesül további 15 pontért.",
         "lastLabel": "Második egyesítés",
@@ -648,9 +654,10 @@
         "Legalább három szomszédos, azonos értékű kockából egyetlen, eggyel nagyobb értékű kocka lesz.",
         "Építs új csoportot köré. Három bónuszkocka a környező mezőket is megtisztítja."
       ],
-      "question": "Hogyan lesz egy négyesből hatos?",
+      "question": "Hová tedd a kockát?",
       "example": [
-        "Tedd a kék négyest a másik kettő közé. A helyén ötös jelenik meg. Ha fölötte és alatta is lenne egy ötös, rögtön hatost kapnál."
+        "Tedd a képen látható kék négyest a másik két négyes közé. A három négyesből egy ötös lesz középen. Fölötte és alatta üres a mező, így ezzel véget ér a lépés.",
+        "Koppints kétszer a dominóra, hogy a két kocka helyet cseréljen. Így ugyanazt a két mezőt foglalod el, de te döntöd el, melyik kocka kerüljön a résbe."
       ],
       "alt": "Egy kék négyes éppen a középső sor két négyese közé kerül.",
       "caption": "A középső mező mindkét kék kockával szomszédos.",
@@ -728,7 +735,7 @@
         "across": "A keresztek üres mezőket jelölnek. Most már összekötheted a 4-et és a 6-ot, mert az összegük 10.",
         "equalTitle": "Párosíts egyforma számokat",
         "equal": "A két nyolcas egyforma. Párosítsd őket, hogy kiürüljön a sor.",
-        "otherTitle": "Két könnyen elnézhető pár",
+        "otherTitle": "Két pár, amelyet könnyű kihagyni",
         "breakTitle": "Sorváltásnál.",
         "break": "Haladj balról jobbra. A sorvégi 2 és a következő sor elején álló 8 szomszédok, összegük 10.",
         "endsTitle": "A tábla végein.",
@@ -747,9 +754,10 @@
         "Ha nincs köztük másik szám, az üres mezőkön át is párosíthatod őket.",
         "Ürítsd ki a táblát. Androidon, ha elfogytak a párok, újra hozzáadhatod a megmaradt számokat."
       ],
-      "question": "A két átlós kettes is pár?",
+      "question": "Átlósan is párosíthatod a számokat?",
       "example": [
-        "Androidon igen. A két ötös egymás alatt és a négyes a hatos mellett is jó pár. Androidon és a Pokin egy sor utolsó számát a következő sor első számával is összevetheted."
+        "Androidon igen. A sárgával kiemelt két kettes a sarkánál ér össze. Ugyanezen a táblán két ötös is van egymás alatt, egy négyes mellett pedig egy hatos. Mindhárom párt leveheted.",
+        "Androidon és a Pokin is szomszédnak számít a sor utolsó száma és a következő sor első száma. Még a táblán maradt legelső és legutolsó számot is párosíthatod, ha egyformák vagy az összegük 10."
       ],
       "alt": "Kék keret jelöli a négyest és a hatost, a két ötöst és a két átlós kettest.",
       "caption": "A két ötös mindkét feltételt teljesíti. Egyformák, és az összegük tíz.",
