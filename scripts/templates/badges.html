@@ -2,7 +2,7 @@
 {% set label = {'poki-light': ui.poki, 'google-play': ui.google, 'app-store': ui.apple}[key] %}
 {% set width = {'poki-light': 136, 'app-store': 120, 'google-play': 135}[key] %}
 {% set localized_play = key == 'google-play' and lang != 'en' %}
-{% set local_apple = key == 'app-store' and lang not in ('en', 'be', 'uk') %}
+{% set local_apple = key == 'app-store' and lang not in ('en', 'be', 'hi', 'uk') %}
 {% set framed = key != 'poki-light' and not localized_play %}
 <a class="store-link" href="{{ url }}" aria-label="{{ label }} — {{ name }}{% if publisher %}{{ ' by ' if lang == 'en' else ' · ' }}{{ publisher }}{% endif %}">
 {% if framed %}
