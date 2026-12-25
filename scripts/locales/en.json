@@ -248,7 +248,26 @@
       "caption": "Check both rank and color when choosing between the two fours.",
       "title": "Classic Solitaire Klondike – No Ads on Mobile | Potato Jam",
       "description": "Get Classic Solitaire Klondike for Android or iPhone. Play offline without ads, choose one or three cards per draw and learn the rules from a sample deal.",
-      "teaser": "Play offline in a small, ad-free mobile app."
+      "teaser": "Play offline in a small, ad-free mobile app.",
+      "tips": {
+        "heading": "Klondike tips and playing options",
+        "eight": {
+          "question": "Can the eight go on the nine?",
+          "answer": "No. The eight of diamonds and the nine of hearts are both red. If moving the three reveals a black nine, put the eight on it to free the first column."
+        },
+        "king": {
+          "question": "Which king should fill the gap?",
+          "answer": "Either king fits. Try the king of spades from the fifth column first. Moving it uncovers a hidden card and leaves the king of diamonds available for another empty column."
+        },
+        "draw": {
+          "question": "Should I draw one card or three?",
+          "answer": "Start with one to see each card in turn. For a challenge, draw three at a time. You can play only the top card. After moving it, check the card underneath before drawing again."
+        },
+        "mobile": {
+          "question": "Can I play offline for free without ads?",
+          "answer": "Yes. The free app for Android and iPhone takes up little space. Once installed, both draw modes work offline without ads. If you have internet access, you can also play Solitaire Klondike 2.0 on Poki in your browser."
+        }
+      }
     },
     "color-merge-lines": {
       "genre": "Color puzzle",

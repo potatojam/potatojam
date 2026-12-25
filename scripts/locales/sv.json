@@ -218,7 +218,27 @@
       "alt": "Ruter tre i tredje kolumnen och två synliga fyror.",
       "caption": "Försök vända upp ett dolt kort innan du drar ett nytt.",
       "title": "Classic Solitaire Klondike – Reklamfri Harpan offline | Potato Jam",
-      "description": "Lägg Harpan gratis på Android och iPhone. Appen tar lite plats och fungerar utan internet. Lär dig reglerna och välj ett eller tre kort i taget."
+      "description": "Lägg Harpan gratis på Android och iPhone. Appen tar lite plats och fungerar utan internet. Lär dig reglerna och välj ett eller tre kort i taget.",
+      "question": "Vilken fyra passar ruter tre på?",
+      "tips": {
+        "heading": "Tips och spelval för Harpan",
+        "eight": {
+          "question": "Kan jag lägga åttan på nian?",
+          "answer": "Ruter åtta och hjärter nio på bilden är båda röda. Om det dyker upp en svart nia under trean kan du lägga åttan på den. Då blir den första kolumnen tom."
+        },
+        "king": {
+          "question": "Vilken kung ska jag flytta till den tomma kolumnen?",
+          "answer": "Prova med spader kung från den femte kolumnen. Då kan du vända upp kortet under. Ruter kung från högen passar också, men då ligger kortet i femte kolumnen kvar med baksidan uppåt."
+        },
+        "draw": {
+          "question": "Ska jag vända ett eller tre kort i taget?",
+          "answer": "Börja med ett kort i taget för att se alla kort i tur och ordning. Vänder du tre kan du bara spela det översta. När du har flyttat det, titta på kortet under innan du drar fler."
+        },
+        "mobile": {
+          "question": "Kan jag spela gratis utan internet och reklam?",
+          "answer": "Ja. Appen för Android och iPhone tar lite plats. Efter installationen fungerar båda varianterna offline utan reklam. Med internet kan du spela Solitaire Klondike 2.0 på Poki direkt i webbläsaren utan att installera något."
+        }
+      }
     },
     "color-merge-lines": {
       "genre": "Slå ihop färgprickar",

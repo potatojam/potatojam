@@ -218,7 +218,27 @@
       "alt": "Três de ouros na terceira coluna e dois quatros à vista.",
       "caption": "Tente revelar uma carta antes de comprar outra.",
       "title": "Classic Solitaire Klondike – Paciência sem anúncios | Potato Jam",
-      "description": "Jogue Paciência grátis no Android ou iPhone com um app leve. Aprenda as regras e escolha entre virar uma ou três cartas por vez."
+      "description": "Jogue Paciência grátis no Android ou iPhone com um app leve. Aprenda as regras e escolha entre virar uma ou três cartas por vez.",
+      "question": "Em qual quatro posso colocar o três de ouros?",
+      "tips": {
+        "heading": "Dicas e opções de jogo para Paciência",
+        "eight": {
+          "question": "Posso colocar o oito sobre o nove?",
+          "answer": "O oito de ouros e o nove de copas da imagem são vermelhos. Se aparecer um nove preto quando você mover o três, coloque o oito sobre ele para liberar a primeira coluna."
+        },
+        "king": {
+          "question": "Qual rei devo levar para a coluna vazia?",
+          "answer": "Experimente mover o rei de espadas da quinta coluna. Você poderá virar a carta que estava embaixo dele. O rei de ouros do descarte também cabe, mas deixa essa carta escondida."
+        },
+        "draw": {
+          "question": "É melhor virar uma ou três cartas?",
+          "answer": "Comece virando uma por vez para ver todas as cartas na ordem. Ao virar três, você só pode jogar a de cima. Depois de movê-la, confira a carta de baixo antes de comprar mais."
+        },
+        "mobile": {
+          "question": "Posso jogar de graça, sem internet e sem anúncios?",
+          "answer": "Sim. O app para Android e iPhone ocupa pouco espaço. Depois de instalado, permite virar uma ou três cartas offline e sem anúncios. Com internet, você também pode jogar Solitaire Klondike 2.0 no Poki pelo navegador, sem instalar nada."
+        }
+      }
     },
     "color-merge-lines": {
       "genre": "Fusão de pontos coloridos",

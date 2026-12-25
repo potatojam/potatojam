@@ -227,7 +227,26 @@
       "alt": "İkinci sütunda maça dörtlüsü, üçüncüde karo üçlüsü, altıncıda bir dörtlü daha var.",
       "caption": "Mobilde desteden birer veya üçer kart çekmeyi seçebilirsin.",
       "title": "Classic Solitaire Klondike – Reklamsız solitaire | Potato Jam",
-      "description": "Android ve iPhone’da az yer kaplayan ücretsiz uygulamayla reklamsız oyna. Kartları dizmeyi öğren, her seferinde bir ya da üç kart açmayı seç."
+      "description": "Android ve iPhone’da az yer kaplayan ücretsiz uygulamayla reklamsız oyna. Kartları dizmeyi öğren, her seferinde bir ya da üç kart açmayı seç.",
+      "tips": {
+        "heading": "Klondike ipuçları ve oyun seçenekleri",
+        "eight": {
+          "question": "Sekizliyi dokuzlunun üzerine koyabilir miyim?",
+          "answer": "Resimdeki karo sekizli ve kupa dokuzlu kırmızı olduğu için üst üste gelemez. Üçlüyü taşıyınca siyah bir dokuzlu açılırsa sekizliyi onun üzerine koy. Böylece ilk sütun boşalır."
+        },
+        "king": {
+          "question": "Boş sütuna hangi papazı taşımalıyım?",
+          "answer": "Beşinci sütundaki maça papazını taşırsan altındaki kapalı kartı açabilirsin. Desteden çıkan karo papazı da boş sütuna uyar ama beşinci sütundaki kart kapalı kalır."
+        },
+        "draw": {
+          "question": "Bir kart mı çekeyim, üç kart mı?",
+          "answer": "Her kartı sırayla görmek için önce birer kart çek. Üçer kart çektiğinde yalnızca en üsttekini oynayabilirsin. Onu taşıdıktan sonra tekrar kart çekmeden önce altındaki karta bak."
+        },
+        "mobile": {
+          "question": "İnternetsiz ve reklamsız oynamak ücretsiz mi?",
+          "answer": "Evet. Android ve iPhone uygulaması az yer kaplar. Kurulumdan sonra her iki kart çekme seçeneği de internet ve reklam olmadan çalışır. İnternetin varsa Solitaire Klondike 2.0’ı Poki’de indirmeden tarayıcında oynayabilirsin."
+        }
+      }
     },
     "color-merge-lines": {
       "genre": "Renkli sayı bulmacası",

@@ -218,7 +218,27 @@
       "alt": "Die Karo-Drei in der dritten Spalte und zwei offene Vieren.",
       "caption": "Versuche vor dem Nachziehen eine Karte aufzudecken.",
       "title": "Classic Solitaire Klondike – Solitär ohne Werbung | Potato Jam",
-      "description": "Spiele kostenlos und offline auf Android und iPhone. Wähle in der kleinen App, ob du eine oder drei Karten aufdeckst. Eine Beispielpartie zeigt die Regeln."
+      "description": "Spiele kostenlos und offline auf Android und iPhone. Wähle in der kleinen App, ob du eine oder drei Karten aufdeckst. Eine Beispielpartie zeigt die Regeln.",
+      "question": "Auf welche Vier passt die Karo-Drei?",
+      "tips": {
+        "heading": "Tipps und Spielvarianten für Klondike",
+        "eight": {
+          "question": "Passt die Acht auf die Neun?",
+          "answer": "Die Karo-Acht und die Herz-Neun im Bild sind beide rot. Deckst du unter der Drei eine schwarze Neun auf, kannst du die Acht darauflegen. So wird die erste Spalte frei."
+        },
+        "king": {
+          "question": "Welchen König soll ich in die Lücke legen?",
+          "answer": "Nimm den Pik-König aus der fünften Spalte. Dann kannst du die Karte darunter aufdecken. Der Karo-König vom Ablagestapel passt auch, lässt diese Karte aber verdeckt."
+        },
+        "draw": {
+          "question": "Eine oder drei Karten ziehen?",
+          "answer": "Mit einer Karte siehst du jede Karte einzeln. Für mehr Herausforderung ziehst du drei. Nur die oberste ist spielbar. Prüfe nach dem Ablegen die nächste Karte, bevor du erneut ziehst."
+        },
+        "mobile": {
+          "question": "Kann ich kostenlos und ohne Werbung offline spielen?",
+          "answer": "Ja. Die kleine App für Android und iPhone funktioniert nach der Installation in beiden Varianten offline und ohne Werbung. Mit Internetzugang kannst du Solitaire Klondike 2.0 auf Poki direkt im Browser spielen."
+        }
+      }
     },
     "color-merge-lines": {
       "genre": "Farbpunkte verbinden",

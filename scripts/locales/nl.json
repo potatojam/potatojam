@@ -218,7 +218,27 @@
       "alt": "Ruiten drie in de derde kolom en twee open vieren.",
       "caption": "Probeer eerst een dichte kaart vrij te spelen.",
       "title": "Classic Solitaire Klondike – Reclamevrij patience spelen | Potato Jam",
-      "description": "Speel zonder reclame op Android en iPhone met een kleine app. Leer hoe je de kaarten neerlegt en kies of je één of drie kaarten tegelijk omdraait."
+      "description": "Speel zonder reclame op Android en iPhone met een kleine app. Leer hoe je de kaarten neerlegt en kies of je één of drie kaarten tegelijk omdraait.",
+      "question": "Op welke vier past ruiten drie?",
+      "tips": {
+        "heading": "Tips en spelopties voor Klondike",
+        "eight": {
+          "question": "Mag de acht op de negen?",
+          "answer": "De ruiten acht en de harten negen op de afbeelding zijn allebei rood. Komt er onder de drie een zwarte negen tevoorschijn? Leg de acht daarop om de eerste kolom vrij te maken."
+        },
+        "king": {
+          "question": "Welke koning leg ik in de lege kolom?",
+          "answer": "Probeer de schoppen koning uit de vijfde kolom. Dan kun je de kaart eronder omdraaien. De ruiten koning van de aflegstapel past ook, maar dan blijft die kaart gedekt."
+        },
+        "draw": {
+          "question": "Eén of drie kaarten omdraaien?",
+          "answer": "Begin met één kaart tegelijk om alle kaarten op volgorde te zien. Draai je er drie om, dan kun je alleen de bovenste spelen. Kijk na die zet eerst of je de volgende kaart kunt gebruiken."
+        },
+        "mobile": {
+          "question": "Kan ik gratis offline spelen zonder reclame?",
+          "answer": "Ja. De app voor Android en iPhone neemt weinig ruimte in. Na installatie werken beide varianten offline en zonder reclame. Met internet kun je Solitaire Klondike 2.0 op Poki in je browser spelen zonder iets te installeren."
+        }
+      }
     },
     "color-merge-lines": {
       "genre": "Kleurstippen samenvoegen",

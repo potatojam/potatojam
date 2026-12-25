@@ -218,7 +218,27 @@
       "alt": "Un tres de diamantes en la tercera columna y dos cuatros a la vista.",
       "caption": "Intenta descubrir una carta antes de robar otra.",
       "title": "Classic Solitaire Klondike – Solitario sin anuncios | Potato Jam",
-      "description": "Juega gratis en Android y iPhone con una aplicación ligera. Aprende a ordenar las cartas y elige entre robar una o tres en cada turno."
+      "description": "Juega gratis en Android y iPhone con una aplicación ligera. Aprende a ordenar las cartas y elige entre robar una o tres en cada turno.",
+      "question": "¿Sobre qué cuatro va el tres de diamantes?",
+      "tips": {
+        "heading": "Consejos y opciones del solitario Klondike",
+        "eight": {
+          "question": "¿Puedo poner el ocho sobre el nueve?",
+          "answer": "El ocho de diamantes y el nueve de corazones de la imagen son rojos. Si al mover el tres descubres un nueve negro, coloca el ocho encima. Así vacías la primera columna."
+        },
+        "king": {
+          "question": "¿Qué rey conviene mover a la columna vacía?",
+          "answer": "Prueba con el rey de picas de la quinta columna. Así podrás dar la vuelta a la carta que esconde. El rey de diamantes del descarte también cabe, pero deja esa carta tapada."
+        },
+        "draw": {
+          "question": "¿Robo una carta o tres?",
+          "answer": "Empieza con una para ver todas las cartas por orden. Si robas tres, solo puedes jugar la de arriba. Cuando la muevas, comprueba si te sirve la que hay debajo antes de volver a robar."
+        },
+        "mobile": {
+          "question": "¿Puedo jugar gratis sin conexión y sin anuncios?",
+          "answer": "Sí. La aplicación para Android y iPhone ocupa poco espacio. Una vez instalada, las dos opciones de robo funcionan sin conexión y sin anuncios. Con internet puedes jugar a Solitaire Klondike 2.0 en Poki desde el navegador sin instalar nada."
+        }
+      }
     },
     "color-merge-lines": {
       "genre": "Combinar puntos de colores",

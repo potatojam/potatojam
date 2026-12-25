@@ -218,7 +218,27 @@
       "alt": "Le trois de carreau dans la troisième colonne et deux quatre visibles.",
       "caption": "Essayez de révéler une carte avant de piocher.",
       "title": "Classic Solitaire Klondike – Solitaire sans publicité | Potato Jam",
-      "description": "Jouez gratuitement sur Android ou iPhone avec une appli légère, sans publicité. Découvrez les règles du Klondike et la pioche à une ou trois cartes."
+      "description": "Jouez gratuitement sur Android ou iPhone avec une appli légère, sans publicité. Découvrez les règles du Klondike et la pioche à une ou trois cartes.",
+      "question": "Sur quel quatre poser le trois de carreau ?",
+      "tips": {
+        "heading": "Astuces et options du solitaire Klondike",
+        "eight": {
+          "question": "Le huit peut-il aller sur le neuf ?",
+          "answer": "Le huit de carreau et le neuf de cœur de l’image sont tous les deux rouges. Si vous découvrez un neuf noir sous le trois, posez le huit dessus pour libérer la première colonne."
+        },
+        "king": {
+          "question": "Quel roi placer dans la colonne vide ?",
+          "answer": "Essayez le roi de pique de la cinquième colonne. Vous pourrez alors retourner la carte du dessous. Le roi de carreau de la défausse convient aussi, mais cette carte restera cachée."
+        },
+        "draw": {
+          "question": "Faut-il piocher une ou trois cartes ?",
+          "answer": "Commencez par une carte pour les voir toutes dans l’ordre. Si vous en piochez trois, seule celle du dessus est jouable. Après l’avoir déplacée, regardez la suivante avant de piocher à nouveau."
+        },
+        "mobile": {
+          "question": "Peut-on jouer gratuitement hors ligne et sans publicité ?",
+          "answer": "Oui. L’application pour Android et iPhone prend peu de place. Une fois installée, elle permet de jouer avec les deux types de pioche hors ligne et sans publicité. Avec une connexion, jouez à Solitaire Klondike 2.0 sur Poki dans votre navigateur, sans installation."
+        }
+      }
     },
     "color-merge-lines": {
       "genre": "Fusion de points colorés",

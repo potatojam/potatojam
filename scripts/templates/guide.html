@@ -82,6 +82,26 @@
                 </figure>
             </section>
 
+{% if slug == 'solitaire-klondike' %}
+            <section class="klondike" aria-labelledby="klondike-tips">
+                <h2 id="klondike-tips">{{ text.tips.heading }}</h2>
+                <div class="klondike-grid">
+{% for key, cards in [('eight', ['8♦', '9♥']), ('king', ['K♠', 'K♦']), ('draw', []), ('mobile', [])] %}
+                    <div{% if cards %} class="klondike-deal"{% endif %}>
+{% if cards %}
+                        <div class="klondike-cards" aria-hidden="true">
+{% for card in cards %}
+                            <span{% if '♠' in card %} class="spade"{% endif %}>{{ card }}</span>
+{% endfor %}
+                        </div>
+{% endif %}
+                        <h3>{{ text.tips[key].question }}</h3>
+                        <p>{{ text.tips[key].answer }}</p>
+                    </div>
+{% endfor %}
+                </div>
+            </section>
+{% endif %}
             <section class="related" aria-labelledby="related-title">
                 <h2 id="related-title">{{ ui.more }}</h2>
                 <div class="recommendations">

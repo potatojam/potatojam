@@ -218,7 +218,27 @@
       "alt": "Il tre di quadri nella terza colonna e due quattro scoperti.",
       "caption": "Prova a scoprire una carta prima di pescare.",
       "title": "Classic Solitaire Klondike – Solitario senza pubblicità | Potato Jam",
-      "description": "Gioca gratis su Android e iPhone con un’app leggera e senza pubblicità. Impara le regole del Klondike e scegli se pescare una o tre carte alla volta."
+      "description": "Gioca gratis su Android e iPhone con un’app leggera e senza pubblicità. Impara le regole del Klondike e scegli se pescare una o tre carte alla volta.",
+      "question": "Su quale quattro va il tre di quadri?",
+      "tips": {
+        "heading": "Consigli e opzioni per il solitario Klondike",
+        "eight": {
+          "question": "Posso mettere l’otto sul nove?",
+          "answer": "Nell’immagine l’otto di quadri e il nove di cuori sono entrambi rossi. Se spostando il tre scopri un nove nero, mettici sopra l’otto. Così liberi la prima colonna."
+        },
+        "king": {
+          "question": "Quale re conviene spostare nella colonna vuota?",
+          "answer": "Prova con il re di picche della quinta colonna. Potrai girare la carta che nasconde. Anche il re di quadri degli scarti va bene, ma lascia coperta la carta nella quinta colonna."
+        },
+        "draw": {
+          "question": "Meglio pescare una o tre carte?",
+          "answer": "Inizia con una carta alla volta per vederle tutte in ordine. Se ne peschi tre, puoi giocare solo quella in cima. Dopo averla spostata, guarda la carta sotto prima di pescare di nuovo."
+        },
+        "mobile": {
+          "question": "Posso giocare gratis, offline e senza pubblicità?",
+          "answer": "Sì. L’app per Android e iPhone occupa poco spazio. Una volta installata, puoi pescare una o tre carte senza connessione e senza pubblicità. Con una connessione a internet puoi giocare a Solitaire Klondike 2.0 su Poki dal browser senza installare nulla."
+        }
+      }
     },
     "color-merge-lines": {
       "genre": "Punti colorati da unire",

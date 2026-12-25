@@ -218,7 +218,27 @@
       "alt": "Quân 3 rô ở cột thứ ba và hai quân 4 đang mở.",
       "caption": "Thử lật một lá bài úp trước khi rút thêm.",
       "title": "Classic Solitaire Klondike – Xếp bài không quảng cáo | Potato Jam",
-      "description": "Chơi miễn phí trên Android và iPhone với ứng dụng nhẹ, không cần mạng. Tìm hiểu luật xếp bài và cách chọn rút một hoặc ba lá mỗi lượt."
+      "description": "Chơi miễn phí trên Android và iPhone với ứng dụng nhẹ, không cần mạng. Tìm hiểu luật xếp bài và cách chọn rút một hoặc ba lá mỗi lượt.",
+      "question": "Nên đặt quân 3 rô lên quân 4 nào?",
+      "tips": {
+        "heading": "Mẹo chơi và cách rút bài trong Klondike",
+        "eight": {
+          "question": "Có thể đặt quân 8 lên quân 9 không?",
+          "answer": "Quân 8 rô và 9 cơ trong hình đều màu đỏ nên không thể xếp chồng lên nhau. Nếu lật được quân 9 đen sau khi chuyển quân 3 đi, hãy đặt quân 8 lên đó để làm trống cột đầu tiên."
+        },
+        "king": {
+          "question": "Nên chuyển quân K nào vào cột trống?",
+          "answer": "Hãy thử chuyển quân K bích ở cột thứ năm. Bạn sẽ lật được lá bài úp bên dưới. Quân K rô vừa rút cũng có thể vào cột trống, nhưng lá bài ở cột thứ năm sẽ vẫn bị che."
+        },
+        "draw": {
+          "question": "Nên rút một hay ba lá mỗi lượt?",
+          "answer": "Hãy bắt đầu bằng cách rút từng lá để xem lần lượt tất cả các lá bài. Nếu rút ba lá, bạn chỉ có thể chơi lá trên cùng. Sau khi chuyển lá đó đi, hãy xem lá bên dưới trước khi rút tiếp."
+        },
+        "mobile": {
+          "question": "Có thể chơi miễn phí, không cần mạng và không có quảng cáo không?",
+          "answer": "Có. Ứng dụng cho Android và iPhone chiếm ít dung lượng. Sau khi cài đặt, bạn có thể chơi cả hai kiểu rút bài mà không cần mạng và không có quảng cáo. Khi có mạng, bạn có thể chơi Solitaire Klondike 2.0 trên Poki bằng trình duyệt mà không cần cài đặt."
+        }
+      }
     },
     "color-merge-lines": {
       "genre": "Ghép chấm màu",

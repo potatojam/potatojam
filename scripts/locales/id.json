@@ -219,7 +219,27 @@
       "alt": "Tiga wajik di kolom ketiga dan dua kartu empat yang terbuka.",
       "caption": "Coba buka kartu tertutup sebelum mengambil kartu baru.",
       "title": "Classic Solitaire Klondike – Solitaire tanpa iklan | Potato Jam",
-      "description": "Main gratis tanpa internet di Android dan iPhone dengan aplikasi ringan. Pelajari cara menyusun kartu dan pilih untuk membuka satu atau tiga kartu sekaligus."
+      "description": "Main gratis tanpa internet di Android dan iPhone dengan aplikasi ringan. Pelajari cara menyusun kartu dan pilih untuk membuka satu atau tiga kartu sekaligus.",
+      "question": "Kartu empat mana yang cocok untuk tiga wajik?",
+      "tips": {
+        "heading": "Kiat dan pilihan bermain Klondike",
+        "eight": {
+          "question": "Bolehkah angka delapan ditaruh di atas sembilan?",
+          "answer": "Delapan wajik dan sembilan hati di gambar sama-sama merah. Jika muncul sembilan hitam setelah kartu tiga dipindahkan, taruh delapan di atasnya untuk mengosongkan kolom pertama."
+        },
+        "king": {
+          "question": "Raja mana yang sebaiknya mengisi kolom kosong?",
+          "answer": "Coba pindahkan raja sekop dari kolom kelima. Kartu di bawahnya bisa dibuka. Raja wajik dari tumpukan buangan juga bisa mengisi kolom kosong, tetapi kartu di kolom kelima akan tetap tertutup."
+        },
+        "draw": {
+          "question": "Buka satu atau tiga kartu sekaligus?",
+          "answer": "Mulailah dengan satu kartu agar semua kartu terlihat secara berurutan. Jika membuka tiga kartu, hanya kartu teratas yang bisa dimainkan. Setelah memindahkannya, periksa kartu di bawahnya sebelum mengambil kartu lagi."
+        },
+        "mobile": {
+          "question": "Bisakah saya bermain gratis tanpa internet dan iklan?",
+          "answer": "Bisa. Aplikasi untuk Android dan iPhone hanya membutuhkan sedikit ruang. Setelah dipasang, kedua pilihan permainan bisa digunakan tanpa internet dan iklan. Jika terhubung ke internet, mainkan Solitaire Klondike 2.0 langsung di Poki lewat peramban tanpa perlu mengunduh aplikasi."
+        }
+      }
     },
     "color-merge-lines": {
       "genre": "Gabungkan titik warna",

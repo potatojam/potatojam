@@ -218,7 +218,27 @@
       "alt": "Trójka karo w trzeciej kolumnie i dwie odkryte czwórki.",
       "caption": "Spróbuj odsłonić kartę, zanim dobierzesz następną.",
       "title": "Classic Solitaire Klondike – Pasjans bez reklam | Potato Jam",
-      "description": "Zagraj za darmo w pasjansa na Androidzie lub iPhonie. Mała aplikacja działa offline. Poznaj zasady i wybierz dobieranie jednej lub trzech kart."
+      "description": "Zagraj za darmo w pasjansa na Androidzie lub iPhonie. Mała aplikacja działa offline. Poznaj zasady i wybierz dobieranie jednej lub trzech kart.",
+      "question": "Na której czwórce położyć trójkę karo?",
+      "tips": {
+        "heading": "Wskazówki i warianty pasjansa Klondike",
+        "eight": {
+          "question": "Czy ósemkę można położyć na dziewiątce?",
+          "answer": "Na ilustracji ósemka karo i dziewiątka kier są czerwone. Jeśli po przesunięciu trójki odsłonisz czarną dziewiątkę, przenieś na nią ósemkę. Zwolnisz pierwszą kolumnę."
+        },
+        "king": {
+          "question": "Którego króla przenieść na wolne miejsce?",
+          "answer": "Spróbuj przenieść króla pik z piątej kolumny. Odsłonisz wtedy kartę pod nim. Król karo ze stosu odkrytych kart też pasuje, ale karta pod królem pik pozostanie zakryta."
+        },
+        "draw": {
+          "question": "Dobierać jedną kartę czy trzy?",
+          "answer": "Na początek dobieraj po jednej karcie, żeby zobaczyć każdą po kolei. Przy trzech kartach możesz zagrać tylko wierzchnią. Po jej przeniesieniu sprawdź następną, zanim dobierzesz kolejne."
+        },
+        "mobile": {
+          "question": "Czy można grać za darmo bez internetu i reklam?",
+          "answer": "Tak. Aplikacja na Androida i iPhone’a zajmuje mało miejsca. Po instalacji oba warianty działają offline i bez reklam. Z dostępem do internetu możesz zagrać w Solitaire Klondike 2.0 na Poki bez instalowania gry."
+        }
+      }
     },
     "color-merge-lines": {
       "genre": "Łączenie kolorowych kropek",

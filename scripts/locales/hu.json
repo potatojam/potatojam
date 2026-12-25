@@ -227,7 +227,26 @@
       "alt": "Pikk négyes a második oszlopban, káró hármas a harmadikban, egy másik négyes a hatodikban.",
       "caption": "Mobilon választhatsz, hogy egyszerre egy vagy három lapot húzol.",
       "title": "Classic Solitaire Klondike – Reklámmentes pasziánsz | Potato Jam",
-      "description": "Játssz ingyen, internet nélkül Androidon és iPhone-on. Az alkalmazás kevés helyet foglal. Ismerd meg a szabályokat, és válassz egy- vagy háromlapos húzást."
+      "description": "Játssz ingyen, internet nélkül Androidon és iPhone-on. Az alkalmazás kevés helyet foglal. Ismerd meg a szabályokat, és válassz egy- vagy háromlapos húzást.",
+      "tips": {
+        "heading": "Tippek a Klondike pasziánszhoz",
+        "eight": {
+          "question": "Rátehetem a nyolcast a kilencesre?",
+          "answer": "A képen a káró nyolcas és a kőr kilences is piros. Ha a hármas alól fekete kilences kerül elő, tedd rá a nyolcast. Így felszabadul az első oszlop."
+        },
+        "king": {
+          "question": "Melyik király kerüljön az üres oszlopba?",
+          "answer": "Próbáld meg áttenni a pikk királyt az ötödik oszlopból. Így felfordíthatod az alatta lévő lapot. A pakliból húzott káró király is jó lenne, de akkor az a lap rejtve maradna."
+        },
+        "draw": {
+          "question": "Egy vagy három lapot húzzak?",
+          "answer": "Kezdetben húzz egyesével, így minden lapot sorban láthatsz. Ha hármat húzol, csak a legfelsőt játszhatod ki. Miután áthelyezted, nézd meg az alatta lévőt, mielőtt újra húznál."
+        },
+        "mobile": {
+          "question": "Játszhatok ingyen, internet és reklámok nélkül?",
+          "answer": "Igen. Az androidos és az iPhone-os alkalmazás kevés helyet foglal. Telepítés után mindkét húzási mód működik internet és reklámok nélkül. Ha van interneted, a Pokin a Solitaire Klondike 2.0 böngészőből is játszható, telepítés nélkül."
+        }
+      }
     },
     "color-merge-lines": {
       "genre": "Színes számkirakó",
