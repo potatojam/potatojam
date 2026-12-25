@@ -13,13 +13,13 @@
     "heading": "Rompicapi e|giochi di carte",
     "intro": "Abbina tessere, combina dolci o fai un solitario. Gioca su Poki o scarica un gioco sul telefono.",
     "explore": "Esplora i giochi",
-    "pick": "Una piccola avventura",
+    "pick": "Scegli la tua prossima avventura",
     "all": "I nostri giochi",
-    "breakTime": "Una partita in pausa",
-    "feature": "Una fiaba amata",
+    "breakTime": "Una partita per la tua pausa",
+    "feature": "Una fiaba da giocare",
     "tagline": "Un piccolo studio con tanta fantasia",
     "made": "Giochi di Potato Jam",
-    "studio": "Creiamo rompicapi e giochi di carte per browser, Android e iPhone. Fai un solitario o aiuta Cappuccetto Rosso a uscire dal bosco.",
+    "studio": "Siamo un piccolo studio e creiamo rompicapi e giochi di carte per browser, Android e iPhone. Fai una partita veloce a solitario o guida Cappuccetto Rosso nel labirinto del bosco, una scivolata alla volta.",
     "wolf": "Lupo delle fiabe con gli occhiali",
     "defold": "Creato con Defold",
     "contact": "Contattaci",
@@ -42,8 +42,8 @@
     "walkthrough": "Soluzione dei livelli 1–11",
     "youtube": "Guarda su YouTube"
   },
-  "title": "Potato Jam | Rompicapi e giochi di carte",
-  "description": "Abbina tessere, combina dolci o fai un solitario. Gioca su Poki o scarica un gioco sul telefono.",
+  "title": "Potato Jam | Rompicapi e giochi di carte per cellulare e browser",
+  "description": "Scopri Onet Master, Bring Me Cakes e Classic Solitaire Klondike di Potato Jam. Gioca su Poki o scegli fra i titoli disponibili per Android e iPhone.",
   "games": {
     "travel-merge": {
       "walkthrough": {
@@ -280,12 +280,12 @@
         }
       },
       "genre": "Picnic sull’isola",
-      "card": "Combina spuntini e prepara l’isola per i viaggiatori.",
-      "summary": "Crea cibi e accessori da spiaggia per soddisfare gli ordini e guadagnare monete.",
+      "card": "Prepara spuntini e usa le monete guadagnate per esplorare l’isola.",
+      "summary": "Combina spuntini e accessori da spiaggia per completare gli ordini. Usa le monete che guadagni per raggiungere la prossima tappa sull’isola.",
       "steps": [
-        "Tocca il cestino e controlla gli ordini.",
-        "Trascina un oggetto su uno uguale per crearne uno nuovo.",
-        "Consegna l’ordine appena è pronto."
+        "Tocca il cestino per mettere le provviste sul tabellone. Guarda in alto per vedere cosa chiedono i clienti.",
+        "Trascina un oggetto su un altro identico. Prima di combinare di nuovo il risultato, controlla se corrisponde alla richiesta di un cliente.",
+        "Consegna l’ordine appena è pronto. Gli oggetti spariscono e lasciano spazio al prossimo ordine."
       ],
       "example": [
         "Dai l’hamburger e la bibita alla viaggiatrice con gli occhiali. Guadagni 60 monete e liberi due caselle.",
@@ -294,8 +294,9 @@
       "alt": "Due spunte verdi accanto all’hamburger e alla bibita.",
       "caption": "I segni di spunta verdi indicano gli oggetti già pronti. Puoi servire l’ordine al centro.",
       "title": "Travel Merge – Unisci gli ingredienti per il picnic | Potato Jam",
-      "description": "Apri il cestino e prepara gli ordini dei viaggiatori. Scopri quando servire il panino e la bibita per ottenere 60 monete e liberare due caselle.",
-      "question": "Servo l’hamburger o lo unisco a un altro?"
+      "description": "Scopri quando servire l’hamburger e la bibita per ottenere 60 monete e liberare due caselle. Prepara gli ordini dei viaggiatori in Travel Merge su Poki.",
+      "question": "Servo l’hamburger o lo unisco a un altro?",
+      "teaser": "Prepara il picnic ed esplora l’isola."
     },
     "merge-summer": {
       "walkthrough": {
@@ -425,16 +426,16 @@
           }
         }
       },
-      "genre": "Caffè sul mare",
+      "genre": "Bar sul mare",
       "card": "Servi waffle e gelati ai clienti.",
-      "summary": "Combina dolci nel caffè estivo e fai spazio a nuove ricette.",
+      "summary": "Unisci due waffle semplici per farne uno con la marmellata e due con la marmellata per ottenerne uno alla banana. Servi i clienti per ampliare il tuo bar sul mare.",
       "videoDescriptions": {
         "u_74sMBdtQw": "In Merge Summer, unisci due waffle con la marmellata per ottenerne uno alla banana. Abbina i dolci uguali, servi i clienti e usa le monete guadagnate per ampliare il tuo caffè sul mare."
       },
       "steps": [
-        "Guarda le richieste dei clienti.",
-        "Unisci due waffle con la marmellata per ottenere un waffle alla banana.",
-        "Servi i dolci e usa le monete per rimuovere le piante."
+        "Guarda le immagini sopra il bancone. Ogni cliente chiede una combinazione di dolci e bevande.",
+        "Trascina due prodotti uguali l’uno sull’altro per scoprire una ricetta. Fermati appena ottieni il prodotto ordinato.",
+        "Consegna l’ordine e usa le monete per liberare le caselle coperte di vegetazione."
       ],
       "example": [
         "Hai 145 monete. L’ordine a destra ne vale altre 12. Con 157 puoi sbloccare la casella in alto da 150.",
@@ -444,7 +445,8 @@
       "caption": "Confronta il prezzo delle caselle verdi con il saldo sopra il bancone.",
       "title": "Merge Summer – Come unire i dolci nel bar sul mare | Potato Jam",
       "description": "Abbina due waffle per creare un nuovo dolce. Scopri quale ordine servire per primo per sbloccare una casella e fare spazio ad altri ingredienti.",
-      "question": "Come posso liberare subito una casella?"
+      "question": "Come posso liberare subito una casella?",
+      "teaser": "Prepara dolci in un bar sul mare."
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -466,15 +468,15 @@
         "tip": "Se una coppia vicina apre un corridoio, toglila. Poi cerca gemme uguali sui lati opposti. In Maratona i percorsi lunghi riempiono anche la barra della vita extra."
       },
       "genre": "Mahjong con le gemme",
-      "card": "Collega gemme uguali e raccogli stelle.",
+      "card": "Collega le gemme con percorsi più lunghi per guadagnare più stelle.",
       "summary": "Più lungo è il percorso libero, più stelle ottieni. Prova la sfida giornaliera del calendario o la maratona.",
       "videoDescriptions": {
         "kkb_c6ugJWs": "Riesci a collegare due tessere uguali con una linea che cambia direzione al massimo due volte? In King of Mahjong i percorsi più lunghi valgono più stelle, quindi la coppia più vicina non è sempre la scelta migliore."
       },
       "steps": [
-        "Scegli due gemme uguali.",
-        "Collegale senza attraversare altre tessere e con al massimo due svolte ad angolo retto.",
-        "Rimuovi tutte le coppie."
+        "Scegli due gemme uguali e segui le caselle vuote in orizzontale o in verticale.",
+        "Puoi svoltare ad angolo retto al massimo due volte. Se una gemma blocca il passaggio, prova prima ad abbinarla.",
+        "Elimina tutte le coppie. Nel calendario trovi una sfida al giorno. Nella maratona prova a completare più tabelloni di fila."
       ],
       "example": [
         "Dalla gemma rossa in alto scendi, gira a sinistra e scendi di nuovo fino alla seconda gemma.",
@@ -484,7 +486,8 @@
       "caption": "La fila libera al centro permette un percorso lungo con due sole svolte.",
       "title": "King of Mahjong – Come ottenere più stelle | Potato Jam",
       "description": "Unisci le gemme rosse con un percorso che cambia direzione al massimo due volte. Scopri come ottenere più stelle scegliendo una strada più lunga.",
-      "question": "Come guadagno più stelle?"
+      "question": "Come guadagno più stelle?",
+      "teaser": "Collega gemme lontane per ottenere più stelle."
     },
     "market-sort": {
       "walkthrough": {
@@ -500,15 +503,15 @@
         "undo": "No. Negli ordini speciali su Android sposta il gruppo davanti per vedere cosa c’è dietro. Se ti blocchi, tocca Annulla. Il gruppo torna indietro e il prodotto scoperto resta visibile."
       },
       "genre": "Metti in ordine la spesa",
-      "card": "Dividi la frutta per tipo nelle cassette.",
+      "card": "Sistema la spesa mettendo un solo tipo di prodotto per cassetta.",
       "summary": "Ordina i prodotti del supermercato nel browser su Poki senza installare nulla o scarica il gioco per Android.",
       "videoDescriptions": {
-        "wMdCfC7zNIc": "Riesci a sistemare la spesa in Market Sort senza esaurire lo spazio? Metti un solo tipo di prodotto in ogni scatola e decidi quando usare l’ultima scatola vuota."
+        "wMdCfC7zNIc": "Riesci a sistemare la spesa in Market Sort senza finire lo spazio? Metti un solo tipo di prodotto in ogni cassetta e scegli quando usare l’ultima cassetta vuota."
       },
       "steps": [
-        "Seleziona il gruppo davanti nella cassetta.",
+        "Scegli il gruppo più vicino all’apertura di una cassetta. Per raggiungere i prodotti sul fondo devi prima spostare quelli davanti.",
         "Scegli una cassetta vuota o con lo stesso prodotto davanti. Si spostano solo i pezzi che ci stanno.",
-        "Riunisci tutti i prodotti dello stesso tipo in una cassetta della misura giusta. Le cassette in più possono restare vuote."
+        "Riunisci i prodotti dello stesso tipo in una cassetta della misura giusta. Le altre possono restare vuote. Negli ordini speciali su Android, sposta i prodotti davanti per scoprire quelli nascosti."
       ],
       "example": [
         "Sposta le tre fragole accanto alla quarta. Completi la cassetta e tieni quella vuota per la prossima mossa.",
@@ -518,7 +521,8 @@
       "caption": "Le quattro fragole entrano nella stessa cassetta. Quella sotto rimane libera.",
       "title": "Market Sort – Riordina i prodotti senza download | Potato Jam",
       "description": "Gioca gratis su Poki dal browser o scarica il gioco per Android. Metti le fragole nella stessa cassetta e tienine una vuota per la prossima mossa.",
-      "question": "Quando conviene usare la cassetta vuota?"
+      "question": "Quando conviene usare la cassetta vuota?",
+      "teaser": "Metti un solo tipo di prodotto per cassetta."
     },
     "bring-me-cakes": {
       "walkthrough": {
@@ -541,16 +545,16 @@
         "swipes": "Mosse · {n}"
       },
       "genre": "Labirinto delle fiabe",
-      "card": "Guida Cappuccetto Rosso oltre i lupi fino alla nonna.",
-      "summary": "Raccogli i dolcetti nel bosco. Il video mostra come superare i livelli da 1 a 11.",
+      "card": "Schiva i lupi e porta i dolcetti alla nonna con Cappuccetto Rosso.",
+      "summary": "La nonna aspetta i suoi dolcetti. Cappuccetto Rosso scivola in linea retta finché qualcosa non la ferma. Riesci a trovare una strada sicura tra i lupi?",
       "videoDescriptions": {
         "KaEW52ApZgs": "Cappuccetto Rosso scivola finché qualcosa non la ferma. In Bring Me Cakes, usa alberi e rocce per svoltare al punto giusto, evita i lupi e porta le torte alla nonna.",
         "xci9liX4SRY": "Non riesci a proseguire in Bring Me Cakes? Segui la soluzione dei livelli 1–11. Osserva dove si ferma Cappuccetto Rosso dopo ogni scivolata per pianificare la svolta successiva e raccogliere le torte."
       },
       "steps": [
-        "Scorri in una delle quattro direzioni. Cappuccetto scivola fino a un ostacolo.",
-        "Passa sui dolci e tieni d’occhio i lupi.",
-        "Raggiungi l’uscita. Puoi annullare una mossa o chiedere un indizio alla nonna."
+        "Scorri verso l’alto, il basso, a destra o a sinistra. Cerca l’albero o la roccia che fermerà Cappuccetto Rosso.",
+        "Passa sui dolcetti per raccoglierli. Controlla dove si trovano i lupi dopo ogni mossa.",
+        "Raggiungi l’uscita con i dolcetti. Puoi annullare una mossa, chiedere un indizio alla nonna o far saltare un ostacolo con la dinamite."
       ],
       "example": [
         "Ripercorri la strada a ritroso dal dolcetto. Cerca l’albero che ferma Cappuccetto nel punto in cui deve girare.",
@@ -559,8 +563,9 @@
       "alt": "Cappuccetto a sinistra, tre lupi e due dolcetti nel labirinto.",
       "caption": "Individua i due dolcetti, poi ripercorri la strada a ritroso fino a Cappuccetto.",
       "title": "Bring Me Cakes – Soluzione video dei livelli 1–11 | Potato Jam",
-      "description": "Segui Cappuccetto Rosso nei primi 11 livelli. Scopri come usare gli alberi per fermarti al punto giusto, prendere le torte ed evitare i lupi.",
-      "question": "Come faccio a svoltare?"
+      "description": "Segui Cappuccetto Rosso nei primi 11 livelli. Scopri come usare gli alberi per fermarti al punto giusto, raccogliere i dolcetti ed evitare i lupi.",
+      "question": "Come faccio a svoltare?",
+      "teaser": "Attraversa un labirinto da fiaba."
     },
     "onet-master": {
       "walkthrough": {
@@ -587,11 +592,11 @@
       },
       "genre": "Gioco di coppie online",
       "card": "Unisci le immagini uguali con due svolte al massimo.",
-      "summary": "Trova le coppie tra frutta, dolci e gemme su Poki.",
+      "summary": "Trova le coppie di frutti, dolci e gemme in Onet Master su Poki. Riesci a collegare le fragole nella foto?",
       "steps": [
-        "Tocca due tessere uguali.",
+        "Tocca due tessere con la stessa immagine. Basta scegliere i due estremi del percorso.",
         "Cerca un percorso libero con al massimo due angoli retti.",
-        "Svuota il tabellone. Le tessere possono spostarsi dopo ogni mossa."
+        "Elimina tutte le coppie. In alcuni livelli le tessere si spostano dopo ogni abbinamento. Controlla quali passaggi si sono aperti prima di scegliere di nuovo."
       ],
       "example": [
         "Dalla fragola vai a destra, scendi e gira a sinistra. Sono tre tratti ma solo due svolte.",
@@ -601,7 +606,8 @@
       "caption": "Segui la linea gialla dalla fragola in alto. Entrambe le svolte sono su caselle vuote.",
       "title": "Onet Master – Come collegare le coppie di tessere | Potato Jam",
       "description": "Perché due tessere uguali a volte non si collegano? Segui il percorso tra le fragole e impara a contare le svolte prima di giocare su Poki.",
-      "question": "Perché le tessere non si collegano?"
+      "question": "Perché le tessere non si collegano?",
+      "teaser": "Collega le tessere con due svolte al massimo."
     },
     "1010-color-match": {
       "genre": "Blocchi colorati 10×10",
@@ -611,17 +617,20 @@
         "XbF5cL9NNI8": "Posiziona le forme sulla griglia 10×10 di 1010 Color Match. Unisci lungo i lati almeno tre blocchi dello stesso colore per eliminarli. Riesci a eliminare due colori in una mossa?"
       },
       "steps": [
-        "Trascina una forma sulle caselle libere.",
-        "Tre o più blocchi dello stesso colore a contatto lungo i lati scompaiono.",
-        "Prova a eliminare due colori insieme."
+        "Trascina la forma sulla griglia 10×10. Ogni blocco deve occupare una casella libera.",
+        "Tre o più blocchi dello stesso colore a contatto lungo i lati scompaiono, anche se formano una curva. Il contatto tra gli angoli non basta.",
+        "Completa due gruppi di colori diversi con un solo pezzo per ottenere una combo e fare spazio a forme più grandi."
       ],
       "example": [
-        "Metti il quadrato blu sopra uno dei due blocchi blu con le gemme viola. Il gruppo di tre libera entrambe le gemme."
+        "Al centro del tabellone dell’evento ci sono due blocchi blu affiancati con gemme viola. Metti il quadratino blu subito sopra uno dei due per formare un gruppo di tre e raccogliere entrambe le gemme.",
+        "Un quadratino entra anche negli spazi stretti. Prima di usarlo in una zona libera, cerca una coppia che non riusciresti a raggiungere con una forma più larga."
       ],
-      "alt": "Due blocchi blu con gemme al centro della griglia.",
-      "caption": "Gli angoli che si toccano non contano.",
+      "alt": "Griglia 10×10 con due blocchi blu con gemme al centro e un quadratino blu sotto la griglia.",
+      "caption": "I contatori in alto indicano che in questo evento su Android devi raccogliere sei scatole e otto gemme.",
       "title": "1010 Color Match – Combo di blocchi su griglia 10×10 | Potato Jam",
-      "description": "Unisci almeno tre blocchi dello stesso colore facendone combaciare i lati. Scopri dove mettere un quadratino blu per raccogliere due gemme insieme."
+      "description": "Unisci almeno tre blocchi dello stesso colore facendone combaciare i lati. Scopri dove mettere un quadratino blu per raccogliere due gemme insieme.",
+      "teaser": "Incastra le forme colorate nella griglia.",
+      "question": "Dove metto il quadratino blu?"
     },
     "domino-merge": {
       "walkthrough": {
@@ -649,9 +658,9 @@
         "b4sczb-Lhhg": "In Domino Merge!, tre 4 si uniscono e diventano un 5. Se il nuovo dado tocca altri due 5, puoi ottenere un 6 nella stessa mossa. Ruota la tessera del domino prima di posarla per preparare una reazione a catena."
       },
       "steps": [
-        "Tocca la coppia per ruotarla prima di posarla.",
-        "Almeno tre dadi uguali adiacenti formano un dado con un punto in più.",
-        "Combina tre dadi bonus per liberare le caselle vicine."
+        "Trascina un dado o una tessera del domino sulla griglia. Tocca la tessera prima di posarla per ruotarla.",
+        "Almeno tre dadi uguali adiacenti formano un dado con un punto in più, liberando le altre caselle.",
+        "Prepara un’altra combinazione attorno al nuovo dado. Unisci tre dadi bonus per liberare le caselle vicine."
       ],
       "example": [
         "Nella figura, metti il 4 azzurro tra gli altri due. I tre dadi si fondono in un 5 al centro. Le caselle sopra e sotto sono vuote, quindi la fusione finisce qui.",
@@ -661,7 +670,8 @@
       "caption": "La casella centrale collega entrambi i dadi azzurri in una sola mossa.",
       "title": "Domino Merge! – Come creare una reazione a catena | Potato Jam",
       "description": "Ruota la tessera e affianca tre dadi con quattro punti per ottenere un cinque. Guarda come sfruttare i dadi vicini per arrivare subito a sei.",
-      "question": "Dove metto il dado?"
+      "question": "Dove metto il dado?",
+      "teaser": "Ruota i dadi e crea reazioni a catena."
     },
     "solitaire-klondike": {
       "genre": "Solitario Klondike senza pubblicità",
@@ -671,15 +681,16 @@
         "7wReXN7ZBpI": "Gioca a Classic Solitaire Klondike offline e senza pubblicità su Android e iPhone. Questo solitario gratuito occupa poco spazio. Pesca una o tre carte alla volta e ordina ogni seme dall’asso al re."
       },
       "steps": [
-        "Nelle sette colonne alterna rosso e nero in ordine decrescente.",
-        "Scopri le carte coperte e pesca dal mazzo. Solo un re può iniziare una colonna vuota.",
-        "Completa le quattro basi per seme dall’asso al re."
+        "Nelle sette colonne, metti ogni carta su una di valore immediatamente superiore e di colore opposto. Puoi anche spostare un’intera sequenza ordinata.",
+        "Gira le carte che scopri e pesca dal mazzo quando ti servono altre mosse. In una colonna vuota puoi mettere solo un re o una sequenza che comincia con un re.",
+        "Metti ogni asso sulla propria base. Aggiungi il due dello stesso seme, poi il tre e così via fino ai quattro re."
       ],
       "example": [
-        "Metti il tre di quadri sul quattro di picche nella seconda colonna. Il quattro di quadri è rosso come il tre e non va bene."
+        "Metti il tre di quadri sul quattro di picche nella seconda colonna. Il quattro di quadri è rosso come il tre e non va bene.",
+        "Così scopri una carta coperta. Girala prima di pescare dal mazzo. Se ti piace pianificare le mosse in anticipo, sul cellulare prova a pescare tre carte alla volta."
       ],
-      "alt": "Il tre di quadri nella terza colonna e due quattro scoperti.",
-      "caption": "Prova a scoprire una carta prima di pescare.",
+      "alt": "Quattro di picche nella seconda colonna, tre di quadri nella terza e un altro quattro nella sesta.",
+      "caption": "Per scegliere tra i due quattro, controlla sia il valore sia il colore delle carte.",
       "title": "Classic Solitaire Klondike – Solitario senza pubblicità | Potato Jam",
       "description": "Gioca gratis su Android e iPhone con un’app leggera e senza pubblicità. Impara le regole del Klondike e scegli se pescare una o tre carte alla volta.",
       "question": "Su quale quattro va il tre di quadri?",
@@ -691,7 +702,7 @@
         },
         "king": {
           "question": "Quale re conviene spostare nella colonna vuota?",
-          "answer": "Prova con il re di picche della quinta colonna. Potrai girare la carta che nasconde. Anche il re di quadri degli scarti va bene, ma lascia coperta la carta nella quinta colonna."
+          "answer": "Vanno bene entrambi. Prova prima con il re di picche della quinta colonna. Potrai girare la carta che nasconde e tenere il re di quadri per un’altra colonna vuota."
         },
         "draw": {
           "question": "Meglio pescare una o tre carte?",
@@ -701,24 +712,28 @@
           "question": "Posso giocare gratis, offline e senza pubblicità?",
           "answer": "Sì. L’app per Android e iPhone occupa poco spazio. Una volta installata, puoi pescare una o tre carte senza connessione e senza pubblicità. Con una connessione a internet puoi giocare a Solitaire Klondike 2.0 su Poki dal browser senza installare nulla."
         }
-      }
+      },
+      "teaser": "Gioca offline e senza pubblicità con un’app leggera."
     },
     "color-merge-lines": {
       "genre": "Punti colorati da unire",
       "card": "Forma linee o angoli con numeri uguali.",
       "summary": "Sposta i punti lungo un percorso libero. Il nuovo numero resta nella casella di arrivo.",
       "steps": [
-        "Scegli un punto e una casella vuota raggiungibile.",
-        "Unisci almeno tre punti uguali per i lati.",
-        "Ottieni un punto con il numero successivo."
+        "Scegli un punto e una casella vuota. Il percorso tra i due deve essere libero.",
+        "Accosta lungo i lati almeno tre punti dello stesso numero e colore. Puoi formare una linea o una L.",
+        "Nella casella di arrivo compare un punto con il numero successivo. Cerca di farlo finire vicino ad altri del suo nuovo colore."
       ],
       "example": [
-        "Porta l’1 rosso nello spazio a destra. Se il centro resta libero, spostaci il 2 giallo in basso a sinistra. I tre 2 formano un 3 blu."
+        "Sposta l’1 rosso nello spazio a destra. I tre punti rossi si fondono in un 2 giallo.",
+        "Se il centro resta libero, porta lì il 2 giallo in basso a sinistra. Toccherà il 2 sopra e il nuovo 2 a destra. I tre punti formano una L e si fondono in un 3 blu al centro."
       ],
-      "alt": "Numeri 1 rossi a destra e due 2 gialli.",
-      "caption": "Controlla dove compaiono i nuovi punti.",
+      "alt": "Un 1 rosso scivola tra altri due a destra. I due 2 gialli sono in alto al centro e in basso a sinistra.",
+      "caption": "Prima di contare sulla casella centrale, controlla dove compariranno i nuovi punti.",
       "title": "Color Merge Lines – Unisci i punti numerati | Potato Jam",
-      "description": "Sposta i punti lasciando libero il passaggio al centro. Segui l’esempio per trasformare tre 1 rossi in un 2 giallo e poi ottenere un 3 blu."
+      "description": "Sposta i punti lasciando libero il passaggio al centro. Segui l’esempio per trasformare tre 1 rossi in un 2 giallo e poi ottenere un 3 blu.",
+      "teaser": "Unisci i punti per aumentare il loro valore.",
+      "question": "Come ottengo un 3 blu in due mosse?"
     },
     "numbers": {
       "walkthrough": {
@@ -742,15 +757,15 @@
         "tip": "cerca coppie sopra e sotto ogni nuovo spazio. Su Android controlla anche le diagonali."
       },
       "genre": "Coppie di numeri",
-      "card": "Cerca numeri uguali o coppie che sommano dieci.",
-      "summary": "Elimina due 5 oppure un 4 e un 6. Quale coppia apre la prossima mossa?",
+      "card": "Cerca due numeri uguali o che insieme facciano dieci.",
+      "summary": "Abbina un 6 a un altro 6 oppure a un 4. Quale mossa ti apre la strada per la prossima coppia?",
       "videoDescriptions": {
         "w70mSlYvPuw": "Abbineresti un 6 a un altro 6 oppure a un 4? In Numbers vanno bene entrambe le mosse. Unisci numeri uguali o due numeri che insieme fanno 10. Cerca la prossima coppia anche oltre le caselle vuote."
       },
       "steps": [
-        "Cerca sulla stessa riga o colonna.",
+        "Cerca due numeri uguali o che insieme facciano 10. Inizia da quelli vicini nella stessa riga o colonna.",
         "Tra i numeri possono esserci solo caselle vuote.",
-        "Svuota la griglia. Su Android puoi aggiungere copie dei numeri rimasti."
+        "Svuota la griglia. Su Android, quando non trovi più coppie, puoi aggiungere una copia dei numeri rimasti."
       ],
       "example": [
         "Su Android sì. I due 2 evidenziati in giallo si toccano in un angolo. Puoi abbinare anche i due 5 nella stessa colonna e il 4 con il 6 accanto.",
@@ -760,41 +775,48 @@
       "caption": "I due 5 rispettano entrambe le regole. Sono uguali e insieme fanno 10.",
       "title": "Numbers – Coppie di numeri uguali o con somma 10 | Potato Jam",
       "description": "Cancella due cinque oppure un quattro e un sei. Impara a collegare i numeri attraverso le caselle vuote e a trovare coppie in diagonale su Android.",
-      "question": "Posso abbinare i numeri in diagonale?"
+      "question": "Posso abbinare i numeri in diagonale?",
+      "teaser": "Abbina numeri uguali o che diano dieci."
     },
     "onet-paradise": {
       "genre": "Coppie tropicali",
       "card": "Abbina le tessere con calma o contro il tempo.",
       "summary": "Collega le immagini della spiaggia su Poki. La versione Android è pubblicata da ProGamesLab.",
       "steps": [
-        "Scegli due tessere uguali.",
-        "Segui un percorso libero con al massimo due svolte, anche fuori dal tabellone.",
-        "Elimina tutte le coppie per completare il livello."
+        "Scegli due tessere uguali, per esempio due conchiglie affiancate.",
+        "Cerca un percorso libero con al massimo due svolte ad angolo retto. Puoi usare il bordo vuoto intorno alle tessere.",
+        "Elimina tutte le coppie per completare il livello. Ogni coppia rimossa apre nuovi passaggi al centro."
       ],
       "example": [
-        "Su Poki Normal offre livelli, Leisure continua finché ci sono mosse e Time parte da 60 secondi. Su Android prova la maratona."
+        "Su Poki scegli Normal per avanzare di livello. Con Leisure passi da un tabellone all’altro finché hai mosse disponibili. Con Time inizi con 60 secondi e guadagni tempo a ogni coppia.",
+        "Su Android trovi Levels, Marathon e Time. In Marathon non ci sono limiti di tempo e ottieni una vita extra quando riempi la barra del punteggio."
       ],
-      "alt": "Una linea gialla passa sopra due ancore.",
-      "caption": "Sali, spostati di lato e scendi fino all’altra ancora.",
+      "alt": "Una linea gialla collega due ancore passando per la riga vuota in alto.",
+      "caption": "Sali, percorri la riga superiore e scendi fino all’altra ancora senza attraversare le tessere.",
       "title": "Onet Paradise – Quale modalità di gioco scegliere? | Potato Jam",
-      "description": "Collega le ancore passando per il bordo del tabellone. Confronta le tre modalità su Poki e scegli se giocare con calma o sfidare il cronometro."
+      "description": "Collega le ancore passando per il bordo del tabellone. Confronta le tre modalità su Poki e scegli se giocare con calma o sfidare il cronometro.",
+      "teaser": "Trova le coppie tropicali prima che scada il tempo.",
+      "question": "Quale modalità scelgo?"
     },
     "monster-duo": {
       "genre": "Mostri del bosco",
       "card": "Trova i gemelli per ridare vita al bosco.",
       "summary": "Aiuta gli spiriti del bosco a trovare il proprio gemello su Poki.",
       "steps": [
-        "Confronta i colori e conta gli occhi.",
-        "Collega la coppia con una linea libera con due svolte al massimo.",
-        "Svuota il tabellone e scopri nuovi spiriti."
+        "Scegli un mostro e cerca il suo gemello. Se due mostri si somigliano, conta gli occhi.",
+        "Collega la coppia con un percorso libero che svolti al massimo due volte. Sfrutta i varchi tra i gruppi.",
+        "Abbina tutti i mostri e supera altri livelli per scoprire gli spiriti del bosco."
       ],
       "example": [
-        "I mostri viola con tre occhi si uniscono in tre tratti attraverso il varco centrale. Quelli arancioni a destra sono vicini e basta una linea retta."
+        "Guarda i due mostri viola con tre occhi. Il varco centrale permette di collegarli con tre tratti rettilinei.",
+        "I due mostri arancioni sul bordo destro sono affiancati. Collegali in linea retta e cerca un nuovo percorso attraverso le caselle che lasciano libere."
       ],
-      "alt": "Due gruppi di mostri separati da uno spazio vuoto.",
-      "caption": "Cerca nuovi percorsi dopo ogni coppia.",
+      "alt": "I mostri viola si collegano attraverso il varco centrale. Due mostri arancioni si toccano sulla destra.",
+      "caption": "Lo stretto passaggio al centro permette di collegare mostri sui lati opposti.",
       "title": "Monster Duo – Trova le coppie di mostri online | Potato Jam",
-      "description": "Conta gli occhi per riconoscere i mostri gemelli. Scopri quando collegare due vicini e come raggiungere la coppia viola passando per il centro."
+      "description": "Conta gli occhi per riconoscere i mostri gemelli. Scopri quando collegare due vicini e come raggiungere la coppia viola passando per il centro.",
+      "teaser": "Riunisci i mostriciattoli per salvare il bosco.",
+      "question": "Quale coppia elimino per prima?"
     }
   }
 }
