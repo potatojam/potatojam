@@ -3,7 +3,7 @@
     "language": "Deutsch",
     "press": "Pressepaket",
     "choose": "Sprache",
-    "home": "Potato Jam Startseite",
+    "home": "Startseite von Potato Jam",
     "navigation": "Hauptmenü",
     "games": "Spiele",
     "about": "Über uns",
@@ -11,15 +11,15 @@
     "skip": "Zu den Spielen",
     "hello": "Hallo, wir sind Potato Jam",
     "heading": "Denkspiele und|Kartenspiele",
-    "intro": "Finde Paare, kombiniere Desserts oder leg eine Runde Solitär. Spiele auf Poki oder lade ein Spiel auf dein Handy.",
+    "intro": "Finde passende Paare, kombiniere Desserts oder spiel eine Runde Klondike-Solitär. Spiel direkt auf Poki oder such dir ein Spiel fürs Handy aus.",
     "explore": "Spiele entdecken",
-    "pick": "Ein kleines Abenteuer",
+    "pick": "Such dir ein kleines Abenteuer aus",
     "all": "Unsere Spiele",
     "breakTime": "Eine Runde für die Pause",
     "feature": "Ein beliebtes Märchen",
     "tagline": "Kleines Studio mit viel Fantasie",
     "made": "Spiele von Potato Jam",
-    "studio": "Wir entwickeln Denkspiele und Kartenspiele für Browser, Android und iPhone. Leg eine Patience oder hilf Rotkäppchen aus dem Waldlabyrinth.",
+    "studio": "Wir sind ein kleines Studio und entwickeln Denk- und Kartenspiele für Browser, Android und iPhone. Spiel eine kurze Partie Solitär oder lass Rotkäppchen durchs Waldlabyrinth rutschen.",
     "wolf": "Märchenwolf mit Brille",
     "defold": "Mit Defold entwickelt",
     "contact": "Kontakt",
@@ -42,8 +42,8 @@
     "walkthrough": "Lösung für Level 1 bis 11",
     "youtube": "Auf YouTube ansehen"
   },
-  "title": "Potato Jam | Denkspiele und Kartenspiele",
-  "description": "Finde Paare, kombiniere Desserts oder leg eine Runde Solitär. Spiele auf Poki oder lade ein Spiel auf dein Handy.",
+  "title": "Potato Jam | Denk- und Kartenspiele für Handy und Browser",
+  "description": "Entdecke Onet Master, Bring Me Cakes und Classic Solitaire Klondike von Potato Jam. Spiele auf Poki oder wähle ein Spiel für Android oder iPhone.",
   "games": {
     "travel-merge": {
       "walkthrough": {
@@ -280,12 +280,12 @@
         }
       },
       "genre": "Inselpicknick",
-      "card": "Kombiniere Snacks und richte die Insel ein.",
-      "summary": "Stelle Essen und Strandzubehör für Reisende zusammen. Für jede Lieferung gibt es Münzen.",
+      "card": "Stell Snacks zusammen und erkunde mit deinem Verdienst die Insel.",
+      "summary": "Versorge deine Gäste mit Snacks und Strandzubehör. Mit den Münzen aus den Bestellungen erreichst du das nächste Ziel auf der Insel.",
       "steps": [
-        "Tippe auf den Korb und prüfe die Bestellungen.",
-        "Ziehe einen Gegenstand auf einen gleichen, um etwas Neues zu erhalten.",
-        "Liefere die fertige Bestellung aus."
+        "Tippe auf den Picknickkorb, um Vorräte aufs Spielfeld zu legen. Schau dir die Bestellungen darüber an.",
+        "Ziehe einen Gegenstand auf einen identischen. Prüfe vor dem nächsten Kombinieren, ob ein Gast das Ergebnis schon gebrauchen kann.",
+        "Liefere die Bestellung aus, sobald du alles beisammen hast. So werden die Felder für die nächste Bestellung frei."
       ],
       "example": [
         "Gib der Reisenden mit Brille den Burger und das Getränk. So bekommst du 60 Münzen und zwei freie Felder.",
@@ -295,7 +295,8 @@
       "caption": "Die grünen Häkchen zeigen, was du schon hast. Die mittlere Bestellung ist fertig.",
       "title": "Travel Merge – Zutaten fürs Picknick kombinieren | Potato Jam",
       "description": "Erfülle die Wünsche deiner Inselgäste auf Poki. Sieh dir an, wann dir ein Burger und ein Getränk 60 Münzen und zwei freie Felder bringen.",
-      "question": "Soll ich den Burger servieren oder mit einem zweiten kombinieren?"
+      "question": "Soll ich den Burger servieren oder mit einem zweiten kombinieren?",
+      "teaser": "Pack den Picknickkorb und erkunde die Insel."
     },
     "merge-summer": {
       "walkthrough": {
@@ -427,14 +428,14 @@
       },
       "genre": "Desserts im Strandcafé kombinieren",
       "card": "Serviere deinen Gästen Waffeln und Eis.",
-      "summary": "Kombiniere Süßspeisen im Sommercafé und schaffe Platz für neue Rezepte.",
+      "summary": "Aus zwei einfachen Waffeln wird eine Waffel mit Marmelade. Kombiniere zwei davon zu einer Bananenwaffel. Bediene deine Gäste und baue mit den Münzen dein Strandcafé aus.",
       "videoDescriptions": {
         "u_74sMBdtQw": "Aus zwei Waffeln mit Marmelade wird in Merge Summer eine Bananenwaffel. Kombiniere gleiche Desserts, bediene deine Gäste und baue mit den verdienten Münzen dein Café am Meer aus."
       },
       "steps": [
-        "Schau nach, was die Gäste bestellen.",
-        "Aus zwei Waffeln mit Marmelade wird eine Bananenwaffel.",
-        "Serviere die Bestellung und entferne mit den Münzen Pflanzen."
+        "An den Bildern über der Theke siehst du, welche Desserts und Getränke die Gäste möchten.",
+        "Ziehe zwei gleiche Zutaten aufeinander, um ein neues Rezept zu entdecken. Hör auf, sobald das Ergebnis zur Bestellung passt.",
+        "Serviere die Bestellung. Mit den Münzen kannst du bewachsene Felder freilegen und Platz für weitere Zutaten schaffen."
       ],
       "example": [
         "Du hast 145 Münzen und bekommst rechts weitere 12. Mit 157 kannst du das Feld für 150 oben freischalten.",
@@ -444,7 +445,8 @@
       "caption": "Vergleiche die Preise auf den grünen Feldern mit dem Münzstand über der Theke.",
       "title": "Merge Summer – Mehr Platz für Desserts im Strandcafé | Potato Jam",
       "description": "Aus zwei Waffeln wird eine neue Leckerei. Finde heraus, welche Bestellung du zuerst servieren kannst, um Platz in deinem Café zu schaffen.",
-      "question": "Wie schaffe ich schnell Platz?"
+      "question": "Wie schaffe ich schnell Platz?",
+      "teaser": "Bereite Desserts für dein Strandcafé zu."
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -466,15 +468,15 @@
         "tip": "Öffnet ein nahes Paar einen Durchgang, entferne es zuerst. Suche dann gleiche Juwelen auf gegenüberliegenden Seiten. Im Marathon füllen lange Wege auch die Leiste fürs Extraleben."
       },
       "genre": "Mahjong mit Edelsteinen",
-      "card": "Verbinde gleiche Edelsteine und sammle Sterne.",
+      "card": "Verbinde gleiche Edelsteine auf längeren Wegen für mehr Sterne.",
       "summary": "Je länger der freie Weg zwischen den Steinen, desto mehr Sterne bekommst du. Probiere die Tagesaufgabe im Kalender oder den Marathon.",
       "videoDescriptions": {
         "kkb_c6ugJWs": "Kannst du zwei gleiche Steine mit einer Linie verbinden, die höchstens zweimal abknickt? In King of Mahjong bringen längere Wege mehr Sterne. Das nächste Paar ist also nicht immer die beste Wahl."
       },
       "steps": [
-        "Wähle zwei gleiche Edelsteine aus.",
-        "Verbinde sie auf freiem Weg mit höchstens zwei rechtwinkligen Kurven.",
-        "Entferne alle Paare."
+        "Wähle zwei gleiche Edelsteine und folge den freien Feldern waagerecht oder senkrecht.",
+        "Der Weg darf höchstens zweimal im rechten Winkel abknicken. Versperrt ein Stein den Weg, versuche zuerst, sein Gegenstück zu finden.",
+        "Entferne alle Paare. Im Kalender gibt es täglich ein neues Spielfeld. Wie viele schaffst du im Marathon hintereinander?"
       ],
       "example": [
         "Gehe vom oberen roten Stein nach unten, nach links und wieder nach unten zum zweiten Stein.",
@@ -484,7 +486,8 @@
       "caption": "Die freie Reihe in der Mitte macht einen langen Weg mit nur zwei Kurven möglich.",
       "title": "King of Mahjong – Steine verbinden und Sterne sammeln | Potato Jam",
       "description": "Wie verdienst du mit einem längeren Weg mehr Sterne? Verbinde zwei rote Edelsteine mit höchstens zwei Knicken und probiere das Tagesrätsel aus.",
-      "question": "Wie sammle ich mehr Sterne?"
+      "question": "Wie sammle ich mehr Sterne?",
+      "teaser": "Sammle auf längeren Wegen mehr Sterne."
     },
     "market-sort": {
       "walkthrough": {
@@ -500,15 +503,15 @@
         "undo": "Nein. Verschiebe bei Sonderaufträgen auf Android die vordere Gruppe. Kommst du nicht weiter, tippe auf Rückgängig. Die Gruppe kehrt zurück, der aufgedeckte Artikel bleibt sichtbar."
       },
       "genre": "Lebensmittel sortieren",
-      "card": "Sortiere jede Obstsorte in eine eigene Kiste.",
-      "summary": "Sortiere Waren direkt im Browser auf Poki ohne Installation oder lade das Spiel für Android herunter.",
+      "card": "Sortiere die Lebensmittel, eine Sorte pro Kiste.",
+      "summary": "Sortiere die Einkäufe auf Poki direkt im Browser, ganz ohne Installation. Für Android gibt es auch eine App.",
       "videoDescriptions": {
         "wMdCfC7zNIc": "Schaffst du es, in Market Sort alle Lebensmittel zu sortieren, ohne dass dir der Platz ausgeht? Packe nur eine Sorte in jede Kiste und überlege, wann du die letzte leere Kiste einsetzt."
       },
       "steps": [
-        "Wähle die vordere Gruppe einer Kiste.",
+        "Wähle die vorderste Gruppe einer Kiste aus. Erst wenn sie weg ist, kommst du an die Waren dahinter.",
         "Wähle eine leere Kiste oder eine mit der gleichen Ware vorne. Es werden nur so viele Stücke verschoben, wie hineinpassen.",
-        "Sammle alle Artikel einer Sorte in einer Kiste der passenden Größe. Übrige Kisten können leer bleiben."
+        "Packe alle Waren einer Sorte in eine Kiste, die genau dafür reicht. Übrige Kisten können leer bleiben. Bei Sonderaufträgen auf Android kommen versteckte Waren zum Vorschein, sobald du die vorderste Gruppe verschiebst."
       ],
       "example": [
         "Lege die drei Erdbeeren zur vierten. So wird die Kiste voll und die leere bleibt für den nächsten Zug frei.",
@@ -518,7 +521,8 @@
       "caption": "Alle vier Erdbeeren passen zusammen in eine Kiste. Die leere Kiste darunter bleibt frei.",
       "title": "Market Sort – Waren online sortieren ohne Download | Potato Jam",
       "description": "Spiele auf Poki direkt im Browser oder hol dir die Android-App. Sortiere die Erdbeeren in eine Kiste und halte eine leere für den nächsten Zug frei.",
-      "question": "Wann sollte ich die leere Kiste nutzen?"
+      "question": "Wann sollte ich die leere Kiste nutzen?",
+      "teaser": "Sortiere jede Sorte in eine eigene Kiste."
     },
     "bring-me-cakes": {
       "walkthrough": {
@@ -541,16 +545,16 @@
         "swipes": "Züge · {n}"
       },
       "genre": "Märchenlabyrinth",
-      "card": "Führe Rotkäppchen an den Wölfen vorbei zur Großmutter.",
-      "summary": "Sammle Kuchen im Wald. Das Video zeigt dir die Lösung für Level 1 bis 11.",
+      "card": "Weiche den Wölfen aus und bring der Großmutter die Kuchen.",
+      "summary": "Die Großmutter wartet auf ihre Kuchen. Doch Rotkäppchen rutscht an jeder Abzweigung vorbei, bis ein Hindernis sie stoppt. Findest du einen sicheren Weg durch den Wald?",
       "videoDescriptions": {
         "KaEW52ApZgs": "Rotkäppchen rutscht immer weiter, bis ihr etwas den Weg versperrt. Nutze in Bring Me Cakes Bäume und Felsen, um an der richtigen Stelle abzubiegen. Weiche den Wölfen aus und bring der Großmutter Kuchen.",
         "xci9liX4SRY": "Kommst du in Bring Me Cakes nicht weiter? Hier siehst du die Lösung für Level 1–11. Achte darauf, wo Rotkäppchen nach jedem Zug anhält. So kannst du die nächste Kurve planen und die Kuchen einsammeln."
       },
       "steps": [
-        "Wische nach oben, unten, links oder rechts. Rotkäppchen rutscht bis zum nächsten Hindernis.",
-        "Sammle unterwegs Kuchen und achte auf die Wölfe.",
-        "Erreiche den Ausgang. Nimm bei Bedarf einen Zug zurück oder bitte die Großmutter um einen Tipp."
+        "Wische nach oben, unten, links oder rechts. Überlege dir vorher, welcher Baum oder Felsen Rotkäppchen aufhält.",
+        "Rutsche über die Kuchen, um sie einzusammeln. Achte nach jedem Zug darauf, wo die Wölfe stehen.",
+        "Erreiche mit den Kuchen den Ausgang. Du kannst einen Zug zurücknehmen, die Großmutter um einen Tipp bitten oder ein Hindernis mit Dynamit sprengen."
       ],
       "example": [
         "Plane vom Kuchen aus rückwärts. Welcher Baum hält Rotkäppchen genau dort auf, wo sie abbiegen muss?",
@@ -560,7 +564,8 @@
       "caption": "Suche die beiden Kuchen und verfolge den Weg zurück zu Rotkäppchen.",
       "title": "Bring Me Cakes – Videolösung für Level 1 bis 11 | Potato Jam",
       "description": "Sieh dir im Video an, wie Rotkäppchen alle Kuchen einsammelt. Nutze Bäume als Bremse, um richtig abzubiegen und den Wölfen auszuweichen.",
-      "question": "Wie biege ich an der richtigen Stelle ab?"
+      "question": "Wie biege ich an der richtigen Stelle ab?",
+      "teaser": "Finde den Weg durchs Märchenlabyrinth."
     },
     "onet-master": {
       "walkthrough": {
@@ -587,11 +592,11 @@
       },
       "genre": "Paare verbinden",
       "card": "Verbinde gleiche Bilder mit höchstens zwei Kurven.",
-      "summary": "Finde auf Poki die passenden Paare unter Früchten, Süßigkeiten und Edelsteinen.",
+      "summary": "Finde auf Poki passende Paare aus Früchten, Süßigkeiten und Edelsteinen. Wie lassen sich die beiden Erdbeeren im Bild verbinden?",
       "steps": [
-        "Wähle zwei gleiche Bilder.",
+        "Tippe nacheinander auf zwei gleiche Bilder. Du brauchst nur den Anfangs- und den Endpunkt zu wählen.",
         "Der Weg muss frei sein und darf höchstens zwei rechte Winkel haben.",
-        "Räume das Feld ab. Die Steine können nachrücken."
+        "Entferne alle Paare. Auf manchen Spielfeldern rücken die Steine nach. Schau vor dem nächsten Zug, wo neue Lücken entstanden sind."
       ],
       "example": [
         "Gehe von der Erdbeere nach rechts, nach unten und dann nach links. Das sind drei Strecken und nur zwei Kurven.",
@@ -601,7 +606,8 @@
       "caption": "Folge der gelben Linie von der oberen Erdbeere aus. Beide Kurven liegen auf freien Feldern.",
       "title": "Onet Master – Paare mit höchstens zwei Ecken verbinden | Potato Jam",
       "description": "Warum lassen sich zwei gleiche Früchte manchmal nicht verbinden? Verfolge den Weg zwischen den Erdbeeren und spiele Onet Master online auf Poki.",
-      "question": "Warum kann ich die Steine nicht verbinden?"
+      "question": "Warum kann ich die Steine nicht verbinden?",
+      "teaser": "Verbinde Paare mit höchstens zwei Knicken."
     },
     "1010-color-match": {
       "genre": "Farbblöcke auf 10×10 Feldern",
@@ -611,17 +617,20 @@
         "XbF5cL9NNI8": "Lege in 1010 Color Match Formen auf ein 10×10-Feld. Berühren sich mindestens drei gleichfarbige Blöcke an den Seiten, verschwinden sie. Schaffst du zwei Farben in einem Zug?"
       },
       "steps": [
-        "Ziehe eine Form auf freie Felder.",
-        "Mindestens drei gleichfarbige Blöcke mit gemeinsamen Kanten verschwinden.",
-        "Löse zwei Gruppen gleichzeitig auf, um eine Kombo zu erzielen."
+        "Ziehe eine Form auf das 10×10-Raster. Jeder Block der Form braucht ein freies Feld.",
+        "Mindestens drei gleichfarbige Blöcke verschwinden, wenn sie sich an den Seiten berühren. Die Gruppe darf um die Ecke gehen. Berührungen nur an den Ecken zählen nicht.",
+        "Vervollständige mit einer Form zwei Gruppen in verschiedenen Farben. Das gibt eine Kombo und Platz für größere Formen."
       ],
       "example": [
-        "Setze das blaue Quadrat über einen der beiden blauen Blöcke mit lila Edelsteinen. Die Dreiergruppe gibt beide Steine frei."
+        "Nahe der Mitte liegen zwei blaue Blöcke mit lila Edelsteinen nebeneinander. Setze das blaue Quadrat direkt über einen der beiden. Die Dreiergruppe verschwindet und du sammelst beide Edelsteine ein.",
+        "Mit einem einzelnen Quadrat kommst du auch in enge Lücken. Bevor du es auf einer großen freien Fläche ablegst, suche nach einem Paar, das du mit einer breiteren Form nicht erreichst."
       ],
-      "alt": "Zwei blaue Blöcke mit Edelsteinen in der Mitte.",
-      "caption": "Berührungen an den Ecken zählen nicht.",
+      "alt": "10×10-Spielfeld mit zwei blauen Edelsteinblöcken in der Mitte und einem blauen Quadrat unter dem Raster.",
+      "caption": "Die Zähler über dem Spielfeld zeigen das Ziel dieses Android-Events an. Sammle sechs Kisten und acht Edelsteine.",
       "title": "1010 Color Match – Farbkombos auf dem 10×10-Feld | Potato Jam",
-      "description": "Lege gleichfarbige Blöcke Kante an Kante. Ein einziges blaues Quadrat reicht aus, um beide Edelsteine einzusammeln. Finde den richtigen Platz."
+      "description": "Lege gleichfarbige Blöcke Kante an Kante. Ein einziges blaues Quadrat reicht aus, um beide Edelsteine einzusammeln. Finde den richtigen Platz.",
+      "teaser": "Pass bunte Formen ins Raster ein.",
+      "question": "Wohin gehört das einzelne blaue Quadrat?"
     },
     "domino-merge": {
       "walkthrough": {
@@ -649,9 +658,9 @@
         "b4sczb-Lhhg": "In Domino Merge! wird aus drei Vieren eine Fünf. Berührt sie zwei weitere Fünfen, kannst du im selben Zug eine Sechs bilden. Drehe den Dominostein vor dem Ablegen, um eine Kettenreaktion vorzubereiten."
       },
       "steps": [
-        "Tippe vor dem Ablegen auf das Paar, um es zu drehen.",
-        "Mindestens drei benachbarte gleiche Würfel ergeben einen mit einem Auge mehr.",
-        "Drei Bonuswürfel räumen die umliegenden Felder ab."
+        "Ziehe einen einzelnen Würfel oder einen Dominostein aufs Feld. Tippe vor dem Ablegen auf den Dominostein, um ihn zu drehen.",
+        "Verbinde mindestens drei Würfel mit gleicher Augenzahl. Sie verschmelzen zu einem Würfel mit einem Auge mehr. Die übrigen Felder werden frei.",
+        "Bereite mit dem neuen Würfel die nächste Kombination vor. Drei Bonuswürfel zusammen räumen die umliegenden Felder ab."
       ],
       "example": [
         "Setze die blaue Vier in die Lücke zwischen den beiden anderen Vieren. In der Mitte entsteht eine Fünf. Im Bild sind die Felder darüber und darunter leer, deshalb endet der Zug hier.",
@@ -660,28 +669,30 @@
       "alt": "Eine blaue Vier passt in die Lücke zwischen zwei Vieren.",
       "caption": "Über das mittlere Feld verbindest du beide blauen Würfel auf einmal.",
       "title": "Domino Merge! – Kettenreaktionen mit Würfeln | Potato Jam",
-      "description": "Drehe den Dominostein und verbinde drei Würfel mit derselben Augenzahl. So wird aus drei Vieren eine Fünf und gleich darauf eine Sechs.",
-      "question": "Wohin soll ich den Würfel legen?"
+      "description": "Drehe den Dominostein und verbinde drei Vieren zu einer Fünf. Finde heraus, wo noch zwei Fünfen liegen müssen, damit sofort eine Sechs entsteht.",
+      "question": "Wohin soll ich den Würfel legen?",
+      "teaser": "Dreh die Würfel und löse Kettenreaktionen aus."
     },
     "solitaire-klondike": {
-      "genre": "Klondike Solitär ohne Werbung",
+      "genre": "Klondike-Solitär ohne Werbung",
       "card": "Eine kleine kostenlose App für Solitär ohne Werbung, auch offline.",
       "summary": "Spiele Solitär offline und ohne Werbung in einer kleinen kostenlosen App für Android und iPhone. Im Browser gibt es Solitaire Klondike 2.0 auf Poki.",
       "videoDescriptions": {
         "7wReXN7ZBpI": "Mit Classic Solitaire Klondike spielst du auf Android und iPhone offline und ohne Werbung. Das kostenlose Kartenspiel braucht wenig Speicherplatz. Ziehe eine oder drei Karten und lege jede Farbe vom Ass bis zum König ab."
       },
       "steps": [
-        "Lege die Karten in sieben Spalten absteigend und abwechselnd rot und schwarz aus.",
-        "Decke verdeckte Karten auf und ziehe vom Stapel. Nur ein König darf eine leere Spalte beginnen.",
-        "Baue für jede Kartenfarbe einen Stapel vom Ass bis zum König auf."
+        "Lege in den sieben Spalten jede Karte auf eine um einen Wert höhere Karte der anderen Farbe. Du kannst auch eine geordnete Folge auf einmal verschieben.",
+        "Drehe frei gewordene Karten um. Ziehe bei Bedarf vom Stapel. In eine leere Spalte darf nur ein König oder eine Folge, die mit einem König beginnt.",
+        "Lege jedes Ass auf einen eigenen Zielstapel. Darauf kommen die Zwei derselben Kartenfarbe, dann die Drei und so weiter, bis oben vier Könige liegen."
       ],
       "example": [
-        "Lege die Karo-Drei auf die Pik-Vier in der zweiten Spalte. Die Karo-Vier ist ebenfalls rot und passt daher nicht."
+        "Lege die Karo-Drei auf die Pik-Vier in der zweiten Spalte. Die Karo-Vier ist ebenfalls rot und passt daher nicht.",
+        "Damit legst du eine verdeckte Karte frei. Dreh sie um, bevor du nachziehst. Wenn du gern mehrere Züge vorausplanst, probiere auf dem Handy die Variante mit drei Karten pro Zug aus."
       ],
-      "alt": "Die Karo-Drei in der dritten Spalte und zwei offene Vieren.",
-      "caption": "Versuche vor dem Nachziehen eine Karte aufzudecken.",
+      "alt": "Die Pik-Vier liegt in der zweiten Spalte, die Karo-Drei in der dritten und eine weitere Vier in der sechsten.",
+      "caption": "Achte bei der Wahl zwischen den beiden Vieren auf den Kartenwert und darauf, dass sich Rot und Schwarz abwechseln.",
       "title": "Classic Solitaire Klondike – Solitär ohne Werbung | Potato Jam",
-      "description": "Spiele kostenlos und offline auf Android und iPhone. Wähle in der kleinen App, ob du eine oder drei Karten aufdeckst. Eine Beispielpartie zeigt die Regeln.",
+      "description": "Spiel mit der kleinen kostenlosen App auf Android und iPhone offline und ohne Werbung. Lerne die Regeln und ziehe eine oder drei Karten auf einmal.",
       "question": "Auf welche Vier passt die Karo-Drei?",
       "tips": {
         "heading": "Tipps und Spielvarianten für Klondike",
@@ -691,34 +702,38 @@
         },
         "king": {
           "question": "Welchen König soll ich in eine leere Spalte legen?",
-          "answer": "Nimm den Pik-König aus der fünften Spalte. Dann kannst du die Karte darunter aufdecken. Der Karo-König vom Ablagestapel passt auch, lässt diese Karte aber verdeckt."
+          "answer": "Beide passen. Verschiebe zuerst den Pik-König aus der fünften Spalte. So kannst du die Karte darunter umdrehen und den Karo-König für eine weitere freie Spalte aufheben."
         },
         "draw": {
           "question": "Eine oder drei Karten ziehen?",
-          "answer": "Mit einer Karte siehst du jede Karte einzeln. Für mehr Herausforderung ziehst du drei. Nur die oberste ist spielbar. Prüfe nach dem Ablegen die nächste Karte, bevor du erneut ziehst."
+          "answer": "Zieh zunächst eine Karte nach der anderen. Für mehr Abwechslung kannst du drei auf einmal ziehen. Nur die oberste ist spielbar. Schau nach dem Ablegen nach, ob du die nächste nutzen kannst, bevor du erneut ziehst."
         },
         "mobile": {
           "question": "Kann ich kostenlos und ohne Werbung offline spielen?",
           "answer": "Ja. Die kleine App für Android und iPhone funktioniert nach der Installation in beiden Varianten offline und ohne Werbung. Mit Internetzugang kannst du Solitaire Klondike 2.0 auf Poki direkt im Browser spielen."
         }
-      }
+      },
+      "teaser": "Spiel mit der kleinen App offline und werbefrei."
     },
     "color-merge-lines": {
       "genre": "Farbpunkte verbinden",
       "card": "Bilde Reihen oder Winkel aus gleichen Zahlen.",
       "summary": "Verschiebe Punkte über freie Felder. Die neue Zahl bleibt am Ziel liegen.",
       "steps": [
-        "Wähle einen Punkt und ein erreichbares leeres Feld.",
-        "Verbinde mindestens drei gleiche Punkte über ihre Seiten.",
-        "Aus ihnen wird ein Punkt mit der nächsthöheren Zahl."
+        "Wähle einen Punkt und ein leeres Zielfeld. Der Weg dorthin muss frei sein.",
+        "Verbinde mindestens drei Punkte derselben Farbe und Zahl über die Seiten. Eine Reihe oder eine L-Form genügt.",
+        "Am Ziel entsteht ein Punkt mit der nächsthöheren Zahl. Versuche, ihn neben Punkten seiner neuen Farbe landen zu lassen."
       ],
       "example": [
-        "Schiebe die rote Eins in die Lücke rechts. Bleibt die Mitte frei, ziehe die gelbe Zwei von links unten dorthin. Drei Zweien ergeben eine blaue Drei."
+        "Schiebe die rote Eins in die Lücke rechts. Die drei roten Punkte verschmelzen zu einer gelben Zwei.",
+        "Bleibt die Mitte frei, ziehe die gelbe Zwei von links unten dorthin. Sie berührt die Zwei darüber und die neue Zwei rechts. Die drei Zweien bilden ein L und werden in der Mitte zu einer blauen Drei."
       ],
-      "alt": "Rote Einsen rechts und zwei gelbe Zweien.",
-      "caption": "Achte darauf, wo neue Punkte erscheinen.",
+      "alt": "Eine rote Eins rutscht rechts zwischen zwei weitere Einsen. Oben in der Mitte und links unten liegt je eine gelbe Zwei.",
+      "caption": "Prüfe, wo neue Punkte erscheinen, bevor du mit der freien Mitte planst.",
       "title": "Color Merge Lines – Zahlenpunkte clever verschieben | Potato Jam",
-      "description": "Verbinde drei gleiche Punkte und lass den Weg zur Mitte frei. So entsteht aus roten Einsen und gelben Zweien in zwei Zügen eine blaue Drei."
+      "description": "Verbinde drei gleiche Punkte und lass den Weg zur Mitte frei. So entsteht aus roten Einsen und gelben Zweien in zwei Zügen eine blaue Drei.",
+      "teaser": "Schiebe gleichfarbige Punkte zusammen.",
+      "question": "Wie entsteht in zwei Zügen eine blaue Drei?"
     },
     "numbers": {
       "walkthrough": {
@@ -743,14 +758,14 @@
       },
       "genre": "Zahlenpaare",
       "card": "Finde gleiche Zahlen oder Paare mit der Summe zehn.",
-      "summary": "Entferne zwei Fünfen oder eine Vier und eine Sechs. Welches Paar macht den nächsten Zug möglich?",
+      "summary": "Verbinde eine Sechs mit einer zweiten Sechs oder mit einer Vier. Welches Paar öffnet den Weg zum nächsten?",
       "videoDescriptions": {
         "w70mSlYvPuw": "Würdest du eine 6 mit einer weiteren 6 oder mit einer 4 verbinden? In Numbers geht beides. Finde gleiche Zahlen oder Paare mit der Summe 10. Schau auch über leere Felder hinweg nach dem nächsten Paar."
       },
       "steps": [
-        "Suche in derselben Zeile oder Spalte.",
+        "Suche zwei gleiche Zahlen oder zwei, die zusammen 10 ergeben. Beginne mit Nachbarn in einer Zeile oder Spalte.",
         "Dazwischen dürfen nur leere Felder liegen.",
-        "Leere das Feld. Auf Android kannst du die übrigen Zahlen kopieren und anfügen."
+        "Entferne alle Paare. Findest du keine mehr, kannst du auf Android Kopien der übrigen Zahlen anfügen."
       ],
       "example": [
         "Auf Android geht das. Die gelb markierten Zweien berühren sich an einer Ecke. Auch die beiden Fünfen untereinander und die 4 neben der 6 bilden jeweils ein Paar.",
@@ -760,41 +775,48 @@
       "caption": "Die beiden Fünfen erfüllen beide Regeln. Sie sind gleich und ergeben zusammen 10.",
       "title": "Numbers – Gleiche Zahlen oder Paare mit Summe 10 | Potato Jam",
       "description": "Streiche zwei gleiche Zahlen oder ein Paar wie 4 und 6. Prüfe, wann du Lücken überbrücken und auf Android auch diagonal spielen kannst.",
-      "question": "Kann ich Zahlen diagonal verbinden?"
+      "question": "Kann ich Zahlen diagonal verbinden?",
+      "teaser": "Finde gleiche Zahlen oder bilde die Summe zehn."
     },
     "onet-paradise": {
       "genre": "Tropische Paare",
       "card": "Finde Paare in Ruhe oder gegen die Uhr.",
       "summary": "Verbinde Strandmotive auf Poki. Die Android-Version erscheint bei ProGamesLab.",
       "steps": [
-        "Wähle zwei gleiche Motive.",
-        "Finde einen freien Weg mit höchstens zwei Kurven, auch am äußeren Rand entlang.",
-        "Entferne alle Paare, um das Level zu beenden."
+        "Wähle zwei gleiche Motive, etwa zwei Muscheln direkt nebeneinander.",
+        "Finde einen freien Weg mit höchstens zwei rechtwinkligen Knicken. Du kannst auch den leeren Rand um die Steine nutzen.",
+        "Jedes entfernte Paar öffnet neue Wege durch die Mitte. Entferne alle Paare, um das Level zu beenden."
       ],
       "example": [
-        "Auf Poki bietet Normal einzelne Level. Leisure läuft, solange du Züge hast, und Time startet mit 60 Sekunden. Auf Android gibt es einen Marathon."
+        "Auf Poki spielst du in Normal die einzelnen Level. In Leisure geht es von einem Spielfeld zum nächsten, bis dir die Züge ausgehen. In Time startest du mit 60 Sekunden und gewinnst mit jedem Paar Zeit dazu.",
+        "Auf Android gibt es Levels, Marathon und Time. Im Marathon spielst du ohne Zeitlimit. Ein voller Punktebalken bringt dir ein Extraleben."
       ],
-      "alt": "Eine gelbe Linie verläuft über zwei Ankern.",
-      "caption": "Gehe nach oben, zur Seite und zum anderen Anker hinunter.",
+      "alt": "Eine gelbe Linie verbindet zwei Anker über die leere oberste Reihe.",
+      "caption": "Gehe nach oben, quer über die freie Reihe und zum anderen Anker hinunter, ohne einen Stein zu kreuzen.",
       "title": "Onet Paradise – Welcher Spielmodus passt zu dir? | Potato Jam",
-      "description": "Verbinde die Anker über den Spielfeldrand. Vergleiche die drei Modi auf Poki und entscheide, ob du in Ruhe oder gegen die Uhr spielen möchtest."
+      "description": "Verbinde die Anker über den Spielfeldrand. Vergleiche die drei Modi auf Poki und entscheide, ob du in Ruhe oder gegen die Uhr spielen möchtest.",
+      "teaser": "Finde tropische Paare gegen die Uhr.",
+      "question": "Welcher Modus passt zu mir?"
     },
     "monster-duo": {
       "genre": "Waldmonster",
       "card": "Finde die Zwillinge und erwecke den Wald zum Leben.",
-      "summary": "Hilf auf Poki jedem Waldgeist, seinen Zwilling zu finden.",
+      "summary": "Jedes kleine Monster ist ein Waldgeist. Finde auf Poki seinen Zwilling und erwecke den Wald Paar für Paar zum Leben.",
       "steps": [
-        "Vergleiche Farbe und Augenzahl.",
-        "Verbinde das Paar mit einer freien Linie mit höchstens zwei Kurven.",
-        "Räume das Feld ab und entdecke neue Geister."
+        "Suche ein Monster mit demselben Gesicht. Wenn sich zwei Monster ähnlich sehen, zähle ihre Augen.",
+        "Verbinde das Paar auf freiem Weg mit höchstens zwei Knicken. Eine Lücke zwischen den Gruppen hilft dir, auf die andere Seite zu kommen.",
+        "Entferne alle Paare und entdecke in weiteren Leveln neue Waldgeister."
       ],
       "example": [
-        "Die lila Monster mit drei Augen erreichst du in drei Abschnitten durch die Mitte. Die orangefarbenen Nachbarn rechts verbindest du direkt."
+        "Schau dir die beiden lila Monster mit drei Augen an. Durch die Lücke in der Mitte kannst du sie mit drei geraden Teilstrecken verbinden.",
+        "Die beiden orangefarbenen Monster am rechten Rand liegen direkt nebeneinander. Verbinde sie in einer geraden Linie und prüfe, ob die frei gewordenen Felder einen neuen Weg öffnen."
       ],
-      "alt": "Zwei Monstergruppen mit einer Lücke in der Mitte.",
-      "caption": "Suche nach jedem Paar nach neuen Wegen.",
+      "alt": "Die markierten lila Monster sind durch die mittlere Lücke verbunden. Rechts berühren sich zwei orangefarbene Monster.",
+      "caption": "Über den schmalen Gang in der Mitte erreichst du Monster auf der anderen Seite.",
       "title": "Monster Duo – Monsterpaare online finden | Potato Jam",
-      "description": "Zähle die Augen und finde die passenden Waldgeister. Entdecke den freien Weg durch die Mitte und verbinde die Paare mit höchstens zwei Knicken."
+      "description": "Zähle die Augen und finde die passenden Waldgeister. Entdecke den freien Weg durch die Mitte und verbinde die Paare mit höchstens zwei Knicken.",
+      "teaser": "Vereine die Monster und rette den Wald.",
+      "question": "Welches Paar sollte ich zuerst wählen?"
     }
   }
 }
