@@ -1,6 +1,6 @@
 {% from 'walkthroughs/path.html' import diagram with context %}
 {% set fruit = {'A':'apple', 'C':'cherry', 'G':'avocado', 'P':'pineapple', 'H':'pear', 'S':'strawberry'} %}
-<p class="walk-lead">You can connect two matching items if the path between them is clear and makes at most two right-angle turns. Pick a board and see if the highlighted strawberries can connect.</p>
+<p class="walk-lead">You can connect two matching items if the path between them is clear and makes at most two right-angle turns. On these boards the other tiles stay put. Can you connect the highlighted strawberries?</p>
 <div class="path-picker" role="group" aria-label="Connection examples">
     <input id="two-turns" type="radio" name="route" checked>
     <label for="two-turns">Two turns</label>
@@ -13,15 +13,15 @@
         <div>
             <p class="walk-label">Valid match</p>
             <h3>Three straight lines, two turns</h3>
-            <p>Go right one square, down two, then right two. The first turn takes you into the empty column. The second lines you up with the other strawberry.</p>
+            <p>Select the two strawberries. From the upper one, the line goes right one square, down two, then right two. Both turns are in empty squares.</p>
         </div>
     </div>
     <div class="walk-panel path-example path-blocked">
-        {{ diagram(fruit, ['AAPPCG','CS.HAA','PGAHCG','PPA.SC','GGHHGP'], 'M150 150H250V250', 'Two apples block the only open column between the strawberries.', true) }}
+        {{ diagram(fruit, ['AAPPCG','CS.HAA','PGAHCG','PPA.SC','GGHHGP'], 'M150 150H250V250', 'A red cross marks the upper of two apples blocking the path between the strawberries.', true) }}
         <div>
             <p class="walk-label">No match yet</p>
             <h3>The apples block the way</h3>
-            <p>The upper strawberry has just one way out. After the first turn, the line hits an apple. Match the two apples stacked below the turn to open the route.</p>
+            <p>The line hits the apple marked with a cross. Match it with the apple directly below it. The strawberries can now connect in two turns.</p>
         </div>
     </div>
     <div class="walk-panel path-example path-long">
@@ -29,7 +29,7 @@
         <div>
             <p class="walk-label">One turn too many</p>
             <h3>An empty path can still fail</h3>
-            <p>Go right, down, right, then down. The last bend is the third, so this pair won’t connect. Look for another match that opens a straighter route.</p>
+            <p>The dashed path turns three times. Match the two avocados in the middle row first. The strawberries can now connect by going down, right, then down.</p>
         </div>
     </div>
 </div>
