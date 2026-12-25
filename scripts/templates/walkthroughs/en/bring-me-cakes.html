@@ -45,11 +45,15 @@
 {% endfor %}
 </div>
 <h3>Need just the first move?</h3>
-<p>Try the hint beside your level. Open the row for the full route. From level 6, the harder version has its own solution.</p>
+<p>Find your level and try the first swipe shown for your board. Open the row for the full route.</p>
 <div class="cake-levels">
 {% for regular, hard in routes %}
     <details>
-        <summary>Level {{ loop.index + 1 }} <span class="tall-board">Start {{ words[regular[0]|int - 1] }}</span><span class="wide-board">Start {{ words[regular[0]|int] }}</span></summary>
+        <summary>Level {{ loop.index + 1 }}
+{% for offset, mode in [(0,'tall-board'), (1,'wide-board')] %}
+            <span class="{{ mode }}">{{ 'Regular' if hard else 'Start' }} {{ words[regular[0]|int - 1 + offset] }}{% if hard %} · Hard {{ words[hard[0]|int - 1 + offset] }}{% endif %}</span>
+{% endfor %}
+        </summary>
 {% if hard %}
         <strong>Regular · {{ regular|length }} swipes</strong>
 {% endif %}
