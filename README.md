@@ -127,6 +127,8 @@ Each badge's artwork, accessible label and destination must agree on the platfor
 
 Each language in `scripts/locales` has a complete catalog. The filename supplies the language tag, with a lowercase path on disk. English stays at the root and supplies the default alternative. The renderer links equivalent pages in the language picker and head, with a self-canonical URL per translation. Account, policy and terms pages remain at their original English URLs. No language detection or redirect is required.
 
+The renderer builds the JSON-LD from the same content as the visible pages. Each catalog is a `CollectionPage` whose `ItemList` follows the game cards in display order. Each list item links to the localized guide and its `#game` identifier. Each guide is a `WebPage` that references its game and breadcrumb. The game's `ImageObject` uses the screenshot dimensions and the translated figure caption. The page language describes the guide and makes no claim about which languages the game supports.
+
 Game links use the game name, the localized `card` copy and the 384 × 384 WebP icon from `img/icons/` for compact Open Graph and X previews. Set `shareDescription` on a localized game when its catalog copy wraps beyond two lines in a compact preview. Keep the more detailed search title, page description and structured data separate.
 
 The renderer also creates one English press kit per game at `/press/<slug>.zip`. Check the play links, contact information and images in the ZIP after changing the English copy or artwork. Translated guides label these downloads as English.

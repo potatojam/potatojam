@@ -29,10 +29,48 @@ def localized(lang, path):
     return ("" if lang == "en" else "/" + lang.lower()) + path
 
 
-def guide_data(game, text, ui, canonical, root, image, videos):
+def page_data(kind, canonical, lang, title, description):
+    return {
+        "@type": kind, "@id": canonical + "#webpage", "url": canonical,
+        "name": title, "description": description, "inLanguage": lang,
+        "isPartOf": {"@id": SITE + "/#website"},
+    }
+
+
+def catalog_data(page, catalog, ui):
+    studio = {
+        "@type": "Organization", "@id": SITE + "/#studio",
+        "name": "Potato Jam", "alternateName": "PotatoJam", "url": SITE + "/",
+        "logo": SITE + "/img/logo.png", "email": "support@potatojam.com",
+        "sameAs": [
+            "https://play.google.com/store/apps/dev?id=7403148584192540790",
+            "https://www.youtube.com/channel/UC4MdFt44ZbFW0_kDp1rSdJg",
+        ],
+    }
+    website = {
+        "@type": "WebSite", "@id": SITE + "/#website",
+        "name": "Potato Jam", "alternateName": "PotatoJam", "url": SITE + "/",
+        "publisher": {"@id": studio["@id"]},
+    }
+    entries = []
+    for position, game in enumerate(catalog.values(), 1):
+        url = SITE + localized(page["inLanguage"], game["path"])
+        entries.append({
+            "@type": "ListItem", "position": position, "name": game["name"],
+            "url": url, "item": {"@id": url + "#game"},
+        })
+    page["mainEntity"] = {
+        "@type": "ItemList", "@id": page["url"] + "#games", "name": ui["all"],
+        "numberOfItems": len(entries), "itemListElement": entries,
+    }
+    return [website, studio, page]
+
+
+def guide_data(page, game, text, ui, root, image, videos):
     """Describe only the editions and videos offered on the page."""
+    canonical = page["url"]
     crumbs = {
-        "@type": "BreadcrumbList",
+        "@type": "BreadcrumbList", "@id": canonical + "#breadcrumb",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": ui["catalog"], "item": root},
             {"@type": "ListItem", "position": 2, "name": game["name"], "item": canonical},
@@ -45,7 +83,12 @@ def guide_data(game, text, ui, canonical, root, image, videos):
         "@type": ["VideoGame", "MobileApplication" if mobile else "WebApplication"],
         "@id": canonical + "#game", "url": canonical, "name": game["name"],
         "description": text["summary"], "genre": text["genre"],
-        "image": image, "screenshot": SITE + game["screenshot"]["src"],
+        "image": image,
+        "screenshot": {
+            "@type": "ImageObject", "contentUrl": SITE + game["screenshot"]["src"],
+            "width": game["screenshot"]["width"], "height": game["screenshot"]["height"],
+            "caption": text["caption"],
+        },
         "applicationCategory": "GameApplication",
         "gamePlatform": [platforms[k] for k in stores],
         "author": {"@type": "Organization", "@id": SITE + "/#studio", "name": "Potato Jam"},
@@ -66,7 +109,9 @@ def guide_data(game, text, ui, canonical, root, image, videos):
             "thumbnailUrl": f'https://i.ytimg.com/vi/{video["id"]}/hqdefault.jpg',
             "embedUrl": "https://www.youtube-nocookie.com/embed/" + video["id"],
         } for video in videos]
-    return {"@context": "https://schema.org", "@graph": [crumbs, app]}
+    page["mainEntity"] = {"@id": app["@id"]}
+    page["breadcrumb"] = {"@id": crumbs["@id"]}
+    return [crumbs, app, page]
 
 
 def render():
@@ -79,7 +124,7 @@ def render():
         yield "/press/" + slug + ".zip", press_kit(
             SITE, slug, game, locales["en"]["games"][slug], videos.get(slug, []))
     env.globals.update(
-        variants=variants, catalog=catalog, guide_data=guide_data, site=SITE,
+        variants=variants, catalog=catalog, site=SITE,
         localized=localized,
         languages={k: v["ui"]["language"] for k, v in locales.items()},
         language_css=(TEMPLATES / "languages.css").read_text(encoding="utf-8").rstrip(),
@@ -110,12 +155,20 @@ def render():
                          else f"/img/optimized/{slug}-1200.webp")
                 title = text.get("title", f'{game["name"]} – {text["genre"]} | Potato Jam')
                 description = text.get("description", f'{game["name"]} – {text["summary"]}')
+            page = page_data("CollectionPage" if home else "WebPage", SITE + url, lang, title, description)
+            root = localized(lang, "/")
+            clips = videos.get(slug, [])
+            if home:
+                graph = catalog_data(page, catalog, ui)
+            else:
+                graph = guide_data(page, game, text, ui, SITE + root, SITE + image, clips)
             template = env.get_template("home.html" if home else "guide.html")
             yield url, template.render(
-                lang=lang, path=path, ui=ui, copy=copy, home=home, root=localized(lang, "/"),
+                lang=lang, path=path, ui=ui, copy=copy, home=home, root=root,
                 prefix=localized(lang, ""), asset="" if home and lang == "en" else "/",
-                slug=slug, game=game, text=text, videos=videos.get(slug, []),
+                slug=slug, game=game, text=text, videos=clips,
                 title=title, description=description, canonical=SITE + url, image=SITE + image,
+                structured_data={"@context": "https://schema.org", "@graph": graph},
             )
     entries = [f"    <url><loc>{SITE}{escape(path)}</loc></url>\n"
                for path in [*paths, "/policy.html", "/tou.html"]]

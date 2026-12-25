@@ -3,30 +3,6 @@
 <html lang="{{ lang }}">
 <head>
     {% include "head.html" %}
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "WebSite",
-                "name": "Potato Jam",
-                "alternateName": "PotatoJam",
-                "url": "https://potatojam.com/",
-                "publisher": { "@id": "https://potatojam.com/#studio" }
-            },
-            {
-                "@type": "Organization",
-                "@id": "https://potatojam.com/#studio",
-                "name": "Potato Jam",
-                "alternateName": "PotatoJam",
-                "url": "https://potatojam.com/",
-                "logo": "https://potatojam.com/img/logo.png",
-                "email": "support@potatojam.com",
-                "sameAs": ["https://play.google.com/store/apps/dev?id=7403148584192540790", "https://www.youtube.com/channel/UC4MdFt44ZbFW0_kDp1rSdJg"]
-            }
-        ]
-    }
-    </script>
     <!-- Inline homepage styles avoid an extra request before the first paint. -->
     <style>
 {{ home_css | safe | indent(8, true) }}

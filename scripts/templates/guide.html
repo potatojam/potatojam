@@ -5,7 +5,6 @@
 <html lang="{{ lang }}">
 <head>
     {% include "head.html" %}
-    <script type="application/ld+json">{{ guide_data(game, text, ui, canonical, site ~ root, image, videos) | tojson }}</script>
     <link rel="stylesheet" href="/css/game.css">
 {% if videos %}
     <style>
