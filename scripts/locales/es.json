@@ -64,6 +64,9 @@
       "genre": "Cafetería junto al mar",
       "card": "Prepara helados y gofres para tus clientes.",
       "summary": "Combina postres en la cafetería de verano y abre espacio para nuevas recetas.",
+      "videoDescriptions": {
+        "u_74sMBdtQw": "Combina dos gofres sencillos en Merge Summer para preparar uno con plátano. Une postres iguales, atiende a tus clientes y usa las monedas que ganes para ampliar tu cafetería junto al mar."
+      },
       "steps": [
         "Mira qué piden los clientes.",
         "Une dos gofres para preparar uno con plátano.",
@@ -79,6 +82,9 @@
       "genre": "Mahjong de joyas",
       "card": "Conecta joyas iguales para ganar estrellas.",
       "summary": "Cuanto más largo sea el camino libre entre joyas, más estrellas ganarás. Prueba el reto diario del calendario o el maratón.",
+      "videoDescriptions": {
+        "kkb_c6ugJWs": "¿Puedes unir dos fichas iguales con una línea que gire como máximo dos veces? En King of Mahjong, los caminos más largos dan más estrellas. La pareja más cercana no siempre es la mejor opción."
+      },
       "steps": [
         "Elige dos joyas idénticas.",
         "Únelas sin atravesar otras fichas y con un máximo de dos giros de 90 grados.",
@@ -94,6 +100,9 @@
       "genre": "Ordenar productos",
       "card": "Coloca cada tipo de fruta en su propia caja.",
       "summary": "Ordena productos del supermercado en Poki sin instalar nada en tu navegador o descarga el juego para Android.",
+      "videoDescriptions": {
+        "wMdCfC7zNIc": "¿Puedes organizar la compra en Market Sort sin quedarte sin espacio? Guarda un solo tipo de producto en cada caja y decide cuándo usar la última caja vacía."
+      },
       "steps": [
         "Selecciona el grupo más cercano a la abertura de la caja.",
         "Pásalo a una caja vacía o con productos iguales si caben todos.",
@@ -109,6 +118,10 @@
       "genre": "Laberinto de cuento",
       "card": "Guía a Caperucita Roja hasta la abuela y evita a los lobos.",
       "summary": "Recoge los pasteles del bosque. En el vídeo encontrarás la solución de los niveles 1 a 11.",
+      "videoDescriptions": {
+        "KaEW52ApZgs": "Caperucita Roja se desliza hasta que algo la detiene. En Bring Me Cakes, usa los árboles y las rocas para girar en el lugar adecuado, esquiva a los lobos y lleva los pasteles a la abuela.",
+        "xci9liX4SRY": "¿Te has atascado en Bring Me Cakes? Sigue esta guía para superar los niveles del 1 al 11. Fíjate en dónde se detiene Caperucita Roja después de cada movimiento para planear el siguiente giro y recoger los pasteles."
+      },
       "steps": [
         "Desliza el dedo en una de las cuatro direcciones. Caperucita avanza hasta chocar con un obstáculo.",
         "Pasa por los pasteles y vigila a los lobos.",
@@ -139,6 +152,9 @@
       "genre": "Bloques de colores 10×10",
       "card": "Agrupa tres o más bloques del mismo color.",
       "summary": "Encaja piezas en una cuadrícula de 10×10 y elimina varios grupos en una sola jugada para hacer un combo.",
+      "videoDescriptions": {
+        "XbF5cL9NNI8": "Coloca piezas en el tablero de 10×10 de 1010 Color Match. Une por los lados tres o más bloques del mismo color para eliminarlos. ¿Puedes eliminar dos colores en una jugada?"
+      },
       "steps": [
         "Arrastra la pieza a casillas vacías.",
         "Los grupos de tres o más bloques del mismo color unidos por los lados desaparecen.",
@@ -154,6 +170,9 @@
       "genre": "Combinar dados",
       "card": "Gira parejas de dados y crea reacciones en cadena.",
       "summary": "Une dados iguales en un tablero de 5×5 para aumentar su valor.",
+      "videoDescriptions": {
+        "b4sczb-Lhhg": "En Domino Merge!, tres cuatros se fusionan en un cinco. Si el nuevo dado toca otros dos cincos, puedes conseguir un seis en la misma jugada. Gira la ficha de dominó antes de colocarla para preparar una reacción en cadena."
+      },
       "steps": [
         "Toca la pareja para girarla antes de colocarla.",
         "Tres o más dados iguales juntos se convierten en uno de valor superior.",
@@ -169,6 +188,9 @@
       "genre": "Solitario Klondike sin anuncios",
       "card": "Una aplicación ligera y gratuita para jugar sin conexión ni anuncios.",
       "summary": "Juega al solitario sin conexión y sin anuncios en una app ligera y gratuita para Android y iPhone. En el navegador, prueba Solitaire Klondike 2.0 en Poki.",
+      "videoDescriptions": {
+        "7wReXN7ZBpI": "Juega a Classic Solitaire Klondike sin conexión y sin anuncios en Android o iPhone. Es un solitario gratuito que ocupa poco espacio. Roba una o tres cartas y ordena cada palo del as al rey."
+      },
       "steps": [
         "Ordena las siete columnas de mayor a menor alternando rojo y negro.",
         "Destapa cartas y roba del mazo. Solo un rey puede iniciar una columna vacía.",
@@ -199,6 +221,9 @@
       "genre": "Parejas de números",
       "card": "Busca números iguales o parejas que sumen diez.",
       "summary": "Elimina dos cincos o un cuatro y un seis. ¿Qué pareja abre la siguiente jugada?",
+      "videoDescriptions": {
+        "w70mSlYvPuw": "¿Emparejarías un 6 con otro 6 o con un 4? En Numbers, ambas jugadas valen. Une números iguales o dos que sumen 10. Busca la siguiente pareja al otro lado de las casillas vacías."
+      },
       "steps": [
         "Busca números en la misma fila o columna.",
         "Entre ellos solo puede haber casillas vacías.",

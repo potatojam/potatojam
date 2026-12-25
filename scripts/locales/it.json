@@ -64,6 +64,9 @@
       "genre": "Caffè sul mare",
       "card": "Servi waffle e gelati ai clienti.",
       "summary": "Combina dolci nel caffè estivo e fai spazio a nuove ricette.",
+      "videoDescriptions": {
+        "u_74sMBdtQw": "In Merge Summer, unisci due waffle semplici per ottenerne uno alla banana. Abbina i dolci uguali, servi i clienti e usa le monete guadagnate per ampliare il tuo caffè sul mare."
+      },
       "steps": [
         "Guarda le richieste dei clienti.",
         "Unisci due waffle per ottenere un waffle alla banana.",
@@ -79,6 +82,9 @@
       "genre": "Mahjong con le gemme",
       "card": "Collega gemme uguali e raccogli stelle.",
       "summary": "Più lungo è il percorso libero, più stelle ottieni. Prova la sfida giornaliera del calendario o la maratona.",
+      "videoDescriptions": {
+        "kkb_c6ugJWs": "Riesci a collegare due tessere uguali con una linea che cambia direzione al massimo due volte? In King of Mahjong i percorsi più lunghi valgono più stelle, quindi la coppia più vicina non è sempre la scelta migliore."
+      },
       "steps": [
         "Scegli due gemme uguali.",
         "Collegale senza attraversare altre tessere e con al massimo due svolte ad angolo retto.",
@@ -94,6 +100,9 @@
       "genre": "Metti in ordine la spesa",
       "card": "Dividi la frutta per tipo nelle cassette.",
       "summary": "Ordina i prodotti del supermercato nel browser su Poki senza installare nulla o scarica il gioco per Android.",
+      "videoDescriptions": {
+        "wMdCfC7zNIc": "Riesci a sistemare la spesa in Market Sort senza esaurire lo spazio? Metti un solo tipo di prodotto in ogni scatola e decidi quando usare l’ultima scatola vuota."
+      },
       "steps": [
         "Seleziona il gruppo davanti nella cassetta.",
         "Spostalo in una cassetta vuota o con prodotti uguali se c’è spazio per tutti.",
@@ -109,6 +118,10 @@
       "genre": "Labirinto delle fiabe",
       "card": "Guida Cappuccetto Rosso oltre i lupi fino alla nonna.",
       "summary": "Raccogli i dolcetti nel bosco. Il video mostra come superare i livelli da 1 a 11.",
+      "videoDescriptions": {
+        "KaEW52ApZgs": "Cappuccetto Rosso scivola finché qualcosa non la ferma. In Bring Me Cakes, usa alberi e rocce per svoltare al punto giusto, evita i lupi e porta le torte alla nonna.",
+        "xci9liX4SRY": "Non riesci a proseguire in Bring Me Cakes? Segui la soluzione dei livelli 1–11. Osserva dove si ferma Cappuccetto Rosso dopo ogni scivolata per pianificare la svolta successiva e raccogliere le torte."
+      },
       "steps": [
         "Scorri in una delle quattro direzioni. Cappuccetto scivola fino a un ostacolo.",
         "Passa sui dolci e tieni d’occhio i lupi.",
@@ -139,6 +152,9 @@
       "genre": "Blocchi colorati 10×10",
       "card": "Raggruppa almeno tre blocchi dello stesso colore.",
       "summary": "Incastra le forme nella griglia 10×10 e crea combo eliminando più gruppi in una mossa.",
+      "videoDescriptions": {
+        "XbF5cL9NNI8": "Posiziona le forme sulla griglia 10×10 di 1010 Color Match. Unisci lungo i lati almeno tre blocchi dello stesso colore per eliminarli. Riesci a eliminare due colori in una mossa?"
+      },
       "steps": [
         "Trascina una forma sulle caselle libere.",
         "Tre o più blocchi dello stesso colore a contatto lungo i lati scompaiono.",
@@ -154,6 +170,9 @@
       "genre": "Unisci i dadi",
       "card": "Ruota le coppie di dadi e crea reazioni a catena.",
       "summary": "Unisci dadi uguali su una griglia 5×5 per aumentare il loro valore.",
+      "videoDescriptions": {
+        "b4sczb-Lhhg": "In Domino Merge!, tre 4 si uniscono e diventano un 5. Se il nuovo dado tocca altri due 5, puoi ottenere un 6 nella stessa mossa. Ruota la tessera del domino prima di posarla per preparare una reazione a catena."
+      },
       "steps": [
         "Tocca la coppia per ruotarla prima di posarla.",
         "Almeno tre dadi uguali adiacenti formano un dado con un punto in più.",
@@ -169,6 +188,9 @@
       "genre": "Solitario Klondike senza pubblicità",
       "card": "Un’app leggera e gratuita per giocare offline senza pubblicità.",
       "summary": "Gioca a solitario offline e senza pubblicità con un’app gratuita e leggera per Android e iPhone. Nel browser prova Solitaire Klondike 2.0 su Poki.",
+      "videoDescriptions": {
+        "7wReXN7ZBpI": "Gioca a Classic Solitaire Klondike offline e senza pubblicità su Android e iPhone. Questo solitario gratuito occupa poco spazio. Pesca una o tre carte alla volta e ordina ogni seme dall’asso al re."
+      },
       "steps": [
         "Nelle sette colonne alterna rosso e nero in ordine decrescente.",
         "Scopri le carte coperte e pesca dal mazzo. Solo un re può iniziare una colonna vuota.",
@@ -199,6 +221,9 @@
       "genre": "Coppie di numeri",
       "card": "Cerca numeri uguali o coppie che sommano dieci.",
       "summary": "Elimina due 5 oppure un 4 e un 6. Quale coppia apre la prossima mossa?",
+      "videoDescriptions": {
+        "w70mSlYvPuw": "Abbineresti un 6 a un altro 6 oppure a un 4? In Numbers vanno bene entrambe le mosse. Unisci numeri uguali o due numeri che insieme fanno 10. Cerca la prossima coppia anche oltre le caselle vuote."
+      },
       "steps": [
         "Cerca sulla stessa riga o colonna.",
         "Tra i numeri possono esserci solo caselle vuote.",

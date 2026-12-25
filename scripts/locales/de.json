@@ -64,6 +64,9 @@
       "genre": "Desserts im Strandcafé kombinieren",
       "card": "Serviere deinen Gästen Waffeln und Eis.",
       "summary": "Kombiniere Süßspeisen im Sommercafé und schaffe Platz für neue Rezepte.",
+      "videoDescriptions": {
+        "u_74sMBdtQw": "Aus zwei einfachen Waffeln wird in Merge Summer eine Bananenwaffel. Kombiniere gleiche Desserts, bediene deine Gäste und baue mit den verdienten Münzen dein Café am Meer aus."
+      },
       "steps": [
         "Schau nach, was die Gäste bestellen.",
         "Aus zwei Waffeln wird eine Bananenwaffel.",
@@ -79,6 +82,9 @@
       "genre": "Mahjong mit Edelsteinen",
       "card": "Verbinde gleiche Edelsteine und sammle Sterne.",
       "summary": "Je länger der freie Weg zwischen den Steinen, desto mehr Sterne bekommst du. Probiere die Tagesaufgabe im Kalender oder den Marathon.",
+      "videoDescriptions": {
+        "kkb_c6ugJWs": "Kannst du zwei gleiche Steine mit einer Linie verbinden, die höchstens zweimal abknickt? In King of Mahjong bringen längere Wege mehr Sterne. Das nächste Paar ist also nicht immer die beste Wahl."
+      },
       "steps": [
         "Wähle zwei gleiche Edelsteine aus.",
         "Verbinde sie auf freiem Weg mit höchstens zwei rechtwinkligen Kurven.",
@@ -94,6 +100,9 @@
       "genre": "Lebensmittel sortieren",
       "card": "Sortiere jede Obstsorte in eine eigene Kiste.",
       "summary": "Sortiere Waren direkt im Browser auf Poki ohne Installation oder lade das Spiel für Android herunter.",
+      "videoDescriptions": {
+        "wMdCfC7zNIc": "Schaffst du es, in Market Sort alle Lebensmittel zu sortieren, ohne dass dir der Platz ausgeht? Packe nur eine Sorte in jede Kiste und überlege, wann du die letzte leere Kiste einsetzt."
+      },
       "steps": [
         "Wähle die vordere Gruppe einer Kiste.",
         "Verschiebe sie in eine leere Kiste oder zu gleichen Waren, wenn genug Platz ist.",
@@ -109,6 +118,10 @@
       "genre": "Märchenlabyrinth",
       "card": "Führe Rotkäppchen an den Wölfen vorbei zur Großmutter.",
       "summary": "Sammle Kuchen im Wald. Das Video zeigt dir die Lösung für Level 1 bis 11.",
+      "videoDescriptions": {
+        "KaEW52ApZgs": "Rotkäppchen rutscht immer weiter, bis ihr etwas den Weg versperrt. Nutze in Bring Me Cakes Bäume und Felsen, um an der richtigen Stelle abzubiegen. Weiche den Wölfen aus und bring der Großmutter Kuchen.",
+        "xci9liX4SRY": "Kommst du in Bring Me Cakes nicht weiter? Hier siehst du die Lösung für Level 1–11. Achte darauf, wo Rotkäppchen nach jedem Zug anhält. So kannst du die nächste Kurve planen und die Kuchen einsammeln."
+      },
       "steps": [
         "Wische nach oben, unten, links oder rechts. Rotkäppchen rutscht bis zum nächsten Hindernis.",
         "Sammle unterwegs Kuchen und achte auf die Wölfe.",
@@ -139,6 +152,9 @@
       "genre": "Farbblöcke auf 10×10 Feldern",
       "card": "Bilde Gruppen aus mindestens drei gleichfarbigen Blöcken.",
       "summary": "Lege Formen auf das 10×10-Feld und räume mehrere Farbgruppen in einem Zug ab.",
+      "videoDescriptions": {
+        "XbF5cL9NNI8": "Lege in 1010 Color Match Formen auf ein 10×10-Feld. Berühren sich mindestens drei gleichfarbige Blöcke an den Seiten, verschwinden sie. Schaffst du zwei Farben in einem Zug?"
+      },
       "steps": [
         "Ziehe eine Form auf freie Felder.",
         "Mindestens drei gleichfarbige Blöcke mit gemeinsamen Kanten verschwinden.",
@@ -154,6 +170,9 @@
       "genre": "Würfel kombinieren",
       "card": "Drehe Würfelpaare und starte Kettenreaktionen.",
       "summary": "Verbinde gleiche Würfel auf einem 5×5-Feld, um höhere Augenzahlen zu erreichen.",
+      "videoDescriptions": {
+        "b4sczb-Lhhg": "In Domino Merge! wird aus drei Vieren eine Fünf. Berührt sie zwei weitere Fünfen, kannst du im selben Zug eine Sechs bilden. Drehe den Dominostein vor dem Ablegen, um eine Kettenreaktion vorzubereiten."
+      },
       "steps": [
         "Tippe vor dem Ablegen auf das Paar, um es zu drehen.",
         "Mindestens drei benachbarte gleiche Würfel ergeben einen mit einem Auge mehr.",
@@ -169,6 +188,9 @@
       "genre": "Klondike Solitär ohne Werbung",
       "card": "Eine kleine kostenlose App für Solitär ohne Werbung, auch offline.",
       "summary": "Spiele Solitär offline und ohne Werbung in einer kleinen kostenlosen App für Android und iPhone. Im Browser gibt es Solitaire Klondike 2.0 auf Poki.",
+      "videoDescriptions": {
+        "7wReXN7ZBpI": "Mit Classic Solitaire Klondike spielst du auf Android und iPhone offline und ohne Werbung. Das kostenlose Kartenspiel braucht wenig Speicherplatz. Ziehe eine oder drei Karten und lege jede Farbe vom Ass bis zum König ab."
+      },
       "steps": [
         "Lege die Karten in sieben Spalten absteigend und abwechselnd rot und schwarz aus.",
         "Decke verdeckte Karten auf und ziehe vom Stapel. Nur ein König darf eine leere Spalte beginnen.",
@@ -199,6 +221,9 @@
       "genre": "Zahlenpaare",
       "card": "Finde gleiche Zahlen oder Paare mit der Summe zehn.",
       "summary": "Entferne zwei Fünfen oder eine Vier und eine Sechs. Welches Paar macht den nächsten Zug möglich?",
+      "videoDescriptions": {
+        "w70mSlYvPuw": "Würdest du eine 6 mit einer weiteren 6 oder mit einer 4 verbinden? In Numbers geht beides. Finde gleiche Zahlen oder Paare mit der Summe 10. Schau auch über leere Felder hinweg nach dem nächsten Paar."
+      },
       "steps": [
         "Suche in derselben Zeile oder Spalte.",
         "Dazwischen dürfen nur leere Felder liegen.",

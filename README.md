@@ -133,6 +133,8 @@ The renderer also creates one English press kit per game at `/press/<slug>.zip`.
 
 Use the [Potato Jam channel](https://www.youtube.com/channel/UC4MdFt44ZbFW0_kDp1rSdJg/videos) for trailer and walkthrough metadata. The first trailer uses the game's responsive cover artwork alongside the introduction. Walkthroughs appear after the worked example. Store each walkthrough's thumbnail in `img/videos/<video-id>.webp` (the channel's 640 × 480 WebP thumbnail with the 16:9 image centered).
 
+For each video in `scripts/videos.json`, add its YouTube ID to the game's `videoDescriptions` in every locale. Use the localized paragraph about the gameplay, without store links or credits. Give each trailer and walkthrough its own description for Google's `VideoObject` markup.
+
 Check a narrow screen and a desktop layout. Scrolling past the previews should make no third-party requests. Clicking Play or pressing Enter or Space should load just the selected privacy-enhanced player and request inline playback. On Bring Me Cakes, switching videos should remove the first player. Closing playback should restore focus to the preview. With JavaScript disabled the same preview links directly to the video on YouTube.
 
 Open and close the Merge Summer trailer on desktop and both videos on the German Bring Me Cakes page at 320 px wide. The title, store badges, video frame and content below the player should stay in place, even when the controls wrap. Tab should skip the hidden controls.

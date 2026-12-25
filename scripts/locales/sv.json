@@ -64,6 +64,9 @@
       "genre": "Strandkafé",
       "card": "Servera våfflor och glass vid havet.",
       "summary": "Kombinera godsaker på sommarkaféet och använd mynten för att få mer plats.",
+      "videoDescriptions": {
+        "u_74sMBdtQw": "Slå ihop två vanliga våfflor till en bananvåffla i Merge Summer. Kombinera likadana desserter, servera gästerna och bygg ut ditt kafé vid havet med mynten du tjänar."
+      },
       "steps": [
         "Se vad gästerna vill ha.",
         "Slå ihop två våfflor till en bananvåffla.",
@@ -79,6 +82,9 @@
       "genre": "Mahjong med juveler",
       "card": "Hitta par och samla stjärnor längs vägen.",
       "summary": "Ju längre fri väg mellan juvelerna, desto fler stjärnor. Prova dagens utmaning i kalendern eller spela maraton.",
+      "videoDescriptions": {
+        "kkb_c6ugJWs": "Kan du koppla ihop två likadana brickor med en linje som svänger högst två gånger? I King of Mahjong ger längre vägar fler stjärnor, så det närmaste paret är inte alltid det bästa valet."
+      },
       "steps": [
         "Välj två likadana juveler.",
         "Förbind dem med en fri linje som svänger högst två gånger i rät vinkel.",
@@ -94,6 +100,9 @@
       "genre": "Sortera matvaror",
       "card": "Lägg varje fruktsort i en egen låda.",
       "summary": "Sortera varor direkt i webbläsaren på Poki utan installation eller hämta spelet för Android.",
+      "videoDescriptions": {
+        "wMdCfC7zNIc": "Kan du sortera alla matvaror i Market Sort utan att få slut på plats? Lägg bara en sorts vara i varje låda och välj när du ska använda den sista tomma lådan."
+      },
       "steps": [
         "Välj gruppen vid lådans öppning.",
         "Flytta gruppen till en tom låda eller till likadana varor om alla får plats.",
@@ -109,6 +118,10 @@
       "genre": "Sagolabyrint",
       "card": "Visa Rödluvan vägen förbi vargarna till mormor.",
       "summary": "Samla bakverk i skogen. Videon visar hur du klarar nivå 1–11 och undviker vargarna.",
+      "videoDescriptions": {
+        "KaEW52ApZgs": "Rödluvan glider tills något stoppar henne. Använd träd och stenar i Bring Me Cakes för att svänga på rätt ställe, undvik vargarna och ta med kakorna till mormor.",
+        "xci9liX4SRY": "Har du kört fast i Bring Me Cakes? Följ lösningarna för nivå 1–11. Se var Rödluvan stannar efter varje glidning så att du kan planera nästa sväng och samla ihop kakorna."
+      },
       "steps": [
         "Svep uppåt, nedåt eller åt sidan. Rödluvan glider tills något tar emot.",
         "Glid över bakverken och håll koll på vargarna.",
@@ -139,6 +152,9 @@
       "genre": "Färgblock på 10×10 rutor",
       "card": "Gruppera minst tre block i samma färg.",
       "summary": "Placera figurer på ett bräde med 10×10 rutor och få bort flera färggrupper i samma drag.",
+      "videoDescriptions": {
+        "XbF5cL9NNI8": "Placera ut former på ett bräde med 10×10 rutor i 1010 Color Match. Koppla ihop minst tre block av samma färg sida mot sida så försvinner de. Kan du få bort två färger i ett drag?"
+      },
       "steps": [
         "Dra en figur till lediga rutor.",
         "Minst tre block i samma färg försvinner om de delar sida.",
@@ -154,6 +170,9 @@
       "genre": "Slå ihop tärningar",
       "card": "Vrid tärningspar och starta kedjereaktioner.",
       "summary": "Kombinera lika tärningar på ett bräde med 5×5 rutor för att få högre tal.",
+      "videoDescriptions": {
+        "b4sczb-Lhhg": "I Domino Merge! blir tre fyror en femma. Om den nya tärningen nuddar två andra femmor kan du få en sexa i samma drag. Vrid dominobrickan innan du lägger den för att förbereda en kedjereaktion."
+      },
       "steps": [
         "Tryck på ett par för att vrida det innan du placerar det.",
         "Minst tre lika tärningar intill varandra blir en med en prick till.",
@@ -169,6 +188,9 @@
       "genre": "Harpan utan reklam",
       "card": "En liten gratisapp för dig som vill lägga patiens offline utan reklam.",
       "summary": "Lägg Harpan offline utan reklam i en liten gratisapp för Android och iPhone. I webbläsaren finns Solitaire Klondike 2.0 på Poki.",
+      "videoDescriptions": {
+        "7wReXN7ZBpI": "Spela Classic Solitaire Klondike offline utan reklam på Android eller iPhone. Spelet är gratis och tar liten plats. Vänd ett eller tre kort i taget och bygg upp varje färg från ess till kung."
+      },
       "steps": [
         "Bygg nedåt i de sju kolumnerna och växla mellan rött och svart.",
         "Vänd upp dolda kort och dra från högen. Bara en kung får börja en tom kolumn.",
@@ -199,6 +221,9 @@
       "genre": "Talpar",
       "card": "Hitta lika tal eller par som blir tio.",
       "summary": "Ta bort två femmor eller en fyra och en sexa. Vilket par öppnar nästa drag?",
+      "videoDescriptions": {
+        "w70mSlYvPuw": "Skulle du para ihop en 6:a med en annan 6:a eller med en 4:a? I Numbers fungerar båda dragen. Matcha lika tal eller par som tillsammans blir 10. Leta också efter nästa par på andra sidan de tomma rutorna."
+      },
       "steps": [
         "Leta i samma rad eller kolumn.",
         "Mellan talen får det bara finnas tomma rutor.",

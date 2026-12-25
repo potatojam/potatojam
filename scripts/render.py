@@ -61,6 +61,7 @@ def guide_data(game, text, ui, canonical, root, image, videos):
         app["video"] = [{
             "@type": "VideoObject",
             "name": video["title"], "uploadDate": video["date"], "duration": video["duration"],
+            "description": text["videoDescriptions"][video["id"]],
             "url": "https://www.youtube.com/watch?v=" + video["id"],
             "thumbnailUrl": f'https://i.ytimg.com/vi/{video["id"]}/hqdefault.jpg',
             "embedUrl": "https://www.youtube-nocookie.com/embed/" + video["id"],

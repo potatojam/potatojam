@@ -64,6 +64,9 @@
       "genre": "Café en bord de mer",
       "card": "Servez des gaufres et des glaces aux clients.",
       "summary": "Fusionnez les desserts du café d’été pour faire de la place aux nouvelles recettes.",
+      "videoDescriptions": {
+        "u_74sMBdtQw": "Dans Merge Summer, deux gaufres nature donnent une gaufre à la banane. Fusionnez des desserts identiques, servez vos clients et dépensez vos pièces pour agrandir votre café en bord de mer."
+      },
       "steps": [
         "Regardez les commandes au comptoir.",
         "Fusionnez deux gaufres pour obtenir une gaufre à la banane.",
@@ -79,6 +82,9 @@
       "genre": "Mah-jong de pierres précieuses",
       "card": "Reliez les joyaux identiques pour gagner des étoiles.",
       "summary": "Plus le chemin entre deux joyaux est long, plus vous gagnez d’étoiles. Essayez le défi quotidien du calendrier ou le marathon.",
+      "videoDescriptions": {
+        "kkb_c6ugJWs": "Pouvez-vous relier deux tuiles identiques avec une ligne qui change de direction deux fois au maximum ? Dans King of Mahjong, les longs trajets rapportent plus d’étoiles. La paire la plus proche n’est donc pas toujours le meilleur choix."
+      },
       "steps": [
         "Choisissez deux joyaux identiques.",
         "Reliez-les sans traverser de tuile et avec deux virages à angle droit au maximum.",
@@ -94,6 +100,9 @@
       "genre": "Jeu de tri de produits",
       "card": "Rangez chaque sorte de fruit dans sa caisse.",
       "summary": "Triez les courses dans votre navigateur sur Poki sans installation ou téléchargez le jeu sur Android.",
+      "videoDescriptions": {
+        "wMdCfC7zNIc": "Pouvez-vous ranger toutes les courses dans Market Sort sans manquer de place ? Mettez un seul type de produit par caisse et choisissez le bon moment pour utiliser la dernière caisse vide."
+      },
       "steps": [
         "Sélectionnez le groupe à l’avant d’une caisse.",
         "Déplacez-le dans une caisse vide ou avec des produits identiques s’il reste assez de place.",
@@ -109,6 +118,10 @@
       "genre": "Labyrinthe de conte de fées",
       "card": "Aidez le Petit Chaperon rouge à éviter les loups.",
       "summary": "Ramassez les gâteaux de grand-mère dans la forêt. Retrouvez la solution des niveaux 1 à 11 en vidéo.",
+      "videoDescriptions": {
+        "KaEW52ApZgs": "Le Petit Chaperon rouge glisse jusqu’à ce qu’un obstacle l’arrête. Dans Bring Me Cakes, servez-vous des arbres et des rochers pour tourner au bon endroit, évitez les loups et apportez les gâteaux à Grand-mère.",
+        "xci9liX4SRY": "Vous bloquez dans Bring Me Cakes ? Suivez cette solution des niveaux 1 à 11. Repérez où le Petit Chaperon rouge s’arrête après chaque glissade pour préparer le prochain virage et ramasser les gâteaux."
+      },
       "steps": [
         "Balayez dans l’une des quatre directions. L’héroïne glisse jusqu’au prochain obstacle.",
         "Passez sur les gâteaux et surveillez les loups.",
@@ -139,6 +152,9 @@
       "genre": "Blocs de couleur 10×10",
       "card": "Groupez au moins trois blocs de même couleur.",
       "summary": "Placez les formes sur une grille de 10×10 et éliminez plusieurs groupes d’un coup pour créer un combo.",
+      "videoDescriptions": {
+        "XbF5cL9NNI8": "Placez des formes sur la grille de 10×10 de 1010 Color Match. Reliez par les côtés au moins trois blocs de même couleur pour les effacer. Pouvez-vous éliminer deux couleurs en un coup ?"
+      },
       "steps": [
         "Faites glisser une forme sur les cases libres.",
         "Trois blocs ou plus de même couleur qui se touchent par les côtés disparaissent.",
@@ -154,6 +170,9 @@
       "genre": "Fusion de dés",
       "card": "Faites pivoter les paires de dés pour créer des réactions en chaîne.",
       "summary": "Fusionnez des dés identiques sur une grille de 5×5 pour obtenir des valeurs plus élevées.",
+      "videoDescriptions": {
+        "b4sczb-Lhhg": "Dans Domino Merge!, trois 4 fusionnent pour former un 5. Si ce dé touche deux autres 5, vous pouvez obtenir un 6 dans le même coup. Faites pivoter le domino avant de le poser pour préparer une réaction en chaîne."
+      },
       "steps": [
         "Touchez la paire pour la faire pivoter avant de la poser.",
         "Au moins trois dés identiques côte à côte donnent un dé avec un point de plus.",
@@ -169,6 +188,9 @@
       "genre": "Solitaire Klondike sans publicité",
       "card": "Une appli gratuite et légère pour jouer hors ligne sans publicité.",
       "summary": "Jouez au solitaire hors ligne et sans publicité dans une appli légère et gratuite pour Android et iPhone. Sur navigateur, essayez Solitaire Klondike 2.0 sur Poki.",
+      "videoDescriptions": {
+        "7wReXN7ZBpI": "Jouez à Classic Solitaire Klondike hors ligne et sans publicité sur Android et iPhone. Ce jeu de cartes gratuit prend peu de place. Piochez une ou trois cartes et rangez chaque couleur de l’as au roi."
+      },
       "steps": [
         "Dans les sept colonnes, alternez rouge et noir en ordre décroissant.",
         "Retournez les cartes cachées et piochez. Seul un roi peut commencer une colonne vide.",
@@ -199,6 +221,9 @@
       "genre": "Paires de chiffres",
       "card": "Trouvez des chiffres identiques ou dont la somme fait dix.",
       "summary": "Retirez deux 5 ou un 4 et un 6. Quelle paire vous permettra de continuer ?",
+      "videoDescriptions": {
+        "w70mSlYvPuw": "Avec quel chiffre associeriez-vous un 6, un autre 6 ou un 4 ? Dans Numbers, les deux fonctionnent. Reliez deux nombres identiques ou deux nombres dont la somme fait 10. Cherchez aussi des paires de part et d’autre des cases vides."
+      },
       "steps": [
         "Cherchez sur la même ligne ou dans la même colonne.",
         "Seules des cases vides peuvent séparer les chiffres.",

@@ -64,6 +64,9 @@
       "genre": "Kawiarnia nad morzem",
       "card": "Podawaj gościom gofry i lody.",
       "summary": "Łącz słodycze w letniej kawiarni i rób miejsce na nowe przepisy.",
+      "videoDescriptions": {
+        "u_74sMBdtQw": "Połącz dwa zwykłe gofry w Merge Summer, aby powstał gofr z bananem. Łącz takie same desery, obsługuj gości i wydawaj zarobione monety na rozbudowę nadmorskiej kawiarni."
+      },
       "steps": [
         "Sprawdź, co zamówili goście.",
         "Połącz dwa gofry, żeby dostać gofra z bananem.",
@@ -79,6 +82,9 @@
       "genre": "Mahjong z klejnotami",
       "card": "Łącz jednakowe klejnoty i zbieraj gwiazdki.",
       "summary": "Im dłuższa wolna droga, tym więcej gwiazdek zdobędziesz. Spróbuj codziennego wyzwania w kalendarzu lub maratonu.",
+      "videoDescriptions": {
+        "kkb_c6ugJWs": "Czy połączysz dwie identyczne płytki linią, która skręca najwyżej dwa razy? W King of Mahjong dłuższe trasy dają więcej gwiazdek, więc najbliższa para nie zawsze jest najlepszym wyborem."
+      },
       "steps": [
         "Wybierz dwa identyczne klejnoty.",
         "Połącz je wolną linią, która może skręcić pod kątem prostym najwyżej dwa razy.",
@@ -94,6 +100,9 @@
       "genre": "Sortowanie zakupów",
       "card": "Rozłóż każdy rodzaj owoców w osobnej skrzynce.",
       "summary": "Sortuj produkty w przeglądarce na Poki bez instalowania gry lub pobierz ją na Androida.",
+      "videoDescriptions": {
+        "wMdCfC7zNIc": "Czy w Market Sort wystarczy ci miejsca na posortowanie wszystkich zakupów? Pakuj do każdego pudełka tylko jeden rodzaj produktu i zdecyduj, kiedy użyć ostatniego pustego pudełka."
+      },
       "steps": [
         "Wybierz grupę produktów z przodu skrzynki.",
         "Przenieś ją do pustej skrzynki lub do takich samych produktów, jeśli jest dość miejsca.",
@@ -109,6 +118,10 @@
       "genre": "Bajkowy labirynt",
       "card": "Przeprowadź Czerwonego Kapturka obok wilków do babci.",
       "summary": "Zbierz ciastka w lesie. Film pokazuje, jak przejść poziomy od 1 do 11.",
+      "videoDescriptions": {
+        "KaEW52ApZgs": "Czerwony Kapturek ślizga się, aż coś go zatrzyma. W Bring Me Cakes wykorzystuj drzewa i skały, żeby skręcać w odpowiednim miejscu. Omijaj wilki i zanieś ciastka babci.",
+        "xci9liX4SRY": "Nie wiesz, jak przejść dalej w Bring Me Cakes? Zobacz rozwiązania poziomów 1–11. Zwróć uwagę, gdzie po każdym ruchu zatrzymuje się Czerwony Kapturek. Dzięki temu łatwiej zaplanujesz następny zakręt i zbierzesz ciastka."
+      },
       "steps": [
         "Przesuń palcem w jednym z czterech kierunków. Bohaterka sunie aż do przeszkody.",
         "Zbieraj po drodze ciastka i obserwuj wilki.",
@@ -139,6 +152,9 @@
       "genre": "Kolorowe klocki 10×10",
       "card": "Zbierz co najmniej trzy klocki tego samego koloru.",
       "summary": "Układaj figury na planszy 10×10 i usuwaj kilka grup jednym ruchem, aby zdobyć combo.",
+      "videoDescriptions": {
+        "XbF5cL9NNI8": "Układaj figury na planszy 10×10 w 1010 Color Match. Połącz bokami co najmniej trzy klocki tego samego koloru, aby je usunąć. Czy uda ci się usunąć dwa kolory jednym ruchem?"
+      },
       "steps": [
         "Przeciągnij figurę na wolne pola.",
         "Trzy lub więcej klocków jednego koloru stykających się bokami znika.",
@@ -154,6 +170,9 @@
       "genre": "Łączenie kostek",
       "card": "Obracaj pary kostek i wywołuj reakcje łańcuchowe.",
       "summary": "Łącz jednakowe kostki na planszy 5×5, żeby zwiększyć liczbę oczek.",
+      "videoDescriptions": {
+        "b4sczb-Lhhg": "W Domino Merge! trzy czwórki łączą się w piątkę. Jeśli nowa kostka dotknie dwóch innych piątek, w tym samym ruchu możesz uzyskać szóstkę. Obróć klocek domina przed położeniem go na planszy, by wywołać reakcję łańcuchową."
+      },
       "steps": [
         "Dotknij pary przed ułożeniem, aby ją obrócić.",
         "Co najmniej trzy jednakowe sąsiednie kostki tworzą jedną z dodatkowym oczkiem.",
@@ -169,6 +188,9 @@
       "genre": "Pasjans Klondike bez reklam",
       "card": "Mała darmowa aplikacja do gry offline bez reklam.",
       "summary": "Układaj pasjansa offline bez reklam w małej, darmowej aplikacji na Androida i iPhone’a. W przeglądarce zagraj w Solitaire Klondike 2.0 na Poki.",
+      "videoDescriptions": {
+        "7wReXN7ZBpI": "Graj w Classic Solitaire Klondike na Androidzie i iPhonie bez internetu i reklam. Ten darmowy pasjans zajmuje mało miejsca. Odkrywaj po jednej lub po trzy karty i układaj każdy kolor od asa do króla."
+      },
       "steps": [
         "W siedmiu kolumnach układaj karty malejąco, na przemian czerwone i czarne.",
         "Odkrywaj zakryte karty i dobieraj ze stosu. Pustą kolumnę zaczyna tylko król.",
@@ -199,6 +221,9 @@
       "genre": "Pary liczb",
       "card": "Szukaj równych liczb lub par o sumie dziesięć.",
       "summary": "Usunąć dwie piątki czy czwórkę i szóstkę? Wybierz parę, która umożliwi kolejny ruch.",
+      "videoDescriptions": {
+        "w70mSlYvPuw": "Połączysz 6 z drugą szóstką czy z czwórką? W Numbers oba ruchy są poprawne. Łącz takie same liczby lub pary, które dają w sumie 10. Szukaj kolejnych par także po drugiej stronie pustych pól."
+      },
       "steps": [
         "Szukaj w tym samym wierszu lub kolumnie.",
         "Między liczbami mogą być tylko puste pola.",

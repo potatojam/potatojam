@@ -64,6 +64,9 @@
       "genre": "Kafe tepi pantai",
       "card": "Sajikan wafel dan es krim untuk pelanggan.",
       "summary": "Gabungkan hidangan manis di kafe musim panas dan buka ruang untuk resep baru.",
+      "videoDescriptions": {
+        "u_74sMBdtQw": "Gabungkan dua wafel polos untuk membuat wafel pisang di Merge Summer. Padukan hidangan penutup yang sama, layani pelanggan, lalu gunakan koin yang kamu dapatkan untuk memperluas kafe di tepi laut."
+      },
       "steps": [
         "Lihat pesanan di meja.",
         "Gabungkan dua wafel menjadi wafel pisang.",
@@ -79,6 +82,9 @@
       "genre": "Mahjong permata",
       "card": "Hubungkan permata kembar untuk mengumpulkan bintang.",
       "summary": "Makin panjang jalur bebasnya, makin banyak bintangnya. Coba tantangan harian di kalender atau mode maraton.",
+      "videoDescriptions": {
+        "kkb_c6ugJWs": "Bisakah kamu menghubungkan dua ubin yang sama dengan garis yang berbelok paling banyak dua kali? Di King of Mahjong, jalur lebih panjang menghasilkan lebih banyak bintang. Pasangan terdekat belum tentu pilihan terbaik."
+      },
       "steps": [
         "Pilih dua permata yang sama.",
         "Hubungkan tanpa melewati ubin lain dengan maksimal dua belokan siku-siku.",
@@ -94,6 +100,9 @@
       "genre": "Game menyortir barang",
       "card": "Pisahkan buah sesuai jenisnya ke dalam kotak.",
       "summary": "Rapikan belanjaan langsung di browser lewat Poki tanpa instalasi atau unduh game untuk Android.",
+      "videoDescriptions": {
+        "wMdCfC7zNIc": "Bisakah kamu menyortir semua belanjaan di Market Sort tanpa kehabisan tempat? Isi tiap kotak dengan satu jenis barang dan tentukan kapan harus memakai kotak kosong terakhir."
+      },
       "steps": [
         "Pilih kelompok barang di bagian depan kotak.",
         "Pindahkan ke kotak kosong atau ke barang sejenis jika muat.",
@@ -110,6 +119,10 @@
       "card": "Bantu si Kerudung Merah menghindari serigala dan menemui Nenek.",
       "shareDescription": "Hindari serigala dan antar kue ke rumah Nenek.",
       "summary": "Kumpulkan kue di hutan. Tonton panduan video untuk menyelesaikan level 1 sampai 11.",
+      "videoDescriptions": {
+        "KaEW52ApZgs": "Si Kerudung Merah terus meluncur sampai ada yang menghentikannya. Di Bring Me Cakes, manfaatkan pohon dan batu untuk berbelok di tempat yang tepat, hindari serigala dan antarkan kue untuk Nenek.",
+        "xci9liX4SRY": "Kesulitan di Bring Me Cakes? Ikuti panduan untuk menyelesaikan level 1–11. Perhatikan di mana Si Kerudung Merah berhenti setiap kali meluncur agar kamu bisa merencanakan belokan berikutnya dan mengumpulkan kue."
+      },
       "steps": [
         "Usap ke atas, bawah, kiri, atau kanan. Tokohmu meluncur sampai menabrak penghalang.",
         "Lewati kue untuk mengambilnya dan perhatikan serigala.",
@@ -140,6 +153,9 @@
       "genre": "Blok warna 10×10",
       "card": "Satukan setidaknya tiga blok sewarna.",
       "summary": "Pasang bentuk pada papan 10×10 dan hilangkan beberapa kelompok sekaligus untuk membuat kombo.",
+      "videoDescriptions": {
+        "XbF5cL9NNI8": "Susun kepingan di papan 10×10 dalam 1010 Color Match. Sambungkan sisi tiga blok atau lebih dengan warna yang sama untuk menghapusnya. Bisakah kamu menghapus dua warna dalam satu langkah?"
+      },
       "steps": [
         "Seret bentuk ke petak kosong.",
         "Tiga blok sewarna atau lebih yang bersentuhan di sisi akan hilang.",
@@ -155,6 +171,9 @@
       "genre": "Gabungkan dadu",
       "card": "Putar pasangan dadu untuk memulai reaksi berantai.",
       "summary": "Gabungkan dadu dengan angka yang sama di papan 5×5 agar nilainya naik.",
+      "videoDescriptions": {
+        "b4sczb-Lhhg": "Di Domino Merge!, tiga dadu bernilai 4 bergabung menjadi satu dadu bernilai 5. Jika dadu baru ini menyentuh dua dadu bernilai 5 lainnya, kamu bisa mendapatkan angka 6 dalam satu langkah. Putar domino sebelum menaruhnya untuk menyiapkan reaksi berantai."
+      },
       "steps": [
         "Ketuk pasangan dadu untuk memutarnya sebelum diletakkan.",
         "Tiga dadu yang sama atau lebih akan menyatu menjadi dadu dengan satu titik tambahan.",
@@ -170,6 +189,9 @@
       "genre": "Solitaire Klondike tanpa iklan",
       "card": "Aplikasi kecil dan gratis untuk bermain offline tanpa iklan.",
       "summary": "Main Solitaire offline tanpa iklan di aplikasi ringan dan gratis untuk Android dan iPhone. Di browser, coba Solitaire Klondike 2.0 di Poki.",
+      "videoDescriptions": {
+        "7wReXN7ZBpI": "Mainkan Classic Solitaire Klondike di Android atau iPhone tanpa internet dan tanpa iklan. Game kartu gratis ini berukuran kecil. Buka satu atau tiga kartu sekaligus, lalu susun tiap jenis kartu dari as sampai raja."
+      },
       "steps": [
         "Susun kartu dari besar ke kecil di tujuh kolom dengan warna merah dan hitam bergantian.",
         "Buka kartu tertutup dan ambil dari tumpukan. Hanya raja yang bisa mengawali kolom kosong.",
@@ -200,6 +222,9 @@
       "genre": "Pasangan angka",
       "card": "Cari angka yang sama atau berjumlah sepuluh.",
       "summary": "Hapus dua angka 5 atau angka 4 dan 6. Pasangan mana yang membuka langkah berikutnya?",
+      "videoDescriptions": {
+        "w70mSlYvPuw": "Kamu akan memasangkan angka 6 dengan angka 6 lagi atau dengan angka 4? Di Numbers, keduanya bisa. Cari dua angka yang sama atau yang jumlahnya 10. Periksa juga angka di seberang kotak kosong untuk menemukan pasangan berikutnya."
+      },
       "steps": [
         "Cari pasangan pada baris atau kolom yang sama.",
         "Hanya petak kosong yang boleh ada di antaranya.",

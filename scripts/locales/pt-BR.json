@@ -64,6 +64,9 @@
       "genre": "Café à beira-mar",
       "card": "Prepare waffles e sorvetes para os clientes.",
       "summary": "Combine doces no café de verão e use as moedas para abrir espaço para novas receitas.",
+      "videoDescriptions": {
+        "u_74sMBdtQw": "Junte dois waffles simples para fazer um waffle de banana em Merge Summer. Combine sobremesas iguais, atenda aos clientes e use as moedas que ganhar para ampliar seu café à beira-mar."
+      },
       "steps": [
         "Confira os pedidos no balcão.",
         "Junte dois waffles para fazer um waffle de banana.",
@@ -79,6 +82,9 @@
       "genre": "Mahjong de joias",
       "card": "Ligue joias iguais e ganhe estrelas.",
       "summary": "Quanto maior o caminho livre entre as joias, mais estrelas você ganha. Experimente o desafio diário do calendário ou a maratona.",
+      "videoDescriptions": {
+        "kkb_c6ugJWs": "Consegue ligar duas peças iguais com uma linha que muda de direção no máximo duas vezes? Em King of Mahjong, os caminhos mais longos rendem mais estrelas. Por isso, o par mais próximo nem sempre é a melhor escolha."
+      },
       "steps": [
         "Escolha duas joias iguais.",
         "Ligue as peças sem cruzar outras e faça no máximo duas curvas de 90 graus.",
@@ -94,6 +100,9 @@
       "genre": "Organize o mercado",
       "card": "Separe as frutas e deixe cada caixa com um só produto.",
       "summary": "Organize as compras no navegador pela Poki sem instalar nada ou baixe o jogo para Android.",
+      "videoDescriptions": {
+        "wMdCfC7zNIc": "Você consegue organizar as compras em Market Sort sem ficar sem espaço? Coloque apenas um tipo de produto em cada caixa e decida quando usar a última caixa vazia."
+      },
       "steps": [
         "Escolha o grupo na frente da caixa.",
         "Mova o grupo para uma caixa vazia ou junto de produtos iguais se houver espaço.",
@@ -109,6 +118,10 @@
       "genre": "Labirinto de conto de fadas",
       "card": "Leve os bolinhos até a vovó sem esbarrar nos lobos.",
       "summary": "Guie a Chapeuzinho Vermelho pela floresta. Veja no vídeo como passar pelas fases 1 a 11.",
+      "videoDescriptions": {
+        "KaEW52ApZgs": "Chapeuzinho Vermelho desliza até encontrar um obstáculo. Em Bring Me Cakes, use as árvores e as pedras para virar no lugar certo, desvie dos lobos e leve os bolos até a vovó.",
+        "xci9liX4SRY": "Travou em Bring Me Cakes? Veja como passar das fases 1 a 11. Observe onde a Chapeuzinho Vermelho para depois de cada deslize para planejar a próxima curva e pegar os bolos."
+      },
       "steps": [
         "Deslize o dedo para cima, para baixo ou para os lados. Ela só para ao encontrar um obstáculo.",
         "Pegue os bolinhos e observe os lobos.",
@@ -139,6 +152,9 @@
       "genre": "Blocos coloridos 10×10",
       "card": "Combine três ou mais blocos da mesma cor.",
       "summary": "Encaixe peças na grade 10×10 e faça combos eliminando vários grupos na mesma jogada.",
+      "videoDescriptions": {
+        "XbF5cL9NNI8": "Encaixe as peças no tabuleiro 10×10 de 1010 Color Match. Junte pelas laterais três ou mais blocos da mesma cor para eliminá-los. Consegue eliminar duas cores em uma jogada?"
+      },
       "steps": [
         "Arraste a peça para casas livres.",
         "Três ou mais blocos da mesma cor unidos pelos lados desaparecem.",
@@ -154,6 +170,9 @@
       "genre": "Jogo de juntar dados",
       "card": "Gire os pares de dados para criar reações em cadeia.",
       "summary": "Combine dados iguais num tabuleiro 5×5 para aumentar a pontuação de cada dado.",
+      "videoDescriptions": {
+        "b4sczb-Lhhg": "Em Domino Merge!, três dados com o número 4 se unem e formam um 5. Se ele encostar em outros dois dados com o número 5, dá para chegar ao 6 na mesma jogada. Gire a peça de dominó antes de colocá-la para preparar uma reação em cadeia."
+      },
       "steps": [
         "Toque no par para girar antes de encaixar.",
         "Três ou mais dados iguais vizinhos viram um dado de valor maior.",
@@ -169,6 +188,9 @@
       "genre": "Paciência Klondike sem anúncios",
       "card": "Um jogo leve e grátis para jogar offline no celular, sem anúncios.",
       "summary": "Jogue Paciência offline e sem anúncios em um app leve e grátis para Android e iPhone. No navegador, experimente Solitaire Klondike 2.0 na Poki.",
+      "videoDescriptions": {
+        "7wReXN7ZBpI": "Jogue Classic Solitaire Klondike offline e sem anúncios no Android ou iPhone. Este jogo de paciência é grátis e ocupa pouco espaço. Vire uma ou três cartas por vez e organize cada naipe do ás ao rei."
+      },
       "steps": [
         "Nas sete colunas, alterne vermelho e preto em ordem decrescente.",
         "Vire as cartas escondidas e compre do monte. Só um rei pode iniciar uma coluna vazia.",
@@ -199,6 +221,9 @@
       "genre": "Pares de números",
       "card": "Encontre números iguais ou pares que somam dez.",
       "summary": "Remova dois números 5 ou um 4 e um 6. Qual par libera a próxima jogada?",
+      "videoDescriptions": {
+        "w70mSlYvPuw": "Você juntaria um 6 com outro 6 ou com um 4? Em Numbers, as duas jogadas valem. Combine números iguais ou pares que somem 10. Procure o próximo par também do outro lado das casas vazias."
+      },
       "steps": [
         "Procure pares na mesma linha ou coluna.",
         "Só pode haver espaços vazios entre os números.",
