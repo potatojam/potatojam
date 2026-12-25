@@ -19,7 +19,7 @@
     "feature": "En älskad saga",
     "tagline": "En liten studio med stor fantasi",
     "made": "Spel från Potato Jam",
-    "studio": "Vi gör pussel och kortspel för webbläsare, Android och iPhone. Lägg en patiens eller visa Rödluvan vägen genom skogen.",
+    "studio": "Vi är en liten studio som gör pussel och kortspel för webbläsare, Android och iPhone. Lägg en snabb omgång Harpan eller hjälp Rödluvan att glida genom skogens labyrint.",
     "wolf": "Sagovarg med glasögon",
     "defold": "Skapat med Defold",
     "contact": "Kontakta oss",
@@ -42,8 +42,8 @@
     "walkthrough": "Lösningar för nivå 1–11",
     "youtube": "Titta på YouTube"
   },
-  "title": "Potato Jam | Pussel och kortspel",
-  "description": "Para ihop brickor, kombinera desserter eller lägg Harpan. Spela på Poki eller ladda ner ett spel till mobilen.",
+  "title": "Potato Jam | Pussel och kortspel för mobil och webbläsare",
+  "description": "Upptäck Onet Master, Bring Me Cakes och Classic Solitaire Klondike från Potato Jam. Spela på Poki eller välj bland våra spel för Android och iPhone.",
   "games": {
     "travel-merge": {
       "walkthrough": {
@@ -280,12 +280,12 @@
         }
       },
       "genre": "Picknick på ön",
-      "card": "Kombinera matsäckar och gör i ordning ön.",
-      "summary": "Hjälp resenärerna att packa mat och strandprylar. Varje färdig beställning ger mynt.",
+      "card": "Gör i ordning matsäcken och använd mynten för att utforska ön.",
+      "summary": "Ordna mat och strandprylar åt resenärerna. Använd mynten du tjänar på varje beställning för att resa vidare på ön.",
       "steps": [
-        "Tryck på korgen och titta på önskelistorna.",
-        "Dra ett föremål till ett likadant för att skapa något nytt.",
-        "Lämna över beställningen när allt är klart."
+        "Tryck på picknickkorgen för att lägga ut saker på spelplanen. Titta på beställningarna högst upp.",
+        "Dra ett föremål till ett likadant. Se efter om någon har beställt det du just skapade innan du slår ihop det med något annat.",
+        "Lämna över beställningen när allt är klart. Föremålen försvinner så att du får plats med nästa beställning."
       ],
       "example": [
         "Titta på resenären med solglasögon. Både hamburgaren och fruktdrycken har en grön bock. Servera henne nu så får du 60 mynt och två lediga rutor.",
@@ -295,7 +295,8 @@
       "caption": "De gröna bockarna visar vilka varor du redan har. Beställningen i mitten är klar att servera.",
       "title": "Travel Merge – Slå ihop ingredienser till en picknick | Potato Jam",
       "description": "Öppna picknickkorgen och fixa mat åt resenärerna. Se när du kan servera en hamburgare och en dryck för att få 60 mynt och två lediga rutor.",
-      "question": "Ska jag servera hamburgaren eller slå ihop den med en till?"
+      "question": "Ska jag servera hamburgaren eller slå ihop den med en till?",
+      "teaser": "Ordna picknick och utforska ön."
     },
     "merge-summer": {
       "walkthrough": {
@@ -427,14 +428,14 @@
       },
       "genre": "Strandkafé",
       "card": "Servera våfflor och glass vid havet.",
-      "summary": "Kombinera godsaker på sommarkaféet och använd mynten för att få mer plats.",
+      "summary": "Två vanliga våfflor blir en våffla med sylt. Slå ihop två sådana till en bananvåffla. Servera gästerna och bygg ut strandkaféet för mynten du tjänar.",
       "videoDescriptions": {
         "u_74sMBdtQw": "Slå ihop två våfflor med sylt till en bananvåffla i Merge Summer. Kombinera likadana desserter, servera gästerna och bygg ut ditt kafé vid havet med mynten du tjänar."
       },
       "steps": [
-        "Se vad gästerna vill ha.",
-        "Slå ihop två våfflor med sylt till en bananvåffla.",
-        "Lämna ut beställningen och röj undan växter."
+        "Bilderna ovanför disken visar vilka sötsaker och drycker gästerna vill ha.",
+        "Dra två likadana varor till varandra för att upptäcka nästa recept. Sluta när du har fått det gästen beställde.",
+        "Servera beställningen och använd mynten för att röja undan växter och få plats med fler ingredienser."
       ],
       "example": [
         "Du har 145 mynt och rutan högst upp kostar 150. Servera gästen till höger först. Hon betalar 12 mynt, så då har du 157 och kan låsa upp rutan.",
@@ -444,7 +445,8 @@
       "caption": "Jämför priset på varje grön ruta med antalet mynt ovanför disken.",
       "title": "Merge Summer – Kombinera bakverk på strandkaféet | Potato Jam",
       "description": "Slå ihop två våfflor till en ny efterrätt. Se vilken beställning du ska servera först för att få råd att öppna en ruta till på kaféet.",
-      "question": "Hur låser jag upp en ruta snabbare?"
+      "question": "Hur låser jag upp en ruta snabbare?",
+      "teaser": "Gör efterrätter på strandkaféet."
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -466,15 +468,15 @@
         "tip": "Ta först bort två juveler som ligger nära varandra om det öppnar en väg tvärs över spelplanen. Leta sedan efter likadana juveler på varsin sida. I Maraton fyller långa vägar också på mätaren för extraliv."
       },
       "genre": "Mahjong med juveler",
-      "card": "Hitta par och samla stjärnor längs vägen.",
+      "card": "Ta en längre väg mellan två likadana juveler för att få fler stjärnor.",
       "summary": "Ju längre fri väg mellan juvelerna, desto fler stjärnor. Prova dagens utmaning i kalendern eller spela maraton.",
       "videoDescriptions": {
         "kkb_c6ugJWs": "Kan du koppla ihop två likadana brickor med en linje som svänger högst två gånger? I King of Mahjong ger längre vägar fler stjärnor, så det närmaste paret är inte alltid det bästa valet."
       },
       "steps": [
-        "Välj två likadana juveler.",
-        "Förbind dem med en fri linje som svänger högst två gånger i rät vinkel.",
-        "Ta bort alla par."
+        "Välj två likadana juveler. Följ tomma rutor i sidled eller uppåt och nedåt.",
+        "Linjen får svänga högst två gånger i rät vinkel. Om en juvel är i vägen kan du försöka para ihop den först.",
+        "Ta bort alla par. I kalendern finns en ny spelplan varje dag. I maraton kan du se hur många du klarar i följd."
       ],
       "example": [
         "Titta på andra sidan spelplanen innan du väljer det närmaste paret. Följ den tomma kolumnen nedåt från den övre röda juvelen. Sväng vänster längs den fria raden och sedan nedåt igen.",
@@ -484,7 +486,8 @@
       "caption": "Den tomma raden i mitten gör att du kan ta en lång väg med bara två svängar.",
       "title": "King of Mahjong – Så får du fler stjärnor | Potato Jam",
       "description": "Hitta en väg med högst två svängar mellan de röda juvelerna. Se varför en längre väg ger fler stjärnor och prova dagens utmaning.",
-      "question": "Hur får jag fler stjärnor?"
+      "question": "Hur får jag fler stjärnor?",
+      "teaser": "Välj längre vägar för att få fler stjärnor."
     },
     "market-sort": {
       "walkthrough": {
@@ -500,15 +503,15 @@
         "undo": "Nej. I specialbeställningar på Android kan du flytta främsta gruppen för att se vad som finns bakom. Kör du fast, tryck på Ångra. Gruppen flyttas tillbaka men varan förblir synlig."
       },
       "genre": "Sortera matvaror",
-      "card": "Lägg varje fruktsort i en egen låda.",
+      "card": "Sortera matvarorna så att varje låda bara innehåller en sort.",
       "summary": "Sortera varor direkt i webbläsaren på Poki utan installation eller hämta spelet för Android.",
       "videoDescriptions": {
         "wMdCfC7zNIc": "Kan du sortera alla matvaror i Market Sort utan att få slut på plats? Lägg bara en sorts vara i varje låda och välj när du ska använda den sista tomma lådan."
       },
       "steps": [
-        "Välj gruppen vid lådans öppning.",
+        "Välj gruppen vid lådans öppning. Först när du flyttat den kommer du åt varorna bakom.",
         "Välj en tom låda eller en låda med samma vara längst fram. Så många varor som får plats flyttas över.",
-        "Samla alla varor av samma sort i en låda som de fyller precis. Lådor som blir över kan vara tomma."
+        "Samla alla varor av en sort i en låda som de fyller precis. Överblivna lådor får vara tomma. I specialbeställningar på Android ser du dolda varor när du flyttar gruppen längst fram."
       ],
       "example": [
         "Flytta de tre jordgubbarna till den fjärde. Då fylls lådan och du har kvar en tom låda till nästa drag.",
@@ -518,7 +521,8 @@
       "caption": "Alla fyra jordgubbar får plats tillsammans. Den tomma lådan nedanför är fortfarande ledig till nästa drag.",
       "title": "Market Sort – Sortera varor gratis utan installation | Potato Jam",
       "description": "Spela direkt i webbläsaren på Poki eller hämta spelet till Android. Samla jordgubbarna i en låda och spara den tomma till nästa drag.",
-      "question": "När ska jag använda den tomma lådan?"
+      "question": "När ska jag använda den tomma lådan?",
+      "teaser": "Lägg en sorts vara i varje låda."
     },
     "bring-me-cakes": {
       "walkthrough": {
@@ -542,15 +546,15 @@
       },
       "genre": "Sagolabyrint",
       "card": "Visa Rödluvan vägen förbi vargarna till mormor.",
-      "summary": "Samla bakverk i skogen. Videon visar hur du klarar nivå 1–11 och undviker vargarna.",
+      "summary": "Mormor väntar på sina bakverk. Rödluvan glider förbi varje sväng om inget stoppar henne. Kan du hitta en säker väg förbi vargarna?",
       "videoDescriptions": {
         "KaEW52ApZgs": "Rödluvan glider tills något stoppar henne. Använd träd och stenar i Bring Me Cakes för att svänga på rätt ställe, undvik vargarna och ta med kakorna till mormor.",
         "xci9liX4SRY": "Har du kört fast i Bring Me Cakes? Följ lösningarna för nivå 1–11. Se var Rödluvan stannar efter varje glidning så att du kan planera nästa sväng och samla ihop kakorna."
       },
       "steps": [
-        "Svep uppåt, nedåt eller åt sidan. Rödluvan glider tills något tar emot.",
-        "Glid över bakverken och håll koll på vargarna.",
-        "Ta dig till utgången. Ångra ett drag eller be mormor om en ledtråd."
+        "Svep uppåt, nedåt, åt vänster eller åt höger. Se vilket träd eller vilken sten som får Rödluvan att stanna.",
+        "Glid över bakverken för att samla in dem. Se var vargarna hamnar efter varje drag.",
+        "Ta dig till utgången med bakverken. Du kan ångra ett drag, be mormor om en ledtråd eller spränga ett hinder med dynamit."
       ],
       "example": [
         "Börja vid bakverket och tänk baklänges. Var behöver Rödluvan stanna för att kunna glida rakt fram till det? Ett träd på andra sidan stigen kan stoppa henne på precis rätt ställe.",
@@ -558,9 +562,10 @@
       ],
       "alt": "Rödluvan till vänster, tre vargar och två bakverk i labyrinten.",
       "caption": "Leta först upp de två bakverken och följ sedan vägen tillbaka mot Rödluvan.",
-      "title": "Bring Me Cakes – Videoguide till bana 1–11 | Potato Jam",
+      "title": "Bring Me Cakes – Videoguide till nivå 1–11 | Potato Jam",
       "description": "Följ Rödluvan genom de elva första banorna. Lär dig att stanna vid rätt träd för att svänga, samla bakverk och undvika vargarna.",
-      "question": "Hur får jag Rödluvan att svänga?"
+      "question": "Hur får jag Rödluvan att svänga?",
+      "teaser": "Hitta vägen genom en sagolabyrint."
     },
     "onet-master": {
       "walkthrough": {
@@ -587,11 +592,11 @@
       },
       "genre": "Para ihop brickor online",
       "card": "Förbind likadana bilder med högst två svängar.",
-      "summary": "Spela på Poki och hitta par bland frukter, sötsaker och juveler.",
+      "summary": "Spela på Poki och hitta par bland frukter, sötsaker och juveler. Hur skulle du koppla ihop jordgubbarna på bilden?",
       "steps": [
-        "Välj två likadana bilder.",
+        "Tryck på två brickor med samma bild. Det räcker att välja linjens start- och slutpunkt.",
         "Linjen måste gå genom lediga rutor och får ha högst två räta vinklar.",
-        "Töm brädet. Brickorna kan flytta sig efter ett drag."
+        "Ta bort alla par. På vissa spelplaner flyttar sig brickorna efter varje drag. Titta efter nya öppningar innan du väljer nästa par."
       ],
       "example": [
         "Räkna svängarna. Linjen mellan jordgubbarna går åt höger, nedåt och sedan åt vänster. Det blir tre raka sträckor med bara två svängar, så paret är giltigt.",
@@ -601,7 +606,8 @@
       "caption": "Följ den gula linjen från den övre jordgubben. Båda svängarna ligger i tomma rutor.",
       "title": "Onet Master – Så kopplar du ihop par med två svängar | Potato Jam",
       "description": "Varför går det inte att para ihop två likadana brickor? Följ vägen mellan jordgubbarna och räkna svängarna innan du spelar på Poki.",
-      "question": "Varför går det inte att koppla ihop brickorna?"
+      "question": "Varför går det inte att koppla ihop brickorna?",
+      "teaser": "Koppla ihop brickor med högst två svängar."
     },
     "1010-color-match": {
       "genre": "Färgblock på 10×10 rutor",
@@ -611,17 +617,20 @@
         "XbF5cL9NNI8": "Placera ut former på ett bräde med 10×10 rutor i 1010 Color Match. Koppla ihop minst tre block av samma färg sida mot sida så försvinner de. Kan du få bort två färger i ett drag?"
       },
       "steps": [
-        "Dra en figur till lediga rutor.",
-        "Minst tre block i samma färg försvinner om de delar sida.",
-        "Försök få bort två grupper samtidigt för en kombination."
+        "Dra en figur till rutnätet på 10×10 rutor. Varje block i figuren behöver en ledig ruta.",
+        "Minst tre block av samma färg försvinner när de sitter ihop längs sidorna, även om gruppen bildar en vinkel. Det räcker inte att hörnen möts.",
+        "Försök avsluta två grupper i olika färger med en enda figur. Då får du en kombo och plats för en större figur."
       ],
       "example": [
-        "Placera den blå rutan ovanför något av de två blå blocken med lila ädelstenar. Då får du båda stenarna."
+        "Nära mitten ligger två blå block med lila juveler bredvid varandra. Lägg den blå rutan precis ovanför något av dem. Då bildar du en grupp på tre och får båda juvelerna.",
+        "En ensam ruta får plats även där det är trångt. Innan du lägger den på en stor ledig yta, leta efter ett par som en bredare figur inte kan nå."
       ],
-      "alt": "Två blå block med ädelstenar mitt på brädet.",
-      "caption": "Block som bara möts i hörnen räknas inte.",
+      "alt": "Rutnät med 10×10 rutor, två blå block med juveler i mitten och en blå ruta under spelplanen.",
+      "caption": "Räknarna ovanför spelplanen visar att du ska samla sex lådor och åtta juveler i det här evenemanget på Android.",
       "title": "1010 Color Match – Färgkombinationer på 10×10 rutor | Potato Jam",
-      "description": "Lägg minst tre block av samma färg kant mot kant. Se var du kan placera en enda blå ruta för att få båda de lila juvelerna."
+      "description": "Lägg minst tre block av samma färg kant mot kant. Se var du kan placera en enda blå ruta för att få båda de lila juvelerna.",
+      "teaser": "Passa in färgglada former i ett rutnät.",
+      "question": "Var ska jag lägga den ensamma blå rutan?"
     },
     "domino-merge": {
       "walkthrough": {
@@ -649,9 +658,9 @@
         "b4sczb-Lhhg": "I Domino Merge! blir tre fyror en femma. Om den nya tärningen nuddar två andra femmor kan du få en sexa i samma drag. Vrid dominobrickan innan du lägger den för att förbereda en kedjereaktion."
       },
       "steps": [
-        "Tryck på ett par för att vrida det innan du placerar det.",
-        "Minst tre lika tärningar intill varandra blir en med en prick till.",
-        "Tre bonustärningar rensar rutorna runtom."
+        "Dra en tärning eller en dominobricka till spelplanen. Tryck på dominobrickan för att vrida den innan du lägger den.",
+        "Minst tre likadana tärningar intill varandra blir en enda med en prick till. De andra rutorna blir lediga.",
+        "Förbered nästa grupp runt den nya tärningen. Tre bonustärningar tillsammans rensar rutorna runtom."
       ],
       "example": [
         "Lägg den blå fyran i luckan mellan de andra två fyrorna på bilden. Alla tre slås ihop till en femma i mitten. Rutorna ovanför och nedanför är tomma, så där tar draget slut.",
@@ -661,7 +670,8 @@
       "caption": "I mittrutan når du båda de blå tärningarna i ett enda drag.",
       "title": "Domino Merge! – Skapa kedjereaktioner med tärningar | Potato Jam",
       "description": "Vrid dominobrickan och lägg tre fyror intill varandra. Med två femmor på rätt plats kan den nya femman bli en sexa direkt.",
-      "question": "Var ska jag lägga tärningen?"
+      "question": "Var ska jag lägga tärningen?",
+      "teaser": "Vrid tärningarna och starta en kedjereaktion."
     },
     "solitaire-klondike": {
       "genre": "Harpan utan reklam",
@@ -671,16 +681,17 @@
         "7wReXN7ZBpI": "Spela Classic Solitaire Klondike offline utan reklam på Android eller iPhone. Spelet är gratis och tar liten plats. Vänd ett eller tre kort i taget och bygg upp varje färg från ess till kung."
       },
       "steps": [
-        "Bygg nedåt i de sju kolumnerna och växla mellan rött och svart.",
-        "Vänd upp dolda kort och dra från högen. Bara en kung får börja en tom kolumn.",
-        "Bygg fyra svithögar från ess till kung."
+        "I de sju kolumnerna lägger du varje kort på ett kort som är ett steg högre. Växla mellan rött och svart. Du kan också flytta en hel följd som ligger i rätt ordning.",
+        "Vänd upp kort som blir fria och dra från högen när du behöver fler alternativ. I en tom kolumn får du bara lägga en kung eller en följd som börjar med en kung.",
+        "Lägg varje ess i en egen hög. Fortsätt med tvåan i samma färg, sedan trean och så vidare tills alla fyra kungarna ligger överst."
       ],
       "example": [
-        "Lägg ruter tre på spader fyra i andra kolumnen. Ruter fyra är också röd och fungerar därför inte."
+        "Lägg ruter tre på spader fyra i andra kolumnen. Ruter fyra är också röd och fungerar därför inte.",
+        "Nu blir ett dolt kort fritt. Vänd upp det innan du drar ett nytt kort. Om du gillar att planera flera drag framåt kan du prova att vända tre kort i taget på mobilen."
       ],
-      "alt": "Ruter tre i tredje kolumnen och två synliga fyror.",
-      "caption": "Försök vända upp ett dolt kort innan du drar ett nytt.",
-      "title": "Classic Solitaire Klondike – Reklamfri Harpan offline | Potato Jam",
+      "alt": "Spader fyra i andra kolumnen, ruter tre i tredje och ännu en fyra i sjätte.",
+      "caption": "Titta på både valören och om korten är röda eller svarta när du väljer mellan fyrorna.",
+      "title": "Classic Solitaire Klondike – Lägg Harpan utan reklam | Potato Jam",
       "description": "Lägg Harpan gratis på Android och iPhone. Appen tar lite plats och fungerar utan internet. Lär dig reglerna och välj ett eller tre kort i taget.",
       "question": "Vilken fyra passar ruter tre på?",
       "tips": {
@@ -691,7 +702,7 @@
         },
         "king": {
           "question": "Vilken kung ska jag flytta till den tomma kolumnen?",
-          "answer": "Prova med spader kung från den femte kolumnen. Då kan du vända upp kortet under. Ruter kung från högen passar också, men då ligger kortet i femte kolumnen kvar med baksidan uppåt."
+          "answer": "Båda passar. Flytta först spader kung från femte kolumnen. Då kan du vända upp kortet under och spara ruter kung till en annan tom kolumn."
         },
         "draw": {
           "question": "Ska jag vända ett eller tre kort i taget?",
@@ -701,24 +712,28 @@
           "question": "Kan jag spela gratis utan internet och reklam?",
           "answer": "Ja. Appen för Android och iPhone tar lite plats. Efter installationen fungerar båda varianterna offline utan reklam. Med internet kan du spela Solitaire Klondike 2.0 på Poki direkt i webbläsaren utan att installera något."
         }
-      }
+      },
+      "teaser": "Lägg Harpan offline utan reklam i en liten app."
     },
     "color-merge-lines": {
       "genre": "Slå ihop färgprickar",
       "card": "Bilda en rad eller en vinkel med likadana prickar.",
       "summary": "Flytta prickar längs en fri väg. Det nya talet hamnar på målrutan.",
       "steps": [
-        "Välj en prick och en ledig ruta som går att nå.",
-        "Samla minst tre likadana prickar sida vid sida.",
-        "De blir en prick med nästa tal."
+        "Välj en prick och en ledig ruta. Vägen mellan dem måste vara fri.",
+        "Samla minst tre prickar med samma färg och tal kant mot kant. En rak rad eller ett L går bra.",
+        "Prickarna blir en enda med nästa tal i rutan där du slutade. Försök hamna intill fler prickar i den nya färgen."
       ],
       "example": [
-        "För den röda ettan till luckan till höger. Om mitten är fri kan du flytta dit den gula tvåan nere till vänster. Tre tvåor ger en blå trea."
+        "Flytta en röd etta till luckan till höger. De tre röda prickarna blir en gul tvåa.",
+        "Om mitten fortfarande är ledig flyttar du dit den gula tvåan nere till vänster. Den nuddar tvåan ovanför och den nya tvåan till höger. De tre bildar ett L och blir en blå trea i mitten."
       ],
-      "alt": "Röda ettor till höger och två gula tvåor.",
-      "caption": "Se upp för nya prickar som kan blockera vägen.",
+      "alt": "En röd etta glider in mellan två andra till höger. Två gula tvåor ligger överst i mitten och nere till vänster.",
+      "caption": "Se var nästa prickar kommer att dyka upp innan du räknar med att mitten är fri.",
       "title": "Color Merge Lines – Slå ihop numrerade prickar | Potato Jam",
-      "description": "Håll vägen till mitten fri när du flyttar de röda ettorna. Se hur du gör en gul tvåa och sedan en blå trea på bara två drag."
+      "description": "Håll vägen till mitten fri när du flyttar de röda ettorna. Se hur du gör en gul tvåa och sedan en blå trea på bara två drag.",
+      "teaser": "För ihop likadana prickar så ökar värdet.",
+      "question": "Hur får jag en blå trea på två drag?"
     },
     "numbers": {
       "walkthrough": {
@@ -743,14 +758,14 @@
       },
       "genre": "Talpar",
       "card": "Hitta lika tal eller par som blir tio.",
-      "summary": "Ta bort två femmor eller en fyra och en sexa. Vilket par öppnar nästa drag?",
+      "summary": "Para ihop en sexa med en till sexa eller med en fyra. Vilket par öppnar vägen för nästa drag?",
       "videoDescriptions": {
         "w70mSlYvPuw": "Skulle du para ihop en 6:a med en annan 6:a eller med en 4:a? I Numbers fungerar båda dragen. Matcha lika tal eller par som tillsammans blir 10. Leta också efter nästa par på andra sidan de tomma rutorna."
       },
       "steps": [
-        "Leta i samma rad eller kolumn.",
+        "Leta efter två lika tal eller två som tillsammans blir 10. Börja med grannar i samma rad eller kolumn.",
         "Mellan talen får det bara finnas tomma rutor.",
-        "Töm brädet. På Android kan du lägga till kopior av talen som är kvar."
+        "Ta bort alla par. Om du får slut på drag på Android kan du lägga till kopior av talen som är kvar."
       ],
       "example": [
         "Ja, på Android. De gula tvåorna möts i ett hörn. På samma spelplan ser du också två femmor i samma kolumn och en fyra bredvid en sexa. Alla tre paren är giltiga.",
@@ -760,41 +775,48 @@
       "caption": "Femmorna uppfyller båda villkoren. De är lika och summan är 10.",
       "title": "Numbers – Hitta lika tal eller par som blir 10 | Potato Jam",
       "description": "Stryk två femmor eller en fyra och en sexa. Se hur du hittar par med tomma rutor emellan och vilka tal som går att para ihop diagonalt på Android.",
-      "question": "Kan jag para ihop tal diagonalt?"
+      "question": "Kan jag para ihop tal diagonalt?",
+      "teaser": "Para ihop lika tal eller få summan tio."
     },
     "onet-paradise": {
       "genre": "Tropiska par",
       "card": "Hitta par i lugn takt eller på tid.",
-      "summary": "Para ihop strandmotiv på Poki. ProGamesLab ger ut Androidversionen.",
+      "summary": "Para ihop strandmotiv på Poki. Kan du koppla ihop ankarna med två svängar? ProGamesLab ger ut Androidversionen.",
       "steps": [
-        "Välj två likadana brickor.",
-        "Följ en fri väg med högst två svängar. Du får gå utanför brädet.",
-        "Ta bort alla par för att klara nivån."
+        "Välj två likadana brickor, till exempel två snäckor bredvid varandra.",
+        "Följ en fri väg med högst två räta vinklar. Du får använda den tomma kanten runt brickorna.",
+        "Ta bort alla par för att klara nivån. Varje par öppnar nya vägar genom mitten."
       ],
       "example": [
-        "På Poki har Normal nivåer, Leisure varar så länge du har drag kvar och Time börjar med 60 sekunder. På Android kan du spela maraton."
+        "På Poki spelar du en nivå i taget i Normal. I Leisure fortsätter du från en spelplan till nästa tills dragen tar slut. I Time börjar du med 60 sekunder och får mer tid för varje par.",
+        "På Android finns Levels, Marathon och Time. I Marathon har du obegränsat med tid och får ett extraliv när poängmätaren är full."
       ],
-      "alt": "En gul linje går ovanför två ankare.",
-      "caption": "Gå upp, åt sidan och ner till det andra ankaret.",
+      "alt": "En gul linje förbinder två ankare via den tomma översta raden.",
+      "caption": "Gå upp, tvärs över raden och ner till det andra ankaret utan att korsa någon bricka.",
       "title": "Onet Paradise – Vilket spelläge passar dig? | Potato Jam",
-      "description": "Koppla ihop ankarna längs kanten av spelplanen. Jämför de tre lägena på Poki och välj om du vill spela i lugn och ro eller mot klockan."
+      "description": "Koppla ihop ankarna längs kanten av spelplanen. Jämför de tre lägena på Poki och välj om du vill spela i lugn och ro eller mot klockan.",
+      "teaser": "Hitta tropiska par på tid.",
+      "question": "Vilket spelläge ska jag välja?"
     },
     "monster-duo": {
       "genre": "Skogens monster",
       "card": "Hitta tvillingarna och väck skogen till liv.",
       "summary": "Spela på Poki och hjälp skogens små väsen att hitta sin tvilling.",
       "steps": [
-        "Jämför färg och antal ögon.",
-        "Dra en fri linje med högst två svängar mellan dem.",
-        "Töm brädet och upptäck nya väsen."
+        "Välj ett monster och leta efter samma ansikte. Räkna ögonen om två monster är lika varandra.",
+        "Koppla ihop paret längs en fri väg med högst två svängar. En lucka mellan grupperna kan hjälpa dig att nå andra sidan.",
+        "Para ihop alla monster och klara fler nivåer för att upptäcka nya skogsväsen."
       ],
       "example": [
-        "De lila monstren med tre ögon kan mötas via luckan i mitten. De orange till höger står intill varandra och behöver bara en rak linje."
+        "Titta på de lila monstren med tre ögon. Genom luckan i mitten kan du koppla ihop dem med tre raka sträckor.",
+        "De två orange monstren längst till höger står intill varandra. Koppla ihop dem med en rak linje och leta efter en ny väg genom rutorna de lämnar efter sig."
       ],
-      "alt": "Två grupper av monster med en öppning i mitten.",
-      "caption": "Leta efter nya vägar efter varje par.",
+      "alt": "De lila monstren är förbundna genom luckan mellan grupperna. Till höger står två orange monster bredvid varandra.",
+      "caption": "Den smala gången i mitten låter dig koppla ihop monster på varsin sida.",
       "title": "Monster Duo – Hitta matchande monster på nätet | Potato Jam",
-      "description": "Räkna ögonen för att hitta likadana skogsmonster. Se vilka som står intill varandra och hur du kan koppla ihop det lila paret genom mitten."
+      "description": "Räkna ögonen för att hitta likadana skogsmonster. Se vilka som står intill varandra och hur du kan koppla ihop det lila paret genom mitten.",
+      "teaser": "Para ihop monstren och rädda skogen.",
+      "question": "Vilket par ska jag ta först?"
     }
   }
 }
