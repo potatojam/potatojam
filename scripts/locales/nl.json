@@ -50,11 +50,11 @@
         "title": "Hoe maak ik producten voor bestellingen?",
         "intro": "Zoek het plaatje van de bestelling in de groepen hieronder. De cijfers geven de stappen per rij aan. Voeg twee gelijke voorwerpen samen om het volgende te maken.",
         "foodTitle": "Drankjes en broodjes",
-        "food": "Tik op de mand van niveau 4 voor glazen, het begin van de koude drankjes. Na het vrijspelen van broodjes kan een mand van niveau 5 ook hotdogs geven. Twee lange broodjes van niveau 4 vormen een burger.",
+        "food": "Tik op een mand van niveau 4 voor glazen. Daarmee maak je koude drankjes. Zodra je broodjes hebt vrijgespeeld, kun je uit een mand van niveau 5 ook hotdogs krijgen. Voeg twee lange broodjes van niveau 4 samen tot een burger.",
         "bagsTitle": "Tassen en zwembanden",
-        "bags": "Tik voor tassen op de motor van niveau 4. Twee motoren vormen een blauwe auto. Tik erop voor kans op een gele eend, het eerste drijfspeeltje. Twee rood-witte reddingsboeien vormen een flamingo.",
+        "bags": "Tik op de motor van niveau 4 voor tassen. Voeg twee motoren samen tot een blauwe auto. Als je op de auto tikt, krijg je soms een gele eend, het eerste opblaasfiguurtje. Twee rood-witte reddingsboeien vormen samen een flamingo.",
         "beachTitle": "Emmers en zandkastelen",
-        "beach": "Tik op de rode parasol met voet van niveau 4. Voeg de delen samen tot een emmer met schep van niveau 5. Tik voor zand om kastelen te bouwen. Na het laatste gebruik verdwijnt de emmer.",
+        "beach": "Tik op de rode parasol met voet van niveau 4 om onderdelen van een emmer te krijgen. Voeg ze samen tot je een emmer met schep van niveau 5 hebt. Tik op de emmer voor zand om kastelen te bouwen. Na het laatste gebruik verdwijnt de emmer.",
         "shellsTitle": "Schelpen en parelsieraden",
         "shells": "Laat een vakje vrij naast een schelp van niveau 4 of hoger. Zolang de schelp ladingen heeft, verschijnen vanzelf parels. Maak eerst ruimte als het bord vol is.",
         "fridgeTitle": "Cheesecake, ijs en milkshakes",
@@ -85,8 +85,8 @@
               "Citroenwater",
               "Sinaasappelsap",
               "Watermeloensap",
-              "Aardbei met roze parasolletje",
-              "Bessen met sinaasappelschijf",
+              "Aardbeiendrank met roze parasolletje",
+              "Bessendrank met sinaasappelschijfje",
               "Rood drankje met paarse bloem",
               "Sinaasappel en ananas",
               "Groen drankje met citrusplakjes",
@@ -288,12 +288,14 @@
         "Lever de bestelling zodra alles klaar is."
       ],
       "example": [
-        "Geef de reiziger met de bril de hamburger en het drankje. Je krijgt 60 munten en twee lege vakjes."
+        "Bij de reizigster met de zonnebril zijn de burger en het fruitdrankje allebei afgevinkt. Geef ze nu aan haar. Je krijgt 60 munten en er komen twee vakjes vrij.",
+        "De reiziger links wacht nog op zijn tas. Zijn opblaasflamingo is al klaar. Bewaar die terwijl je de tas maakt."
       ],
       "alt": "Groene vinkjes bij de hamburger en het drankje.",
-      "caption": "Bewaar de roze flamingo voor de bestelling links.",
+      "caption": "De groene vinkjes laten zien wat je al hebt. Je kunt de middelste bestelling meteen afleveren.",
       "title": "Travel Merge – Combineer eten voor je picknick | Potato Jam",
-      "description": "Open de picknickmand en maak de bestellingen van je gasten klaar. Wanneer levert een burger met een drankje je 60 munten en twee lege vakjes op?"
+      "description": "Open de picknickmand en maak de bestellingen van je gasten klaar. Wanneer levert een burger met een drankje je 60 munten en twee lege vakjes op?",
+      "question": "Geef ik de burger aan de klant of voeg ik hem samen met een andere?"
     },
     "merge-summer": {
       "walkthrough": {
@@ -305,7 +307,7 @@
         "extras": "Bloemen, munten en kaartjes",
         "gifts": "Open cadeaus voor de bloemenreeks. Munten en kaartjes hebben kortere reeksen.",
         "tipTitle": "Welke knop kies ik?",
-        "tip": "In het gewone café geeft de koffiepot wafels en koffie, het taartplateau taart en ijs en de sandwich broodjes en cocktails. Je speelt steeds meer ingrediënten vrij.",
+        "tip": "Tik in het gewone café op de koffiepot voor wafels en koffie, op het taartplateau voor gebak en ijs en op de sandwich voor broodjes en cocktails. Tijdens het spelen komen er steeds meer ingrediënten bij.",
         "stages": "{name} · Stappen",
         "chains": {
           "A": {
@@ -416,7 +418,7 @@
           "U": {
             "name": "Kaartjes",
             "items": [
-              "Snippers",
+              "Stukjes van een kaartje",
               "Rood kaartje",
               "Paars videokaartje"
             ]
@@ -435,12 +437,14 @@
         "Serveer de bestelling en verwijder planten met je munten."
       ],
       "example": [
-        "Je hebt 145 munten. De bestelling rechts levert er 12 op. Met 157 kun je het vakje bovenaan voor 150 vrijspelen."
+        "Je hebt 145 munten en het vakje bovenaan kost er 150. Help eerst de klant rechts. Haar bestelling levert 12 munten op. Met 157 munten heb je genoeg om het vakje vrij te spelen.",
+        "Voor het vakje van 15 munten links heb je al genoeg. Komt er een vergrendeld voorwerp tevoorschijn? Sleep er een identiek voorwerp naartoe om het te ontgrendelen."
       ],
       "alt": "Een bestelling van 12 munten en een vakje van 150.",
-      "caption": "Links kost een vakje maar 15 munten.",
+      "caption": "Vergelijk de prijs op elk groen vakje met het aantal munten boven de toonbank.",
       "title": "Merge Summer – Maak desserts in je strandcafé | Potato Jam",
-      "description": "Combineer twee wafels tot een nieuw dessert. Bekijk welke bestelling je het beste eerst kunt serveren om ruimte te maken in je café."
+      "description": "Combineer twee wafels tot een nieuw dessert. Bekijk welke bestelling je het beste eerst kunt serveren om ruimte te maken in je café.",
+      "question": "Hoe speel ik sneller een vakje vrij?"
     },
     "king-of-mahjong": {
       "walkthrough": {
@@ -456,7 +460,7 @@
         "gapText": "Het gat levert een extra ster op. Zoek zo’n pad nadat je een paar ernaast weghaalt.",
         "longScore": "7 sterren",
         "longTitle": "Twee hoeken",
-        "longAlt": "Van linksboven twee naar rechts, twee omlaag en twee naar rechts tot rechtsonder.",
+        "longAlt": "Ga vanaf de edelsteen linksboven twee vakjes naar rechts, twee omlaag en twee naar rechts tot aan de edelsteen rechtsonder.",
         "longText": "Ga vanaf rood twee naar rechts, twee omlaag en twee naar rechts. Dat zijn vijf lege vakjes en twee stenen.",
         "tipTitle": "Welk paar eerst?",
         "tip": "Opent een kort pad een doorgang? Gebruik het en zoek daarna gelijke stenen aan weerszijden. In Marathon vullen lange paden ook de balk voor een extra leven."
@@ -473,24 +477,26 @@
         "Speel alle paren weg."
       ],
       "example": [
-        "Ga vanaf de bovenste rode steen omlaag, naar links en weer omlaag naar de tweede steen."
+        "Kijk ook aan de overkant van het bord voordat je het dichtstbijzijnde paar kiest. Volg vanaf de bovenste rode edelsteen de lege kolom omlaag, ga via de vrije rij naar links en dan weer omlaag.",
+        "Kun je uit meerdere paren kiezen? Speel eerst een paar dicht bij elkaar weg als je daarmee een lange rij vrijmaakt. Via die rij kun je vaak meerdere keren veel sterren verdienen."
       ],
       "alt": "Een sterrenspoor verbindt twee rode stenen.",
-      "caption": "Speel twee buren weg om een lange route te openen.",
+      "caption": "Dankzij de lege rij in het midden kun je met maar twee bochten een lang pad maken.",
       "title": "King of Mahjong – Stenen verbinden voor meer sterren | Potato Jam",
-      "description": "Verbind de rode edelstenen met hooguit twee bochten. Ontdek hoe een langere route je extra sterren oplevert en probeer de dagelijkse puzzel."
+      "description": "Verbind de rode edelstenen met hooguit twee bochten. Ontdek hoe een langere route je extra sterren oplevert en probeer de dagelijkse puzzel.",
+      "question": "Hoe verdien ik meer sterren?"
     },
     "market-sort": {
       "walkthrough": {
         "title": "Tips voor een vol bord",
         "intro": "Kijk hoeveel plek een groep nodig heeft en wat erachter zit. Met deze drie trucs maak je ruimte.",
         "kiwiTitle": "Bereid het volgende paar voor",
-        "kiwi": "Liggen er in twee kratten kiwi’s vooraan? Kijk erachter en verplaats de kiwi die een direct bruikbaar product vrijmaakt.",
+        "kiwi": "Liggen er in twee kratten kiwi’s vooraan? Kijk wat er achter elke kiwi ligt. Verplaats de kiwi waarmee je meteen nog een combinatie kunt maken met het fruit dat tevoorschijn komt.",
         "plumTitle": "Tel de vrije plekken",
-        "plum": "Liggen twee pruimen voor een aardbei, dan past er maar één op één plek. Zoek een leeg krat of een krat met een pruim vooraan en plek voor beide.",
+        "plum": "Liggen er twee pruimen voor een aardbei? Met één vrije plek kun je maar één pruim verplaatsen. Zoek een leeg krat of een krat met een pruim vooraan en genoeg plek voor beide pruimen.",
         "orangeTitle": "Maak een krat leeg",
         "orange": "Zitten in twee kratten van vier plekken elk twee sinaasappels, leg de paren dan bij elkaar. Eén krat is vol en het andere vrij.",
-        "undoTitle": "Verbergt Ongedaan maken het product weer?",
+        "undoTitle": "Verdwijnt het fruit weer als ik een zet ongedaan maak?",
         "undo": "Nee. Verplaats bij speciale bestellingen op Android de voorste groep om erachter te kijken. Zit je vast, tik dan op Ongedaan maken. De groep gaat terug en het ontdekte product blijft zichtbaar."
       },
       "genre": "Boodschappen sorteren",
@@ -505,12 +511,14 @@
         "Verzamel alle producten van één soort in een krat dat er precies mee vol raakt. Extra kratten mogen leeg blijven."
       ],
       "example": [
-        "Leg de drie aardbeien bij de vierde. Zo vul je het krat en houd je het lege krat over voor je volgende zet."
+        "Leg de drie aardbeien bij de vierde. Zo vul je het krat en houd je het lege krat over voor je volgende zet.",
+        "Bewaar het lege krat voor een rij met verschillende soorten fruit. Wil je bij een kiwi achter een sinaasappel? Leg de sinaasappel even in het lege krat, verplaats de kiwi en zoek dan een vaste plek voor de sinaasappel."
       ],
       "alt": "Drie aardbeien gaan naar een plank met één aardbei.",
-      "caption": "Leg de sinaasappel even opzij om bij de kiwi te komen.",
+      "caption": "De vier aardbeien passen bij elkaar. Het lege krat eronder blijft vrij voor je volgende zet.",
       "title": "Market Sort – Sorteer producten zonder download | Potato Jam",
-      "description": "Speel in je browser op Poki of download het spel voor Android. Leg de aardbeien in één kist en houd de lege kist vrij voor je volgende zet."
+      "description": "Speel in je browser op Poki of download het spel voor Android. Leg de aardbeien in één kist en houd de lege kist vrij voor je volgende zet.",
+      "question": "Wanneer gebruik ik het lege krat?"
     },
     "bring-me-cakes": {
       "walkthrough": {
@@ -526,7 +534,7 @@
         "down": "omlaag",
         "three": "In drie zetten bereik je de uitgang.",
         "question": "Alleen de eerste zet zien?",
-        "help": "Open een level voor de hele route. Bij level 6 t/m 11 hoort de bruine knop op de kaart bij Normaal en de rode met botten bij Moeilijk.",
+        "help": "Open een level om de hele route te zien. Volg bij level 6 t/m 11 de pijlen voor Normaal als je op de kaart de bruine knop hebt gekozen. Koos je de rode knop met botten? Volg dan Moeilijk.",
         "regular": "Normaal",
         "hard": "Moeilijk",
         "start": "Start",
@@ -545,12 +553,14 @@
         "Bereik de uitgang. Maak een zet ongedaan of vraag oma om een hint."
       ],
       "example": [
-        "Bedenk de route vanaf het gebakje terug. Zoek een boom die Roodkapje tegenhoudt waar ze moet afslaan."
+        "Begin bij het gebakje en volg de route in gedachten terug. Waar moet Roodkapje stoppen om in één rechte lijn naar het gebakje te glijden? Een boom aan de overkant van het pad kan haar precies op de juiste plek tegenhouden.",
+        "Schiet je steeds te ver door? Probeer het dan eens van de andere kant voordat je dynamiet gebruikt. Misschien heb je dat obstakel juist nodig om de bocht te maken."
       ],
       "alt": "Roodkapje links, drie wolven en twee gebakjes in het doolhof.",
-      "caption": "Kijk voor je dynamiet gebruikt of je het obstakel nog nodig hebt.",
+      "caption": "Zoek eerst de twee gebakjes en volg de route terug naar Roodkapje.",
       "title": "Bring Me Cakes – Video met oplossingen voor level 1–11 | Potato Jam",
-      "description": "Bekijk hoe Roodkapje de eerste elf levels haalt. Gebruik een boom om precies op tijd te stoppen, verzamel de taarten en ontwijk de wolven."
+      "description": "Bekijk hoe Roodkapje de eerste elf levels haalt. Gebruik een boom om precies op tijd te stoppen, verzamel de taarten en ontwijk de wolven.",
+      "question": "Hoe kom ik de bocht om?"
     },
     "onet-master": {
       "walkthrough": {
@@ -567,10 +577,10 @@
         "blockedLabel": "Nog geen paar",
         "blockedTitle": "Appels in de weg",
         "blockedAlt": "Een rood kruis markeert de bovenste van twee appels op het pad.",
-        "blockedText": "Verbind de gemarkeerde appel met die er direct onder. Nu kun je de aardbeien met twee bochten verbinden.",
+        "blockedText": "De appel met het kruis blokkeert de route. Verbind hem met de appel er direct onder. Nu kun je de aardbeien met twee bochten verbinden.",
         "longLabel": "Eén bocht te veel",
         "longTitle": "Een vrij pad is niet altijd geldig",
-        "longAlt": "Rechts, omlaag, rechts en omlaag vergt drie bochten.",
+        "longAlt": "Het pad gaat naar rechts, omlaag, naar rechts en weer omlaag. Dat zijn drie bochten.",
         "longText": "De stippellijn draait drie keer. Verbind eerst de avocado’s in de middelste rij. Ga dan van de ene aardbei omlaag, naar rechts en omlaag naar de andere.",
         "tipTitle": "Denk terug vanuit het eindpunt.",
         "tip": "Zoek een vrije rij of kolom die beide tegels in een rechte lijn kunnen bereiken. Verbind daar de uiteinden."
@@ -584,12 +594,14 @@
         "Maak het bord leeg. De stenen kunnen na je zet verschuiven."
       ],
       "example": [
-        "Ga vanaf de aardbei naar rechts, omlaag en naar links. Dat zijn drie stukken met maar twee bochten."
+        "Tel de bochten. De lijn tussen de aardbeien gaat naar rechts, omlaag en naar links. Dat zijn drie rechte stukken met maar twee bochten, dus je kunt dit paar verbinden.",
+        "Heeft zelfs de kortste vrije route drie bochten? Speel dan eerst een paar weg dat in de weg ligt. Met een hint vind je misschien een paar dat je over het hoofd hebt gezien."
       ],
       "alt": "Een gele lijn tussen twee aardbeien.",
-      "caption": "Heb je een derde bocht nodig? Speel eerst een ander paar weg.",
+      "caption": "Volg de gele lijn vanaf de bovenste aardbei. Beide bochten liggen in lege vakjes.",
       "title": "Onet Master – Zo verbind je paren met twee bochten | Potato Jam",
-      "description": "Lukt het niet om twee gelijke tegels te verbinden? Volg de lijn tussen de aardbeien en tel de bochten om te zien welke route werkt."
+      "description": "Lukt het niet om twee gelijke tegels te verbinden? Volg de lijn tussen de aardbeien en tel de bochten om te zien welke route werkt.",
+      "question": "Waarom kan ik deze tegels niet verbinden?"
     },
     "1010-color-match": {
       "genre": "Gekleurde blokken 10×10",
@@ -614,13 +626,13 @@
     "domino-merge": {
       "walkthrough": {
         "title": "Zo maak je een kettingreactie",
-        "intro": "Zoek een plek waar één zet twee combinaties oplevert. Denk boven en onder het gat tussen de blauwe vieren op de afbeelding een vijf.",
+        "intro": "Zoek een plek waar één zet twee combinaties oplevert. Kijk naar het gat tussen de twee blauwe vieren op de afbeelding. Stel je voor dat er vlak boven het gat een vijf ligt en vlak eronder nog een.",
         "dropLabel": "Jouw zet",
         "dropTitle": "Vul het gat",
         "dropAlt": "Een vier tussen twee vieren met erboven en eronder een vijf.",
         "dropText": "Leg een vier tussen de twee blauwe vieren. De gemarkeerde steen maakt de rij van drie compleet voor 12 punten.",
         "firstLabel": "Eerste combinatie",
-        "firstTitle": "Drie vijven op rij",
+        "firstTitle": "Drie vijven onder elkaar",
         "firstAlt": "Drie vijven onder elkaar, de nieuwe in het midden.",
         "firstText": "De vieren worden een vijf op de plek van je zet. De drie vijven smelten vanzelf samen voor nog eens 15 punten.",
         "lastLabel": "Tweede combinatie",
@@ -642,12 +654,14 @@
         "Drie bonusstenen maken de vakjes eromheen vrij."
       ],
       "example": [
-        "Leg een vier tussen de andere twee vieren. Ligt er boven en onder al een vijf, dan wordt de nieuwe vijf meteen een zes."
+        "Leg de blauwe vier op de afbeelding tussen de twee andere vieren. De drie vieren worden samen één vijf in het midden. De vakjes erboven en eronder zijn leeg, dus daar eindigt je zet.",
+        "Tik twee keer op een dominosteen om de twee dobbelstenen van plaats te laten wisselen. Zo kies je welke dobbelsteen in het gat komt zonder dat je andere vakjes hoeft te gebruiken."
       ],
       "alt": "Een blauwe vier schuift tussen twee vieren.",
-      "caption": "Bedenk waar de nieuwe steen terechtkomt.",
+      "caption": "Via het middelste vakje verbind je beide blauwe dobbelstenen in één zet.",
       "title": "Domino Merge! – Zo begin je een kettingreactie | Potato Jam",
-      "description": "Draai je dominosteen en leg drie vieren bij elkaar. Bekijk hoe de nieuwe vijf met twee andere vijven meteen een zes kan vormen."
+      "description": "Draai je dominosteen en leg drie vieren bij elkaar. Bekijk hoe de nieuwe vijf met twee andere vijven meteen een zes kan vormen.",
+      "question": "Waar leg ik de dobbelsteen?"
     },
     "solitaire-klondike": {
       "genre": "Patience zonder reclame",
@@ -708,14 +722,14 @@
     },
     "numbers": {
       "walkthrough": {
-        "title": "Paren vinden over lege vakjes en rijen heen",
+        "title": "Zo vind je paren met lege vakjes ertussen of op verschillende rijen",
         "intro": "Zoek twee gelijke getallen of twee die samen 10 zijn. Speel een getal dat in de weg zit eerst weg. Zo maak je deze rij in drie zetten leeg.",
         "gap": "leeg",
         "selected": "{n} geselecteerd",
         "move": "Zet {n}",
         "clearTitle": "Maak de weg vrij",
         "clearText": "De 3 en 7 liggen naast elkaar en zijn samen 10. Verwijder ze om de weg tussen 4 en 6 vrij te maken.",
-        "gapTitle": "Overbrug de ruimte",
+        "gapTitle": "Verbind de getallen aan weerszijden van het gat",
         "across": "De kruisjes zijn lege vakjes. Verbind de 4 en 6 over de lege vakjes heen. Samen zijn ze 10.",
         "equalTitle": "Combineer gelijke getallen",
         "equal": "De twee achten zijn gelijk. Speel ze weg om de rij leeg te maken.",
@@ -739,12 +753,14 @@
         "Maak het bord leeg. Op Android kun je de overgebleven getallen kopiëren en toevoegen."
       ],
       "example": [
-        "Op Android kun je de gele tweeën diagonaal verbinden. Bekijk in beide versies het einde van een rij en het begin van de volgende."
+        "Op Android kan dat. De twee gele tweeën raken elkaar op een hoek. Je ziet ook twee vijven onder elkaar en een 4 naast een 6. Alle drie de paren zijn geldig.",
+        "Op Android en op Poki zijn het laatste getal van een rij en het eerste van de volgende rij buren. Je kunt zelfs het eerste en het laatste getal dat nog op het bord staat met elkaar verbinden als ze gelijk zijn of samen 10 vormen."
       ],
       "alt": "Twee vijven onder elkaar en twee tweeën schuin naast elkaar.",
-      "caption": "Vergelijk ook het eerste en laatste getal op het bord.",
+      "caption": "De twee vijven voldoen aan beide regels. Ze zijn gelijk en samen zijn ze 10.",
       "title": "Numbers – Zoek gelijke getallen of maak samen 10 | Potato Jam",
-      "description": "Streep twee vijven weg of combineer een vier met een zes. Ontdek hoe je lege vakjes overbrugt en op Android diagonale paren vindt."
+      "description": "Streep twee vijven weg of combineer een vier met een zes. Ontdek hoe je lege vakjes overbrugt en op Android diagonale paren vindt.",
+      "question": "Kan ik getallen ook diagonaal verbinden?"
     },
     "onet-paradise": {
       "genre": "Tropische paren",
